@@ -1,1 +1,1 @@
-This is the main place for Jupyter Documentation
+This is the main page for Jupyter Documentation
