@@ -1,1 +1,3 @@
-[1.Initialization](Docker)
+[Installation](Docker)
+[Configuration](Docker)
+[Implemenatation](Docker)
