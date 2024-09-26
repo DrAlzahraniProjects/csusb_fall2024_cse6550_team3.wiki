@@ -1,4 +1,4 @@
-1.[Installation](10 GitHub features)<br/>
+1.[Installation](10GitHubfeatures)<br/>
 2.[Configuration](10 GitHub features)<br/>
 3.[Implementation](10 GitHub features)<br/>
 4.[Usage](10 GitHub features)<br/>
