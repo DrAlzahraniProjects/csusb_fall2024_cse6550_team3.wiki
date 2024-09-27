@@ -11,12 +11,14 @@
 # Installation
 ## On MacOS
 - Visit the [Burp Suite Community Edition download page](https://portswigger.net/burp/communitydownload)
+- Enter your email address details
 - Download the macOS installer (usually a `.dmg` file)
 - Open the downloaded `.dmg` file
 - Drag the Burp Suite icon to the Applications folder
 - Go to your Applications folder and double-click the Burp Suite icon to launch it
 ## On Windows
 - Go to the [Burp Suite Community Edition download page](https://portswigger.net/burp/communitydownload)
+- Enter your email address details
 - Download the Windows installer (usually a `.exe` file)
 - Locate the downloaded file and double-click it to run the installer
 - Follow the on-screen instructions to complete the installation
