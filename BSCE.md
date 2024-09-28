@@ -1,6 +1,6 @@
 ## Introduction
 
-   - Burp Suite Community Edition is a popular web application security testing tool developed by PortSwigger. This guide provides step-by-step instructions for installing Burp Suite Community Edition on Windows, macOS, and Linux.
+   - Burp Suite Community Edition is a popular web application security testing tool developed by PortSwigger. This guide provides step-by-step instructions for installing Burp Suite Community Edition on Windows, macOS, and Linux
 
 1.[Installation](BSCE)<br/>
 2.[Configuration](BSCE)<br/>
@@ -44,7 +44,7 @@ java -jar burpsuite_community_vX.X.X.jar
 - Configure your browser to use Burp Suite as a proxy (The default you get is `127.0.0.1:8080`)
 - In your browser settings, set the HTTP proxy to point to Burp Suite
 ## Start Testing
-- Once set up, you can begin testing web applications through the Burp Suite interface
+- Once set up is done, you can begin testing web applications through the Burp Suite interface
 # Implementation
 ##
 ###
