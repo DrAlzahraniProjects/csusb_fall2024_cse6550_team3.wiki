@@ -23,10 +23,28 @@
 - Locate the downloaded file and double-click it to run the installer
 - Follow the on-screen instructions to complete the installation
 - After installation, find Burp Suite in your Start Menu. Click on it to launch
-
+## On Linux
+- Navigate to the [Burp Suite Community Edition download page (https://portswigger.net/burp/communitydownload)
+- Download the Linux installer (usually a `.sh` file or `.jar` file)
+- Open a terminal and navigate to the directory where the file is downloaded
+- Run
+```bash
+chmod +x burpsuite_community_linux_vX.X.X.sh
+```
+- The above command will change the permissions of the .sh file
+- Replace `X.X.X` with the actual version number
+- If it is a .jar file then,
+```bash
+java -jar burpsuite_community_vX.X.X.jar
+```
 # Configuration
-## 
-### 
+## Choose the project
+- When you open the Burp Suit Community Edition, you’ll be prompted to select a project. You can create a new project or open an existing one
+## Configure Browser Proxy
+- Configure your browser to use Burp Suite as a proxy (The default you get is `127.0.0.1:8080`)
+- In your browser settings, set the HTTP proxy to point to Burp Suite
+## Start Testing
+- Once set up, you can begin testing web applications through the Burp Suite interface
 # Implementation
 ##
 ###
