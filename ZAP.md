@@ -55,9 +55,9 @@ cd ZAP_X.Y.Z
 ./zap.sh
 ```
 - After installing, you can verify ZAP is working by running the following steps
-> > Launch ZAP and make sure the user interface (UI) loads properly
-> > Open a web browser and enter the proxy settings (usually localhost with port 8080)
-> > Once set up, you can start testing web applications by entering the website URL in ZAP’s interface
+> > - Launch ZAP and make sure the user interface (UI) loads properly
+> > - Open a web browser and enter the proxy settings (usually localhost with port 8080)
+> > - Once set up, you can start testing web applications by entering the website URL in ZAP’s interface
 # Configuration
 ## 
 ### 
