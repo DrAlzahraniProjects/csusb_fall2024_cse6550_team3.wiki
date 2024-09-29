@@ -210,4 +210,19 @@ pip show notebook
 pip install --upgrade notebook
 ```
 - Browser Issues: Try launching Jupyter in a different browser or clear your browser cache.
+#### Notebook Not Rendering on GitHub
+- File Extension: Ensure your file has the .ipynb extension.
+- Notebook Size: Large notebooks may not render. GitHub has a size limit for rendering files directly.
+- JSON Format: Corrupted files might not render. Use nbdime to check differences or merge conflicts.
+##### Git Errors While Committing Notebooks
+- Untracked Files: Ensure all necessary files are added:
+```bash
+git add your_notebook.ipynb
+```
+- Merge Conflicts: If you encounter merge conflicts, use:
+```bash
+nbdime diff your_notebook.ipynb
+```
+- to visualize changes and resolve conflicts.
+
 ##
