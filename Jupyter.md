@@ -164,7 +164,8 @@ git add your_notebook.ipynb
 ###  Commit Your Changes
 - Commit your changes with a meaningful message:
 ```bash
-git push origin main
+git commit -m "Add initial Jupyter notebook"
+
 ```
 ###  Push to GitHub
 - Push your changes to the remote repository:
