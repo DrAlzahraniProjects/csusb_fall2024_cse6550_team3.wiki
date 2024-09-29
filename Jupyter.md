@@ -224,5 +224,24 @@ git add your_notebook.ipynb
 nbdime diff your_notebook.ipynb
 ```
 - to visualize changes and resolve conflicts.
+##### Version Control Issues
+- Tracking Changes: Jupyter notebooks are stored in JSON format, which can lead to large diffs.
+- Use nbdime for better diffs and merging:
+```bash
+nbdime config-git --enable
+```
+- Large Repositories: If your repository becomes too large, consider using Git LFS (Large File Storage).
+##### Kernel Errors
+- Missing Kernel: If you get a kernel error, ensure the appropriate kernel is installed.
+- You can check available kernels with:
+```bash
+jupyter kernelspec list
+```
+- Reinstall Kernel: If a kernel is missing, you can reinstall it:
+```bash
+python -m ipykernel install --user --name=myenv
+```
+
+
 
 ##
