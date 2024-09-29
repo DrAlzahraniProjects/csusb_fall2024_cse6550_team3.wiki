@@ -241,6 +241,23 @@ jupyter kernelspec list
 ```bash
 python -m ipykernel install --user --name=myenv
 ```
+##### Dependency Issues
+- Package Not Found: If your code fails due to missing libraries, ensure all dependencies are installed:
+```bash
+pip install -r requirements.txt
+```
+- Environment Management: Use virtual environments (e.g., venv, conda) to manage dependencies effectively.
+ ##### Git Push Fails
+- Authentication Issues: Ensure your GitHub credentials are correct. If you’re using SSH, check your SSH keys.
+- Branch Conflicts: If you’re trying to push to a branch that has diverged, pull the latest changes first:
+```bash
+git pull origin main
+```
+##### Performance Issues
+- Memory Errors: If Jupyter runs slowly, it may be due to high memory usage. Close other applications or increase the memory limit.
+- Clear Output: Clear output from cells to reduce notebook size:
+- In Jupyter, go to "Cell" > "All Output" > "Clear."
+
 
 
 
