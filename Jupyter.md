@@ -7,7 +7,7 @@
 To Install Jupyter Notebook on macOS, Windows, and Linux follow the below steps:
 
  **General Pre-requisites**:
- - **Install Python:** Jupyter requires Python, Ensure Python is installed on your system, You can download it from [Python's official website](https://www.python.org/downloads/).
+ - **Install Python:** Jupyter requires Python, You can download it from [Python's official website](https://www.python.org/downloads/).
 
  - **Install Pip**: Pip is the package manager for Python, It is included in most Python installations by default, Verify if it's installed using:
 
