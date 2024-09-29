@@ -38,7 +38,7 @@ jupyter notebook
 ```
 This will open the notebook interface in your default web browser.
 ###
-## How to install on windows:
+## How to install on windows
 - **Install Python**: 
 Download and install Python from the [official website](https://www.python.org/downloads/), Ensure to check the box to add Python to PATH during the installation process.
 
@@ -56,7 +56,7 @@ Start Jupyter by typing:
 jupyter notebook
 ```
 This will open Jupyter in your default browser.
-## Installation on Linux
+## How to install on Linux
 - **Update System Packages**:
 Open a terminal and update your package lists:
 ```bash 
@@ -78,8 +78,6 @@ Start Jupyter Notebook by running:
 jupyter notebook
 ```
 This will open a new tab in your web browser with the Jupyter interface.
-
-
 
 
 ## 
