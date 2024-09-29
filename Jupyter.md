@@ -173,8 +173,6 @@ git push origin main
 ```
 ### View Your Notebook on GitHub
 - Navigate to your repository on GitHub to see your notebook rendered in the browser.
-###
-####
 # Usage
 #### Interactive Learning Modules
 - Interactive Learning Modules
@@ -201,9 +199,15 @@ git push origin main
 #### Resource Sharing
 - Code Libraries: Provide access to useful libraries and modules relevant to the textbook content.
 - External Links: Include links to additional materials, videos, or external platforms for further learning.
-
-##
-###
 # Troubleshooting
+##### Jupyter Notebook Fails to Launch
+- Check Installation: Ensure Jupyter is installed correctly.
+```bash
+pip show notebook
+```
+- Check Dependencies: Sometimes missing packages can cause issues. Update Jupyter:
+```bash
+pip install --upgrade notebook
+```
+- Browser Issues: Try launching Jupyter in a different browser or clear your browser cache.
 ##
-###
