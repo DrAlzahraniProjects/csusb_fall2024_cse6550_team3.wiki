@@ -42,16 +42,13 @@ Running docker container:
 docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 ```
 
-## Contributing
-Guidelines for contributing to the project.
-
 ## FAQ
 
 1. What is this chatbot designed to do? 
-   This chatbot is designed to assist users with (specific tasks).
+This chatbot is designed to assist users with (specific tasks).
 
 2. How do I interact with the chatbot?
-A You can interact with the chatbot by [interaction method].
+You can interact with the chatbot by [interaction method].
 
 3. What platforms does the chatbot support?
 The chatbot can be used on [supported platforms].
