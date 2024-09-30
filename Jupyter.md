@@ -137,6 +137,40 @@ The command CMD starts Jupyter when the container is run.
 ###
 
 # Troubleshooting
+
+## Common Issues and Troubleshooting Steps
+
+1. **Jupyter notebook not starting:**
+- Check logs: Review the terminal output when starting the container for any error messages related to Jupyter
+- Ensure correct CMD: Verify that the command to start Jupyter Notebook is correctly specified in the Dockerfile
+```bash
+(CMD ["jupyter", "notebook", "--allow-root"])
+``` 
+2. **Unable to access jupyter in browser:**
+- Check Port Exposure: Ensure that port ```6004``` is exposed and mapped correctly in your Docker run command.
+- Firewall Settings: Make sure no firewall rules are blocking access to port ```6004.```
+- IP Address: Confirm that you are using the correct IP address (or localhost if running locally) to access Jupyter.
+
+3. **Kernel not starting:**
+- Check Installed Kernels: Ensure that the necessary Python kernel is installed in the Conda environment. You can install it using:
+```bash
+mamba install ipykernel
+```
+- Recreate Kernel: If there are issues with the existing kernel, recreate it:
+```bash
+python -m ipykernel install --user --name=team3_env
+```
+
+4. **Package installation errors:**
+- Requirements File: Ensure the ```requirements.txt``` file is present and correctly specified. Any missing packages might lead to runtime errors.
+- Dependency Conflicts: Check for any dependency conflicts in the installed packages. Consider specifying compatible versions in the ```requirements.txt```
+
+5. **Configuration issues:**
+- Jupyter config file: If Jupyter fails to start with the desired configurations, check the generated configuration file at for any misconfigurations.
+```bash
+/root/.jupyter/jupyter_notebook_config.py
+``` 
+- Re-generate configuration: If necessary, re-generate the Jupyter configuration and ensure it contains the correct settings.
 ##
 ###
 
