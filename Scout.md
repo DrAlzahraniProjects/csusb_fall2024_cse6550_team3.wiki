@@ -1,8 +1,8 @@
-- [Docker Scout](#docker-scout)
+
 - [Usage](#usage)
 - [Installation](#installation)
  
-# Docker Scout
+
 
 [Docker Scout](https://www.docker.com/products/docker-scout/)  is a set of software supply chain features integrated into Docker's user interfaces and command line interface (CLI). These features offer comprehensive visibility into the structure and security of container images.
 This repository contains installable binaries of the `docker scout` CLI plugin.
@@ -40,7 +40,7 @@ To install it manually:
 }
 ```
 
-### Script Installation (macOS and Linux)
+**Script Installation** (macOS and Linux)
 
 To install, run the following command in your terminal:
 
