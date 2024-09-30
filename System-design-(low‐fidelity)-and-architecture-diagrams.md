@@ -32,7 +32,7 @@ https://www.plantuml.com/plantuml/png/PP8nSy8m38Lt_mfTbauCXAr33-uCN3SApGzm4a5z3J
 
 ## **Deployment diagram:**
 
-- Deployment diagram serves as a blueprint for how your SE Textbook Chatbot system will operate in a real-world environment
+- Deployment diagram serves as a blueprint for how your SE Textbook chatbot system will operate in a real-world environment
 - User devices send requests to the web server
 - The web server forwards these requests to the application layer
 - The application interacts with microservices for processing and data retrieval
