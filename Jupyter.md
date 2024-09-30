@@ -4,98 +4,31 @@
 4.[Usage](Jupyter)<br/>
 5.[Troubleshooting](Jupyter)<br/>
 # Installation 
-To Install Jupyter Notebook on macOS, Windows, and Linux follow the below steps:
-
- **General Pre-requisites**:
- - **Install Python:** Jupyter requires Python, You can download it from [Python's official website](https://www.python.org/downloads/).
-
- - **Install Pip**: Pip is the package manager for Python, It is included in most Python installations by default, Verify if it's installed using:
-
-```bash 
-pip --version.
+To install Jupyter in the Dockerfile provided, you can follow these steps:
+1. Add Jupyter to ```requirements.txt```
+First, make sure you add Jupyter to your ```requirements.txt``` file so that it gets installed when the Python packages are installed.
+```bash
+jupyter
 ```
 
-## How to install on macOS
- - **Install Homebrew:**
-Homebrew simplifies software installation on macOS, run this command in terminal to install Homebrew
+2. **Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup. Here's the part of the Dockerfile you need to modify:
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-- **Install Python:**
-Use Homebrew to install the latest version of Python:
-```bash
-brew install python
-```
-- **Install Jupyter Notebook**:
-Install Jupyter using ```pip```:
-```bash
-pip install notebook
-```
-- **Launch Jupyter Notebook**:
-To start Jupyter Notebook, run:
-```bash
-jupyter notebook
-```
-This will open the notebook interface in your default web browser
-###
-## How to install on windows
-- **Install Python**: 
-Download and install Python from the [official website](https://www.python.org/downloads/), Ensure to check the box to add Python to PATH during the installation process
+# Copy requirements.txt into the container
+COPY requirements.txt /app/requirements.txt
 
-- **Open Command Prompt:**
-Open Command Prompt by searching for "cmd" in the start menu
-
-- **Install Jupyter Notebook**:
-Run the following command to install Jupyter:
-```bash
-pip install notebook
+# Install Python packages including Jupyter from requirements.txt
+RUN /bin/bash -c "source ~/.bashrc && mamba install --yes --file /app/requirements.txt && mamba clean --all -f -y"
 ```
-- **Launch Jupyter Notebook**:
-Start Jupyter by typing:
-```bash
-jupyter notebook
-```
-This will open Jupyter in your default browser.
-## How to install on Linux
-- **Update System Packages**:
-Open a terminal and update your package lists:
-```bash 
-sudo apt update
-```
-- **Install Python and Pip**:
-Install Python and pip using the following command:
-```bash
-sudo apt install python3 python3-pip
-```
-- **Install Jupyter Notebook**: 
-Install Jupyter using pip:
-```bash
-pip3 install notebook
-```
-- **Launch Jupyter Notebook**:
-Start Jupyter Notebook by running:
-```bash
-jupyter notebook
-```
-This will open a new tab in your web browser with the Jupyter interface
-
 
 ## 
 ### 
 # Configuration
 ## **Steps to configure Jupyter in the Dockerfile:**
-- **Install requirements:**
-Copies the ```requirements.txt``` file to Docker image, ```requirements.txt``` should contain packages to install
-```bash
-COPY requirements.txt /app/requirements.txt
-```
-
-1. **Install Jupyter:**
 
 ```bash
 mamba install -c conda-forge jupyterlab notebook
 ``` 
-This line ensures jupyter is installed into the conda environment
+1. This line ensures jupyter is installed into the conda environment
 
 2. **Jupyter Configuration:**
 ```bash 
