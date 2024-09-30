@@ -1,7 +1,7 @@
 ## Table of Contents
 
 1.  [Low-fidelity diagram](#Low-fidelitydiagram)
-2.  [Architecture diagrams and description](#Architecturediagramsanddescription)
+2.  [Architecture diagrams](#Architecturediagrams)
 
 
 
