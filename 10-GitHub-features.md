@@ -64,9 +64,9 @@ Use Cases:
 * Automatically running tests when code is pushed to the repository.
 * Deploying code to production after a successful pull request merge.
 * Sending notifications to team members on build failures.
-* Example: A workflow is created to automatically run unit tests whenever a pull request is opened. If any tests fail, the action can notify the team and prevent the merge until the issues are resolved.
-<br/>
-Learn More: [GitHub Actions](https://docs.github.com/en/actions)
+* Example: A workflow is created to automatically run unit tests whenever a pull request is opened. If any tests fail, the action can notify the team and prevent the merge until the issues are resolved.<br/>
+
+Learn More about GitHub actions: [GitHub Actions](https://docs.github.com/en/actions)
 
 ## CodeReviewTools
 GitHub provides robust tools for code review, making it easier to maintain high-quality code. Reviewers can leave inline comments, approve changes, or request further modifications. These tools not only enhance the code quality but also foster knowledge sharing among team members.
