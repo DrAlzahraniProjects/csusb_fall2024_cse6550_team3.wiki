@@ -77,6 +77,10 @@ Use Cases:
 * Example: A workflow is created to automatically run unit tests whenever a pull request is opened. If any tests fail, the action can notify the team and prevent the merge until the issues are resolved.<br/>
 
 Learn More about GitHub actions: [GitHub Actions](https://docs.github.com/en/actions)
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
+```
 
 ## CodeReviewTools
 GitHub provides robust tools for code review, making it easier to maintain high-quality code. Reviewers can leave inline comments, approve changes, or request further modifications. These tools not only enhance the code quality but also foster knowledge sharing among team members.
@@ -114,6 +118,10 @@ Use Cases:
 * Example: A software team sets up a project board to track progress during a sprint, moving cards from "To Do" to "In Progress" and finally to "Done" as tasks are completed.<br/>
 
 Learn More about projects: [Projects](https://docs.github.com/en/issues/organizing-your-issues/project-boards)
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
+```
 
 ## GitHubPages
 GitHub Pages allows users to create and host static websites directly from their repositories. This is particularly useful for project documentation, portfolios, or blogs. You can choose from various themes and customize the layout, making it easy to showcase your work.
