@@ -1,6 +1,6 @@
-
-- [Usage](#usage)
 - [Installation](#installation)
+- [Usage](#usage)
+
  
 
 
@@ -54,7 +54,7 @@ The [CLI documentation is available in this repository](./docs/scout.md).
 
 See the [reference documentation](https://docs.docker.com/scout) to learn about Docker Scout including Docker Desktop and Docker Hub integrations.
 
-### Environment Variables
+**Environment Variables**
 
 The following environment variables are available to configure the Scout CLI:
 
