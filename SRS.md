@@ -24,3 +24,6 @@ Prepared by
 |   Rajandla, Thrinethra Reddy | 008443494 | 008443494@coyote.csusb.edu |
 |   Ramidevi, Pavan Kalyan | 008732939 | 008732939@coyote.csusb.edu |
 
+*Instructor:* - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
+
+
