@@ -140,6 +140,10 @@ Use Cases:
 * Example: A developer uses GitHub Pages to host a portfolio site showcasing their projects, using Jekyll to manage the content and layout easily.<br/>
 
 Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages)
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
+```
 
 ## Wiki
 The wiki feature on GitHub allows you to create comprehensive documentation for your project. It's easy to navigate and edit, enabling teams to collaboratively write and maintain documentation. Wikis can include multiple pages, making it a great resource for users and developers.
