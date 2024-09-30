@@ -86,8 +86,11 @@ This will open a new tab in your web browser with the Jupyter interface
 ## **Steps to configure Jupyter in the Dockerfile:**
 - **Install requirements:**
 Copies the ```requirements.txt``` file to Docker image, ```requirements.txt``` should contain packages to install
+```bash
+COPY requirements.txt /app/requirements.txt
+```
 
-1. **Installing Jupyter:**
+1. **Install Jupyter:**
 
 ```bash
 mamba install -c conda-forge jupyterlab notebook
@@ -114,17 +117,26 @@ You can set a Jupyter password by hashing it using Jupyter’s ```notebook.auth`
 jupyter_notebook_config.py.
 ```
 
-4. **Expose Ports:**
+4. **Expose ports:**
 The line EXPOSE ```6004``` exposes Jupyter’s default port
 
-5. **Starting Jupyter:**
+5. **Starting jupyter:**
 ```bash 
 ["jupyter", "notebook", "--allow-root"]
 ``` 
 The command CMD starts Jupyter when the container is run. 
 
-**Accessing Jupyter Notebook**: Open your web browser and navigate to http://localhost:6004.
+**Accessing jupyter notebook**: Open your web browser and navigate to http://localhost:6004.
+# Implementation
+##
+###
 
+# Usage
+##
+###
+# Troubleshooting
+##
+###
 
 
 
