@@ -4,7 +4,7 @@
 
 ![image](https://github.com/user-attachments/assets/3edf5359-99b6-4550-9800-6fe35c52d25c)
 
-# **Architecture diagrams discription**
+# **Architecture diagrams description**
 ## **Layered architecture diagram**:
 
 - Layered architecture diagram is a visual representation of a software system that organizes its components into distinct layers, each with specific roles and responsibilities
