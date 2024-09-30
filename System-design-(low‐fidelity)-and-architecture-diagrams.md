@@ -55,7 +55,7 @@ https://www.plantuml.com/plantuml/png/ZLF1RXen4Btp5ICExIdglOgYKDAaaQ2YB4aFLG_63A
 ![Deployment diagram](https://www.plantuml.com/plantuml/png/ZLF1RXen4Btp5ICExIdglOgYKDAaaQ2YB4aFLG_63AoLnRErPvFGgl_UCMJ9B08tUrfxtdlZiT-xZ6m2D-kgvsc1qB-B6E0A7vt5s8S_FP3lntUSmwT0JrBx2UVdmygXvukBNN5CSrSX3EgwK_lRUr5Cv0B38uQztjULyyyV1hMn9IRIAqGJHR5orh0Z3oEpKVnXQNXE30gHP3HXBxThE9fiTvpTzXix6oZkrYraYh4c7n5kq6CmJE4KSj1mYPvrfupkY5OoxUf_i895BOfep23tLtDbsCnDn8DxAJx339zvJlG0BIJ9jFzji-l1jmXJh2awfh3H4DrbJ3xLq-dVGO6s2Out-sQJG6la4fkO-0ex8whQJZV1B8qt6SJKi8pXrevtvchxm93MDNbbjFkcIYyZRalbmXhlCnIPuhqOUUayGi1g-rQnT7NiTUryTdPnQCYFq2_GBo9ycSqcCCLV3KQE_PwsUfOtcDngMXSbn1CE5lurXISJ5ffz59f4kguMiho8nHXXc-5RNpUSeHztlAYyh13QUbRaL1X4I9LmUwRSD2eeIaBstdGLEZwQVrSlKlCnSd0sht0yE-b9a6tPhMM53iAbD595gCVEAaoTgBsNrD5rLU0gMuAzTx4nbVlzjbcxcHFwi4Jx0A_RUVg988fE-eSb1T0GXo9tASCqw-eV)
 
 
-## **Class Diagram:**
+## Class Diagram:
 
 - Class diagram captures the high-level architecture and behavior of the textbook chatbot system
 - The user asks a question (askQuestion()) via the User class
