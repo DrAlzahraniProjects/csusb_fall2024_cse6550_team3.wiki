@@ -1,4 +1,4 @@
-**Low-fidelity diagram**:
+**Low-fidelity diagram for Home page UI**:
 
 [Figma Link](https://www.figma.com/design/SDFYx5iBWYe1grbq6ZMfBZ/Textbook-Chatbot---Team3?node-id=0-1&t=33tVXRm7VDwR5YyQ-1)
 
