@@ -34,7 +34,7 @@ Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-
 
 ```bash
 
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
 ```
 
 
