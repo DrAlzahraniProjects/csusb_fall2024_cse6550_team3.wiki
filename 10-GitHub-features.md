@@ -31,11 +31,7 @@ Use Cases:
 * Example: A developer adds a new feature to a web application and submits a pull request. Team members review the code, suggest improvements, and discuss the implementation before approving and merging.<br/>
 
 Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-requests)
-###
- ```bash
-   https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/10-GitHub-features#Pullrequests 
-''' bash
-exit
+
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
 
