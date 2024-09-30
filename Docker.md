@@ -1,5 +1,4 @@
-# Dockerfile Documentation for Mambaforge, NGINX, Streamlit, and Python 3.11
-
+# Docker
 ## Table of Contents
 
 1.  [Installation](#installation)
