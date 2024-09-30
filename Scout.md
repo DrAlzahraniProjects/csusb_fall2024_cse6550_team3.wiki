@@ -13,7 +13,7 @@ This repository contains installable binaries of the `docker scout` CLI plugin.
 
 To install it manually:
 
-- Download the `docker-scout` binary corresponding to your platform from the [latest](https://github.com/docker/scout-cli/releases/latest) or [other](https://github.com/docker/scout-cli/releases) releases.
+- https://docs.docker.com/scout/install/.
 - Uncompress it as
     - `docker-scout` on _Linux_ and _macOS_
     - `docker-scout.exe` on _Windows_
@@ -47,8 +47,6 @@ curl -sSfL https://raw.githubusercontent.com/docker/scout-cli/main/install.sh | 
 ```
 
 # Usage
-
-The [CLI documentation is available in this repository](./docs/scout.md).
 
 See the [reference documentation](https://docs.docker.com/scout) to learn about Docker Scout including Docker Desktop and Docker Hub integrations.
 
