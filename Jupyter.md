@@ -67,7 +67,7 @@ Jupyter implementation :
  ```bash 
 RUN /bin/bash -c "source /root/mambaforge/bin/activate team3_env && mamba install -c conda-forge jupyterlab notebook -y" 
 ```
-The line ensures that JupyterLab and Jupyter Notebook are installed in the specified Conda environment ```(team3_env).```
+The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
 ##
 ###
 
