@@ -32,6 +32,13 @@ Use Cases:
 
 Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-requests)
 
+```bash
+
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+```
+
+
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
 
