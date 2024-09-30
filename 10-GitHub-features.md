@@ -13,8 +13,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 8. [Branch Protection Rules](#BranchProtectionRules)
 9. [Dependency Graph](#DependencyGraph)
 10. [GitHub Marketplace](#GitHubMarketplace)
-##
- Pullrequests
+## Pullrequests
 ###
 Pull requests are essential for collaborative development. They allow developers to propose changes to a codebase, enabling code review and discussion before merging changes into the main branch.
 Learn More: [Pull Requests](https://docs.github.com/en/pull-requests)
