@@ -9,7 +9,7 @@ This repository contains installable binaries of the `docker scout` CLI plugin.
 
 `docker scout` CLI plugin is available by default on [Docker Desktop](https://docs.docker.com/desktop/) starting with version `4.17`.
 
-### Installation
+# ### Installation
 
 To install it manually:
 
@@ -46,7 +46,7 @@ To install, run the following command in your terminal:
 curl -sSfL https://raw.githubusercontent.com/docker/scout-cli/main/install.sh | sh -s --
 ```
 
-## Usage
+# ## Usage
 
 The [CLI documentation is available in this repository](./docs/scout.md).
 
