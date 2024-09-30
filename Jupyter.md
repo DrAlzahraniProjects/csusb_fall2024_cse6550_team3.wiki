@@ -87,7 +87,7 @@ This will open a new tab in your web browser with the Jupyter interface
 - **Install requirements:**
 Copies the ```requirements.txt``` file to Docker image, ```requirements.txt``` should contain packages to install
 
-1. **Installing Jupyter:-**
+1. **Installing Jupyter:**
 
 ```bash
 mamba install -c conda-forge jupyterlab notebook
