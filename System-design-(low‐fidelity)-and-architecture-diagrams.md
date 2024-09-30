@@ -64,7 +64,7 @@ https://www.plantuml.com/plantuml/svg/VLJlSjCm3F-UfyZ7x5XVWEDwWyAWTzsEmNW0rL4JNn
 - NLPModule: Handles natural language processing tasks like processing user input and extracting entities
 - Database: Stores and retrieves textbook content and chat logs
 - Response Generator: It generates the responses after the user input is taken
-- Quiz: It creates/generates questions and answers and provide score after he user input
+- Quiz: It creates/generates questions and answers and provide score after the user input
 - Feedback: The chatbot can store feedback and can be improved over time
 
 ### Relationships
