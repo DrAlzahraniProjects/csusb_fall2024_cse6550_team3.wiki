@@ -50,7 +50,6 @@ https://www.plantuml.com/plantuml/png/ZLF1RXen4Btp5ICExIdglOgYKDAaaQ2YB4aFLG_63A
 ## **Class Diagram:**
 
 - Class diagram captures the high-level architecture and behavior of the textbook chatbot system
-- This class diagram captures the high-level architecture and behavior of the textbook chatbot system
 - The user asks a question (askQuestion()) via the User class
 - The Chatbot sends this input to the NLPModule, which processes the input and extracts key entities or topics
 - The NLPModule passes the processed input to the Intent class, where the user's intent is identified
