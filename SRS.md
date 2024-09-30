@@ -135,7 +135,7 @@ The following are this system's main users:
 > * The codebase should be well-documented using Python docstrings and comments.
 > * Regular updates and patches must be applied to keep the software secure and up to date.
 
-###3.3 System Models
+### 3.3 System Models
 
 #### 3.3.1 Data Flow Diagram
 
