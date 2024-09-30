@@ -26,4 +26,6 @@ Prepared by
 
 ***Instructor***: - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
 
+*Course:* CSE 6550: Software Engineer Concepts - Fall 2024  
+
 
