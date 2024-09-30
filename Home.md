@@ -71,12 +71,6 @@ Yes, the chatbot is designed to handle multiple users simultaneously.
 9. Is there a limit to the number of questions I can ask?
 No, there is no limit to the number of questions you can ask.
 
-10. Where can I find more detailed documentation?
-More detailed documentation can be found in the [link].
-
-11. Who can I contact for more information?
-For more information, you can contact [contact details].
-
 ## Community and Support
 [Click here for technical and non technical support and discussion](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions.)
 
