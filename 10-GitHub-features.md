@@ -197,6 +197,10 @@ Use Cases:
 * Example: A project maintainer regularly checks the dependency graph to identify outdated libraries and promptly updates them to mitigate security risks.<br/>
 
 Learn More about Dependency graph: [Dependency Graph](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-dependency-graph)
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/network/dependencies
+```
 
 ## GitHubMarketplace
 The GitHub Marketplace is a platform where you can find and integrate third-party tools that enhance your GitHub experience. Whether you need tools for project management, code quality, or CI/CD, the marketplace offers a variety of options to help streamline your workflow.
