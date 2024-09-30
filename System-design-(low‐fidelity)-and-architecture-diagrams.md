@@ -58,20 +58,13 @@ https://www.plantuml.com/plantuml/svg/VLJlSjCm3F-UfyZ7x5XVWEDwWyAWTzsEmNW0rL4JNn
 
 ## Class Diagram Description
 
-### Class
-- Chatbot: Represents the main entity that interacts with users
-- User: Represents the user interacting with the chatbot
-- NLPModule: Handles natural language processing tasks like processing user input and extracting entities
-- Database: Stores and retrieves textbook content and chat logs
-- Response Generator: It generates the responses after the user input is taken
-- Quiz: It creates/generates questions and answers and provide score after the user input
-- Feedback: The chatbot can store feedback and can be improved over time
-
-### Relationships
-
-- The Chatbot interacts with the User as it processes user questions and provides answers
-- The Chatbot uses the NLPModule to process and understand the user's input
-- The Chatbot fetches data from the Database to provide the user with textbook content or relevant answers
+- The user asks a question (askQuestion()) via the User class
+- The Chatbot sends this input to the NLPModule, which processes the input and extracts key entities or topics
+- The NLPModule passes the processed input to the Intent class, where the user's intent is identified
+- Based on the recognized intent, the Chatbot might interact with the Database to fetch relevant textbook content
+- The ResponseGenerator creates a tailored response based on the textbook content or chatbot knowledge
+- After receiving the response, the user may provide feedback through the Feedback class, which stores it for future analysis
+- The Chatbot may also generate quizzes based on the textbook material through the Quiz class, adding an interactive learning feature
 
 
 
