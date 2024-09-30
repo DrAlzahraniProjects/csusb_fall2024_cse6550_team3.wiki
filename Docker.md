@@ -1,4 +1,7 @@
 # Docker
+Docker is an open platform for developing, shipping, and running applications. 
+With Docker, you can manage your infrastructure in the same ways you manage your applications
+
 ## Table of Contents
 
 1.  [Installation](#installation)
