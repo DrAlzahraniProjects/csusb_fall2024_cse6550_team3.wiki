@@ -140,6 +140,17 @@ The line ensures that JupyterLab and Jupyter Notebook are installed in the speci
 
 # Usage
 
+**Usage of Jupyter in the docker file:**
+
+```bash
+CMD ["jupyter", "notebook", "--allow-root"]
+```
+- This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment.
+- **Environment Path:**
+Ensures that the Jupyter Notebook runs using the Python environment set up by Mamba, utilizing the specific packages installed in the Conda environment
+- **Python Environment Variables:**
+```ENV PYTHONUNBUFFERED=1``` Ensures that Python output is sent straight to the terminal without being buffered. This is useful for logging.
+```ENV PYTHONDONTWRITEBYTECODE=1``` Prevents Python from writing ```.pyc``` files to disk, which can save space and is often unnecessary in containerized environments.
 ##
 ###
 
