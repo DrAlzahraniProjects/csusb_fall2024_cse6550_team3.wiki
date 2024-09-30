@@ -1,10 +1,18 @@
-**Low-fidelity diagram**:
+## Table of Contents
+
+1.  [Low-fidelity diagram](#Low-fidelitydiagram)
+2.  [Architecture diagrams and description](#Architecturediagramsanddescription)
+
+
+
+
+## Low-fidelity diagram:
 
 [Figma Link](https://www.figma.com/design/SDFYx5iBWYe1grbq6ZMfBZ/Textbook-Chatbot---Team3?node-id=0-1&t=33tVXRm7VDwR5YyQ-1)
 
 ![image](https://github.com/user-attachments/assets/3edf5359-99b6-4550-9800-6fe35c52d25c)
 
-# **Architecture diagrams description**
+# **Architecture diagrams and description**
 ## **Layered architecture diagram**:
 
 - Layered architecture diagram is a visual representation of a software system that organizes its components into distinct layers, each with specific roles and responsibilities
