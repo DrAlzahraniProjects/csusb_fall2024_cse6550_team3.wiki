@@ -50,7 +50,7 @@ RUN ARCH=$(uname -m) && \
     rm Mambaforge-Linux-*.sh && \
     apt-get clean
 ```
-    This command fetches the correct Mambaforge installer based on system architecture, installs it in batch mode, and removes the installer file.
+This command fetches the correct Mambaforge installer based on system architecture, installs it in batch mode, and removes the installer file.
 ## 2. Configuration
 
 ### Set Mambaforge in PATH
