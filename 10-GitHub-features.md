@@ -34,7 +34,7 @@ Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-
 
 ```bash
 
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/10-GitHub-features
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki
 ```
 
 
@@ -55,6 +55,10 @@ Use Cases:
 * Example: A user discovers a bug in the application and creates an issue with a detailed description and steps to reproduce the error. The development team can then prioritize and assign the issue accordingly.<br/>
 
 Learn More about issues: [Issues](https://docs.github.com/en/issues)
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
+```
 
 ## GitHubactions
 GitHub Actions allows you to automate your development workflows directly within GitHub. You can create workflows that automatically run tests, build applications, or deploy code whenever specific events occur, such as pushing code or opening a pull request. This reduces manual work and helps maintain code quality.
@@ -145,6 +149,10 @@ Use Cases:
 * Writing detailed technical documentation for developers.
 * Example: A team creates a wiki for their open-source project, detailing installation instructions, usage examples, and contributions guidelines, making it easy for new contributors to get involved.<br/>
 Learn More about wiki: [Wiki](https://docs.github.com/en/communities/documenting-your-projects-on-github/about-wikis)
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki
+```
 
 ## BranchProtectionRules
 Branch protection rules are essential for maintaining the integrity of critical branches in your repository. You can enforce rules such as requiring pull request reviews before merging, restricting who can push to certain branches, and requiring status checks to pass. This ensures that the code in your main branches is always of high quality.
