@@ -1,4 +1,4 @@
-# Mamba Documentation for Python 3.11, NGINX, and Streamlit Setup
+# Mamba
 
 ## Table of Contents
 
