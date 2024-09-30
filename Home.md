@@ -49,8 +49,7 @@ Guidelines for contributing to the project.
 Common questions and answers.
 
 ## Community and Support
-Links to forums or chat channels.
-
+[Click here for technical and non technical discussiosn](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions.)
 
 ## Contact
-How to reach the project maintainers.
+Project Manager Name : xyz, xyz@gmail.com
