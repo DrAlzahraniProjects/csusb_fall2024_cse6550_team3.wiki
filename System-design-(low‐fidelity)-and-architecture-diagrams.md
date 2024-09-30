@@ -37,3 +37,22 @@ https://www.plantuml.com/plantuml/svg/VLJlSjCm3F-UfyZ7x5XVWEDwWyAWTzsEmNW0rL4JNn
 
 ![Class Diagram](https://www.plantuml.com/plantuml/svg/VLJlSjCm3F-UfyZ7x5XVWEDwWyAWTzsEmNW0rL4JNnshM4gXutXtujHsvsIZdrJzqK_v_IJVi82JlZD5eGmmbwiMP4jI_YdAuRSeBNJujlmkJjick8xeM9FDl6_AiP6lhgwY1srzXypGODKpkc37kglKu6y4_y7e4h8lMTSnQJvE10RUF_J8eibMFuCnnOYv1qT7NUCjOhq5jQzsmNYMVoHTNoQwttozexetcCOoO9iU6XpSQERj5JAlxQ6NLpvvRGMjX7pyBGwKVBAYHIE_KhBHBE_6dDCoJHOQfR7q-FT-hfOYkzCrMZK4RWr1nDRyHJVjAaKhQHroIwOEUGFo1oA3O2-Wtv0FP1a_eqK7GXUrN8WyOdSm85EHcdC1nWRLUTx8ntM9WOFySr_OaOyWi0M-2AB8MbHUzNFg17c7ejh7WUajqNv58vpV4tUQKXoJ1cntMgQr9eT-hJVKLFbANfVTJAjyUxAEQM3HOgOgGIyjkPbqWQJyqFgk0wUVi7g1dOTUFoMWU0sHr7WcouaelgWIEcYLKpAlm2EO7WJVM_w5xhommGuLvt-ZS8eSNYQBD_V_-uu7wPdBGa69TBdFk8vFrcAn75-Gp94Ek4YMzuUzor9dovr5uzuLqV3UNE4itvEQEUBeHN63jlPFxZy0)
 
+## Class Diagram Description
+
+### Class
+- Chatbot: Represents the main entity that interacts with users
+- User: Represents the user interacting with the chatbot
+- NLPModule: Handles natural language processing tasks like processing user input and extracting entities
+- Database: Stores and retrieves textbook content and chat logs
+- Response Generator: It generates the responses after the user input is taken
+- Quiz: It creates/generates questions and answers and provide score after he user input
+- Feedback: The chatbot can store feedback and can be improved over time
+
+### Relationships
+
+- The Chatbot interacts with the User as it processes user questions and provides answers
+- The Chatbot uses the NLPModule to process and understand the user's input
+- The Chatbot fetches data from the Database to provide the user with textbook content or relevant answers
+
+
+
