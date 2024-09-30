@@ -6,7 +6,7 @@
 
 # **Architecture diagrams discription**
 ## **Layered architecture diagram**:
-- A layered architecture diagram is a visual representation of a software system that organizes its components into distinct layers, each with specific roles and responsibilities.
+- Layered architecture diagram is a visual representation of a software system that organizes its components into distinct layers, each with specific roles and responsibilities.
 
 - Users interact with the Presentation Layer through web or mobile interfaces, sending queries to the Application Layer.
 
@@ -20,7 +20,16 @@ https://www.plantuml.com/plantuml/png/TLHDRzim3BtxLt0vT2s6OlSTXcRDnm8aHUQqs5cHsL
 ```
 ![ Layered architecture diagram](https://www.plantuml.com/plantuml/png/TLHDRzim3BtxLt0vT2s6OlSTXcRDnm8aHUQqs5cHsLYeBNcYl3OhzjydAYPgnsjlV2IjznvVSqD1-T3MLVQXm4TZ4VBvxVtqRhcUWwuKKPPzXAr7GXjKCCx2MXtHPszJat5t0eg6IwyPnBzFy1FtyCsxPqBV8RUb2diNu67L0G-n1olRj04MpjSTcYCrpXB2p51JgMFsbubDcwOo-XrUmwRGwgElPnpMxc1qXzsjjp2t1sFndC4IBVhJ1oxpwH8shi3ggiz-XqJStYYh3bYZ3ObknFrlet5CTT18D0KHYjFj2fOguBCw2jA64cqGBHS9SDxyIRMGZYkmDhK9nXxWSkPsyIukeEOPuHnb7xXz4QLO4voFXJYZT9asSomCVTvWhIE2nTL9q4m5DLRJeI8bbQ9ZDuTxV8bkkoV8iN74xucanVJ729Gy1FGgiORlXdhj-KliM5MnGtHYbMELFA3ID9GDSdXz_NMGW2_ilIq8Mdx5SEeccGp8WjmY3aVpD18XWR8566RLU0m4lrhq1ccIoJ0lidBUMc3G9HHSFNfNWnUDQOEdpj_9CRJUGX2hUBV_xP4ABe-mRybO98AAavmueYsLZJk-Y-zOdXZKDqJ64VPAFq5moQ19-fyh2iEZgk8R3sypSdiWYYyvZkqWel_tBmPK3lJs5AWUpMZZJQJDlsF_0000)
 
-**Data flow diagram:**
+## **Data flow diagram:**
+
+- Data flow diagram is a graphical tools that illustrate data flow and transformation within a system for analysis.
+
+- The user interacts with the system by submitting queries and providing feedback.
+
+- The system processes these interactions through designated processes and utilizes data stores for storing and retrieving information.
+
+- Data flows clearly show the path information takes through the system, from user input to response generation and feedback collection.
+
 ```bash
 https://www.plantuml.com/plantuml/png/PP8nSy8m38Lt_mfTbauCXAr33-uCN3SApGzm4a5z3J9dAmN-VHs5k0dTE7tlIU_XB0CRp-svKI-WyMW9WRyGrZT6JwQ1DR7bkp8LEmz5G0ycGA6cQctOm24gCAWw_YvDGCW-ySQbSz-2kr7MUVLy9DaWrgMfdYNvq_wTTnM64BTxhDZGgObU2VDEbvR5j9kFuNwr7LoMJhqWdmWmN1m5X252hrbqbwNEfd5NA96lYFGeJlKeIG6psLky2g-FA1yj-dkcuaH0te43Kfr0Ba2BGsRm_nzIUcnF_123MqTfINzsYuJUCC9G9bqlEhn7RZqb2EoaHnOhfjPIS-YoaCXjURQS177beiyjYUIHHr3doIe7lSMVFmv7vs55fha76sHJwZPz-amjaUhu5Vu2
 ```
@@ -28,6 +37,8 @@ https://www.plantuml.com/plantuml/png/PP8nSy8m38Lt_mfTbauCXAr33-uCN3SApGzm4a5z3J
 ![Data Flow diagram](https://www.plantuml.com/plantuml/png/PP8nSy8m38Lt_mfTbauCXAr33-uCN3SApGzm4a5z3J9dAmN-VHs5k0dTE7tlIU_XB0CRp-svKI-WyMW9WRyGrZT6JwQ1DR7bkp8LEmz5G0ycGA6cQctOm24gCAWw_YvDGCW-ySQbSz-2kr7MUVLy9DaWrgMfdYNvq_wTTnM64BTxhDZGgObU2VDEbvR5j9kFuNwr7LoMJhqWdmWmN1m5X252hrbqbwNEfd5NA96lYFGeJlKeIG6psLky2g-FA1yj-dkcuaH0te43Kfr0Ba2BGsRm_nzIUcnF_123MqTfINzsYuJUCC9G9bqlEhn7RZqb2EoaHnOhfjPIS-YoaCXjURQS177beiyjYUIHHr3doIe7lSMVFmv7vs55fha76sHJwZPz-amjaUhu5Vu2)
 
 **Deployment diagram:**
+
+
 
 ```bash
 https://www.plantuml.com/plantuml/png/ZLF1RXen4Btp5ICExIdglOgYKDAaaQ2YB4aFLG_63AoLnRErPvFGgl_UCMJ9B08tUrfxtdlZiT-xZ6m2D-kgvsc1qB-B6E0A7vt5s8S_FP3lntUSmwT0JrBx2UVdmygXvukBNN5CSrSX3EgwK_lRUr5Cv0B38uQztjULyyyV1hMn9IRIAqGJHR5orh0Z3oEpKVnXQNXE30gHP3HXBxThE9fiTvpTzXix6oZkrYraYh4c7n5kq6CmJE4KSj1mYPvrfupkY5OoxUf_i895BOfep23tLtDbsCnDn8DxAJx339zvJlG0BIJ9jFzji-l1jmXJh2awfh3H4DrbJ3xLq-dVGO6s2Out-sQJG6la4fkO-0ex8whQJZV1B8qt6SJKi8pXrevtvchxm93MDNbbjFkcIYyZRalbmXhlCnIPuhqOUUayGi1g-rQnT7NiTUryTdPnQCYFq2_GBo9ycSqcCCLV3KQE_PwsUfOtcDngMXSbn1CE5lurXISJ5ffz59f4kguMiho8nHXXc-5RNpUSeHztlAYyh13QUbRaL1X4I9LmUwRSD2eeIaBstdGLEZwQVrSlKlCnSd0sht0yE-b9a6tPhMM53iAbD595gCVEAaoTgBsNrD5rLU0gMuAzTx4nbVlzjbcxcHFwi4Jx0A_RUVg988fE-eSb1T0GXo9tASCqw-eV
