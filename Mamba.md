@@ -14,7 +14,4 @@ Instructions for the mamba installation can be found in this page (https://githu
 ### Installing Mamba on Docker Linux Image
 
 1. Download Mamba from conda-forge repository:
-   ```bash
-  RUN wget -q \
-    "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh" \
-    -O mambaforge.sh
+   ```bash  RUN wget -q \"https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh" \-O mambaforge.sh
