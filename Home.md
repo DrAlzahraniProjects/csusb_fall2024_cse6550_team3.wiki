@@ -14,3 +14,5 @@ Update Local Repository: git pull origin main
 Once you are in correct folder, build the Docker image: docker build -t team3-app .
 
 Now, run the Docker container: docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
+
+
