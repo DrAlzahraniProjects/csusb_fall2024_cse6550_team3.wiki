@@ -102,7 +102,7 @@ This line ensures jupyter is installed into the conda environment
 jupyter notebook --generate-config
 ``` 
 This generates the default Jupyter configuration.
-- 
+
 ```bash
 (c.NotebookApp.ip = '0.0.0.0')
 ```
