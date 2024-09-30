@@ -34,8 +34,7 @@ Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-
 
 ```bash
 
-ENV PYTHONUNBUFFERED=1
-ENV PYTHONDONTWRITEBYTECODE=1
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/10-GitHub-features
 ```
 
 
