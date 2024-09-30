@@ -13,5 +13,5 @@ GitHub has become an essential platform for developers and teams, providing a co
 8. [Branch Protection Rules](#BranchProtectionRules)
 9. [Dependency Graph](#DependencyGraph)
 10. [GitHub Marketplace](#GitHubMarketplace)
-## Pull Requests
+## PullRequests
 ###
