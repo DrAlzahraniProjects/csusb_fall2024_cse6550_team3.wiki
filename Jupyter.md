@@ -127,7 +127,14 @@ The line EXPOSE ```6004``` exposes Jupyter’s default port
 The command CMD starts Jupyter when the container is run. 
 
 **Accessing jupyter notebook**: Open your web browser and navigate to http://localhost:6004.
+
 # Implementation
+
+Jupyter implementation :
+ ```bash 
+RUN /bin/bash -c "source /root/mambaforge/bin/activate team3_env && mamba install -c conda-forge jupyterlab notebook -y" 
+```
+The line ensures that JupyterLab and Jupyter Notebook are installed in the specified Conda environment ```(team3_env).```
 ##
 ###
 
