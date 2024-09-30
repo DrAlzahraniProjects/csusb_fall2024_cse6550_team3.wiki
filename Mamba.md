@@ -9,7 +9,7 @@
 
 ## Installation
 
-Further installation instructions can be found on the [miniforge repository](https://github.com/conda-forge/miniforge).
+Instructions for the mamba installation can be found in this page (https://github.com/conda-forge/miniforge#mambaforge).
 
 ### Installing Mamba on Docker Linux Image
 
