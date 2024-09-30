@@ -33,8 +33,9 @@ Use Cases:
 Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-requests)
 ###
  ```bash
-   RUN wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh" -O mambaforge.sh
-
+   https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/10-GitHub-features#Pullrequests 
+''' bash
+exit
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
 
