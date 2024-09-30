@@ -7,11 +7,9 @@
 [Docker Scout](https://www.docker.com/products/docker-scout/)  is a set of software supply chain features integrated into Docker's user interfaces and command line interface (CLI). These features offer comprehensive visibility into the structure and security of container images.
 This repository contains installable binaries of the `docker scout` CLI plugin.
 
-### Docker Desktop
-
 `docker scout` CLI plugin is available by default on [Docker Desktop](https://docs.docker.com/desktop/) starting with version `4.17`.
 
-### Manual Installation
+### Installation
 
 To install it manually:
 
