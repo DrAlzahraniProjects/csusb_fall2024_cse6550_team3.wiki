@@ -3,9 +3,7 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 
 1.[Installation](ZAP)<br/>
 2.[Configuration](ZAP)<br/>
-3.[Implementation](ZAP)<br/>
-4.[Usage](ZAP)<br/>
-5.[Troubleshooting](ZAP)<br/>
+
 # Installation 
 ## On MacOS
 - Visit the official [ZAP Download Page](https://www.zaproxy.org/download/)
@@ -18,60 +16,35 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 - Drag the ZAP icon into your Applications folder
 - Once it's copied, you can eject the .dmg file
 - Open Finder and navigate to the Applications folder
-- Find ZAP and double-click to launch it
-- If there are any security issue on macOS then look into Troubleshooting below
-- Once ZAP launches, the user interface (UI) should appear, allowing you to start scanning web applications
-- Make sure to configure your web browser to use ZAP as a proxy for traffic it usually runs on localhost:8080
-## On Windows
-- Go to [ZAP Download Page](https://www.zaproxy.org/download/)
-- There will be 2 options on windows individual can download as their system 
-requirements
-> Windows(64-bit)
-> Windows(32-bit)
-- Double-click the downloaded file
-- Follow the installation wizard by clicking "Next" and accept the default options
-- Complete the installation
-- Once installed, search for "ZAP" in the Start Menu and click to launch it
-## On Linux
-- Go to [ZAP Download Page](https://www.zaproxy.org/download/)
-- There will be 2 on Linux individual can download as their system 
-requirements
-> Linux Installer
-> Linux Packages
-- You can use the command line to download and install ZAP directly via apt (on Debian/Ubuntu) or use the tarball for other distributions
-> Ubuntu:
-```bash
-sudo apt update
-sudo apt install zaproxy
-```
-> Other Linux Distros:
-- Download the tarball from the website
-```bash
-tar -xvf ZAP_X.Y.Z.tar.gz
-```
-- Navigate to the ZAP directory and run the ZAP script
-```bash
-cd ZAP_X.Y.Z
-./zap.sh
-```
-- After installing, you can verify ZAP is working by running the following steps
-> > - Launch ZAP and make sure the user interface (UI) loads properly
-> > - Open a web browser and enter the proxy settings (usually localhost with port 8080)
-> > - Once set up, you can start testing web applications by entering the website URL in ZAP’s interface
+
 # Configuration
-## 
-### 
-# Implementation
-##
-###
-# Usage
-##
-###
-# Troubleshooting
-## On MacOS
-### Security Warning: 
-- MacOS may prevent the app from opening, as it’s downloaded from the internet
-> > Settings > System Preferences > Security & Privacy, and click Open Anyway
-### Permissions Issue:
-- Ensure ZAP has the necessary permissions to intercept traffic if you're testing local websites
-###
+## Step 1: Set up ZAP Proxy
+
+- Open ZAP on your machine <img width="1440" alt="Screenshot 2024-10-02 at 3 58 43 PM" src="https://github.com/user-attachments/assets/66738d56-0f52-4444-9d46-a62eee9a3817">
+
+
+- Click on the Tools menu and choose Options <img width="929" alt="Screenshot 2024-10-02 at 4 00 56 PM" src="https://github.com/user-attachments/assets/6ebb5089-2e9d-41a5-accf-de16725a2cd9">
+
+- Under the Local Proxy settings, ensure that the default proxy port is set (e.g., 8080). You can change this if needed <img width="762" alt="Screenshot 2024-10-02 at 4 03 16 PM" src="https://github.com/user-attachments/assets/78a9370f-773a-47d2-ae69-15854072d045">
+
+- Take note of the proxy IP (usually 127.0.0.1) and port.
+
+## Step 2: Configure Firefox to Use ZAP as a Proxy
+
+- Open Firefox and go to the Settings. <img width="1277" alt="Screenshot 2024-10-02 at 4 11 20 PM" src="https://github.com/user-attachments/assets/03ddf3ee-0198-41bb-ba45-9ca838fdada6">
+
+- Search for Network Settings and click on Settings. <img width="1046" alt="Screenshot 2024-10-02 at 4 12 42 PM" src="https://github.com/user-attachments/assets/16567938-817e-4259-a4ba-5c68fce54ced">
+
+- Choose the Manual proxy configuration option.
+
+- Set the HTTP Proxy to 127.0.0.1 and the Port to 8080 (or whatever port you configured in ZAP). <img width="674" alt="Screenshot 2024-10-02 at 4 13 27 PM" src="https://github.com/user-attachments/assets/5b7c4b70-f630-4d0b-a945-ae6c0909e767">
+
+- Check the box that says Use this proxy server for all protocols.
+- Click OK to apply the settings.
+
+## Step 3: Test the Proxy Setup
+
+- In Firefox, visit a simple website (e.g., I have taken http://testphp.vulnweb.com/) to ensure that the traffic is routed through ZAP. <img width="1134" alt="Screenshot 2024-10-02 at 4 20 14 PM" src="https://github.com/user-attachments/assets/0b84efea-3b0e-465a-8673-fd8c0eb02633">
+
+- In ZAP, you should see the traffic captured in the Sites or History tab.  <img width="1437" alt="Screenshot 2024-10-02 at 4 22 17 PM" src="https://github.com/user-attachments/assets/685be166-faed-4945-b63e-4ee9017ad59f">
+
