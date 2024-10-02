@@ -46,3 +46,7 @@ Follow the steps to install Burp Suite Community Edition in your PC.
 
    (``` java -jar burpsuite_community.jar ```)
 
+## Configuration
+
+
+
