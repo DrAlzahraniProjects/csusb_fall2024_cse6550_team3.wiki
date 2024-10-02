@@ -10,3 +10,11 @@ Burp Suite Community Edition is a free and open-source software application used
 4.[Usage](BSCE)<br/>
 5.[Troubleshooting](BSCE)<br/>
 
+## Installation
+
+macOS
+Download: Visit the PortSwigger website (https://portswigger.net/burp/communitydownload) and download the macOS installer (.dmg file).
+Mount the Image: Double-click the downloaded .dmg file to mount it.
+Drag and Drop: Drag the Burp Suite icon to the "Applications" folder.
+Launch: Open "Applications" and double-click the Burp Suite icon to start the application
+
