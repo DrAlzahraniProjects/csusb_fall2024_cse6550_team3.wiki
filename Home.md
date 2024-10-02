@@ -75,4 +75,4 @@ No, there is no limit to the number of questions you can ask.
 [Click here for technical and non technical support and discussion](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions.)
 
 ## Contact
-Project Manager Name : xyz, xyz@gmail.com
+Project Manager: Fruzsina Ladanyi, 008455051@coyote.csusb.edu
