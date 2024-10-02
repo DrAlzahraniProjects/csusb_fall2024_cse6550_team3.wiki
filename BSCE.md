@@ -40,9 +40,9 @@ Follow the steps to install Burp Suite Community Edition in your PC.
 
 2.Make Executable: Open a terminal and use the following command to make the .jar file executable:
 
-   ('''chmod +x burpsuite_community.jar''')
+   (```chmod +x burpsuite_community.jar```)
 
 3.Run: Run the following command to start Burp Suite:
 
-   ('''java -jar burpsuite_community.jar''')
+   (```java -jar burpsuite_community.jar```)
 
