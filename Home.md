@@ -84,7 +84,7 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
    No, there is no limit to the number of questions you can ask.
 
 ## Community and Support
-Click here for technical and non technical support and discussion [Click here for technical and non technical discussiosn](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions)
+[Click here for technical and non technical discussiosn](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions)
 
 ## Contact
 Project Manager: Fruzsina Ladanyi, 008455051@coyote.csusb.edu
