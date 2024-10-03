@@ -3,7 +3,7 @@
 GitHub has become an essential platform for developers and teams, providing a collaborative environment to manage projects efficiently. With a rich set of features designed to enhance productivity and streamline workflows, GitHub caters to both individual developers and large organizations. From code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code. Here’s a look at ten key features that make GitHub a powerful tool for software development.
 
 ## Features
-1. [Pull Requests](#Pullrequests)
+1. [Pull Requests](#PullRequests)
 2. [Issues](#Issues)
 3. [GitHub Actions](#GitHubActions)
 4. [Code Review Tools](#CodeReviewTools)
@@ -13,7 +13,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 8. [Branch Protection Rules](#BranchProtectionRules)
 9. [Dependency Graph](#DependencyGraph)
 10. [GitHub Marketplace](#GitHubMarketplace)
-## Pullrequests
+## PullRequests
 ###
 Pull requests (PRs) are a core component of collaboration on GitHub. When a developer wants to propose changes to a repository, they create a pull request. This allows team members to review the changes, leave comments, and discuss the implementation before merging the code into the main branch. PRs also track the history of discussions and changes, making it easier to understand why specific decisions were made.
 
