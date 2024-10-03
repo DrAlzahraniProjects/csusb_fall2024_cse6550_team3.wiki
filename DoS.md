@@ -1,28 +1,14 @@
 # Denial of Service (DoS) Protection
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [DoS Protection Policy](#dos-protection-policy)
-3. [Installation](#installation)
-4. [Configuration](#configuration)
-5. [Implementation](#implementation)
-6. [Usage](#usage)
-7. [Troubleshooting](#troubleshooting)
-8. [Conclusion](#conclusion)
-
----
-
-## Introduction
-
 Denial of Service (DoS) attacks overwhelm a target system with a flood of illegitimate requests, preventing legitimate users from accessing services. This project aims to provide an implementation guide for protecting applications from DoS attacks using **rate limiting**, **IP blacklisting**, **traffic filtering**, and **monitoring**.
 
-## DoS Protection Policy
-
-Our protection strategy includes:
-- **Rate Limiting**: Limiting the number of requests allowed within a given time frame.
-- **IP Blacklisting**: Blocking repeat offenders or malicious IP addresses.
-- **Traffic Filtering**: Filtering abnormal or malicious traffic patterns.
-- **Monitoring and Logging**: Keeping track of suspicious activities for real-time response.
+## Table of Contents
+1. [Installation](#installation)
+2. [Configuration](#configuration)
+3. [Implementation](#implementation)
+4. [Usage](#usage)
+5. [Troubleshooting](#troubleshooting)
+6. [Conclusion](#conclusion)
 
 ---
 
