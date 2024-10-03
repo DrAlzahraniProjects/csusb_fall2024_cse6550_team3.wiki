@@ -57,6 +57,9 @@ Use Cases:
 * Using templates to standardize issue reporting.
 * Example: A user discovers a bug in the application and creates an issue with a detailed description and steps to reproduce the error. The development team can then prioritize and assign the issue accordingly.<br/>
 
+### GitHub issues: The what,why and how ?
+![](https://www.7pace.com/wp-content/uploads/2022/06/01_Image_Track-Issues-scaled.jpg)<br>
+
 Learn More about issues: [Issues](https://docs.github.com/en/issues)
 ```bash
 
