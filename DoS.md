@@ -210,4 +210,3 @@ Now your application is equipped to handle potential DoS attacks with rate limit
 ## Conclusion
 
 This project provides a layered approach to protecting web applications and services from DoS attacks by combining rate limiting, IP blacklisting, traffic filtering, and logging. Proper configuration of these tools can help safeguard your infrastructure against various forms of malicious activity.
-```
