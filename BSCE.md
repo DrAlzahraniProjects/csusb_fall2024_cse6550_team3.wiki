@@ -39,12 +39,13 @@ Follow the steps to install Burp Suite Community Edition in your PC.
 1.Download: Visit the PortSwigger website and download the Linux installer (.jar file).
 
 2.Make Executable: Open a terminal and use the following command to make the .jar file executable:
-
-   (``` chmod +x burpsuite_community.jar ```)
-
+```bash
+chmod +x burpsuite_community.jar
+```
 3.Run: Run the following command to start Burp Suite:
-
-   (``` java -jar burpsuite_community.jar ```)
+```bash
+java -jar burpsuite_community.jar
+```
 
 ## Configuration
 
