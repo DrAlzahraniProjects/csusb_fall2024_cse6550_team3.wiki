@@ -1,7 +1,8 @@
 **Welcome to the csusb_fall2024_cse6550_team3 wiki!**
 
-## Introduction
-About Project The Textbook Chatbot project for CSE 6550 is designed to assist with queries related to the textbook "Software Engineering: A Practitioner's Approach." The chatbot serves as an educational tool, helping users by providing information, answering questions, and possibly retrieving content from the textbook
+## About Project 
+
+The textbook Chatbot project for CSE 6550 is designed to assist with queries related to the textbook "Software Engineering: A Practitioner's Approach." The chatbot serves as an educational tool, helping users by providing information, answering questions, and possibly retrieving content from the textbook
 
 ## Table of Contents
 - [Features](#features)
@@ -12,9 +13,9 @@ About Project The Textbook Chatbot project for CSE 6550 is designed to assist wi
 - [Contact](#contact)
 
 ## Features
-- Feature 1
-- Feature 2
-- Feature 3
+- Content Search and Navigation
+- Personalized Learning Paths
+- Interactive Q&A
 
 ## Getting Started
 Cloning : 
