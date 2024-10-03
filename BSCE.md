@@ -51,21 +51,21 @@ java -jar burpsuite_community.jar
 
 After completion of installation, you need to configure Burp Suite to use its features.
 
-**Proxy Configuration**
+**Proxy Configuration:**
 
-Launch Burp Suite.
+1.Launch Burp Suite.
 
-Go to the Proxy tab and select Options.
+2.Go to the Proxy tab and select Options.
 
-Ensure the proxy listener is enabled on the default port (usually 8080).
+3.Ensure the proxy listener is enabled on the default port (usually 8080).
 
-Configure your browser to use Burp as a proxy:
+4.Configure your browser to use Burp as a proxy:
 
- In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
+   In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
 
-**SSL Certificate Installation**
+**SSL Certificate Installation:**
 
-.To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
+   To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 
 1.Open your browser and navigate to http://burpsuite/.
 
@@ -75,7 +75,7 @@ Configure your browser to use Burp as a proxy:
 
 Burp Suite provides various features for web application testing. Here are some essential functionalities:
 
-**Intercepting Requests**
+**Intercepting Requests:**
 
 Ensure the Proxy is active and your browser is configured.
 Use the browser to navigate to a web application.
