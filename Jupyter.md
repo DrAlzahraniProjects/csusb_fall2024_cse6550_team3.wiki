@@ -18,7 +18,7 @@ This Wiki provides a guide to setting up and running **Jupyter Notebook** inside
 
 ### To install Jupyter in the Dockerfile provided, follow these steps:
 
-### 1. Add Jupyter to `requirements.txt`
+### 1. Add Jupyter to ```requirements.txt```
 
 Make sure to add Jupyter to your `requirements.txt` file so that it gets installed with the other Python packages:
 
