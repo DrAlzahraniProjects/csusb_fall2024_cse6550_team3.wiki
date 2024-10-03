@@ -6,19 +6,19 @@ Follow these steps to get scout on your pc
 
 **For Windows** : Visit the website https://docs.docker.com/desktop/install/windows-install/
 
-Step 1 : Double-click ```Docker Desktop Installer.exe``` to run the installer. By default, Docker Desktop is installed at C:\Program Files\Docker\Docker
+Step 1: Double-click ```Docker Desktop Installer.exe``` to run the installer. By default, Docker Desktop is installed at C:\Program Files\Docker\Docker
 
-Step 2 : When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
+Step 2: When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
 
-Step 3 : Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+Step 3: Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
 
 **For mac** : Visit the website https://docs.docker.com/desktop/install/windows-install/
 
-Step 1 : Double-click `Docker.dmg` to open the installer, then drag the Docker icon to the Applications folder. By default, Docker Desktop is installed at /Applications/Docker.app
+Step 1: Double-click `Docker.dmg` to open the installer, then drag the Docker icon to the Applications folder. By default, Docker Desktop is installed at /Applications/Docker.app
 
-Step 2 : When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
+Step 2: When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
 
-Step 3 : Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+Step 3: Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
 
 
 **For Linux** : Visit the website https://docs.docker.com/desktop/install/windows-install/
@@ -27,13 +27,16 @@ Prerequisites
 Docker Installed: Ensure that Docker is installed and running on your Linux system. You can check this by running: `docker --version`
 
 
-Step 1 : Double-click `Docker.dmg` to open the installer, then drag the Docker icon to the Applications folder. By default, Docker Desktop is installed at /Applications/Docker.app
+Step 1: Install docker scout using the command `docker pull docker/scout`
 
-Step 2 : When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
+Step 2: Run docker scout using the command `docker run --rm -v /var/run/docker.sock:/var/run/docker.sock docker/scout`
 
-Step 3 : Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+Step 3: Check basic command by using the command `docker run --rm -v /var/run/docker.sock:/var/run/docker.sock docker/scout scan <your-image-name>
+`
+Step 4: Check updates using `docker pull docker/scout`
 
-
+# Configuration
+You can set the `DOCKER_SCOUT_OFFLINE` variable to true to run Docker Scout in offline mode. 
 
 # Usage
 
