@@ -34,10 +34,11 @@ Follow the steps to install Burp Suite Community Edition in your PC.
 2.Make Executable: Open a terminal and use the following command to make the .jar file executable:
 ```bash
 chmod +x burpsuite_community.jar
-```3.Run: Run the following command to start Burp Suite:
+```
 ```bash
 java -jar burpsuite_community.jar
 ```
+3.Run: Run the following command to start Burp Suite:
 
 ## Configuration
 
@@ -98,7 +99,9 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 **Spidering a Website**
 
 1.Navigate to the Target tab.
+
 2.Right-click on the target site and select Spider this host.
+
 3.Burp will start crawling the website to discover additional endpoints.
 
 **Scanning for Vulnerabilities**
@@ -117,22 +120,26 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 2.Start Scan:
 
-Select Target: In the Target tab, select the target website or specific URLs.
-Start Scan: Click the Active Scan button.
+* Select Target: In the Target tab, select the target website or specific URLs.
+* Start Scan: Click the Active Scan button.
+
 3. Monitor Progress:
 
-The Scanner tab will display the progress of the scan, including discovered issues and their severity.
-You can pause or stop the scan at any time.
+* The Scanner tab will display the progress of the scan, including discovered issues and their severity.
+* You can pause or stop the scan at any time.
+
 4. Analyze Findings:
 
-Review the identified vulnerabilities in the Scanner tab.
-Each issue will have a description, severity level, and potential impact.
-Use the Request and Response tabs to examine the relevant HTTP traffic.
+* Review the identified vulnerabilities in the Scanner tab.
+* Each issue will have a description, severity level, and potential impact.
+* Use the Request and Response tabs to examine the relevant HTTP traffic.
+
 5. Verify and Remediate:
 
-Manually verify the identified vulnerabilities by testing them with different inputs and scenarios.
-Prioritize vulnerabilities based on their severity and potential impact.
-Remediate the vulnerabilities by applying appropriate security measures.
+* Manually verify the identified vulnerabilities by testing them with different inputs and scenarios.
+* Prioritize vulnerabilities based on their severity and potential impact.
+* Remediate the vulnerabilities by applying appropriate security measures.
+
 Troubleshooting
 If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
 
