@@ -11,3 +11,11 @@
 
 
 # **Architecture diagrams**
+![image](https://github.com/user-attachments/assets/363ccee9-19a5-4902-9caf-6bdb054a8172)
+
+Description: 
+
+- Frontend (Streamlit): Represents the user interface where users submit queries
+- Backend: Handles the logic, response generation (Mistral 7B), and knowledge curation (LangChain, NeMo Curator, NeMo Guardrails)
+- Database: Stores the SE Textbook Corpus, feedback, and statistics
+- Streamlined interactions: The diagram is simplified while maintaining essential data flows between components
