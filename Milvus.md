@@ -36,3 +36,14 @@ Ensure that the Milvus service is active within our Docker environment:
 docker ps | grep milvus
 ```
 
+## Configuration
+
+### Milvus Configuration in Docker
+
+Configuration adjustments are made through environment variables and a custom `milvus.yaml` that are baked into our Dockerfile or adjusted via Docker Compose settings:
+
+```bash
+# Example environment variable to set cache capacity
+export MILVUS_CACHE_CAPACITY=16GB
+```
+
