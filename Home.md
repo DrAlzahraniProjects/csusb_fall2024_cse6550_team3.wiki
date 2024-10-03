@@ -60,20 +60,20 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 
 4. How can I customize the chatbot?
 
-   You can customize the chatbot by [customization instructions].
+   You can customize the chatbot by customization instructions.
 
 5. What technologies were used to build the chatbot?
 
-   The chatbot was built using a lot of different technologies to make it functional and efficient, we have used Langchain for the backend, Streamlit for 
-   the frontend and Mistral as our core LLM 
+   The chatbot was built using a lot of different technologies to make it functional and efficient, we have used Langchain for the backend, Streamlit 
+   for the frontend and Mistral as our core LLM 
 
 6. What should I do if the chatbot doesn’t respond?
 
-   If the chatbot doesn’t respond, try [troubleshooting steps].
+   If the chatbot doesn’t respond, try troubleshooting steps.
 
 7. How do I report bugs or issues?
 
-   You can report bugs or issues by creating a new issue on the Github issues page from [here](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues) or contact the project manager from the given email below 
+   You can report bugs or issues by creating a new issue on the GitHub issues page from [here](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues) or contact the project manager from the given email below 
 
 8. Can the chatbot handle multiple users?
 
@@ -84,7 +84,7 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
    No, there is no limit to the number of questions you can ask.
 
 ## Community and Support
-[Click here for technical and non technical support and discussion](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions.)
+Click here for technical and non technical support and discussion [Click here for technical and non technical discussiosn](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions)
 
 ## Contact
 Project Manager: Fruzsina Ladanyi, 008455051@coyote.csusb.edu
