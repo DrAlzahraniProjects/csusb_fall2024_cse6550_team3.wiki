@@ -61,5 +61,15 @@ The following environment variables are available to configure the Scout CLI:
 | `DOCKER_SCOUT_EXPERIMENTAL_WARN` | Warn about experimental features |
 | `DOCKER_SCOUT_EXPERIMENTAL_POLICY_OUTPUT` | Disable experimental policy output |
 
+# Troubleshooting
+Make sure certificates are setup correctly
+If the screen UI appears green or distorted or has visual artifacts?
+To work around this issue, disable hardware acceleration by creating a `"disableHardwareAcceleration": true` entry in Docker Desktop's `settings.json file`. You can find this file at:`
 
+Mac: `~/Library/Group Containers/group.com.docker/settings.json`
 
+Windows: `C:\Users\[USERNAME]\AppData\Roaming\Docker\settings.json`
+
+Linux: `~/.docker/desktop/settings.json.`
+
+After updating the settings.json file, close and restart Docker Desktop to apply the changes.
