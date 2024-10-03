@@ -17,21 +17,29 @@ Follow the steps to install Burp Suite Community Edition in your PC.
 **For macOS:**
 
 1.Download: Visit the PortSwigger website (https://portswigger.net/burp/communitydownload) and download the macOS installer (.dmg file).
+
 2.Mount the Image: Double-click the downloaded .dmg file to mount it.
+
 3.Drag and Drop: Drag the Burp Suite icon to the "Applications" folder.
+
 4.Launch: Open "Applications" and double-click the Burp Suite icon to start the application
 
 **For Windows:**
 
 1.Download: Visit the PortSwigger website and download the Windows installer (.exe file).
+
 2.Run the Installer: Double-click the downloaded .exe file.
+
 3.Follow the Instructions: Follow the on-screen instructions to install Burp Suite.
+
 4.Launch: After installation is complete, you can launch Burp Suite from the Start menu.
 
 **For Linux:**
 
 1.Download: Visit the PortSwigger website and download the Linux installer (.jar file).
+
 2.Make Executable: Open a terminal and use the following command to make the .jar file executable:
+
 ```bash
 chmod +x burpsuite_community.jar
 ```
@@ -123,35 +131,38 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * Select Target: In the Target tab, select the target website or specific URLs.
 * Start Scan: Click the Active Scan button.
 
-3. Monitor Progress:
+3.Monitor Progress:
 
 * The Scanner tab will display the progress of the scan, including discovered issues and their severity.
 * You can pause or stop the scan at any time.
 
-4. Analyze Findings:
+4.Analyze Findings:
 
 * Review the identified vulnerabilities in the Scanner tab.
 * Each issue will have a description, severity level, and potential impact.
 * Use the Request and Response tabs to examine the relevant HTTP traffic.
 
-5. Verify and Remediate:
+5.Verify and Remediate:
 
 * Manually verify the identified vulnerabilities by testing them with different inputs and scenarios.
 * Prioritize vulnerabilities based on their severity and potential impact.
 * Remediate the vulnerabilities by applying appropriate security measures.
 
-Troubleshooting
-If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
+## Troubleshooting
 
-Proxy Issues: Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
-SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
-Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
-Resources
-Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
+* If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
 
-Burp Suite Community Forum: bash (https://community.portswigger.net/)
+1.Proxy Issues: Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
+2.SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
+3.Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
 
-Burp Suite Tutorials: bash (https://portswigger.net/web-security)
+## Resources
+
+1.Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
+
+2.Burp Suite Community Forum: bash (https://community.portswigger.net/)
+
+3.Burp Suite Tutorials: bash (https://portswigger.net/web-security)
 
 
 
