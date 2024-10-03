@@ -105,4 +105,4 @@ Log inspection and direct interaction with the container can be performed to dia
 docker logs milvus-standalone
 ```
 
-For further troubleshooting, refer to our project’s development guidelines or the [Milvus official troubleshooting guide](https://milvus.io/docs/troubleshoot.md).
+For further troubleshooting, refer to our project’s development guidelines or the [Milvus official troubleshooting guide](https://milvus.io/docs/troubleshooting.md#Troubleshooting).
