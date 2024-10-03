@@ -15,3 +15,23 @@ Milvus is an open-source vector database optimized for embedding similarity sear
 ### Pull Milvus Docker Image
 
 As part of our continuous integration and deployment pipeline, the Milvus Docker image is pulled and managed directly through our GitHub Actions workflows:
+
+```bash
+docker pull milvusdb/milvus:v2.0.0
+```
+
+### Start Milvus Container
+
+The Milvus Docker container is configured to start automatically with predefined settings suitable for our project:
+
+```bash
+docker run -d --name milvus-standalone -p 19530:19530 -p 19121:19121 milvusdb/milvus:v2.0.0
+```
+
+### Verify Installation
+
+Ensure that the Milvus service is active within our Docker environment:
+
+```bash
+docker ps | grep milvus
+```
