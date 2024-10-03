@@ -153,7 +153,9 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
 
 1.Proxy Issues: Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
+
 2.SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
+
 3.Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
 
 ## Resources
