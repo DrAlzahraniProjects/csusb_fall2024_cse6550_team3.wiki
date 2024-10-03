@@ -23,6 +23,9 @@ Key Benefits:
 * Enables discussions around proposed changes.
 * Keeps a history of modifications and decisions.
 
+### Understanding GitHub Pull requests
+![](https://s3.ap-south-1.amazonaws.com/s3.studytonight.com/tutorials/uploads/pictures/1625208991-.png)
+
 Use Cases:
 
 * Code reviews where team members can provide feedback on proposed changes.
