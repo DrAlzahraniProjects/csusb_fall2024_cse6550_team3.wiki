@@ -1,50 +1,39 @@
-- [Installation](#installation)
-- [Usage](#usage)
-
- 
-
-
-[Docker Scout](https://www.docker.com/products/docker-scout/)  is a set of software supply chain features integrated into Docker's user interfaces and command line interface (CLI). These features offer comprehensive visibility into the structure and security of container images.
-This repository contains installable binaries of the `docker scout` CLI plugin.
-
-`docker scout` CLI plugin is available by default on [Docker Desktop](https://docs.docker.com/desktop/) starting with version `4.17`.
+# **About Scout**
+Docker Scout is a solution for proactively enhancing your software supply chain security. By analyzing your images, Docker Scout compiles an inventory of components, also known as a Software Bill of Materials (SBOM). The SBOM is matched against a continuously updated vulnerability database to pinpoint security weaknesses.
 
 # Installation
+Follow these steps to get scout on your pc
 
-To install it manually:
+**For Windows** : Visit the website https://docs.docker.com/desktop/install/windows-install/
 
-- https://docs.docker.com/scout/install/.
-- Uncompress it as
-    - `docker-scout` on _Linux_ and _macOS_
-    - `docker-scout.exe` on _Windows_
-- Copy the binary to the `scout` directory
-    - `$HOME/.docker/scout` on _Linux_ and _macOS_
-    - `%USERPROFILE%\.docker\scout` on _Windows_
-- Make it executable on _Linux_ and _macOS_
-    - `chmod +x $HOME/.docker/scout/docker-scout`
-- Authorize the binary to be executable on _macOS_
-    - `xattr -d com.apple.quarantine $HOME/.docker/scout/docker-scout`
-- Add the `scout` directory to your `.docker/config.json` as a plugin directory
-    - `$HOME/.docker/config.json` on _Linux_ and _macOS_
-    - `%USERPROFILE%\.docker\config.json` on _Windows_
-    - Add the `cliPluginsExtraDirs` property to the `config.json` file
-```
-{
-	...
-	"cliPluginsExtraDirs": [
-		"<full path to the .docker/scout folder>"
-	],
-	...
-}
-```
+Step 1 : Double-click ```Docker Desktop Installer.exe``` to run the installer. By default, Docker Desktop is installed at C:\Program Files\Docker\Docker
 
-**Script Installation** (macOS and Linux)
+Step 2 : When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
 
-To install, run the following command in your terminal:
+Step 3 : Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
 
-```shell
-curl -sSfL https://raw.githubusercontent.com/docker/scout-cli/main/install.sh | sh -s --
-```
+**For mac** : Visit the website https://docs.docker.com/desktop/install/windows-install/
+
+Step 1 : Double-click `Docker.dmg` to open the installer, then drag the Docker icon to the Applications folder. By default, Docker Desktop is installed at /Applications/Docker.app
+
+Step 2 : When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
+
+Step 3 : Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+
+
+**For Linux** : Visit the website https://docs.docker.com/desktop/install/windows-install/
+
+Prerequisites
+Docker Installed: Ensure that Docker is installed and running on your Linux system. You can check this by running: `docker --version`
+
+
+Step 1 : Double-click `Docker.dmg` to open the installer, then drag the Docker icon to the Applications folder. By default, Docker Desktop is installed at /Applications/Docker.app
+
+Step 2 : When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
+
+Step 3 : Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+
+
 
 # Usage
 
