@@ -47,3 +47,46 @@ Configuration adjustments are made through environment variables and a custom `m
 export MILVUS_CACHE_CAPACITY=16GB
 ```
 
+## Implementation
+
+### Milvus SDK Integration
+
+The Milvus SDK is integrated into our application to interact with the vector database programmatically:
+
+```bash
+pip install pymilvus
+```
+
+### Example Operations
+
+Here's how we create collections and insert data in our project:
+
+```python
+from pymilvus import Collection, DataType
+
+# Define a collection schema
+schema = CollectionSchema([
+    FieldSchema(name="id", dtype=DataType.INT64, is_primary=True),
+    FieldSchema(name="vector", dtype=DataType.FLOAT_VECTOR, dim=128)
+], description="vector search")
+
+# Create and use a collection
+collection = Collection(name="vector_search", schema=schema)
+```
+
+## Usage
+
+### Accessing Milvus in Our Application
+
+Data ingestion and querying are fundamental operations performed by our application, demonstrated as follows:
+
+```python
+# Insert data into Milvus
+data = [[random.random() for _ in range(128)] for _ in range(1000)]
+ids = collection.insert(data)
+
+# Search for similar vectors
+search_params = {"metric_type": "L2", "params": {"nprobe": 10}}
+results = collection.search(data[:10], "vector", search_params, limit=5)
+```
+
