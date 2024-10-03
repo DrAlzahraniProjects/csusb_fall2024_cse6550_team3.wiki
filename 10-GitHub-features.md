@@ -145,10 +145,53 @@ Use Cases:
 * Hosting blogs or informational sites.
 * Example: A developer uses GitHub Pages to host a portfolio site showcasing their projects, using Jekyll to manage the content and layout easily.<br/>
 
+### Setting up GitHub pages
+This is the most straight forward thing, it’s all neatly illustrated here on [Github Pages](https://pages.github.com/)
+
+We’ll start by creating a repository on Github:
+
+1. Goto [Github.new](https://github.com/new/), a cooler way to create Github repositories (You’ll see).
+Make sure your repo-name is <username>.github.io
+The pages ending with <username>.github.io are called User Pages, where <username> could belong to an individual or an organization.
+
+![](https://miro.medium.com/v2/resize:fit:828/format:webp/1*0Ozb5XoyfFn7DWZspAYuAg.png)
+<br>
+
+Note: It is important to make your repository Public, in order for your GitHub User pages to be accessible to all.<br>
+<br>
+
+![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*no0kc3rdol3SWujmpJVKYg.png)<br>
+
+
+2. First clone the repo to local machine:
+Here, <[username](https://github.com/username/username.github.io)> is GitHub username
+```bash
+~$ git clone https://github.com/username/username.github.io
+
+```
+3. Create an index.html file inside this repository
+```bash
+~$ cd username.github.io
+~$ echo “Hello World!!” > index.html
+
+```
+4. Add, commit and push your changes to Github remote
+```bash
+
+~$ git add *
+~$ git commit -m “Initial commit”
+~$ git push -u origin master
+
+```
+5. Type {<username>.github.io } in browser and you’re done publishing your first website to github pages.<br>
+
+![](https://miro.medium.com/v2/resize:fit:640/format:webp/1*XOuM4EPcUp2T2pOOniPaYw.png)<br>
+
 Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages)
 ```bash
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
+
 ```
 
 ## Wiki
