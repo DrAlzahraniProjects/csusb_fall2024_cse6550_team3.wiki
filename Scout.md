@@ -1,5 +1,5 @@
 # **About Scout**
-Docker Scout is a solution for proactively enhancing your software supply chain security. By analyzing your images, Docker Scout compiles an inventory of components, also known as a Software Bill of Materials (SBOM). The SBOM is matched against a continuously updated vulnerability database to pinpoint security weaknesses.
+Docker scout is a solution for proactively enhancing your software supply chain security. By analyzing your images, docker scout compiles an inventory of components, also known as a software bill of materials (SBOM). The SBOM is matched against a continuously updated vulnerability database to pinpoint security weaknesses.
 
 # Installation
 Follow these steps to get scout on your pc
