@@ -18,7 +18,7 @@ This Wiki provides a guide to setting up and running **Jupyter Notebook** inside
 
 ### To install Jupyter in the Dockerfile provided, follow these steps:
 
-### 1. Add Jupyter to ```requirements.txt```
+**1. Add Jupyter to ```requirements.txt```**
 
 Make sure to add Jupyter to your `requirements.txt` file so that it gets installed with the other Python packages:
 
@@ -27,7 +27,7 @@ jupyter
 
 ```
 
-2. **Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup. Here's the part of the Dockerfile you need to modify:
+**2. Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup. Here's the part of the Dockerfile you need to modify:
 ```bash
 # Copy requirements.txt into the container
 COPY requirements.txt /app/requirements.txt
@@ -95,9 +95,9 @@ The line ensures that JupyterLab and Jupyter Notebook are implemented in the spe
 CMD ["jupyter", "notebook", "--allow-root"]
 ```
 - This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment.
-- **Environment Path:**
+- **Environment path:**
 Ensures that the Jupyter Notebook runs using the Python environment set up by Mamba, utilizing the specific packages installed in the Conda environment
-- **Python Environment Variables:**
+- **Python environment variables:**
 ```ENV PYTHONUNBUFFERED=1``` Ensures that Python output is sent straight to the terminal without being buffered. This is useful for logging.
 ```ENV PYTHONDONTWRITEBYTECODE=1``` Prevents Python from writing ```.pyc``` files to disk, which can save space and is often unnecessary in containerized environments.
 ##
@@ -114,23 +114,23 @@ Ensures that the Jupyter Notebook runs using the Python environment set up by Ma
 (CMD ["jupyter", "notebook", "--allow-root"])
 ``` 
 2. **Unable to access jupyter in browser:**
-- Check Port Exposure: Ensure that port ```6004``` is exposed and mapped correctly in your Docker run command.
-- Firewall Settings: Make sure no firewall rules are blocking access to port ```6004.```
-- IP Address: Confirm that you are using the correct IP address (or localhost if running locally) to access Jupyter.
+- Check port exposure: Ensure that port ```6004``` is exposed and mapped correctly in your Docker run command.
+- Firewall settings: Make sure no firewall rules are blocking access to port ```6004.```
+- IP address: Confirm that you are using the correct IP address (or localhost if running locally) to access Jupyter.
 
 3. **Kernel not starting:**
-- Check Installed Kernels: Ensure that the necessary Python kernel is installed in the Conda environment. You can install it using:
+- Check installed kernels: Ensure that the necessary Python kernel is installed in the Conda environment. You can install it using:
 ```bash
 mamba install ipykernel
 ```
-- Recreate Kernel: If there are issues with the existing kernel, recreate it:
+- Recreate kernel: If there are issues with the existing kernel, recreate it:
 ```bash
 python -m ipykernel install --user --name=team3_env
 ```
 
 4. **Package installation errors:**
-- Requirements File: Ensure the ```requirements.txt``` file is present and correctly specified. Any missing packages might lead to runtime errors.
-- Dependency Conflicts: Check for any dependency conflicts in the installed packages. Consider specifying compatible versions in the ```requirements.txt```
+- Requirements file: Ensure the ```requirements.txt``` file is present and correctly specified. Any missing packages might lead to runtime errors.
+- Dependency conflicts: Check for any dependency conflicts in the installed packages. Consider specifying compatible versions in the ```requirements.txt```
 
 5. **Configuration issues:**
 - Jupyter config file: If Jupyter fails to start with the desired configurations, check the generated configuration file at for any misconfigurations.
