@@ -61,11 +61,11 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
 4.Configure your browser to use Burp as a proxy:
 
-   In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
+   * In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
 
 **SSL Certificate Installation:**
 
-   To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
+   * To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 
 1.Open your browser and navigate to http://burpsuite/.
 
@@ -77,9 +77,35 @@ Burp Suite provides various features for web application testing. Here are some 
 
 **Intercepting Requests:**
 
-Ensure the Proxy is active and your browser is configured.
-Use the browser to navigate to a web application.
-Burp will intercept the requests, allowing you to analyze and modify them before they reach the server.
+* Intercepting Requests in Burp Suite
+
+Intercepting requests in Burp Suite allows you to examine, modify, and replay HTTP(s) traffic between your computer and the target web application. This is a fundamental feature for web application security testing.
+
+* Here's how to intercept requests:
+
+1. Ensure Intercept Mode is Enabled:
+
+* In the Burp Suite interface, go to the Proxy tab.
+* Make sure the "Intercept HTTP requests" option is checked.
+
+2.Start Browsing:
+
+* Open your web browser and navigate to the target website.
+
+3.View Intercepted Requests:
+
+* Burp Suite will intercept all HTTP(s) requests and display them in the Proxy tab. You can see the request method, URL, headers, and body.
+
+4.Modify Requests:
+
+* Right-click on a request and select Send to Repeater to modify it in a separate tab.
+* You can edit the request method, URL, headers, and body to test different scenarios.
+* Click Send to send the modified request.
+
+5.Continue or Stop Intercepting:
+
+To continue intercepting all requests, click the Intercept is On button in the Burp Suite interface.
+To temporarily stop intercepting, click the Intercept is Off button.
 **Spidering a Website**
 Navigate to the Target tab.
 Right-click on the target site and select Spider this host.
