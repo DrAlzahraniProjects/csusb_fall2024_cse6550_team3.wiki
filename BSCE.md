@@ -104,7 +104,7 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * To continue intercepting all requests, click the Intercept is On button in the Burp Suite interface.
 * To temporarily stop intercepting, click the Intercept is Off button.
 
-**Spidering a Website**
+**Spidering a Website:**
 
 1.Navigate to the Target tab.
 
@@ -112,7 +112,7 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 3.Burp will start crawling the website to discover additional endpoints.
 
-**Scanning for Vulnerabilities**
+**Scanning for Vulnerabilities:**
 
 * Burp Suite provides a powerful scanner tool to automatically identify potential vulnerabilities in web applications. Here's a detailed guide on how to 
   use it:
