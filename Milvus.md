@@ -90,3 +90,19 @@ search_params = {"metric_type": "L2", "params": {"nprobe": 10}}
 results = collection.search(data[:10], "vector", search_params, limit=5)
 ```
 
+## Troubleshooting
+
+### Common Issues and Solutions
+
+- **Connection issues**: Ensure that Docker is running and Milvus ports are not blocked by firewalls.
+- **Performance tuning**: Adjust the configuration files and environment variables to optimize performance.
+
+### Debugging
+
+Log inspection and direct interaction with the container can be performed to diagnose problems:
+
+```bash
+docker logs milvus-standalone
+```
+
+For further troubleshooting, refer to our project’s development guidelines or the [Milvus official troubleshooting guide](https://milvus.io/docs/troubleshoot.md).
