@@ -248,6 +248,69 @@ If your publishing source is a GitHub Actions workflow, the artifact that you de
 
 * You can add more pages to your site by creating more new files. Each file will be available on your site in the same directory structure as your publishing source. For example, if the publishing source for your project site is the gh-pages branch, and you create a new file called /about/contact-us.md on the gh-pages branch, the file will be available at https://<user>.github.io/<repository>/about/contact-us.html.
 
+### Steps to Host website on GitHub
+Step 1:  Create/ Sign into your GitHub account. 
+Step 2  Create a new GitHub Repository
+Go into your dashboard and find a “New Repository” button. Click on it to create a new repository and name it whatever you want and in description you can give some information about your repository.<br>
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20220326002134/screencapturegithubnew20220326001723-256x300.png)<br>
+
+Step 3: Now we have to clone this repo on our local system, so for that click on the code and copy the url of this repository.<br>
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20220326003917/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x246.png)<br>
+
+Step 4: Now open git bash or any terminal in system, make sure that git is already installed and configured properly. Now write the command for cloning the repository this will create a folder on your local system with the same name as of your Github Repository.
+```bash
+git clone "url of repo that you have copied"
+```
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20220326004125/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x189.png)<br>
+
+Now go inside this folder, here you have to create your webpage or a whole website, lets make a simple webpage here and host it on Github.
+
+Make a index.html file and write “Hello World this is my first web page.” like this 
+```bash
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GFG</title>
+</head>
+<body>
+    <h1>Hello World this is my first web page.</h1>
+</body>
+</html>
+```
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010248/fwef-300x127.png)<br>
+
+Step 5: Now run some basic commands and push this file to Github.<br>
+```bash
+git add -A
+git commit -a -m "first commit"
+git push origin master
+```
+![](https://media.geeksforgeeks.org/wp-content/uploads/20220326005214/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x225.png)<br>
+
+Now the webpage is pushed to Github you can see this index.html file in your repository, now we are good to go to host our webpage.<br>
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20220326005504/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x49.png)<br>
+
+Step 6: Now just follow these steps carefully.
+
+Go to setting and scroll down to Github pages
+* Click on “check it out here”
+* Click on the dropdown currently showing none and select your branch in our case it is master.
+* Click on save, you can see a url on the top of it in the format of https://<username>.github.io/<repo name>. This is url of your hosted webpage.<br>
+
+ ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326005833/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x109.png)<br>
+
+Congratulations you have hosted your first web page successfully for free.<br>
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
+
 Key Benefits:
 
 * Free hosting for static websites.
