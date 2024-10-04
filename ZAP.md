@@ -1,9 +1,10 @@
 # What is ZAP?
 A free and open-source web application security scanner is called ZAP (Zed Attack Proxy). By simulating different attacks, it aids in the detection of vulnerabilities in online applications.
 
-1.[Installation](ZAP)<br/>
-2.[Configuration](ZAP)<br/>
-3.[Implementation](ZAP)<br/>
+1. [Installation](ZAP)<br/>
+2. [Configuration](ZAP)<br/>
+3. [Implementation](ZAP)<br/>
+4. [Troubleshooting](ZAP)<br/>
 
 # Installation 
 ## On MacOS
@@ -84,6 +85,13 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/ee26ff3e-36e9-4c70-97ff-481d9646289e">
 
 <img width="912" alt="Screenshot 2024-10-04 at 1 07 04 PM" src="https://github.com/user-attachments/assets/a5e44224-0b33-4237-822d-fc0fc6974e5f">
+
+### Troubleshooting
+#### Check macOS Permissions: 
+- If ZAP can’t bind to a port or access certain system resources, check if macOS security settings are blocking it.
+> > - Open System Preferences > Security & Privacy > Privacy and ensure ZAP has access to any relevant services, such as Full Disk Access if needed for certain scans.
+#### Permission Issue:
+- Ensure zap has necessary permissions on your computer to intercept traffic when you are testing local websites.
 
 
 
