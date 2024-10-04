@@ -55,15 +55,50 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
 ### Proxy Configuration:
 
-1.Launch Burp Suite.
+**1.Launch Burp Suite.**
 
-2.Go to the Proxy tab and select Options.
+* you can see that we got several sections for the project files to begin with, either by opting the Temporary project, or starting with the New project on disk, or even by resuming by opening the existing project.
 
-3.Ensure the proxy listener is enabled on the default port (usually 8080).
+However, in the community edition, we’ll only get the option to start with a temporary project only. So let’s begin with a temporary project for this time.
 
-4.Configure your browser to use Burp as a proxy:
+![BSCE 1](https://github.com/user-attachments/assets/af28f816-f21e-4a99-a876-ba115381b720)
 
-   * In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
+* As we hit the next button, we’ll be redirected to the next splash screen asking us for the configuration we would like to use. Although as we’re not having any specific, let’s choose the default one and hit the Start Burp button.
+
+![BSCE 2](https://github.com/user-attachments/assets/71bf3a5b-1a11-4da6-820b-25084492cfc5)
+
+* As soon as Burp Suite initiates up, we’ll get redirected to its dashboard, where we got to see a number of pre-defined tabs that are developed for a specific purpose
+
+![BSCE 3](https://github.com/user-attachments/assets/63630929-bc47-4303-8e3f-9e7896bfc726)
+
+**2.Go to the Proxy tab and select proxy settings.**
+
+![BSCE 4](https://github.com/user-attachments/assets/76b748ad-dd5a-4c91-9c52-4c2f6eb585e9)
+
+**3.Ensure the proxy listener is enabled on the default port (usually 8080).**
+
+* Over there, you’ll find the default configuration as – the IP Address bound to 127.0.0.1 and the port with 8080. If you didn’t find such, hit the Add button and configure the same.
+
+![BSCE 5](https://github.com/user-attachments/assets/364003ea-3b8d-40e7-b029-1724d23f1de6)
+
+
+**4.Configure your browser to use Burp as a proxy:**
+
+   * Boot inside your Firefox browser and go to Options.
+
+   * There, in the General tab, scroll down to the Network Settings and hit the Settings button.
+
+   * Over in the Connection Settings, opt the Manual proxy configuration and type in the IP address as 127.0.0.1 with the port as 8080.
+
+   * Select “Also use this proxy for FTP and HTTPS” checkbox:
+
+
+![BSCE 6](https://github.com/user-attachments/assets/2aeddd9f-189a-4163-bc8f-e9fed334883c)
+
+* we can thus now capture the HTTP traffic, but wait, what about the HTTPS one? Although we’ve configured the proxy for that too, but still our burp would not intercept the HTTPS Requests.
+
+* Thereby, in order to capture such traffic, we need to establish trust between Burp, the target’s web application and the client’s browser. And for this, we need to install the PortSwigger’s certificate as a trusted authority within the browser
+
 
 ### SSL Certificate Installation:
 
@@ -72,6 +107,22 @@ After completion of installation, you need to configure Burp Suite to use its fe
 1.Open your browser and navigate to http://burpsuite/.
 
 2.Follow the prompts to download and install the Burp CA certificate.
+
+![BSCE 7](https://github.com/user-attachments/assets/bd0caabe-15e3-4016-a3d6-4f3a8f9a9ced)
+
+* Back into the options section in firefox, click Privacy & Security on the left-hand side, and scroll down to Certificates Click the View Certificates… button in order to add up the downloaded certificate.
+
+
+![BSCE 9](https://github.com/user-attachments/assets/e22800f0-88ea-4354-b2f6-7761b6635066)
+
+* Move to the Authorities tab, click Import and thus select the downloaded Burp CA certificate file.
+
+![BSCE 10](https://github.com/user-attachments/assets/8d027a65-bd0b-442b-b7dd-af9fd4026a00)
+
+* As soon as the certificate loads up, a dialogue box will get prompted up, there, check the Trust this CA to identify websites box, and fire up the OK button, in order to finish the configuration.
+
+![BSCE 11](https://github.com/user-attachments/assets/2aefa217-8577-4631-a296-fd246eb98863)
+
 
 ## 3.Usage
 
@@ -89,6 +140,8 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 * In the Burp Suite interface, go to the Proxy tab.
 * Make sure the "Intercept HTTP requests" option is checked.
+
+![BSCE 8](https://github.com/user-attachments/assets/a90ed451-61ab-44e5-8067-c36feb3c1d95)
 
 2.Start Browsing:
 
