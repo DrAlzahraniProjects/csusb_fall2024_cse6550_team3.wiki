@@ -3,17 +3,18 @@
 GitHub has become an essential platform for developers and teams, providing a collaborative environment to manage projects efficiently. With a rich set of features designed to enhance productivity and streamline workflows, GitHub caters to both individual developers and large organizations. From code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code. Here’s a look at ten key features that make GitHub a powerful tool for software development.
 
 ## Features
-1. [Codespace](#*Codespace) 
+1. [Codespace](#Codespace) 
+2. [GitHub Pages](#GitHubPages)
 2. [Issues](#Issues)
 3. [GitHub Actions](#GitHubActions)
 4. [Code Review Tools](#CodeReviewTools)
 5. [Projects](#Projects)
-6. [GitHub Pages](#GitHubPages)
+
 7. [Wiki](#Wiki)
 8. [Branch Protection Rules](#BranchProtectionRules)
 10. [Pull Requests](#PullRequests)
 
-## *Codespace
+## Codespace
 Codespace provides a cloud-based development environment for managing, developing, and testing software projects. It integrates GitHub, Visual Studio Code, and various extensions to streamline development workflows.
 ### Creating your codespace
 
@@ -186,6 +187,123 @@ Deleting the Codespace:
 1. To delete a Codespace, navigate to your [GitHub Codespaces dashboard](https://github.com/codespaces).
 2. Find the Codespace you wish to delete, click the three dots (...), and select Delete Codespace.
 
+## GitHubPages
+GitHub Pages allows users to create and host static websites directly from their repositories. This is particularly useful for project documentation, portfolios, or blogs. You can choose from various themes and customize the layout, making it easy to showcase your work.
+
+### Creating a repository for your site
+You can either create a repository or choose an existing repository for your site.
+
+If you want to create a GitHub Pages site for a repository where not all of the files in the repository are related to the site, you will be able to configure a publishing source for your site. For example, you can have a dedicated branch and folder to hold your site source files, or you can use a custom GitHub Actions workflow to build and deploy your site source files.
+
+If the account that owns the repository uses GitHub Free or GitHub Free for organizations, the repository must be public.
+
+If you want to create a site in an existing repository, skip to the "[Creating your site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-your-site)" section.
+
+1. In the upper-right corner of any page, select +, then click New repository.
+![](https://docs.github.com/assets/cb-29762/mw-1440/images/help/repository/repo-create-global-nav-update.webp)<br>
+
+2. Use the Owner dropdown menu to select the account you want to own the repository.
+![](https://docs.github.com/assets/cb-26656/mw-1440/images/help/repository/create-repository-owner.webp)<br>
+
+3. Type a name for your repository and an optional description. If you're creating a user or organization site, your repository must be named <user>.github.io or <organization>.github.io. If your user or organization name contains uppercase letters, you must lowercase the letters. For more information, see "[About GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)."
+![](https://docs.github.com/assets/cb-48480/mw-1440/images/help/pages/create-repository-name-pages.webp)
+
+4. Choose a repository visibility. For more information, see "[About repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility)."
+
+5. Select Initialize this repository with a README.
+
+6. Click Create repository.
+
+### Creating your site
+Before you can create your site, you must have a repository for your site on GitHub. If you're not creating your site in an existing repository, see "[Creating a repository for your site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-a-repository-for-your-site)."
+
+Warning: GitHub Pages sites are publicly available on the internet, even if the repository for the site is private (if your plan or organization allows it). If you have sensitive data in your site's repository, you may want to remove the data before publishing. For more information, see "[About repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility)."
+
+1. On GitHub, navigate to your site's repository.
+
+2. Decide which publishing source you want to use. For more information, see "[Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)."
+
+3. Create the entry file for your site. GitHub Pages will look for an index.html, index.md, or README.md file as the entry file for your site.
+
+If your publishing source is a branch and folder, the entry file must be at the top level of the source folder on the source branch. For example, if your publishing source is the /docs folder on the main branch, your entry file must be located in the /docs folder on a branch called main.
+
+If your publishing source is a GitHub Actions workflow, the artifact that you deploy must include the entry file at the top level of the artifact. Instead of adding the entry file to your repository, you may choose to have your GitHub Actions workflow generate your entry file when the workflow runs.
+
+4. Configure your publishing source. For more information, see "[Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)."
+
+5. Under your repository name, click  Settings. If you cannot see the "Settings" tab, select the  dropdown menu, then click Settings.
+![](https://docs.github.com/assets/cb-28260/mw-1440/images/help/repository/repo-actions-settings.webp)<br>
+
+6. In the "Code and automation" section of the sidebar, click  Pages.
+
+7. To see your published site, under "GitHub Pages", click  Visit site.
+![](https://docs.github.com/assets/cb-81119/mw-1440/images/help/pages/click-pages-url-to-preview.webp)<br>
+
+8. Your GitHub Pages site is built and deployed with a GitHub Actions workflow. For more information, see "[Viewing workflow run history](https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/viewing-workflow-run-history)".
+
+* You can add more pages to your site by creating more new files. Each file will be available on your site in the same directory structure as your publishing source. For example, if the publishing source for your project site is the gh-pages branch, and you create a new file called /about/contact-us.md on the gh-pages branch, the file will be available at https://<user>.github.io/<repository>/about/contact-us.html.
+
+Key Benefits:
+
+* Free hosting for static websites.
+* Easy integration with GitHub repositories.
+* Simple setup and customization options.
+
+Use Cases:
+
+* Creating a project documentation site for users.
+* Building a personal portfolio to showcase your work.
+* Hosting blogs or informational sites.
+* Example: A developer uses GitHub Pages to host a portfolio site showcasing their projects, using Jekyll to manage the content and layout easily.<br/>
+
+### Setting up GitHub pages
+This is the most straight forward thing, it’s all neatly illustrated here on [Github Pages](https://pages.github.com/)
+
+We’ll start by creating a repository on Github:
+
+1. Goto [Github.new](https://github.com/new/), a cooler way to create Github repositories (You’ll see).
+Make sure your repo-name is <username>.github.io
+The pages ending with <username>.github.io are called User Pages, where <username> could belong to an individual or an organization.
+
+![](https://miro.medium.com/v2/resize:fit:828/format:webp/1*0Ozb5XoyfFn7DWZspAYuAg.png)
+<br>
+
+Note: It is important to make your repository Public, in order for your GitHub User pages to be accessible to all.<br>
+<br>
+
+![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*no0kc3rdol3SWujmpJVKYg.png)<br>
+
+
+2. First clone the repo to local machine:
+Here, <[username](https://github.com/username/username.github.io)> is GitHub username
+```bash
+~$ git clone https://github.com/username/username.github.io
+
+```
+3. Create an index.html file inside this repository
+```bash
+~$ cd username.github.io
+~$ echo “Hello World!!” > index.html
+
+```
+4. Add, commit and push your changes to Github remote
+```bash
+
+~$ git add *
+~$ git commit -m “Initial commit”
+~$ git push -u origin master
+
+```
+5. Type {<username>.github.io } in browser and you’re done publishing your first website to github pages.<br>
+
+![](https://miro.medium.com/v2/resize:fit:640/format:webp/1*XOuM4EPcUp2T2pOOniPaYw.png)<br>
+
+Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages)
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
+
+```
 
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
@@ -275,70 +393,6 @@ Learn More about projects: [Projects](https://docs.github.com/en/issues/organizi
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
 
-## GitHubPages
-GitHub Pages allows users to create and host static websites directly from their repositories. This is particularly useful for project documentation, portfolios, or blogs. You can choose from various themes and customize the layout, making it easy to showcase your work.
-
-Key Benefits:
-
-* Free hosting for static websites.
-* Easy integration with GitHub repositories.
-* Simple setup and customization options.
-
-Use Cases:
-
-* Creating a project documentation site for users.
-* Building a personal portfolio to showcase your work.
-* Hosting blogs or informational sites.
-* Example: A developer uses GitHub Pages to host a portfolio site showcasing their projects, using Jekyll to manage the content and layout easily.<br/>
-
-### Setting up GitHub pages
-This is the most straight forward thing, it’s all neatly illustrated here on [Github Pages](https://pages.github.com/)
-
-We’ll start by creating a repository on Github:
-
-1. Goto [Github.new](https://github.com/new/), a cooler way to create Github repositories (You’ll see).
-Make sure your repo-name is <username>.github.io
-The pages ending with <username>.github.io are called User Pages, where <username> could belong to an individual or an organization.
-
-![](https://miro.medium.com/v2/resize:fit:828/format:webp/1*0Ozb5XoyfFn7DWZspAYuAg.png)
-<br>
-
-Note: It is important to make your repository Public, in order for your GitHub User pages to be accessible to all.<br>
-<br>
-
-![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*no0kc3rdol3SWujmpJVKYg.png)<br>
-
-
-2. First clone the repo to local machine:
-Here, <[username](https://github.com/username/username.github.io)> is GitHub username
-```bash
-~$ git clone https://github.com/username/username.github.io
-
-```
-3. Create an index.html file inside this repository
-```bash
-~$ cd username.github.io
-~$ echo “Hello World!!” > index.html
-
-```
-4. Add, commit and push your changes to Github remote
-```bash
-
-~$ git add *
-~$ git commit -m “Initial commit”
-~$ git push -u origin master
-
-```
-5. Type {<username>.github.io } in browser and you’re done publishing your first website to github pages.<br>
-
-![](https://miro.medium.com/v2/resize:fit:640/format:webp/1*XOuM4EPcUp2T2pOOniPaYw.png)<br>
-
-Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages)
-```bash
-
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
-
-```
 
 ## Wiki
 The wiki feature on GitHub allows you to create comprehensive documentation for your project. It's easy to navigate and edit, enabling teams to collaboratively write and maintain documentation. Wikis can include multiple pages, making it a great resource for users and developers.
