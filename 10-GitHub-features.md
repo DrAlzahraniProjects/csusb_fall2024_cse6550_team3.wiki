@@ -485,6 +485,60 @@ GitHub Copilot operates within your IDE as a coding assistant
 * Settings Optimization: Adjust Copilot settings to reduce the frequency or detail of suggestions if performance lags.
 
 learn more about GitHub copilot: https:[GitHub Copilot](https://docs.github.com/en/copilot)
+
+## Copilot X
+GitHub Copilot X is an advanced AI-powered coding assistant integrated into Visual Studio Code (VS Code), GitHub Codespaces, and other development environments. Built on OpenAI’s GPT-4 model, Copilot X extends the capabilities of the original Copilot by providing conversational programming assistance, code suggestions, pull request (PR) summarization, code completion, and natural language explanations for code.
+
+### Getting started with Copilot X
+1. Prerequisites
+Before you can use GitHub Copilot X, ensure that you have
+
+* A GitHub Account: You need to have an active GitHub account. If you don’t have one, you can sign up at [GitHub](https://github.com/).
+* Copilot Subscription: Ensure you have access to GitHub Copilot X. This may require a subscription or an invitation if you are part of a private beta.
+* VS Code or Codespaces Setup: Copilot X is available within Visual Studio Code or GitHub Codespaces. Make sure you have one of these environments read.
+
+2. Installing GitHub Copilot X in Visual Studio Code
+ 1. Install VS Code:
+
+ * If you don’t already have VS Code installed, download and install it from [here](https://code.visualstudio.com/).
+ 2. Enable GitHub Copilot X Extension:
+
+ * In VS Code, open the Extensions panel (Ctrl + Shift + X).
+ * Search for GitHub Copilot and install it. The latest version should include Copilot X features if you have access.
+ 3. Sign In to GitHub:
+
+ * After installing the extension, click on the GitHub icon in the bottom-left corner of VS Code.
+ * Log in to your GitHub account to authenticate Copilot X.
+ 4. Enable Copilot X:
+
+ * Once logged in, you may need to enable Copilot X from the GitHub Copilot settings or join the beta program if it’s still in a limited release.
+3. Using GitHub Copilot X in Codespaces
+ 1. Accessing a Codespace:
+
+ * Navigate to your repository in GitHub.
+ * Click the Code button and choose Create Codespace on main.
+ * This will open your repository in GitHub Codespaces with VS Code-like functionality.
+ 2. Enable Copilot X:
+
+* Similar to VS Code, once inside the Codespace, ensure the GitHub Copilot extension is installed.
+* Log in to GitHub within the Codespace to start using Copilot X.
+
+### Troubleshooting
+Here are some common issues and troubleshooting tips for GitHub Copilot X:
+
+1. Issue: Copilot X is not making any suggestions.
+
+* Solution: Make sure you are logged into your GitHub account, and the Copilot extension is enabled. If using Codespaces, check your internet connection and GitHub subscription.
+2. Issue: Poor code suggestions.
+
+* Solution: Copilot X may sometimes provide inaccurate or incomplete suggestions. If this happens, rephrase your code or ask for alternative suggestions.
+3. Issue: Copilot X is unavailable in my environment.
+
+* Solution: Ensure that your subscription or access includes GitHub Copilot X features. It may still be in a limited beta in some regions.
+This documentation provides a comprehensive overview of GitHub Copilot X and how to use it effectively in your development environment.
+
+Learm more about copilot x: https:[GitHub Copilot](https://docs.github.com/en/copilot)
+
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
 
