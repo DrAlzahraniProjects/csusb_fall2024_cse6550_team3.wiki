@@ -12,7 +12,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 7. [Wiki](#Wiki)
 8. [Branch Protection Rules](#BranchProtectionRules)
 9. [Dependency Graph](#DependencyGraph)
-10. [GitHub Marketplace](#GitHubMarketplace)
+10. [Codespace](#Codespace)
 ## PullRequests
 ###
 Pull requests (PRs) are a core component of collaboration on GitHub. When a developer wants to propose changes to a repository, they create a pull request. This allows team members to review the changes, leave comments, and discuss the implementation before merging the code into the main branch. PRs also track the history of discussions and changes, making it easier to understand why specific decisions were made.
@@ -255,20 +255,41 @@ Learn More about Dependency graph: [Dependency Graph](https://docs.github.com/en
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/network/dependencies
 ```
 
-## GitHubMarketplace
-The GitHub Marketplace is a platform where you can find and integrate third-party tools that enhance your GitHub experience. Whether you need tools for project management, code quality, or CI/CD, the marketplace offers a variety of options to help streamline your workflow.
+## Codespace
+Codespace provides a cloud-based development environment for managing, developing, and testing software projects. It integrates GitHub, Visual Studio Code, and various extensions to streamline development workflows.
+### Creating your codespace
+1.Navigate to the [github/haikus-for-codespaces](https://github.com/github/haikus-for-codespaces) template repository.<br>
+2.Click Use this template, then click Open in a codespace.
+![](https://docs.github.com/assets/cb-76823/mw-1440/images/help/repository/use-this-template-button.webp)<br>
+### Running the application
+Once your codespace is created, the template repository will be automatically cloned into it. Now you can run the application and launch it in a browser.
+1.When the terminal becomes available, enter the command npm run dev. This example uses a Node.js project, and this command runs the script labeled "dev" in the package.json file, which starts up the web application defined in the sample repository.
+![](https://docs.github.com/assets/cb-36170/mw-1440/images/help/codespaces/codespaces-npm-run-dev.webp)<br>
 
-Key Benefits:
+If you're following along with a different application type, enter the corresponding start command for that project.
+2.When your application starts, the codespace recognizes the port the application is running on and displays a pop-up message to let you know that the port has been forwarded.
+![](https://docs.github.com/assets/cb-17218/mw-1440/images/help/codespaces/quickstart-port-toast.webp)<br>
 
-* Access to a wide range of integrations.
-* Enhances productivity and collaboration.
-* Easy installation and setup for various tools.
+3.Click Open in Browser to view your running application in a new tab.
+### Edit the application and view changes
+1.Switch back to your codespace and open the haikus.json file by clicking it in the Explorer.
+2.Edit the text field of the first haiku to personalize the application with your own haiku.
+3.Go back to the running application tab in your browser and refresh to see your changes.
+   If you've closed the browser tab, click the Ports tab in VS Code, hover over the Local Address value for the running port, and click the Open in Browser icon.
+![](https://docs.github.com/assets/cb-25086/mw-1440/images/help/codespaces/quickstart-forward-port.webp)<br>
+### Committing and pushing your changes
+Now that you've made a few changes, you can use the integrated terminal or the source view to publish your work to a new repository.
+1.In the Activity Bar, click the Source Control view.
+![](https://docs.github.com/assets/cb-33788/mw-1440/images/help/codespaces/source-control-activity-bar-button.webp)<br>
+2.To stage your changes, click  next to the haikus.json file, or next to Changes if you've changed multiple files and you want to stage them all.
+![](https://docs.github.com/assets/cb-33843/mw-1440/images/help/codespaces/codespaces-commit-stage.webp)<br>
+3.To commit your staged changes, type a commit message describing the change you've made, then click Commit.
+![](https://docs.github.com/assets/cb-38443/mw-1440/images/help/codespaces/vscode-commit-button.webp)<br>
+4.Click Publish Branch.
+![](https://docs.github.com/assets/cb-15968/mw-1440/images/help/codespaces/vscode-publish-branch-button.webp)<br>
+5.In the "Repository Name" dropdown, type a name for your new repository, then select Publish to GitHub private repository or Publish to GitHub public repository.
+![](https://docs.github.com/assets/cb-24667/mw-1440/images/help/codespaces/choose-new-repository.webp)<br>
+The owner of the new repository will be the GitHub account with which you created the codespace.
+6.In the pop-up that appears in the lower right corner of the editor, click Open on GitHub to view the new repository on GitHub. In the new repository, view the haikus.json file and check that the change you made in your codespace has been successfully pushed to the repository.
+![](https://docs.github.com/assets/cb-33916/mw-1440/images/help/codespaces/open-on-github.webp)
 
-Use Cases:
-
-* Finding tools for automated testing, project management, and continuous integration.
-* Integrating third-party applications to streamline workflows.
-* Discovering tools that enhance collaboration and productivity.
-* Example: A team integrates a project management tool from the marketplace to automate task assignment and track progress more efficiently within their GitHub repository.<br/>
-
-Learn More about Github market place: [GitHub Marketplace](https://github.com/marketplace)
