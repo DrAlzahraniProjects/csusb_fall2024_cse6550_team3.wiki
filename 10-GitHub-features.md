@@ -405,7 +405,7 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/network/depe
 ###
 Pull requests (PRs) are a core component of collaboration on GitHub. When a developer wants to propose changes to a repository, they create a pull request. This allows team members to review the changes, leave comments, and discuss the implementation before merging the code into the main branch. PRs also track the history of discussions and changes, making it easier to understand why specific decisions were made.
 
-### Git Pull Request?
+### Git Pull Request
 
 A pull request is a request to merge changes from one branch into another branch in a Git repository. Typically, pull requests are used in collaborative workflows where multiple developers work on different features or fixes in separate branches. A pull request allows the team to review and discuss the proposed changes before they are merged into the main branch.
 
@@ -417,7 +417,8 @@ Pull requests offer several benefits:
 * Collaboration: Pull requests provide a space for discussion, where developers can give feedback, discuss design choices, and agree on changes.
 * Ensuring Code Quality: Automated tests and CI/CD pipelines can be integrated with pull requests to ensure that only passing code is merged.
 * Tracking Changes: Pull requests provide a history of changes, making it easy to track why and when certain changes were made.
-### How Pull Requests Work?
+
+### Working of Pull Requests 
 * Create a Feature Branch: Developers create a new branch from the main branch (e.g., main or master) to work on a specific feature or fix.
 * Develop and Commit Changes: Code changes are made and committed to the feature branch.
 * Push the Branch to the Remote Repository: The feature branch is pushed to the remote repository (e.g., GitHub).
@@ -425,68 +426,68 @@ Pull requests offer several benefits:
 * Review and Discussion: Team members review the changes, suggest modifications, and discuss the code.
 * Address Feedback: The author makes the requested changes and updates the pull request.
 
-### How to Create a Pull Request?
-Step 1: Creating a Pull Request on GitHub
+### Creation of a Pull Request 
+*Step 1: Creating a Pull Request on GitHub*
 1. Push Your Feature Branch to GitHub:
 ```bash
-git push origin feature-branch
+* git push origin feature-branch
 
 ```
 2. Navigate to Your Repository on GitHub:
 
-Go to the repository page where you pushed your branch.
+* Go to the repository page where you pushed your branch.
 
 3. Click on “Pull Requests” Tab:
 
-On the repository’s page, click the “Pull Requests” tab.
+* On the repository’s page, click the “Pull Requests” tab.
 
 4. Click “New Pull Request”:
 
-GitHub will suggest comparing your feature branch with the base branch (e.g., main). Click “New Pull Request.”
+* GitHub will suggest comparing your feature branch with the base branch (e.g., main). Click “New Pull Request.”
 
 5. Select Base and Compare Branches:
 
-Base branch: The branch you want to merge into (e.g., main).
-Compare branch: The branch you want to merge (e.g., feature-branch).
+* Base branch: The branch you want to merge into (e.g., main).
+* Compare branch: The branch you want to merge (e.g., feature-branch).
 6. Review Changes and Add Details:
 
-Review the changes, add a title and description for the pull request, and include relevant context.
+* Review the changes, add a title and description for the pull request, and include relevant context.
 
 7. Submit the Pull Request:
 
-Click “Create Pull Request” to submit it. Team members can now review, discuss, and approve your pull request.
+* Click “Create Pull Request” to submit it. Team members can now review, discuss, and approve your pull request.
 
-Step 2: Creating a Pull Request on GitLab
+*Step 2: Creating a Pull Request on GitLab*
 In GitLab, pull requests are called “Merge Requests.”
 
 1. Push Your Feature Branch to GitLab:
 ```bash
-git push origin feature-branch
+* git push origin feature-branch
 
 ```
 2. Navigate to Your Repository on GitLab:
 
-Go to the repository page where you pushed your branch.
+* Go to the repository page where you pushed your branch.
 
 3. Click on “Merge Requests” Tab:
 
-On the repository’s page, click the “Merge Requests” tab.
+* On the repository’s page, click the “Merge Requests” tab.
 
 4. Click “New Merge Request”:
 
-GitLab will prompt you to select the source and target branches.
+* GitLab will prompt you to select the source and target branches.
 
 5. Select Source and Target Branches:
 
-Source branch: The branch with the changes (e.g., feature-branch).
-Target branch: The branch you want to merge into (e.g., main).
+* Source branch: The branch with the changes (e.g., feature-branch).
+* Target branch: The branch you want to merge into (e.g., main).
 6. Review and Add Details:
 
-Add a title, description, and any relevant tags or assignees for the merge request.
+* Add a title, description, and any relevant tags or assignees for the merge request.
 
 7. Submit the Merge Request:
 
-Click “Create Merge Request” to submit it.
+* Click “Create Merge Request” to submit it.
 
 ### Reviewing and Managing Pull Requests
 Pull requests are more than just code merges—they involve collaboration and code quality checks.
