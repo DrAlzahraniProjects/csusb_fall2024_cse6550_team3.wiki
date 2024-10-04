@@ -542,6 +542,50 @@ Learm more about copilot x: https:[GitHub Copilot](https://docs.github.com/en/co
 ## Actions
 GitHub Actions allows you to automate your development workflows directly within GitHub. You can create workflows that automatically run tests, build applications, or deploy code whenever specific events occur, such as pushing code or opening a pull request. This reduces manual work and helps maintain code quality.
 
+### Choosing and using a workflow template
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click  Actions.<br>
+
+![](https://docs.github.com/assets/cb-12958/mw-1440/images/help/repository/actions-tab-global-nav-update.webp)<br>
+
+3. If you already have a workflow in your repository, click New workflow.
+
+4. The "Choose a workflow" page shows a selection of recommended workflow templates. Find the workflow template that you want to use, then click Configure. To help you find the workflow template that you want, you can search for keywords or filter by category.
+
+5. If the workflow template contains comments detailing additional setup steps, follow these steps.
+
+6. There are guides to accompany many of the workflow templates for building and testing projects. For more information, see "[Building and testing](https://docs.github.com/en/actions/automating-builds-and-tests)."
+
+7. Some workflow templates use secrets. For example, ${{ secrets.npm_token }}. If the workflow template uses a secret, store the value described in the secret name as a secret in your repository. For more information, see "[Using secrets in GitHub Actions](https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions)."
+
+8. Optionally, make additional changes. For example, you might want to change the value of on to change when the workflow runs.
+
+9. Click Start commit.
+
+10. Write a commit message and decide whether to commit directly to the default branch or to open a pull request.
+
+### Running a workflow
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click  Actions.<br>
+
+![](https://docs.github.com/assets/cb-12958/mw-1440/images/help/repository/actions-tab-global-nav-update.webp)<br>
+
+3. In the left sidebar, click the name of the workflow you want to run.<br>
+
+![](https://docs.github.com/assets/cb-60473/mw-1440/images/help/repository/actions-select-workflow-2022.webp)<br>
+
+4. Above the list of workflow runs, click the Run workflow button.<br>
+
+![](https://docs.github.com/assets/cb-52943/mw-1440/images/help/actions/actions-workflow-dispatch.webp)<br>
+
+5. Select the Branch dropdown menu and click a branch to run the workflow on.
+
+6. If the workflow requires input, fill in the fields.
+
+6.Click Run workflow.
+
 ### getting Started with GitHub Actions
 1. Enabling GitHub Actions in Your Repository
 * To start using GitHub Actions, you don’t need to install any additional software. GitHub Actions is built into GitHub, and all you need is a GitHub repository.
