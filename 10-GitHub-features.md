@@ -4,7 +4,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 
 ## Features
 1. [Codespace](#Codespace) 
-2. [GitHub Pages](#GitHubPages)
+2. [Pages](#Pages)
 3. [Wiki](#Wiki)
 4. [GitHub Copilot](#GitHubCopilot)
 5. [Copilot X](#CopilotX)
@@ -187,7 +187,7 @@ Deleting the Codespace:
 1. To delete a Codespace, navigate to your [GitHub Codespaces dashboard](https://github.com/codespaces).
 2. Find the Codespace you wish to delete, click the three dots (...), and select Delete Codespace.
 
-## GitHubPages
+## Pages
 GitHub Pages allows users to create and host static websites directly from their repositories. This is particularly useful for project documentation, portfolios, or blogs. You can choose from various themes and customize the layout, making it easy to showcase your work.
 
 ### Creating a repository for your site
@@ -310,6 +310,11 @@ Go to setting and scroll down to Github pages
 Congratulations you have hosted your first web page successfully for free.<br>
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
+
+### Pages
+* screenshot for the pages that are created so far.<br>
+
+![](https://private-user-images.githubusercontent.com/180589089/373608065-99ddb732-8798-43f8-be3b-48177a5cd310.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgwMzg4NTYsIm5iZiI6MTcyODAzODU1NiwicGF0aCI6Ii8xODA1ODkwODkvMzczNjA4MDY1LTk5ZGRiNzMyLTg3OTgtNDNmOC1iZTNiLTQ4MTc3YTVjZDMxMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwNFQxMDQyMzZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xMDE0OGJiNDUxZjBiMmFiMWVhYjVhMzMyYmU1ZDM4NDI1ZDE2ZGU3ZmNlMTA3NjdkMTZjZjdmNTdmNzFmYTNlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1vF1pOOiFonj7GjSvoYD3XEEfLtsTkUhGS59A8SKosY)<br>
 
 Key Benefits:
 
