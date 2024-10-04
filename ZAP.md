@@ -98,7 +98,7 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 
 ### Resources
 #### ZAP User Guide: 
--The official documentation provides detailed explanations on ZAP’s features, configuration, and usage:
+- The official documentation provides detailed explanations on ZAP’s features, configuration, and usage:
 - [ZAP User Guide](https://www.zaproxy.org/docs/desktop/)
 #### API Documentation: ZAP has a powerful REST API for automation and integration:
 - [ZAP API Documentation](https://www.zaproxy.org/docs/api/#introduction)
