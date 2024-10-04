@@ -48,3 +48,20 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 
 - In ZAP, you should see the traffic captured in the Sites or History tab.  <img width="1437" alt="Screenshot 2024-10-02 at 4 22 17 PM" src="https://github.com/user-attachments/assets/685be166-faed-4945-b63e-4ee9017ad59f">
 
+## Step 5: Scanning a Target Website
+### Spider the Website:
+
+- In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. 
+- Right-click on the site in the Sites tab and select Spider Site.
+- ZAP will crawl the site and find all the accessible pages.
+
+
+Perform Active Scanning:
+
+After the spider has completed, right-click on the site again and select Active Scan.
+ZAP will perform vulnerability tests on the website.
+Review the Results:
+
+As ZAP scans, it will log any security issues in the Alerts tab.
+You can view detailed information about each alert, including the risk level and possible exploitations.
+
