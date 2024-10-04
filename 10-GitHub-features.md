@@ -542,6 +542,29 @@ Learm more about copilot x: https:[GitHub Copilot](https://docs.github.com/en/co
 ## Actions
 GitHub Actions allows you to automate your development workflows directly within GitHub. You can create workflows that automatically run tests, build applications, or deploy code whenever specific events occur, such as pushing code or opening a pull request. This reduces manual work and helps maintain code quality.
 
+### getting Started with GitHub Actions
+1. Enabling GitHub Actions in Your Repository
+* To start using GitHub Actions, you don’t need to install any additional software. GitHub Actions is built into GitHub, and all you need is a GitHub repository.
+
+1. Navigate to the repository:
+
+* Go to your GitHub repository where you want to set up the Actions workflow.
+2. Create a .github/workflows directory:
+
+* In the root of your repository, create a .github/workflows directory if it doesn’t already exist.
+3. Add a new workflow file:
+
+* Inside the .github/workflows directory, add a YAML file (e.g., ci.yml) to define your workflow.
+
+### Creating custom actions
+You can create custom actions to meet the specific needs of your workflows. Custom actions are typically stored in a GitHub repository and can be reused across different workflows or even shared publicly.
+
+1. Creating a Custom Action
+**Custom actions can be written in**
+
+* JavaScript (or any other programming language using Docker)
+* Composite actions (which combine existing actions into a reusable unit)
+
 Key Benefits:
 
 * Streamlines CI/CD processes.
