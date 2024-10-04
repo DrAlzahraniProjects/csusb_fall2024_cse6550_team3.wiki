@@ -12,29 +12,39 @@ Milvus is an open-source vector database optimized for embedding similarity sear
 
 ## Installation
 
-### Pull Milvus Docker Image
+### Step 1: Download Milvus Docker Compose File
 
-As part of our continuous integration and deployment pipeline, the Milvus Docker image is pulled and managed directly through our GitHub Actions workflows:
-
-```bash
-docker pull milvusdb/milvus:v2.0.0
-```
-
-### Start Milvus Container
-
-The Milvus Docker container is configured to start automatically with predefined settings suitable for our project:
+To deploy Milvus using Docker Compose, start by downloading the docker-compose.yml file.
 
 ```bash
-docker run -d --name milvus-standalone -p 19530:19530 -p 19121:19121 milvusdb/milvus:v2.0.0
+curl -L -o docker-compose.yml https://github.com/milvus-io/milvus/releases/download/v2.4.12/milvus-standalone-docker-compose.yml
+
 ```
+![image](https://github.com/user-attachments/assets/f79c0602-ca6e-4755-b6d9-2fcfe8f6ca7d)
 
-### Verify Installation
+### Step 2: Start Milvus Using Docker Compose
 
-Ensure that the Milvus service is active within our Docker environment:
+Once the docker-compose.yml file is downloaded, use Docker Compose to start Milvus, etcd, and MinIO services.
+
+####1. Run the following command to bring up the services:
 
 ```bash
-docker ps | grep milvus
+docker-compose up -d
+
 ```
+![Docker Compose yml file ](https://github.com/user-attachments/assets/fe8cd2a6-2f2a-4ed7-aa62-1a23cab7b84c)
+
+### Step 3: Verify Milvus Services
+Verify that Milvus, etcd, and MinIO containers are running by checking the Docker services with the following command:
+
+```bash
+docker ps
+```
+![image](https://github.com/user-attachments/assets/e2373767-2eb8-4159-a6f5-0b3cc714022d)
+
+### Step 4: Visual Confirmation via Docker Desktop
+Open Docker Desktop to visually confirm that all Milvus-related containers are running.
+![image](https://github.com/user-attachments/assets/466b96b1-8494-464b-b5da-b27b90decae2)
 
 ## Configuration
 
