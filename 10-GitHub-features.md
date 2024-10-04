@@ -17,11 +17,30 @@ GitHub has become an essential platform for developers and teams, providing a co
 ## Codespace
 Codespace provides a cloud-based development environment for managing, developing, and testing software projects. It integrates GitHub, Visual Studio Code, and various extensions to streamline development workflows.
 ### Creating your codespace
-1. Navigate to the [github/haikus-for-codespaces](https://github.com/github/haikus-for-codespaces) template repository.<br>
 
-2. Click Use this template, then click Open in a codespace.<br>
+You can directly create a Github Codespace by navigating to its codespaces page and then create by selecting an existing template or repository.
 
-![](https://docs.github.com/assets/cb-76823/mw-1440/images/help/repository/use-this-template-button.webp)<br>
+*To Create a Github Codespaces from repository, follow the below steps*
+* Navigate to your GitHub repository.
+* Click on the Code button, then the Codespaces tab.
+* Choose a branch and click New Codespace. Within seconds, a new environment will be ready with your project preloaded.<br>
+
+*You can also create a codespace from the gihub. follow the below steps*
+Step 1: Login to your github account.
+First, login to your github account by using the appropriate authentication option.
+
+Step 2: Navigate to codespace page.
+After login, Navigate to codespace page. you can find the codespace page in a side navigation bar.
+
+Step 3: Create a new codespace.
+Create a new codespace by clicking on the right side top button. You can also choose any template to create a codespace.<br>
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20240824150015/1-create.png)
+
+Step 4: codespace workpage.
+Now, It will display a VS Code UI from where you can write your code. It will provide you all the options that is provided by the VS Code.<br>
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20240824150319/2-codespace.png)
 
 ### Running the application
 Once your codespace is created, the template repository will be automatically cloned into it. Now you can run the application and launch it in a browser.<br>
