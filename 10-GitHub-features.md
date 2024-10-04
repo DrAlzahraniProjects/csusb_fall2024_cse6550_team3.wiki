@@ -3,8 +3,7 @@
 GitHub has become an essential platform for developers and teams, providing a collaborative environment to manage projects efficiently. With a rich set of features designed to enhance productivity and streamline workflows, GitHub caters to both individual developers and large organizations. From code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code. Here’s a look at ten key features that make GitHub a powerful tool for software development.
 
 ## Features
-1. [Codespace](#Codespace)
-1. [Pull Requests](#PullRequests)
+1. [Codespace](#Codespace) 
 2. [Issues](#Issues)
 3. [GitHub Actions](#GitHubActions)
 4. [Code Review Tools](#CodeReviewTools)
@@ -12,7 +11,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 6. [GitHub Pages](#GitHubPages)
 7. [Wiki](#Wiki)
 8. [Branch Protection Rules](#BranchProtectionRules)
-9. [Dependency Graph](#DependencyGraph)
+10. [Pull Requests](#PullRequests)
 
 ## Codespace
 Codespace provides a cloud-based development environment for managing, developing, and testing software projects. It integrates GitHub, Visual Studio Code, and various extensions to streamline development workflows.
@@ -186,33 +185,6 @@ Deleting the Codespace:
 
 1. To delete a Codespace, navigate to your [GitHub Codespaces dashboard](https://github.com/codespaces).
 2. Find the Codespace you wish to delete, click the three dots (...), and select Delete Codespace.
-
-## PullRequests
-###
-Pull requests (PRs) are a core component of collaboration on GitHub. When a developer wants to propose changes to a repository, they create a pull request. This allows team members to review the changes, leave comments, and discuss the implementation before merging the code into the main branch. PRs also track the history of discussions and changes, making it easier to understand why specific decisions were made.
-
-Key Benefits:
-
-* Facilitates collaboration and code review.
-* Enables discussions around proposed changes.
-* Keeps a history of modifications and decisions.
-
-### Understanding GitHub Pull requests
-![](https://s3.ap-south-1.amazonaws.com/s3.studytonight.com/tutorials/uploads/pictures/1625208991-.png)
-
-Use Cases:
-
-* Code reviews where team members can provide feedback on proposed changes.
-* Highlighting specific lines of code that require attention or clarification.
-* Merging features incrementally while maintaining a stable codebase.
-* Example: A developer adds a new feature to a web application and submits a pull request. Team members review the code, suggest improvements, and discuss the implementation before approving and merging.<br/>
-
-Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-requests)
-
-```bash
-
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
-```
 
 
 ## Issues
@@ -427,6 +399,33 @@ Learn More about Dependency graph: [Dependency Graph](https://docs.github.com/en
 ```bash
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/network/dependencies
+```
+
+## PullRequests
+###
+Pull requests (PRs) are a core component of collaboration on GitHub. When a developer wants to propose changes to a repository, they create a pull request. This allows team members to review the changes, leave comments, and discuss the implementation before merging the code into the main branch. PRs also track the history of discussions and changes, making it easier to understand why specific decisions were made.
+
+Key Benefits:
+
+* Facilitates collaboration and code review.
+* Enables discussions around proposed changes.
+* Keeps a history of modifications and decisions.
+
+### Understanding GitHub Pull requests
+![](https://s3.ap-south-1.amazonaws.com/s3.studytonight.com/tutorials/uploads/pictures/1625208991-.png)
+
+Use Cases:
+
+* Code reviews where team members can provide feedback on proposed changes.
+* Highlighting specific lines of code that require attention or clarification.
+* Merging features incrementally while maintaining a stable codebase.
+* Example: A developer adds a new feature to a web application and submits a pull request. Team members review the code, suggest improvements, and discuss the implementation before approving and merging.<br/>
+
+Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-requests)
+
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
 ```
 
 
