@@ -7,7 +7,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 2. [GitHub Pages](#GitHubPages)
 3. [Wiki](#Wiki)
 4. [GitHub Copilot](#GitHubCopilot)
-5. [Copilot X](#copilotX)
+5. [Copilot X](#CopilotX)
 2. [Issues](#Issues)
 3. [GitHub Actions](#GitHubActions)
 4. [Code Review Tools](#CodeReviewTools)
