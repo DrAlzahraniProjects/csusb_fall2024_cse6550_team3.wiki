@@ -56,8 +56,11 @@ After completion of installation, you need to configure Burp Suite to use its fe
 ### Proxy Configuration:
 
 1.Launch Burp Suite.
+
 2.Go to the Proxy tab and select Options.
+
 3.Ensure the proxy listener is enabled on the default port (usually 8080).
+
 4.Configure your browser to use Burp as a proxy:
 
    * In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
@@ -67,6 +70,7 @@ After completion of installation, you need to configure Burp Suite to use its fe
    * To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 
 1.Open your browser and navigate to http://burpsuite/.
+
 2.Follow the prompts to download and install the Burp CA certificate.
 
 ## 3.Usage
