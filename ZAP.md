@@ -90,8 +90,12 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 #### Check macOS Permissions: 
 - If ZAP can’t bind to a port or access certain system resources, check if macOS security settings are blocking it.
 > > - Open System Preferences > Security & Privacy > Privacy and ensure ZAP has access to any relevant services, such as Full Disk Access if needed for certain scans.
+<img width="707" alt="Screenshot 2024-10-04 at 3 34 18 PM" src="https://github.com/user-attachments/assets/2169798b-3a9b-4b75-8824-62beaf2dfc3a">
+
 #### Permission Issue:
 - Ensure zap has necessary permissions on your computer to intercept traffic when you are testing local websites.
+
+
 
 
 
