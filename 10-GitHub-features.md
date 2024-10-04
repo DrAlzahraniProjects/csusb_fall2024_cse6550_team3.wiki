@@ -418,8 +418,6 @@ Prerequisites
 * Search for “GitHub Copilot”.
 * Click “Install” to add GitHub Copilot to your IDE.<br>
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/20240911103416/fef.jpg)<br>
-
 2. JetBrains IDEs:
 
 * Open the Plugins settings.
@@ -486,7 +484,7 @@ GitHub Copilot operates within your IDE as a coding assistant
 * Lag or Delay: Close unused files or restart your IDE to free up resources.
 * Settings Optimization: Adjust Copilot settings to reduce the frequency or detail of suggestions if performance lags.
 
-learn more about GitHub copilot: https:[https://docs.github.com/en/copilot](GitHub Copilot)
+learn more about GitHub copilot: https:[GitHub Copilot](https://docs.github.com/en/copilot)
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
 
