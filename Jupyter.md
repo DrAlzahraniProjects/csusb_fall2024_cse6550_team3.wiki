@@ -68,10 +68,10 @@ This command modifies the Jupyter Notebook configuration to set the logging leve
 
 # Implementation
 
-Jupyter implementation :
- ```bash 
-RUN /bin/bash -c "source /root/mambaforge/bin/activate team3_env && mamba install -c conda-forge jupyterlab notebook -y" 
-```
+Jupyter implementation
+
+![image](https://github.com/user-attachments/assets/cff9c3db-b598-4d84-81ef-25ebbf89cc4c)
+
 The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
 ##
 ###
@@ -98,9 +98,10 @@ Ensures that the Jupyter Notebook runs using the Python environment set up by Ma
 1. **Jupyter notebook not starting:**
 - Check logs: Review the terminal output when starting the container for any error messages related to Jupyter
 - Ensure correct CMD: Verify that the command to start Jupyter Notebook is correctly specified in the Dockerfile
-```bash
-(CMD ["jupyter", "notebook", "--allow-root"])
-``` 
+
+![image](https://github.com/user-attachments/assets/7b380631-b447-4d11-b745-8a6c17018dff)
+
+
 2. **Unable to access jupyter in browser:**
 - Check port exposure: Ensure that port ```6004``` is exposed and mapped correctly in your Docker run command.
 - Firewall settings: Make sure no firewall rules are blocking access to port ```6004.```
@@ -112,9 +113,9 @@ Ensures that the Jupyter Notebook runs using the Python environment set up by Ma
 mamba install ipykernel
 ```
 - Recreate kernel: If there are issues with the existing kernel, recreate it:
-```bash
-python -m ipykernel install --user --name=team3_env
-```
+
+![image](https://github.com/user-attachments/assets/767e139d-f534-4ec9-8746-a68b6072cafc)
+
 
 4. **Package installation errors:**
 - Requirements file: Ensure the ```requirements.txt``` file is present and correctly specified. Any missing packages might lead to runtime errors.
