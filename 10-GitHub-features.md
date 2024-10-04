@@ -5,12 +5,11 @@ GitHub has become an essential platform for developers and teams, providing a co
 ## Features
 1. [Codespace](#Codespace) 
 2. [GitHub Pages](#GitHubPages)
+3. [Wiki](#Wiki)
 2. [Issues](#Issues)
 3. [GitHub Actions](#GitHubActions)
 4. [Code Review Tools](#CodeReviewTools)
 5. [Projects](#Projects)
-
-7. [Wiki](#Wiki)
 8. [Branch Protection Rules](#BranchProtectionRules)
 10. [Pull Requests](#PullRequests)
 
@@ -330,6 +329,70 @@ Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages)
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
 
 ```
+## Wiki
+The wiki feature on GitHub allows you to create comprehensive documentation for your project. It's easy to navigate and edit, enabling teams to collaboratively write and maintain documentation. Wikis can include multiple pages, making it a great resource for users and developers.
+
+### Adding wiki pages
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click  Wiki.<br>
+
+![](https://docs.github.com/assets/cb-50193/mw-1440/images/help/wiki/wiki-menu-link.webp)<br>
+
+3. In the upper-right corner of the page, click New Page.
+
+4. Optionally, to write in a format other than Markdown, use the "Edit mode" dropdown to choose a different format.<br>
+
+![](https://docs.github.com/assets/cb-109248/mw-1440/images/help/wiki/wiki-edit-mode-dropdown.webp)<br>
+
+5. Use the text editor to add your page's content.
+
+6. In the "Edit message" field, type a commit message describing the new file you’re adding.
+
+7. To commit your changes to the wiki, click Save Page.
+
+### Editing wiki pages
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click  Wiki.<br>
+
+![](https://docs.github.com/assets/cb-50193/mw-1440/images/help/wiki/wiki-menu-link.webp)<br>
+
+3. Using the wiki sidebar on the right, navigate to the page you want to change. In the upper-right corner of the page, click Edit.
+
+4. Use the text editor to edit the page's content.
+
+5. In the "Edit message" field, type a commit message describing the new file you’re adding.
+
+6. To commit your changes to the wiki, click Save Page.
+
+### Cloning wikis to your computer
+Every wiki provides an easy way to clone its contents down to your computer. Once you've created an initial page on GitHub, you can clone the repository to your computer with the provided URL
+```bash
+$ git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.wiki.git
+# Clones the wiki locally
+```
+
+Once you have cloned the wiki, you can add new files, edit existing ones, and commit your changes. You and your collaborators can create branches when working on wikis, but only changes pushed to the default branch will be made live and available to your readers.
+
+Key Benefits:
+
+* Centralized documentation repository.
+* Collaborative editing and version history.
+* Easy navigation and organization of content.
+
+Use Cases:
+
+* Documenting project setup instructions and usage guidelines.
+* Maintaining an FAQ section for user inquiries.
+* Writing detailed technical documentation for developers.
+* Example: A team creates a wiki for their open-source project, detailing installation instructions, usage examples, and contributions guidelines, making it easy for new contributors to get involved.<br/>
+Learn More about wiki: [Wiki](https://docs.github.com/en/communities/documenting-your-projects-on-github/about-wikis)
+```bash
+
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki
+```
+
 
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
@@ -420,69 +483,6 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
 
 
-## Wiki
-The wiki feature on GitHub allows you to create comprehensive documentation for your project. It's easy to navigate and edit, enabling teams to collaboratively write and maintain documentation. Wikis can include multiple pages, making it a great resource for users and developers.
-
-### Adding wiki pages
-1. On GitHub, navigate to the main page of the repository.
-
-2. Under your repository name, click  Wiki.<br>
-
-![](https://docs.github.com/assets/cb-50193/mw-1440/images/help/wiki/wiki-menu-link.webp)<br>
-
-3. In the upper-right corner of the page, click New Page.
-
-4. Optionally, to write in a format other than Markdown, use the "Edit mode" dropdown to choose a different format.<br>
-
-![](https://docs.github.com/assets/cb-109248/mw-1440/images/help/wiki/wiki-edit-mode-dropdown.webp)<br>
-
-5. Use the text editor to add your page's content.
-
-6. In the "Edit message" field, type a commit message describing the new file you’re adding.
-
-7. To commit your changes to the wiki, click Save Page.
-
-### Editing wiki pages
-1. On GitHub, navigate to the main page of the repository.
-
-2. Under your repository name, click  Wiki.<br>
-
-![](https://docs.github.com/assets/cb-50193/mw-1440/images/help/wiki/wiki-menu-link.webp)<br>
-
-3. Using the wiki sidebar on the right, navigate to the page you want to change. In the upper-right corner of the page, click Edit.
-
-4. Use the text editor to edit the page's content.
-
-5. In the "Edit message" field, type a commit message describing the new file you’re adding.
-
-6. To commit your changes to the wiki, click Save Page.
-
-### Cloning wikis to your computer
-Every wiki provides an easy way to clone its contents down to your computer. Once you've created an initial page on GitHub, you can clone the repository to your computer with the provided URL
-```bash
-$ git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.wiki.git
-# Clones the wiki locally
-```
-
-Once you have cloned the wiki, you can add new files, edit existing ones, and commit your changes. You and your collaborators can create branches when working on wikis, but only changes pushed to the default branch will be made live and available to your readers.
-
-Key Benefits:
-
-* Centralized documentation repository.
-* Collaborative editing and version history.
-* Easy navigation and organization of content.
-
-Use Cases:
-
-* Documenting project setup instructions and usage guidelines.
-* Maintaining an FAQ section for user inquiries.
-* Writing detailed technical documentation for developers.
-* Example: A team creates a wiki for their open-source project, detailing installation instructions, usage examples, and contributions guidelines, making it easy for new contributors to get involved.<br/>
-Learn More about wiki: [Wiki](https://docs.github.com/en/communities/documenting-your-projects-on-github/about-wikis)
-```bash
-
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki
-```
 
 ## BranchProtectionRules
 Branch protection rules are essential for maintaining the integrity of critical branches in your repository. You can enforce rules such as requiring pull request reviews before merging, restricting who can push to certain branches, and requiring status checks to pass. This ensures that the code in your main branches is always of high quality.
