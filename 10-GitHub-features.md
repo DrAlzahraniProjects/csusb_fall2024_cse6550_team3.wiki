@@ -701,6 +701,44 @@ Learn more about Discussions:[Discussions](https://docs.github.com/en/discussion
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
 
+### Opening a blank issue
+First, create an issue. There are multiple ways to create an issue; you can choose the most convenient method for your workflow. This example will use the GitHub UI. For more information about other ways to create an issue, see "[Creating an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)."
+
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click  Issues.<br>
+![](https://docs.github.com/assets/cb-51267/mw-1440/images/help/repository/repo-tabs-issues-global-nav-update.webp)<br>
+
+3. Click New issue.
+
+4. In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click Open a blank issue.
+
+### Adding labels
+Add a label to categorize your issue. For example, you might use a bug label and a good first issue label to indicate that an issue is a bug that a first-time contributor could pick up. Users can filter issues by label to find all issues that have a specific label.
+
+You can use the default labels, or you can create a new label. For more information, see "[Managing labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels)." <br>
+
+![](https://docs.github.com/assets/cb-120194/mw-1440/images/help/issues/issue-with-label.webp)<br>
+
+### Adding milestones
+You can add a milestone to track the issue as part of a date based target. A milestone will show the progress of the issues as the target date approaches. For more information, see "[About milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones)."
+
+![](https://docs.github.com/assets/cb-120118/mw-1440/images/help/issues/issue-milestone.webp)<br>
+
+### Assigning the issue
+To communicate responsibility, you can assign the issue to a member of your organization. For more information, see "[Assigning issues and pull requests to other GitHub users](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users)." <br>
+
+![](https://docs.github.com/assets/cb-119861/mw-1440/images/help/issues/issue-assignees.webp)<br>
+
+### Adding issue to the project
+You can add the issue to an existing project and populate metadata for the project. For more information about projects, see "[About Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)." <br>
+
+![](https://docs.github.com/assets/cb-120012/mw-1440/images/help/issues/issue-project.webp)<br>
+
+### Submitting issue 
+Click Submit new issue to create your issue. You can edit any of the above fields after creating the issue. Your issue has a unique URL that you can share with team members, or reference in other issues or pull requests.
+
+
 Key Benefits:
 
 * Structured way to manage project tasks.
