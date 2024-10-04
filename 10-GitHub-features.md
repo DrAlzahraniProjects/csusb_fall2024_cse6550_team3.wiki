@@ -199,13 +199,16 @@ If the account that owns the repository uses GitHub Free or GitHub Free for orga
 
 If you want to create a site in an existing repository, skip to the "[Creating your site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-your-site)" section.
 
-1. In the upper-right corner of any page, select +, then click New repository.
+1. In the upper-right corner of any page, select +, then click New repository.<br>
+
 ![](https://docs.github.com/assets/cb-29762/mw-1440/images/help/repository/repo-create-global-nav-update.webp)<br>
 
-2. Use the Owner dropdown menu to select the account you want to own the repository.
+2. Use the Owner dropdown menu to select the account you want to own the repository.<br>
+
 ![](https://docs.github.com/assets/cb-26656/mw-1440/images/help/repository/create-repository-owner.webp)<br>
 
-3. Type a name for your repository and an optional description. If you're creating a user or organization site, your repository must be named <user>.github.io or <organization>.github.io. If your user or organization name contains uppercase letters, you must lowercase the letters. For more information, see "[About GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)."
+3. Type a name for your repository and an optional description. If you're creating a user or organization site, your repository must be named <user>.github.io or <organization>.github.io. If your user or organization name contains uppercase letters, you must lowercase the letters. For more information, see "[About GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)."<br>
+
 ![](https://docs.github.com/assets/cb-48480/mw-1440/images/help/pages/create-repository-name-pages.webp)
 
 4. Choose a repository visibility. For more information, see "[About repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility)."
@@ -231,12 +234,14 @@ If your publishing source is a GitHub Actions workflow, the artifact that you de
 
 4. Configure your publishing source. For more information, see "[Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)."
 
-5. Under your repository name, click  Settings. If you cannot see the "Settings" tab, select the  dropdown menu, then click Settings.
+5. Under your repository name, click  Settings. If you cannot see the "Settings" tab, select the  dropdown menu, then click Settings.<br>
+
 ![](https://docs.github.com/assets/cb-28260/mw-1440/images/help/repository/repo-actions-settings.webp)<br>
 
 6. In the "Code and automation" section of the sidebar, click  Pages.
 
-7. To see your published site, under "GitHub Pages", click  Visit site.
+7. To see your published site, under "GitHub Pages", click  Visit site.<br>
+
 ![](https://docs.github.com/assets/cb-81119/mw-1440/images/help/pages/click-pages-url-to-preview.webp)<br>
 
 8. Your GitHub Pages site is built and deployed with a GitHub Actions workflow. For more information, see "[Viewing workflow run history](https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/viewing-workflow-run-history)".
