@@ -31,49 +31,35 @@ ipykernel
 
 
 **2. Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup. Here's the part of the Dockerfile you need to modify:
-![image](https://github.com/user-attachments/assets/8b3bd43f-4f18-4ea9-8536-31341907fc6c)
+
+- Copy requirements into the docker by following command
+
+![image](https://github.com/user-attachments/assets/0864c1a2-5db1-4b40-8968-bd05caf3ecde)
+
+- Install jupyter to docker by using following commands
+
+![image](https://github.com/user-attachments/assets/611035c9-6fac-44e4-b735-8f1bd0257e65)
+
 
 
 ## 
 ### 
 # Configuration
+
 ## **Steps to configure Jupyter in the Dockerfile:**
 
-```bash
-mamba install -c conda-forge jupyterlab notebook
-``` 
-1. This line ensures jupyter is installed into the conda environment
-
-2. **Jupyter Configuration:**
-```bash 
-jupyter notebook --generate-config
-``` 
 This generates the default Jupyter configuration.
+- Creates a directory at ```/root/.jupyter.``` The ```-p``` option ensures that no error is thrown if the directory already exists, and it will also create any necessary parent directories
+- This appends a configuration line to the ```jupyter_notebook_config.py``` file that allows the Jupyter notebook to be run as the root user
 
-```bash
-(c.NotebookApp.ip = '0.0.0.0')
-```
-The config lines ensure Jupyter is accessible from outside the container that it runs on port ```6004```, and that the browser doesn't auto-open 
-```bash
-(c.NotebookApp.open_browser = False)
-```
 
-3. **Security:**
-You can set a Jupyter password by hashing it using Jupyter’s ```notebook.auth``` utility and adding it to 
-```bash
-jupyter_notebook_config.py.
-```
-
-4. **Expose ports:**
-The line EXPOSE ```6003``` exposes Jupyter’s default port
-
-5. **Starting jupyter:**
-```bash 
-["jupyter", "notebook", "--allow-root"]
-``` 
-The command CMD starts Jupyter when the container is run. 
 ![image](https://github.com/user-attachments/assets/90d9da3e-7566-47bc-995a-853d350fa290)
 
+The config lines ensure Jupyter is accessible from outside the container that it runs on port ```6004```, and that the browser doesn't auto-open 
+
+![image](https://github.com/user-attachments/assets/aade7e4c-a8f4-4bf8-a5f3-84bb1cf4ed50)
+
+This command modifies the Jupyter Notebook configuration to set the logging level for the application
 
 ![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
 
