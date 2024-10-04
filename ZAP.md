@@ -5,6 +5,7 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 2. [Configuration](ZAP)<br/>
 3. [Implementation](ZAP)<br/>
 4. [Troubleshooting](ZAP)<br/>
+5. [Resources](ZAP)<br/>
 
 # Installation 
 ## On MacOS
@@ -94,6 +95,21 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 
 #### Permission Issue:
 - Ensure zap has necessary permissions on your computer to intercept traffic when you are testing local websites.
+
+### Resources
+#### ZAP User Guide: 
+-The official documentation provides detailed explanations on ZAP’s features, configuration, and usage:
+- [ZAP User Guide](https://www.zaproxy.org/docs/desktop/)
+#### API Documentation: ZAP has a powerful REST API for automation and integration:
+- [ZAP API Documentation](https://www.zaproxy.org/docs/api/#introduction)
+#### Tutorials and Getting Started Guides:
+- OWASP ZAP Quick Start Guide: For beginners, this guide helps you set up ZAP, configure your browser, and start scanning for vulnerabilities:
+- [OWASP ZAP Quick Start Guide](https://www.zaproxy.org/docs/desktop/addons/quick-start/)
+#### ZAP Add-ons Marketplace
+- ZAP has a built-in marketplace where you can find add-ons to extend ZAP's functionality. You can access it directly in the ZAP UI by going to:
+- [ZAP Marketplace](https://www.zaproxy.org/addons/)
+
+
 
 
 
