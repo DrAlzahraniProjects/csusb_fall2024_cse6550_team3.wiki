@@ -66,10 +66,24 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 
 - ZAP will perform vulnerability tests on the website.  <img width="1430" alt="Screenshot 2024-10-04 at 12 02 27 PM" src="https://github.com/user-attachments/assets/8b125afa-3d2e-46a8-9bd1-361fb18cf2af">
 
-
-## Review the Results:
+### Review the Results:
 
 - As ZAP scans, it will log any security issues in the Alerts tab.
-- You can view detailed information about each alert, including the risk level and possible exploitations.  <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/a5034893-c656-4cab-b0c9-710b3fcc516c">
+- You can view detailed information about each alert, including the risk level and possible exploitations.  <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/698e9289-2420-4988-9ac1-1f738d922d45">
+
+## Step 2: Saving and Analyzing Reports
+### Generate a Report:
+- After scanning, you can generate an HTML report by going to Reports > Generate Report.
+- Choose the format and location to save the file.
+<img width="694" alt="Screenshot 2024-10-04 at 1 03 48 PM" src="https://github.com/user-attachments/assets/b5bc04e0-1f5c-4a5f-87c8-d801347858cf">
+
+
+### Review Alerts:
+
+- ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes. 
+<img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/ee26ff3e-36e9-4c70-97ff-481d9646289e">
+
+<img width="912" alt="Screenshot 2024-10-04 at 1 07 04 PM" src="https://github.com/user-attachments/assets/a5e44224-0b33-4237-822d-fc0fc6974e5f">
+
 
 
