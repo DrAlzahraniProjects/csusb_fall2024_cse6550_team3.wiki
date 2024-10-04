@@ -430,7 +430,7 @@ Pull requests offer several benefits:
 *Step 1: Creating a Pull Request on GitHub*
 1. Push Your Feature Branch to GitHub:
 ```bash
-* git push origin feature-branch
+ git push origin feature-branch
 
 ```
 2. Navigate to Your Repository on GitHub:
@@ -462,7 +462,7 @@ In GitLab, pull requests are called “Merge Requests.”
 
 1. Push Your Feature Branch to GitLab:
 ```bash
-* git push origin feature-branch
+ git push origin feature-branch
 
 ```
 2. Navigate to Your Repository on GitLab:
