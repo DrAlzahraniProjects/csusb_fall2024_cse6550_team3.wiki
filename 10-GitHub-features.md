@@ -6,6 +6,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 1. [Codespace](#Codespace) 
 2. [GitHub Pages](#GitHubPages)
 3. [Wiki](#Wiki)
+4. [GitHub Copilot](#GitHubCopilot)
 2. [Issues](#Issues)
 3. [GitHub Actions](#GitHubActions)
 4. [Code Review Tools](#CodeReviewTools)
@@ -393,7 +394,99 @@ Learn More about wiki: [Wiki](https://docs.github.com/en/communities/documenting
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki
 ```
 
+## GitHubCopilot
+GitHub Copilot is an AI-powered code completion tool developed by [GitHub ](https://www.geeksforgeeks.org/introduction-to-github/)and OpenAI. It acts as a coding assistant, capable of suggesting code snippets, entire functions, and even documentation based on natural language prompts and the code context within your editor.<br>
 
+![](https://media.geeksforgeeks.org/wp-content/uploads/20240911101837/fff.jpg)<br>
+
+### Key Features of GitHub Copilot
+* Code Suggestions: Provides line-by-line or block-level code suggestions to speed up coding.
+* Function and Class Generation: Automatically generates entire functions or classes based on brief descriptions or code snippets.
+* Multi-language Support: Supports a wide range of programming languages including [JavaScript](https://www.geeksforgeeks.org/javascript/),[ Python](https://www.geeksforgeeks.org/python-programming-language-tutorial/), [TypeScript](https://www.geeksforgeeks.org/typescript/), [Ruby](https://www.geeksforgeeks.org/ruby-programming-language/), and more.
+* Real-time Collaboration: Works seamlessly with other developers in real-time, enhancing collaborative coding sessions.
+
+### Setting up GitHub Copilot
+Prerequisites
+* A [GitHub account](https://www.geeksforgeeks.org/creating-repository-in-github/) (Free, Pro, or Enterprise).
+* One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
+* Basic familiarity with using plugins/extensions in your preferred IDE.
+
+### Installing GitHub Copilot
+1. Visual Studio Code:
+
+* Open the Extensions view (Ctrl+Shift+X).
+* Search for “GitHub Copilot”.
+* Click “Install” to add GitHub Copilot to your IDE.<br>
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20240911103416/fef.jpg)<br>
+
+2. JetBrains IDEs:
+
+* Open the Plugins settings.
+* Search for “GitHub Copilot”.
+* Install the plugin and restart your IDE.
+
+3. Neovim:
+
+* Use a plugin manager like vim-plug to add the Copilot plugin
+```bash
+Plug 'github/copilot.vim'
+```
+Run: PlugInstall to complete the setup.
+
+### Enabling GitHub Copilot in Your IDE
+After installing, sign in to your GitHub account through the IDE when prompted
+
+* Authorize GitHub Copilot to access your GitHub account and repositories.
+* Enable Copilot by following the setup prompts within the IDE.
+
+### Using GitHub Copilot
+**Basic Usage**
+GitHub Copilot operates within your IDE as a coding assistant
+
+* As you type, Copilot will suggest code snippets inline.
+* You can cycle through suggestions using arrow keys and accept a suggestion by pressing Tab.
+
+**Writing Code with Copilot**
+* Function Stubs: Start typing a function definition, and Copilot will offer to complete it based on the function name and parameters.
+* Comments to Code: Write a comment describing what you want to do, and Copilot will suggest the corresponding code.
+
+**Accepting and Rejecting Suggestions**
+
+* Accept: Press Tab to accept a suggestion.
+* Reject: Simply continue typing, and the suggestion will disappear.
+* Cycle Suggestions: Use Ctrl + N (Next) and Ctrl + P (previous) to cycle through available suggestions.
+
+**Generating Entire Functions or Classes**
+
+* Multi-line Suggestions: Copilot can generate complete functions or classes when you provide a descriptive comment or start the function signature.
+* Example: Type # Write a function to calculate Fibonacci numbers and Copilot will suggest a relevant function.
+
+### Using Copilot for Documentation
+* Comment-based Documentation: Write a brief comment, and Copilot can generate detailed docstrings or function descriptions.
+* Example: Type # Function to connect to a database and let Copilot auto-generate a docstring for the function.
+
+### Customizing GitHub Copilot
+**Adjusting Settings**
+* Access Settings: In Visual Studio Code, navigate to Settings > Extensions > GitHub Copilot.
+* Customization Options: Adjust preferences such as suggestion behavior, display settings, and enable or disable Copilot for specific file types.
+
+**Changing Suggestion Frequency**
+* Suggestion Frequency: Adjust how often Copilot provides suggestions by configuring the Suggestion Frequency setting in the Copilot settings menu
+
+**Disabling Copilot for Specific Languages**
+* Selective Disabling: Disable Copilot for languages where you prefer not to receive AI assistance.
+* Configuration: This can be done through the Copilot settings interface within your IDE.
+
+### Common Issues and Troubleshooting
+**Suggestions Not Appearing**
+* Check Connection: Ensure you are signed in to GitHub and connected to the internet.
+* Plugin Updates: Verify that the Copilot plugin is up-to-date in your IDE.
+**Performance Issues**
+* Lag or Delay: Close unused files or restart your IDE to free up resources.
+* Settings Optimization: Adjust Copilot settings to reduce the frequency or detail of suggestions if performance lags.
+
+learn more about GitHub copilot: https:[https://docs.github.com/en/copilot](GitHub Copilot)
 ## Issues
 Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
 
