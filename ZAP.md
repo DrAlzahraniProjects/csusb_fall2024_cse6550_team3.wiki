@@ -51,17 +51,23 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 ## Step 5: Scanning a Target Website
 ### Spider the Website:
 
-- In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. 
-- Right-click on the site in the Sites tab and select Spider Site.
-- ZAP will crawl the site and find all the accessible pages.
+- In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. <img width="1355" alt="Screenshot 2024-10-04 at 11 31 07 AM" src="https://github.com/user-attachments/assets/337680e5-eb7b-4cc1-af69-7db4ca55939f">
+
+- ZAP will crawl the site and find all the accessible pages. 
+ <img width="469" alt="Screenshot 2024-10-04 at 11 48 55 AM" src="https://github.com/user-attachments/assets/b0ccee17-7022-47e4-8f44-a99030cb5c3a">
+
+- On Spider tab we can see the following. <img width="1433" alt="Screenshot 2024-10-04 at 11 52 31 AM" src="https://github.com/user-attachments/assets/2b06bc73-ccf0-4366-8464-5f32b8c79625">
+
+### Perform Active Scanning:
+
+- After the spider has completed, click on the "+" symbol and select Active Scan. <img width="1129" alt="Screenshot 2024-10-04 at 12 01 23 PM" src="https://github.com/user-attachments/assets/6759780a-a81f-4d08-bdf9-0733258a7aa6">
+
+- ZAP will perform vulnerability tests on the website.  <img width="1430" alt="Screenshot 2024-10-04 at 12 02 27 PM" src="https://github.com/user-attachments/assets/8b125afa-3d2e-46a8-9bd1-361fb18cf2af">
 
 
-Perform Active Scanning:
+## Review the Results:
 
-After the spider has completed, right-click on the site again and select Active Scan.
-ZAP will perform vulnerability tests on the website.
-Review the Results:
+- As ZAP scans, it will log any security issues in the Alerts tab.
+- You can view detailed information about each alert, including the risk level and possible exploitations.  <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/a5034893-c656-4cab-b0c9-710b3fcc516c">
 
-As ZAP scans, it will log any security issues in the Alerts tab.
-You can view detailed information about each alert, including the risk level and possible exploitations.
 
