@@ -24,17 +24,15 @@ Make sure to add Jupyter to your `requirements.txt` file so that it gets install
 
 ```bash
 jupyter
+ipykernel
 
 ```
+![image](https://github.com/user-attachments/assets/b543bcfa-861c-4512-b724-61ba652f341b)
+
 
 **2. Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup. Here's the part of the Dockerfile you need to modify:
-```bash
-# Copy requirements.txt into the container
-COPY requirements.txt /app/requirements.txt
+![image](https://github.com/user-attachments/assets/8b3bd43f-4f18-4ea9-8536-31341907fc6c)
 
-# Install Python packages including Jupyter from requirements.txt
-RUN /bin/bash -c "source ~/.bashrc && mamba install --yes --file /app/requirements.txt && mamba clean --all -f -y"
-```
 
 ## 
 ### 
@@ -67,7 +65,7 @@ jupyter_notebook_config.py.
 ```
 
 4. **Expose ports:**
-The line EXPOSE ```6004``` exposes Jupyter’s default port
+The line EXPOSE ```6003``` exposes Jupyter’s default port
 
 5. **Starting jupyter:**
 ```bash 
@@ -75,7 +73,10 @@ The line EXPOSE ```6004``` exposes Jupyter’s default port
 ``` 
 The command CMD starts Jupyter when the container is run. 
 
-**Accessing jupyter notebook**: Open your web browser and navigate to http://localhost:6004.
+![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
+
+
+**Accessing jupyter notebook**: Open your web browser and navigate to http://localhost:6003.
 
 # Implementation
 
@@ -91,9 +92,8 @@ The line ensures that JupyterLab and Jupyter Notebook are implemented in the spe
 
 **Usage of Jupyter in the docker file:**
 
-```bash
-CMD ["jupyter", "notebook", "--allow-root"]
-```
+![image](https://github.com/user-attachments/assets/a465e38e-8a21-4e62-a022-6149cd9a0600)
+
 - This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment.
 - **Environment path:**
 Ensures that the Jupyter Notebook runs using the Python environment set up by Mamba, utilizing the specific packages installed in the Conda environment
