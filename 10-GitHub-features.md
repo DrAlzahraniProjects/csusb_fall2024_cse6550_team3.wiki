@@ -26,7 +26,8 @@ Codespace provides a cloud-based development environment for managing, developin
 ### Running the application
 Once your codespace is created, the template repository will be automatically cloned into it. Now you can run the application and launch it in a browser.<br>
 
-1. When the terminal becomes available, enter the command npm run dev. This example uses a Node.js project, and this command runs the script labeled "dev" in the package.json file, which starts up the web application defined in the sample repository.
+1. When the terminal becomes available, enter the command npm run dev. This example uses a Node.js project, and this command runs the script labeled "dev" in the package.json file, which starts up the web application defined in the sample repository.<br>
+
 ![](https://docs.github.com/assets/cb-36170/mw-1440/images/help/codespaces/codespaces-npm-run-dev.webp)<br>
 
 If you're following along with a different application type, enter the corresponding start command for that project.<br>
@@ -78,6 +79,94 @@ The owner of the new repository will be the GitHub account with which you create
 6. In the pop-up that appears in the lower right corner of the editor, click Open on GitHub to view the new repository on GitHub. In the new repository, view the haikus.json file and check that the change you made in your codespace has been successfully pushed to the repository.<br>
 
 ![](https://docs.github.com/assets/cb-33916/mw-1440/images/help/codespaces/open-on-github.webp)<br>
+
+### Accessing a Codespace from GitHub
+Once you have the prerequisites ready, follow these steps to create or access a Codespace:
+
+1. Login to GitHub:
+
+* Visit [github.com](https://github.com/) and sign in with your credentials.<br>
+
+2. Navigate to the Repository:
+
+* From the GitHub homepage, go to the repository where the Codespace is available.
+* You can either search for the repository in the search bar or find it in your list of repositories.
+3. Open the Codespace Menu:
+
+* On the repository's main page, click the green Code button located near the top right.
+* From the dropdown, select the Codespaces tab.
+* You’ll see a list of available Codespaces (if any exist) or the option to create a new one.<br>
+
+4. Create a New Codespace:
+
+* Click on Create Codespace on Main (or any other branch you want to work on). GitHub will start provisioning a new Codespace.
+* This process may take a minute or two as the environment is created and your repository is cloned into the new Codespace.<br>
+
+### Exploring the Codespace
+Once your Codespace is ready, you will be automatically taken into the Visual Studio Code interface within your web browser. Here’s a quick tour of the environment.
+
+* Explorer Panel: On the left side, you’ll see the project’s file structure, just like in a local VS Code setup.
+* Terminal Access: The integrated terminal is at the bottom. Use this to run commands, build your project, or interact with the environment.
+* Extensions: All pre-installed extensions for the project are listed in the Extensions panel (typically on the left sidebar). If any important extensions are missing, you can install them here.
+* Source Control: The Source Control view lets you manage git operations (commits, branches, pulls, pushes) directly in Codespace.<br>
+
+### Cloning the Repository 
+If you need to re-clone the repository (e.g., working on a different branch), follow these steps:
+
+* Open the Command Palette: Press Ctrl+Shift+P (Windows/Linux) or Cmd+Shift+P (Mac) to open the VS Code Command Palette.
+* Search for Git Clone: Type Git: Clone and select the option.
+* Provide the Repository URL: Enter the URL of the repository and choose a location in the Codespace to clone it.
+* Open the Folder: Once cloned, open the folder to start working.<br>
+
+### Running the Project
+
+Each project may have different steps for running or testing the code. Here’s a general guide to get started:
+
+1. Install Dependencies:
+
+* Open the terminal in the Codespace by selecting Terminal > New Terminal from the top menu.
+* If your project uses a package manager (like npm, pip, or yarn), run the following command to install the necessary dependencies:
+* For Node.js: npm install
+* For Python: pip install -r requirements.txt
+* For Ruby: bundle install<br>
+
+2. Run the Application:
+
+* Depending on the project type, use the appropriate command to start the application.
+* For example:
+* Node.js: npm start
+* Python (Flask/Django): python app.py or python manage.py runserver
+* React: npm start
+* Docker: docker-compose up<br>
+
+3. View in Browser:
+
+* If your application runs on a web server (like a React app or a Flask backend), Codespace automatically forwards the ports and provides a URL to view the running application.
+* You can click on the Ports tab at the bottom and then click the link to view the app in a browser.<br>
+
+### Using Git in Codespaces
+Codespace comes with Git pre-installed, so you can manage your project’s source code versioning right within the environment. Here’s how:
+
+1. Check the Git Status:
+* In the terminal, run git status to check the state of your files.
+2. Commit Changes:
+* Stage the changes: git add .
+* Commit the changes: git commit -m "Description of the change"
+3. Push to GitHub:
+* Push the changes to the remote repository: git push origin <branch-name>
+4. Pull New Changes:
+* To update your Codespace with the latest code, run: git pull origin <branch-name><br>
+
+### Stopping or Deleting a Codespace
+* When you’re done with your work for the day, you can stop or delete your Codespace to save resources.
+Stopping the Codespace:
+
+1. From the Codespace interface, click the Codespaces tab in the GitHub repository view.
+2. Find your active Codespace and click Stop.
+Deleting the Codespace:
+
+1. To delete a Codespace, navigate to your [GitHub Codespaces dashboard](https://github.com/codespaces).
+2. Find the Codespace you wish to delete, click the three dots (...), and select Delete Codespace.
 
 ## PullRequests
 ###
