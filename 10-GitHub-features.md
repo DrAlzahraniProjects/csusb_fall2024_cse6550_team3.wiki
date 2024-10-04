@@ -8,11 +8,10 @@ GitHub has become an essential platform for developers and teams, providing a co
 3. [Wiki](#Wiki)
 4. [GitHub Copilot](#GitHubCopilot)
 5. [Copilot X](#CopilotX)
-2. [Issues](#Issues)
-3. [Actions](#Actions)
-4. [Code Review Tools](#CodeReviewTools)
-5. [Projects](#Projects)
-8. [Branch Protection Rules](#BranchProtectionRules)
+6. [Actions](#Actions)
+7. [Projects](#Projects)
+8. [Discussions](#Discussions)
+9. [Issues](#Issues)
 10. [Pull Requests](#PullRequests)
 
 ## Codespace
@@ -540,32 +539,7 @@ This documentation provides a comprehensive overview of GitHub Copilot X and how
 
 Learm more about copilot x: https:[GitHub Copilot](https://docs.github.com/en/copilot)
 
-## Issues
-Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
-
-Key Benefits:
-
-* Structured way to manage project tasks.
-* Easy categorization and prioritization.
-* Enhances communication among team members.
-
-Use Cases:
-
-* Reporting bugs or feature requests.
-* Keeping track of tasks in a project.
-* Using templates to standardize issue reporting.
-* Example: A user discovers a bug in the application and creates an issue with a detailed description and steps to reproduce the error. The development team can then prioritize and assign the issue accordingly.<br/>
-
-### GitHub issues: The what,why and how ?
-![](https://www.7pace.com/wp-content/uploads/2022/06/01_Image_Track-Issues-scaled.jpg)<br>
-
-Learn More about issues: [Issues](https://docs.github.com/en/issues)
-```bash
-
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
-```
-
-## GitHubactions
+## Actions
 GitHub Actions allows you to automate your development workflows directly within GitHub. You can create workflows that automatically run tests, build applications, or deploy code whenever specific events occur, such as pushing code or opening a pull request. This reduces manual work and helps maintain code quality.
 
 Key Benefits:
@@ -586,24 +560,6 @@ Learn More about GitHub actions: [GitHub Actions](https://docs.github.com/en/act
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
 ```
-
-## CodeReviewTools
-GitHub provides robust tools for code review, making it easier to maintain high-quality code. Reviewers can leave inline comments, approve changes, or request further modifications. These tools not only enhance the code quality but also foster knowledge sharing among team members.
-
-Key Benefits:
-
-* Encourages collaboration and knowledge sharing.
-* Helps catch issues before merging changes.
-* Provides a platform for discussion and improvement.
-
-Use Cases:
-
-* Providing constructive feedback on coding practices and style.
-* Ensuring adherence to project guidelines and standards.
-* Encouraging pair programming and knowledge transfer.
-* Example: A reviewer identifies a potential performance issue in the code during a review and suggests an optimization. The developer can then apply the feedback and update the pull request accordingly.<br/>
-
-Learn More Code review tools: [Code Review](https://docs.github.com/en/pull-requests/reviewing-changes)
 
 ## Projects
 GitHub Projects provides kanban-style boards that help teams organize their workflow visually. You can create cards for issues or pull requests, allowing team members to see what needs attention. Projects can be customized with columns and labels to match your workflow, making it a flexible tool for project management.
@@ -628,46 +584,120 @@ Learn More about projects: [Projects](https://docs.github.com/en/issues/organizi
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
 
+## Discussions
+GitHub Discussions is a collaborative communication forum for the community around an open source or internal project. Discussions are for conversations that need to be transparent and accessible but do not need to be tracked on a project and are not related to code, unlike GitHub Issues. Discussions enable fluid, open conversation in a public forum.
 
+Discussions give a space for more collaborative conversations by connecting and giving a more centralized area to connect and find information.
 
-## BranchProtectionRules
-Branch protection rules are essential for maintaining the integrity of critical branches in your repository. You can enforce rules such as requiring pull request reviews before merging, restricting who can push to certain branches, and requiring status checks to pass. This ensures that the code in your main branches is always of high quality.
+### Enabling GitHub Discussions on your repository
+
+Repository owners and people with write access can enable GitHub Discussions for a community on their public and private repositories. The visibility of a discussion is inherited from the repository the discussion is created in.
+
+When you first enable GitHub Discussions, you will be invited to configure a welcome post.
+
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository name, click  Settings.<br>
+
+![](https://docs.github.com/assets/cb-51103/mw-1440/images/help/discussions/public-repo-settings-global-nav-update.webp)<br>
+
+3. Scroll down to the "Features" section and click Set up discussions.<br>
+
+![](https://docs.github.com/assets/cb-36396/mw-1440/images/help/discussions/setup-discussions-button.webp)<br>
+
+4. Under "Start a new discussion," edit the template to align with the resources and tone you want to set for your community.
+
+5. Click Start discussion.
+
+### Enabling GitHub Discussions on your organization
+
+1. On GitHub, navigate to the main page of your organization.
+
+2. Under your organization name, click  Settings.<br>
+
+![](https://docs.github.com/assets/cb-49309/mw-1440/images/help/discussions/org-settings-global-nav-update.webp)<br>
+
+3. Under "Discussions", select Enable discussions for this organization.
+
+4. Use the dropdown menu to select a repository to use as the source repository for your organization discussions.
+
+5. Click Save.
+
+### Creating a new discussion
+Any authenticated user who can view the repository can create a discussion in that repository. Similarly, since organization discussions are based on a source repository, any authenticated user who can view the source repository can create a discussion in that organization.
+
+1. On GitHub, navigate to the main page of the repository or organization where you want to start a discussion.
+
+2. Under your repository or organization name, click  Discussions.<br>
+
+![](https://docs.github.com/assets/cb-51242/mw-1440/images/help/discussions/repository-discussions-tab-global-nav-update.webp)<br>
+
+3. On the right side of the page, click New discussion.
+
+4. Select a discussion category by clicking Get started.<br>
+
+![](https://docs.github.com/assets/cb-39943/mw-1440/images/help/discussions/new-discussion-select-category-dropdown-menu.webp)<br.
+
+5. Under "Discussion title", type a title for your discussion, and under "Write", type the body of your discussion.<br>
+
+![](https://docs.github.com/assets/cb-64280/mw-1440/images/help/discussions/new-discussion-title-and-body-fields.webp)<br>
+
+6. Click Start discussion.
+
+### Creating a new poll
+Any authenticated user who can view a repository can create a poll. Similarly, since organization discussions are based on a source repository, any authenticated user who can view the source repository can create a poll in that organization.
+
+1. On GitHub, navigate to the main page of the repository.
+
+2. Under your repository or organization name, click  Discussions.<br>
+
+![](https://docs.github.com/assets/cb-51242/mw-1440/images/help/discussions/repository-discussions-tab-global-nav-update.webp)<br>
+
+3. In the list of categories, click Polls.<br>
+
+![](https://docs.github.com/assets/cb-29999/mw-1440/images/help/discussions/poll-category.webp)<br>
+
+4. On the right, click New discussion.
+
+5. Under "Discussion title", type a title and optionally, under "Write", type a body for your poll.<br>
+
+![](https://docs.github.com/assets/cb-58100/mw-1440/images/help/discussions/new-poll-title-and-body-fields.webp)<br>
+
+6. Under "Poll question", type a question for your poll.
+
+7. Under "Poll options", type at least two options for your poll.
+
+8. Optionally, to add an extra poll option, click  Add an option.<br>
+
+![](https://docs.github.com/assets/cb-11533/mw-1440/images/help/discussions/new-poll-add-option.webp)<br>
+
+9. Click Start poll.
+
+Learn more about Discussions:[Discussions](https://docs.github.com/en/discussions)
+
+## Issues
+Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
 
 Key Benefits:
 
-* Protects critical code from unreviewed changes.
-* Customizable rules based on project needs.
-* Enhances collaboration and code quality.
+* Structured way to manage project tasks.
+* Easy categorization and prioritization.
+* Enhances communication among team members.
 
 Use Cases:
 
-* Preventing direct pushes to the main branch to enforce code reviews.
-* Requiring specific status checks (like passing tests) before merging.
-* Limiting who can push changes to sensitive branches.
-* Example: A team sets up branch protection rules to require that all pull requests to the main branch receive at least two approvals before merging, ensuring multiple reviews for code quality.<br/>
+* Reporting bugs or feature requests.
+* Keeping track of tasks in a project.
+* Using templates to standardize issue reporting.
+* Example: A user discovers a bug in the application and creates an issue with a detailed description and steps to reproduce the error. The development team can then prioritize and assign the issue accordingly.<br/>
 
-Learn More about Branch protection rules: [Branch Protection Rules](https://docs.github.com/en/github/administering-a-repository/configuring-branch-protection-rules)
+### GitHub issues: The what,why and how ?
+![](https://www.7pace.com/wp-content/uploads/2022/06/01_Image_Track-Issues-scaled.jpg)<br>
 
-## DependencyGraph
-The dependency graph provides an overview of the libraries and packages your project relies on. It highlights potential vulnerabilities and allows you to keep your dependencies updated. This feature helps maintain the security and stability of your applications by alerting you to outdated or insecure packages.
-
-Key Benefits:
-
-* Visualizes project dependencies.
-* Alerts you to security vulnerabilities.
-* Helps maintain up-to-date and secure code.
-
-Use Cases:
-
-* Monitoring dependencies for outdated versions.
-* Identifying and addressing security vulnerabilities promptly.
-* Understanding how different packages interact within your project.
-* Example: A project maintainer regularly checks the dependency graph to identify outdated libraries and promptly updates them to mitigate security risks.<br/>
-
-Learn More about Dependency graph: [Dependency Graph](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-dependency-graph)
+Learn More about issues: [Issues](https://docs.github.com/en/issues)
 ```bash
 
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/network/dependencies
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 ```
 
 ## PullRequests
