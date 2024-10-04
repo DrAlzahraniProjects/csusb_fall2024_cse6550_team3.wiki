@@ -72,6 +72,8 @@ The line EXPOSE ```6003``` exposes Jupyter’s default port
 ["jupyter", "notebook", "--allow-root"]
 ``` 
 The command CMD starts Jupyter when the container is run. 
+![image](https://github.com/user-attachments/assets/90d9da3e-7566-47bc-995a-853d350fa290)
+
 
 ![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
 
