@@ -735,7 +735,7 @@ You can add the issue to an existing project and populate metadata for the proje
 
 ![](https://docs.github.com/assets/cb-120012/mw-1440/images/help/issues/issue-project.webp)<br>
 
-### Submitting issue 
+### Submitting the issue 
 Click Submit new issue to create your issue. You can edit any of the above fields after creating the issue. Your issue has a unique URL that you can share with team members, or reference in other issues or pull requests.
 
 
