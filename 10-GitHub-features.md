@@ -24,7 +24,7 @@ You can directly create a Github Codespace by navigating to its codespaces page 
 * Click on the Code button, then the Codespaces tab.
 * Choose a branch and click New Codespace. Within seconds, a new environment will be ready with your project preloaded.<br>
 
-*You can also create a codespace from the gihub. follow the below steps*
+**You can also create a codespace from the gihub. follow the below steps**
 Step 1: Login to your github account.
 First, login to your github account by using the appropriate authentication option.
 
@@ -427,7 +427,7 @@ Pull requests offer several benefits:
 * Address Feedback: The author makes the requested changes and updates the pull request.
 
 ### Creation of a Pull Request 
-*Step 1: Creating a Pull Request on GitHub*
+**Step 1: Creating a Pull Request on GitHub**
 1. Push Your Feature Branch to GitHub:
 ```bash
  git push origin feature-branch
@@ -457,7 +457,8 @@ Pull requests offer several benefits:
 
 * Click “Create Pull Request” to submit it. Team members can now review, discuss, and approve your pull request.
 
-*Step 2: Creating a Pull Request on GitLab*
+**Step 2: Creating a Pull Request on GitLab**
+
 In GitLab, pull requests are called “Merge Requests.”
 
 1. Push Your Feature Branch to GitLab:
