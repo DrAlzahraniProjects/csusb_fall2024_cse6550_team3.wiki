@@ -487,7 +487,7 @@ GitHub Copilot operates within your IDE as a coding assistant
 
 learn more about GitHub copilot: https:[GitHub Copilot](https://docs.github.com/en/copilot)
 
-## Copilot X
+## CopilotX
 GitHub Copilot X is an advanced AI-powered coding assistant integrated into Visual Studio Code (VS Code), GitHub Codespaces, and other development environments. Built on OpenAI’s GPT-4 model, Copilot X extends the capabilities of the original Copilot by providing conversational programming assistance, code suggestions, pull request (PR) summarization, code completion, and natural language explanations for code.
 
 ### Getting started with Copilot X
