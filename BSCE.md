@@ -14,7 +14,7 @@ Burp Suite Community Edition is a free and open-source software application used
 
 Follow the steps to install Burp Suite Community Edition in your PC.
 
-**For macOS:**
+### For macOS:
 
 1.Download: Visit the PortSwigger website (https://portswigger.net/burp/communitydownload) and download the macOS installer (.dmg file).
 
@@ -24,7 +24,7 @@ Follow the steps to install Burp Suite Community Edition in your PC.
 
 4.Launch: Open "Applications" and double-click the Burp Suite icon to start the application
 
-**For Windows:**
+### For Windows:
 
 1.Download: Visit the PortSwigger website and download the Windows installer (.exe file).
 
@@ -34,7 +34,7 @@ Follow the steps to install Burp Suite Community Edition in your PC.
 
 4.Launch: After installation is complete, you can launch Burp Suite from the Start menu.
 
-**For Linux:**
+### For Linux:
 
 1.Download: Visit the PortSwigger website and download the Linux installer (.jar file).
 
@@ -52,7 +52,7 @@ java -jar burpsuite_community.jar
 
 After completion of installation, you need to configure Burp Suite to use its features.
 
-**Proxy Configuration:**
+### Proxy Configuration:
 
 1.Launch Burp Suite.
 2.Go to the Proxy tab and select Options.
@@ -61,7 +61,7 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
    * In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
 
-**SSL Certificate Installation:**
+### SSL Certificate Installation:
 
    * To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 
@@ -72,7 +72,7 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
 Burp Suite provides various features for web application testing. Here are some essential functionalities:
 
-**Intercepting Requests:**
+### Intercepting Requests:
 
 * Intercepting Requests in Burp Suite
 
@@ -104,7 +104,7 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * To continue intercepting all requests, click the Intercept is On button in the Burp Suite interface.
 * To temporarily stop intercepting, click the Intercept is Off button.
 
-**Spidering a Website:**
+### Spidering a Website:
 
 1.Navigate to the Target tab.
 
@@ -112,7 +112,7 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 3.Burp will start crawling the website to discover additional endpoints.
 
-**Scanning for Vulnerabilities:**
+### Scanning for Vulnerabilities:
 
 * Burp Suite provides a powerful scanner tool to automatically identify potential vulnerabilities in web applications. Here's a detailed guide on how to 
   use it:
