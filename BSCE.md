@@ -10,7 +10,7 @@ Burp Suite Community Edition is a free and open-source software application used
 4. [Troubleshooting](#troubleshooting)
 5. [Resources](#resources)
 
-## 1. Installation
+## Installation
 
 Follow the steps to install Burp Suite Community Edition in your PC.
 
@@ -49,7 +49,7 @@ chmod +x burpsuite_community.jar
 java -jar burpsuite_community.jar
 ```
 
-## 2. Configuration
+## Configuration
 
 After completion of installation, you need to configure Burp Suite to use its features.
 
@@ -124,7 +124,7 @@ However, in the community edition, we’ll only get the option to start with a t
 ![BSCE 11](https://github.com/user-attachments/assets/2aefa217-8577-4631-a296-fd246eb98863)
 
 
-## 3. Usage
+## Usage
 
 Burp Suite provides various features for web application testing. Here are some essential functionalities:
 
@@ -206,7 +206,7 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * Prioritize vulnerabilities based on their severity and potential impact.
 * Remediate the vulnerabilities by applying appropriate security measures.
 
-## 4. Troubleshooting
+## Troubleshooting
 
 * If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
 
@@ -216,7 +216,7 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 3.Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
 
-## 5. Resources
+## Resources
 
 1.Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
 
