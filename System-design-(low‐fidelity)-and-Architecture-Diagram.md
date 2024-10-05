@@ -1,16 +1,16 @@
 ## Table of Contents
 
-### 1. [Low-fidelity diagram](#Low-fidelitydiagram)
-### 2. [Architecture diagrams](#Architecturediagrams)
+### 1. [Low-fidelity diagram](#Low-fidelity-diagram)
+### 2. [Architecture diagrams](#Architecture-diagrams)
 
-# Low-fidelity diagram:
+## Low fidelity diagram:
 
 [Figma Link](https://www.figma.com/design/SDFYx5iBWYe1grbq6ZMfBZ/Textbook-Chatbot---Team3?node-id=0-1&t=33tVXRm7VDwR5YyQ-1)
 
 ![image](https://github.com/user-attachments/assets/3edf5359-99b6-4550-9800-6fe35c52d25c)
 
 
-# **Architecture diagrams**
+## Architecture diagram:
 
 ![Screenshot (44)](https://github.com/user-attachments/assets/c2fc4e03-79e8-43bb-a1ed-ebcac16ad858)
 
