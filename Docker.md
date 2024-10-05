@@ -34,10 +34,11 @@ docker --version
  ⁠
 Linux:
 Update your package index:
-⁠```
+
+```
 sudo apt-get update
 ```
- ⁠
+
 Install Docker using APT:
 ⁠```
 sudo apt-get install docker-ce docker-ce-cli containerd.io
@@ -69,7 +70,7 @@ Example:
   "storage-driver": "overlay2",
   "data-root": "/mnt/docker-data"
 }
-``` ⁠
+```
 Restart Docker:
 ```
 sudo systemctl restart docker
