@@ -72,4 +72,26 @@ Windows: `C:\Users\[USERNAME]\AppData\Roaming\Docker\settings.json`
 
 Linux: `~/.docker/desktop/settings.json.`
 
-After updating the settings.json file, close and restart Docker Desktop to apply the changes.
+After updating the settings.json file, close and restart Docker Desktop to apply the changes. 
+
+**Reference images**
+![image](https://github.com/user-attachments/assets/c65bb6c2-778c-484a-b4f4-99e2e2d4afcc)
+output on Docker Desktop
+
+![image](https://github.com/user-attachments/assets/e7e64cc4-0435-4953-81b9-94eaf3041d1d)
+This is how output look like in docker desktop
+
+![image](https://github.com/user-attachments/assets/bd763b27-c2bd-4c14-a21b-737a8253e134)
+recommendations for base image
+
+![image](https://github.com/user-attachments/assets/af09201c-4f69-48f6-8c8c-465a6027b459)
+Refreshing or updating base images according to our needs
+
+![image](https://github.com/user-attachments/assets/d788c481-9286-4a6d-8d38-739abd8a40fb)
+Review each recommendation individually
+
+![image](https://github.com/user-attachments/assets/7cab99d6-35e4-4220-9962-3f2596bb630e)
+Scan the new version for vulnerabilities
+
+ 
+
