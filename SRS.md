@@ -167,13 +167,13 @@ REQ-4: The system shall store feedback for later analysis.
 | userEngagementMetrics | Data tracking user interaction (e.g., clicks, inputs) | Metrics data | Used to track user satisfaction and improve chatbot accuracy (FR-3). |
 | citationList | List of textbook citations used in the chatbot's responses | Array of text links | Cited for transparency and to refer users to the textbook source (FR-2). |
 | concurrentUsers | Number of users interacting with the system simultaneously | Numeric | Must handle up to 100 concurrent users (Performance Requirement). |
-| citationList | List of sources/citations used to generate an answer | Array of text links | Cited for transparency and credibility (FR-2). |
-| concurrentUsers | Number of users interacting with the system simultaneously | Numeric | Must handle 100 concurrent users (Performance). |
-| dataFetch | Data retrieved from university’s IT database | JSON data | Fetches relevant data for responding to user queries. |
-| DoSProtection | Security measure to prevent Denial of Service attacks | Boolean: ‘Enabled’, ‘Disabled’ | Must be enabled for system security (Security). |
-| userSessionID | Unique ID associated with each user session | Alphanumeric | Used for session tracking and response personalization. |
-| serverStatus | Health status of the server | Enum: ‘Running’, ‘Down’, ‘Maintenance’ | Indicates server health for proper operation. |
-| chatWindowState | State of the chat window | Enum: ‘Open’, ‘Closed’ | Tracks whether the user is actively engaged in a chat session. |
+| feedbackStats | Statistical report tracking user feedback | Numeric data | Used for admin reports and chatbot improvement. |
+| DoSProtection | Security measure to prevent Denial-of-Service attacks | Boolean: 'Enabled', 'Disabled' | Must be enabled to prevent overuse of system resources (Security). |
+| userSessionID | Unique identifier associated with each user session | Alphanumeric | Tracks session for personalized responses and history. |
+| serverStatus | Status of the server hosting the chatbot | Enum: 'Running', 'Down', 'Maintenance' | Indicates server health and availability. |
+| queryLimit | Maximum number of queries a user can ask in a set time | Numeric | Limited to 10 queries per minute to prevent system overload (Security). |
+| chatWindowState | Health status of the server | Enum: 'Open', 'Closed' | Tracks whether the chat session is active or idle. |
+| userLanguagePreference | State of the chat interface | Enum: ‘Open’, ‘Closed’ | Tracks whether the user is actively engaged in a chat session. |
 | userLanguage | Language preference for chatbot responses | Enum: ‘English’, ‘Spanish’, ‘French’, etc. | Provides localized responses based on user preference. |
 
 
