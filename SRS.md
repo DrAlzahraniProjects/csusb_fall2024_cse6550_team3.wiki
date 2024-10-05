@@ -154,7 +154,27 @@ REQ-4: The system shall store feedback for later analysis.
 * Include diagrams like Data Flow and Layered Architecture.
 
 
+# Appendix C:
 
+##  Project Data
+
+| Variable/Constant | Description | Possible States/Values | Operations/Requirements |
+|-------------------|-------------|------------------------|-------------------------|
+| userQuery | User's input question about the textbook | Text input | The chatbot retrieves the user’s query for processing and response generation. |
+| chatbotResponseTime | Time taken by the chatbot to respond to user queries | Numeric (in seconds) | Must respond in < 3 seconds (Performance Requirement). |
+| response | Generated answer by the chatbot | Text output | Provides answers or references from the textbook. |
+| feedbackRating | User’s feedback on the chatbot's response | ‘Like’, ‘Dislike’ | Used to track user satisfaction (FR-4). |
+| userEngagementMetrics | Data tracking user interaction (e.g., clicks, inputs) | Metrics data | Used to track user satisfaction and improve chatbot accuracy (FR-3). |
+| citationList | List of textbook citations used in the chatbot's responses | Array of text links | Cited for transparency and to refer users to the textbook source (FR-2). |
+| concurrentUsers | Number of users interacting with the system simultaneously | Numeric | Must handle up to 100 concurrent users (Performance Requirement). |
+| citationList | List of sources/citations used to generate an answer | Array of text links | Cited for transparency and credibility (FR-2). |
+| concurrentUsers | Number of users interacting with the system simultaneously | Numeric | Must handle 100 concurrent users (Performance). |
+| dataFetch | Data retrieved from university’s IT database | JSON data | Fetches relevant data for responding to user queries. |
+| DoSProtection | Security measure to prevent Denial of Service attacks | Boolean: ‘Enabled’, ‘Disabled’ | Must be enabled for system security (Security). |
+| userSessionID | Unique ID associated with each user session | Alphanumeric | Used for session tracking and response personalization. |
+| serverStatus | Health status of the server | Enum: ‘Running’, ‘Down’, ‘Maintenance’ | Indicates server health for proper operation. |
+| chatWindowState | State of the chat window | Enum: ‘Open’, ‘Closed’ | Tracks whether the user is actively engaged in a chat session. |
+| userLanguage | Language preference for chatbot responses | Enum: ‘English’, ‘Spanish’, ‘French’, etc. | Provides localized responses based on user preference. |
 
 
 
