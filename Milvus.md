@@ -26,7 +26,7 @@ curl -L -o docker-compose.yml https://github.com/milvus-io/milvus/releases/downl
 
 Once the docker-compose.yml file is downloaded, use Docker Compose to start Milvus, etcd, and MinIO services.
 
-####1. Run the following command to bring up the services:
+1. Run the following command to bring up the services:
 
 ```bash
 docker-compose up -d
