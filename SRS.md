@@ -174,7 +174,7 @@ REQ-4: The system shall store feedback for later analysis.
 | queryLimit | Maximum number of queries a user can ask in a set time | Numeric | Limited to 10 queries per minute to prevent system overload (Security). |
 | chatWindowState | Health status of the server | Enum: 'Open', 'Closed' | Tracks whether the chat session is active or idle. |
 | userLanguagePreference | User's preferred language for chatbot responses | Enum: 'English', 'Spanish', 'French', etc. | Provides localized responses based on user preference. |
-| userLanguage | Language preference for chatbot responses | Enum: ‘English’, ‘Spanish’, ‘French’, etc. | Provides localized responses based on user preference. |
+
 
 
 
