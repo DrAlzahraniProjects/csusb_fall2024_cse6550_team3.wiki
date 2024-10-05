@@ -1,174 +1,227 @@
-# Docker
-Docker is an open platform for developing, shipping, and running applications. 
-With Docker, you can manage your infrastructure in the same ways you manage your applications
-
+## Dockerfile Documentation
 ## Table of Contents
+1.⁠ ⁠[Installation](#installation)
 
-1.  [Installation](#installation)
-2.  [Configuration](#configuration)
-3.  [Implementation](#implementation)
-4.  [Usage](#usage)
-5.  [Troubleshooting](#troubleshooting)
+2.⁠ ⁠[Configuration](#configuration)
 
-----------
+3.⁠ ⁠[Implementation](#implementation)
+
+4.⁠ ⁠[Usage](#usage)
+
+5.⁠ ⁠[Troubleshooting](#troubleshooting)
+
+  
 
 ## Installation
 
-### Base Image
+### Prerequisites
+•⁠  ⁠*OS Requirements*: Docker supports macOS, Linux, and Windows.
+•⁠  ⁠*System Requirements*:
+  - Minimum 4 GB RAM
+  - CPU: 64-bit processor
 
-We begin by using the *Python 3.11-slim* image to keep the container lightweight while providing necessary Python functionalities.
-```bash
+### Steps for Installation
 
-FROM python:3.11-slim
-ENV DEBIAN_FRONTEND=noninteractive
+#### macOS:
+•⁠  ⁠Download Docker Desktop from [Docker Hub](https://hub.docker.com/editions/community/docker-ce-desktop-mac).
+•⁠  ⁠Open the ⁠ .dmg ⁠ file and drag the Docker icon to the Applications folder.
+•⁠  ⁠Launch Docker from Applications.
+
+Verify Installation:
 ```
-
-### Setting Environment Variables
-
-To prevent Python from writing ⁠ pyc ⁠ files to the disk and to ensure stdout and stderr are unbuffered:
-```bash
-ENV PYTHONUNBUFFERED=1
-ENV PYTHONDONTWRITEBYTECODE=1
+docker --version
 ```
-
-### Install System Dependencies
-
-We install *wget* and *NGINX* for file downloading and web server purposes.
-```bash
-⁠ RUN apt-get update && apt-get install -y wget && apt-get install -y nginx ⁠ 
+ ⁠
+Linux:
+Update your package index:
+⁠```
+sudo apt-get update
 ```
-### Install Mambaforge
-
-We determine the system architecture to download and install the appropriate version of *Mambaforge*.
-```bash
-RUN ARCH=$(uname -m) && \
-    if [ "$ARCH" = "x86_64" ]; then \
-        wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh; \
-    elif [ "$ARCH" = "aarch64" ]; then \
-        wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-aarch64.sh; \
-    else \
-        echo "Unsupported architecture: $ARCH" && exit 1; \
-    fi && \
-    bash Mambaforge-Linux-*.sh -b && \
-    rm Mambaforge-Linux-*.sh && \
-    apt-get clean
+ ⁠
+Install Docker using APT:
+⁠```
+sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
+ ⁠
+Verify Installation:
+⁠```
+docker --version
+```
+ ⁠
+Windows:
+Download Docker Desktop from Docker Hub.
+Follow the installer’s instructions.
+Verify Installation:
 
-This installs Mambaforge, cleans up the installation file, and ensures the Docker image remains minimal.
-
-----------
-
+```
+docker --version
+```
 ## Configuration
-
-### Set Environment Paths for Mambaforge
-
-After installing Mambaforge, we configure the environment to add Mambaforge to the system’s PATH.
-```bash
-⁠ ENV PATH="/root/mambaforge/bin:$PATH" ⁠ 
+macOS and Windows:
+Docker Desktop allows you to configure memory and CPU limits from the Preferences/Settings section.
+Go to Preferences/Settings > Resources to allocate memory, CPU, and disk space as needed.
+Linux:
+Configure Docker daemon by editing the /etc/docker/daemon.json file.
+Example:
+⁠```
+{
+  "log-level": "info",
+  "storage-driver": "overlay2",
+  "data-root": "/mnt/docker-data"
+}
+``` ⁠
+Restart Docker:
 ```
-
-### Creating and Activating a Python 3.11 Environment
-
-Using *mamba, we create a new environment called ⁠ team3_env ⁠ with **Python 3.11*. We also clean up cache files using ⁠ mamba clean ⁠.
-
+sudo systemctl restart docker
 ```
-RUN /root/mambaforge/bin/mamba create -n team3_env python=3.11 -y && \
-    /root/mambaforge/bin/mamba clean --all -f -y
+Network Configuration:
+By default, Docker uses a bridge network. You can also configure a custom network.
+Create a custom network:
 ```
-
-We then add the ⁠ team3_env ⁠ environment to the system’s PATH to ensure it is activated for subsequent commands.
-```bash
-
-⁠ ENV PATH="/root/mambaforge/envs/team3_env/bin:$PATH" ⁠ 
+docker network create my_network
 ```
-
-### Installing Python Packages
-
-We copy the ⁠ requirements.txt ⁠ file and install the necessary Python packages into the environment using *mamba*.
-```bash
-
-COPY requirements.txt /app/requirements.txt
-RUN /bin/bash -c "source ~/.bashrc && mamba install --yes --file /app/requirements.txt && mamba clean --all -f -y"
+Use the custom network in containers:
 ```
-
-----------
-
+docker run --network my_network my_container
+```
 ## Implementation
-
-### NGINX Configuration
-
-We copy the NGINX configuration file into the container for the web server setup.
-```bash
-⁠ COPY nginx.conf /etc/nginx/nginx.conf ⁠ 
+Creating a Dockerfile
+The Dockerfile defines how your application runs inside a container. Here's an example for a Python application:
+![image](https://github.com/user-attachments/assets/6d424693-98b7-4fea-93eb-9485ade7abb0)⁠
 ```
-### Copying Project Files
+# Use an official Python runtime as a base image
+FROM python:3.9-slim
 
-We copy the entire project directory into the container.
-```bash
+# Set the working directory
+WORKDIR /app
 
-⁠ COPY . /app ⁠ 
-```
+# Copy the current directory contents into the container
+COPY . .
 
-### Exposing Ports
+# Install the dependencies
+RUN pip install --no-cache-dir -r requirements.txt
 
-We expose the necessary ports for *Streamlit* and *NGINX*.
-
-``` bash
+# Make port 80 available to the outside world
 EXPOSE 5003
-EXPOSE 6003
+
+# Run the application
+CMD ["python", "app.py"]
 ```
+Building and Running Containers
+Build the image:
+```
+docker build -t team3-app .
+```
+![image](https://github.com/user-attachments/assets/9ab4199e-fab5-46cc-a00b-ced6e28c5c3a)
+```
+docker run -d -p 5003:5003 team3-app
+```
+![image](https://github.com/user-attachments/assets/c5d6e8f0-24cb-42a7-8691-a6909af77ddc)
 
-----------
+Can confirm the docker container running in docker app
 
+![image](https://github.com/user-attachments/assets/d0e44edc-83d3-410a-98cf-98633fa878a2)
+
+Sample docker-compose.yml:
+⁠```
+version: '3'
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/code
+    depends_on:
+      - redis
+  redis:
+    image: "redis:alpine"
+ ⁠```
+Run it with:
+
+```
+docker-compose up
+```
 ## Usage
+Basic Commands:
+List running containers:
 
-### Running the Application
 
-The following command runs the application using Python:
-```bash
+```
+docker ps
+```
+Stop a container:
 
-ENTRYPOINT ["python"]
-CMD ["app.py"]
+
+```
+docker stop <container_id>
+```
+Remove a container:
+```
+docker rm <container_id>
+```
+List images:
+
+```
+docker images
+```
+Remove an image:
+```
+docker rmi <image_id>
+```
+Accessing a Running Container
+To access a shell inside a running container:
 ```
 
-This ensures that the *app.py* script is executed, which could run *Streamlit* or any other application depending on your setup.
+docker exec -it <container_id> /bin/bash
+```
+Logging
+View logs of a running container:
 
-The ports *5003* and *6003* are used for *Streamlit* and *Jupyter Notebook* (or any other services).
-
-----------
-
+```
+docker logs <container_id>
+```
 ## Troubleshooting
+Common Issues:
+Docker Daemon Not Starting:
 
-### Mambaforge Installation Issues
-
-If Mambaforge installation fails, ensure that you are using a supported system architecture:
-
--   *x86_64* for AMD64 systems
--   *aarch64* for ARM-based systems
-
-You can modify the Dockerfile to manually specify the architecture if needed.
-
-### NGINX Not Starting
-
-If NGINX fails to start, check the *nginx.conf* file for configuration issues. Verify that the file is properly copied into the container by inspecting ⁠ /etc/nginx/nginx.conf ⁠.
-
-Check the NGINX logs inside the container using:
-
-```bash
-
-
-⁠ docker exec -it <container_name> tail -f /var/log/nginx/error.log ⁠ 
-
+Check if Docker is running:
 ```
-### Python Packages Not Installed
+sudo systemctl status docker
+```
+Start the Docker service:
+```
+sudo systemctl start docker
+```
+Permission Issues:
 
-If Python packages fail to install, ensure that ⁠ requirements.txt ⁠ is correctly formatted and contains valid package names and versions. You can also run the following command inside the container to manually check for issues:
+If you encounter permission issues when running Docker without sudo, add your user to the docker group:
+```
+sudo usermod -aG docker $USER
+```
+Restart your system after running the above command.
+Container Not Starting:
 
-```bash
+Check the logs for error messages:
+```
+docker logs <container_id>
+```
+Inspect the container for issues:
+```
+docker inspect <container_id>
+```
+Network Issues:
 
+If containers are unable to communicate, ensure they are on the same network:
+```
+docker network ls
+```
+docker network inspect <network_name>
 
+Image Build Failing:
 
-docker exec -it <container_name> /bin/bash
-source activate team3_env
-mamba install --yes --file /app/requirements.txt
+Verify the Dockerfile for syntax errors and ensure all dependencies are correctly specified.
+Build the image with verbose logging for more details:
+```
+docker build --progress=plain -t <image_name> .
 ```
