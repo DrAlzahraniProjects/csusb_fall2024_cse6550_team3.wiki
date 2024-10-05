@@ -110,45 +110,51 @@ https://www.plantuml.com/plantuml/png/TLHDRzim3BtxLt0vT2s6OlSTXcRDnm8aHUQqs5cHsL
 
 # 4. System Features
 
-### 4.1 User Interface
-* A text input box on a web interface where users can type queries.
-* Replies are shown together with a "Right" or "Wrong" evaluation system.
-* View data and user reviews on the admin dashboard.
+### 4.1 System Feature 1: Query Answering
+* **Description:** The chatbot retrieves relevant content from the textbook based on user queries.
+* **Priority: High**
+* **Functional Requirements:**
+REQ-1: The system shall retrieve information from the textbook,
+REQ-2: The response time must not exceed 3 seconds.
 
-### 4.2 Hardware Interface
-* The application will be hosted on a cloud server or the university’s CSE department server.
-
-### 4.3 Software Interface
-* **Docker** for containerization of the application.
-* **Streamlit** to provide the front-end interface.
-* **LangChain** and **FAISS** for text retrieval and document processing.
+### 4.2 System Feature 2: Feedback Mechanism
+* **Description:** Users can rate the responses provided by the chatbot.
+* **Priority:** Medium
+* **Functional Requirements:**
+REQ-3: The system shall allow users to rate responses as "Correct" or "Incorrect",
+REQ-4: The system shall store feedback for later analysis.
 
 
 # 5. Other Nonfunctional Requirements
 
-### 5.1 High-Level Architecture
-**Client** (Web browser) → **API Gateway** (nginx) → **Backend Processing** (app.py) → **RAG Model **(LangChain + FAISS) → **Textbook Data**.
+### 5.1 Performance Requirements
+* The chatbot must handle up to 100 concurrent users without performance degradation.
+* The average response time must be less than 3 seconds.
 
-### 5.2 Data Flow
-1. A query is entered by the user via the web interface.
-2. The query is submitted to the backend, where LangChain is used to handle it.
-3. FAISS retrieves pertinent sections from the textbook.
-4. The user receives a response that includes a citation back.
+### 5.2 Safety Requirements
+* Regular security checks must be conducted to ensure data safety.
+### 5.3 Security Requirements
+* The system must limit user requests to prevent Denial-of-Service (DoS) attacks.
+* Use Docker Scout for vulnerability scans.
+### 5.4 Software Quality Attributes
+* Availability: 99.9% uptime during the academic year.
+* Reliability: Backup and recovery mechanisms in place.
 
 # 6. Other Requirements
-* The system assumes that the textbook is available in a digital format that can be indexed for document retrieval.
-* Internet access is required for Docker image builds and security scans.
-* GitHub will be used for continuous integration and version control.
+* Compliance with university data protection policies.
+* Use of GitHub for continuous integration and version control.
 
 # 7. Appendices
-* **LangChain:** A framework to integrate language models into applications.
-* **FAISS:** A library for efficient similarity search and clustering of dense vectors.
-* **DoS:** Denial-of-Service attack, which aims to overwhelm a system with excessive requests.
+**Appendix A:** **Glossary**
+* **RAG:** Retrieval-Augmented Generation.
+* **LangChain:** A language processing framework.
+* **FAISS:** A library for fast similarity search.
+
+**Appendix B: Analysis Models**
+* Include diagrams like Data Flow and Layered Architecture.
 
 
-# References
-* [GitHub Repo](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/tree/main)
-* [Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki)
+
 
 
 # Meeting timings
