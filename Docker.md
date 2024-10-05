@@ -218,7 +218,7 @@ If containers are unable to communicate, ensure they are on the same network:
 ```
 docker network ls
 ```
-docker network inspect <network_name>
+![image](https://github.com/user-attachments/assets/8b8ec662-2392-47a8-b18f-48e4d7d5e2a8)docker network inspect <network_name>
 
 Image Build Failing:
 
