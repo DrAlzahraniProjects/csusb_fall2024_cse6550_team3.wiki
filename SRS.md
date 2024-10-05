@@ -154,7 +154,7 @@ REQ-4: The system shall store feedback for later analysis.
 * Include diagrams like Data Flow and Layered Architecture.
 
 
-*  Appendix C:
+**Appendix C:**
 
 ##  Project Data
 
