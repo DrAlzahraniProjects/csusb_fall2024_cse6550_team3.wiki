@@ -147,9 +147,19 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 * Open your web browser and navigate to the target website.
 
+![BSCE 12](https://github.com/user-attachments/assets/d6a88b08-f352-48d5-96ca-816b22fbf2f9)
+
+* After that type any webapp on browser.
+
+![BSCE 13](https://github.com/user-attachments/assets/f9767375-6d3a-48e6-bb53-a093d15baf96)
+
+
 3.View Intercepted Requests:
 
 * Burp Suite will intercept all HTTP(s) requests and display them in the Proxy tab. You can see the request method, URL, headers, and body.
+
+![image](https://github.com/user-attachments/assets/e73cee77-8628-4d5a-b1bd-d754d5b8debf)
+
 
 4.Modify Requests:
 
