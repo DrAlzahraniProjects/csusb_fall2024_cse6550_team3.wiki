@@ -2,10 +2,10 @@
 A free and open-source web application security scanner is called ZAP (Zed Attack Proxy). By simulating different attacks, it aids in the detection of vulnerabilities in online applications.
 
 1. [Installation](#Installation)
-2. [Configuration](ZAP)<br/>
-3. [Implementation](ZAP)<br/>
-4. [Troubleshooting](ZAP)<br/>
-5. [Resources](ZAP)<br/>
+2. [Configuration](#Configuration)
+3. [Implementation](#Implementation)
+4. [Troubleshooting](#Troubleshooting)
+5. [Resources](#Resources)
 
 # Installation 
 ## On MacOS
