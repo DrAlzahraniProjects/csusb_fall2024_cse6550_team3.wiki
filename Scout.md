@@ -74,9 +74,7 @@ Linux: `~/.docker/desktop/settings.json.`
 
 After updating the settings.json file, close and restart Docker Desktop to apply the changes. 
 
-**Reference images**
-![image](https://github.com/user-attachments/assets/c65bb6c2-778c-484a-b4f4-99e2e2d4afcc)
-output on Docker Desktop                                           
+**Reference images**                                          
 
 ![image](https://github.com/user-attachments/assets/bd763b27-c2bd-4c14-a21b-737a8253e134)
 recommendations for base image
@@ -89,6 +87,9 @@ Review each recommendation individually
 
 ![image](https://github.com/user-attachments/assets/7cab99d6-35e4-4220-9962-3f2596bb630e)
 Scan the new version for vulnerabilities
+
+![image](https://github.com/user-attachments/assets/c65bb6c2-778c-484a-b4f4-99e2e2d4afcc)
+output on Docker Desktop 
 
  
 
