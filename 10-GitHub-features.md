@@ -932,9 +932,6 @@ GitHub and GitLab provide multiple merging options:
 
 Select the merge option that best suits your project’s workflow.
 
-### Understanding GitHub Pull requests
-![](https://s3.ap-south-1.amazonaws.com/s3.studytonight.com/tutorials/uploads/pictures/1625208991-.png)
-
 Use Cases:
 
 * Code reviews where team members can provide feedback on proposed changes.
