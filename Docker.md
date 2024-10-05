@@ -150,25 +150,27 @@ List running containers:
 ```
 docker ps
 ```
-Stop a container:
+![image](https://github.com/user-attachments/assets/62cef791-5677-49ac-82e7-fd2a1413d753)Stop a container:
 
 
 ```
 docker stop <container_id>
 ```
-Remove a container:
+![image](https://github.com/user-attachments/assets/6db0e6a5-2f7b-48a8-90c1-a89c76f36ee3)Remove a container:
 ```
 docker rm <container_id>
 ```
-List images:
+![image](https://github.com/user-attachments/assets/815f638c-8669-4faa-ac93-2203208db1f1)List images:
 
 ```
 docker images
 ```
-Remove an image:
+![image](https://github.com/user-attachments/assets/09988cda-67fc-4ff7-903a-5b546f63e7ac)Remove an image:
 ```
 docker rmi <image_id>
 ```
+![image](https://github.com/user-attachments/assets/b7ae28a8-c03d-4cc5-88a7-1a16cd3b536f)
+
 Accessing a Running Container
 To access a shell inside a running container:
 ```
