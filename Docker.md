@@ -40,12 +40,12 @@ sudo apt-get update
 ```
 
 Install Docker using APT:
-⁠```
+```
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
  ⁠
 Verify Installation:
-⁠```
+```
 docker --version
 ```
  ⁠
@@ -53,7 +53,6 @@ Windows:
 Download Docker Desktop from Docker Hub.
 Follow the installer’s instructions.
 Verify Installation:
-
 ```
 docker --version
 ```
@@ -64,7 +63,7 @@ Go to Preferences/Settings > Resources to allocate memory, CPU, and disk space a
 Linux:
 Configure Docker daemon by editing the /etc/docker/daemon.json file.
 Example:
-⁠```
+```
 {
   "log-level": "info",
   "storage-driver": "overlay2",
