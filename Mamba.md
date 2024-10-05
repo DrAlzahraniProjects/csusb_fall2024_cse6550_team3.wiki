@@ -1,172 +1,143 @@
-# Mamba
+# Mamba Dockerfile Documentation
 
 ## Table of Contents
+1. [Installation](#1-installation)
+2. [Configuration](#2-configuration)
+3. [Implementation](#3-implementation)
+4. [Usage](#4-usage)
+5. [Troubleshooting](#5-troubleshooting)
 
-1.  [Installation](#installation)
-2.  [Configuration](#configuration)
-3.  [Implementation](#implementation)
-4.  [Usage](#usage)
-5.  [Troubleshooting](#troubleshooting)
-##  Installation
+---
+
+## 1. Installation
 
 ### Base Image
+The Dockerfile uses `python:3.11-slim` as the base image, which provides a minimal, efficient Python 3.11 environment.
 
-We begin by using *Python 3.11-slim* as the base image to ensure a lightweight container while providing the necessary Python functionalities.
-
+```
 FROM python:3.11-slim
+```
+Slim Version: This is a lightweight version of Python, ideal for production environments where minimizing image size is important.
+System Dependencies
+Before installing Mamba, the Dockerfile installs essential system packages using apt-get:
+
+wget: Used to download Mambaforge.
+bzip2 and ca-certificates: Necessary for downloading and installing tools securely.
+```
+RUN apt-get update && apt-get install -y \
+    wget \
+    bzip2 \
+    ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+```
+Mambaforge Installation
+The Dockerfile installs Mambaforge based on the system's architecture. It checks whether the system is x86_64 or aarch64, downloads the appropriate version, and installs it.
+```
+RUN arch=$(uname -m) && \
+    if [ "${arch}" = "x86_64" ]; then \
+        wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh" -O miniforge.sh; \
+    elif [ "${arch}" = "aarch64" ]; then \
+        wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-aarch64.sh" -O miniforge.sh; \
+    else \
+        echo "Unsupported architecture: ${arch}"; \
+        exit 1; \
+    fi && \
+    bash miniforge.sh -b -p /opt/miniforge && \
+    rm miniforge.sh
+```
+This installs Mambaforge in /opt/miniforge and adds it to the system’s PATH.
+
+2. Configuration
+Environment Variables
+Several environment variables are set to improve the behavior of Python and apt during the build process:
+
+DEBIAN_FRONTEND=noninteractive: Prevents interactive prompts when running apt-get.
+PYTHONUNBUFFERED=1: Ensures that Python output is displayed instantly.
+PYTHONDONTWRITEBYTECODE=1: Prevents Python from writing .pyc files, saving disk space.
+```
 ENV DEBIAN_FRONTEND=noninteractive
-
-### Set Environment Variables
-
-To prevent Python from writing .pyc files and ensure unbuffered output, the following environment variables are set:
-
-```bash
-
 ENV PYTHONUNBUFFERED=1
 ENV PYTHONDONTWRITEBYTECODE=1
 ```
-
-### Install System Dependencies
-
-We install essential system dependencies like wget and nginx to allow file downloads and run the NGINX web server:
-
-```bash
-RUN apt-get update && apt-get install -y wget nginx
+Environment Setup
+The Dockerfile creates a new Mamba environment called team3_env with Python 3.11.
 ```
-### Install Mambaforge
-
-Depending on the system architecture, *Mambaforge* is installed using the appropriate version based on the system architecture:
-```bash
-
-RUN ARCH=$(uname -m) && \
-    if [ "$ARCH" = "x86_64" ]; then \
-        wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh; \
-    elif [ "$ARCH" = "aarch64" ]; then \
-        wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-aarch64.sh; \
-    else \
-        echo "Unsupported architecture: $ARCH" && exit 1; \
-    fi && \
-    bash Mambaforge-Linux-*.sh -b && \
-    rm Mambaforge-Linux-*.sh && \
-    apt-get clean
+RUN mamba create -n team3_env python=3.11 -y
 ```
-This command fetches the correct Mambaforge installer based on system architecture, installs it in batch mode, and removes the installer file.
-## 2. Configuration
+Once the environment is created, the Dockerfile changes the shell so that every subsequent command runs inside the team3_env environment.
 
-### Set Mambaforge in PATH
-
-To make Mambaforge available for all subsequent commands, we add its path to the system’s environment variable:
-
-```bash
-
-
-ENV PATH="/root/mambaforge/bin:$PATH"
 ```
-
-### Create a New Python 3.11 Environment
-
-Using *Mamba, we create a new environment called team3_env with **Python 3.11* and clean up cached package data:
-
-```bash
-
-
-RUN /root/mambaforge/bin/mamba create -n team3_env python=3.11 -y && \
-    /root/mambaforge/bin/mamba clean --all -f -y
+SHELL ["mamba", "run", "-n", "team3_env", "/bin/bash", "-c"]
 ```
-
-We also update the system’s PATH to ensure that commands are executed within the newly created team3_env environment:
-
-```bash
-
-ENV PATH="/root/mambaforge/envs/team3_env/bin:$PATH"
+Adding Conda Environment to PATH
+To ensure that executables from the team3_env environment are available system-wide, the following line is used to add the Conda environment’s bin directory to the system PATH:
 ```
-
-## 3. Implementation
-
-### Activate the Environment
-
-To ensure the environment is activated for any subsequent commands, we append the activation command to the .bashrc file:
-
-```bash
-
-SHELL ["/bin/bash", "-c"]
-RUN echo "source /root/mambaforge/bin/activate team3_env" >> ~/.bashrc
+ENV PATH=/opt/miniforge/envs/team3_env/bin:$PATH
 ```
+Explanation:
 
-### Install Python Packages
+This ensures that binaries (e.g., python, pip, streamlit) from the team3_env environment are available without needing to specify the full path.
+It allows running commands like python app.py or streamlit run directly, without needing to reference /opt/miniforge/envs/team3_env/bin/python.
+3. Implementation
+Setting Up Environment
+Once Mambaforge is installed, the Dockerfile creates a Python 3.11 environment:
+```
+RUN mamba create -n team3_env python=3.11 -y
+```
+This ensures that your application is isolated in a controlled environment, making it easy to manage dependencies.
 
-To install required Python packages into the environment using Mamba, we copy the requirements.txt file into the container and run Mamba:
-
-```bash
-
+Installing Dependencies
+The Dockerfile copies the requirements.txt file into the container and uses Mamba to install the Python packages listed there.
+```
 COPY requirements.txt /app/requirements.txt
-RUN /bin/bash -c "source ~/.bashrc && mamba install --yes --file /app/requirements.txt && mamba clean --all -f -y"
+RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
+Mamba is used here for its faster dependency resolution compared to Conda.
 
-This ensures that the packages listed in requirements.txt are installed in the team3_env environment.
-
-----------
-
-## 4. Usage
-
-### NGINX Setup
-
-We copy the *NGINX* configuration file into the container:
-
-```bash
-
-COPY nginx.conf /etc/nginx/nginx.conf 
+4. Usage
+Building the Docker Image
+To build the Docker image based on the Dockerfile, run the following command:
 ```
+docker build -t my-mamba-app .
+```
+This command will create an image tagged my-mamba-app.
 
-### Streamlit and Exposing Ports
+Running the Container
+Once the image is built, you can run it with the following command:
+```
+docker run -d -p 5003:5003 my-mamba-app
+```
+This command starts the container in detached mode and maps port 5003 of the host to port 5003 of the container (used for Streamlit).
 
-To use *Streamlit* and other services (like Jupyter), we expose the necessary ports:
-
-```bash
-
+Exposed Ports
+Port 5003: Exposes the port for a Streamlit application to the host system.
+```
 EXPOSE 5003
-EXPOSE 6003
 ```
+5. Troubleshooting
+Common Issues
+Unsupported Architecture Error:
 
-This ensures that services run on the appropriate ports, such as *5003* for Streamlit.
+If the architecture is neither x86_64 nor aarch64, the Dockerfile will exit with an error.
+Check the system architecture using uname -m.
+Dependency Issues:
 
-### Running the Application
-
-Finally, we set the entry point to execute the application using Python:
-
-```bash
-
-ENTRYPOINT ["python"]
-CMD ["app.py"]
+If Mamba encounters issues resolving dependencies, ensure that the requirements.txt is correctly formatted and doesn't contain conflicting versions of packages.
+Clean the package cache with:
 ```
-
-The app.py file runs *Streamlit* or any other service configured in the application, ensuring it runs on the appropriate port.
-
-----------
-
-## 5. Troubleshooting
-
-### Mambaforge Installation Issues
-
-If *Mambaforge* installation fails, check the system architecture. *Mambaforge* supports the following architectures:
-
--   *x86_64* for AMD64 systems
--   *aarch64* for ARM-based systems
-
-Make sure your Docker image is built on supported hardware. If you're unsure of the architecture, use the following command inside the Dockerfile to confirm:
-
-```bash
-
-RUN uname -m 
+mamba clean --all -f -y
 ```
+Package Installation Failures:
 
-### Python Packages Not Installing
+If certain packages cannot be installed, check whether they are available from Conda-Forge or in the requirements.txt.
+You can manually search for a package using:
+```
+mamba search <package_name>
+```
+Streamlit Not Running:
 
-If there are issues installing packages from requirements.txt, make sure the file is properly formatted and contains valid package names. You can troubleshoot by entering the container and manually installing the packages:
-
-```bash
-
-docker exec -it <container_name> /bin/bash
-source /root/mambaforge/bin/activate team3_env
-mamba install --yes --file /app/requirements.txt
+Ensure the correct port is exposed and mapped correctly. Check Streamlit configuration and logs to ensure it's running on the specified port.
+You can view container logs using:
+```
+docker logs <container_id>
 ```
