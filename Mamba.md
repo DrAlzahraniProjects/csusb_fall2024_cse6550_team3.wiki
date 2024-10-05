@@ -17,7 +17,7 @@ The Dockerfile uses `python:3.11-slim` as the base image, which provides a minim
 ```
 FROM python:3.11-slim
 ```
-Slim Version: This is a lightweight version of Python, ideal for production environments where minimizing image size is important.
+![image](https://github.com/user-attachments/assets/f08e2793-cd86-4bee-983c-2096aad5c53d)Slim Version: This is a lightweight version of Python, ideal for production environments where minimizing image size is important.
 System Dependencies
 Before installing Mamba, the Dockerfile installs essential system packages using apt-get:
 
@@ -30,6 +30,8 @@ RUN apt-get update && apt-get install -y \
     ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 ```
+![image](https://github.com/user-attachments/assets/3a16d808-6074-4b99-961e-1af2e1b538d5)
+
 Mambaforge Installation
 The Dockerfile installs Mambaforge based on the system's architecture. It checks whether the system is x86_64 or aarch64, downloads the appropriate version, and installs it.
 ```
@@ -45,6 +47,8 @@ RUN arch=$(uname -m) && \
     bash miniforge.sh -b -p /opt/miniforge && \
     rm miniforge.sh
 ```
+![image](https://github.com/user-attachments/assets/c20bc048-e47b-4050-9997-94e6da5ddf2a)
+
 This installs Mambaforge in /opt/miniforge and adds it to the system’s PATH.
 
 2. Configuration
@@ -59,21 +63,29 @@ ENV DEBIAN_FRONTEND=noninteractive
 ENV PYTHONUNBUFFERED=1
 ENV PYTHONDONTWRITEBYTECODE=1
 ```
+![image](https://github.com/user-attachments/assets/b8ddbe1f-7b8a-4db4-9884-93553e40061d)
+
 Environment Setup
 The Dockerfile creates a new Mamba environment called team3_env with Python 3.11.
 ```
 RUN mamba create -n team3_env python=3.11 -y
 ```
+![image](https://github.com/user-attachments/assets/416161b8-fd02-410c-be80-3def15270632)
+
 Once the environment is created, the Dockerfile changes the shell so that every subsequent command runs inside the team3_env environment.
 
 ```
 SHELL ["mamba", "run", "-n", "team3_env", "/bin/bash", "-c"]
 ```
+![image](https://github.com/user-attachments/assets/6d1550fd-a883-4d5d-be64-f136a889859d)
+
 Adding Conda Environment to PATH
 To ensure that executables from the team3_env environment are available system-wide, the following line is used to add the Conda environment’s bin directory to the system PATH:
 ```
 ENV PATH=/opt/miniforge/envs/team3_env/bin:$PATH
 ```
+![image](https://github.com/user-attachments/assets/b07b129f-4e66-4aef-89ca-9202cea84416)
+
 Explanation:
 
 This ensures that binaries (e.g., python, pip, streamlit) from the team3_env environment are available without needing to specify the full path.
@@ -92,6 +104,8 @@ The Dockerfile copies the requirements.txt file into the container and uses Mamb
 COPY requirements.txt /app/requirements.txt
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
+![image](https://github.com/user-attachments/assets/93b44a5e-e622-456e-9862-b0f06c203ad7)
+
 Mamba is used here for its faster dependency resolution compared to Conda.
 
 4. Usage
@@ -100,13 +114,17 @@ To build the Docker image based on the Dockerfile, run the following command:
 ```
 docker build -t team3-app .
 ```
-This command will create an image tagged my-mamba-app.
+![image](https://github.com/user-attachments/assets/fa1c1a26-d4c1-402b-b264-8d3e91f16f27)
+
+This command will create an image tagged team3-app.
 
 Running the Container
 Once the image is built, you can run it with the following command:
 ```
 docker run -d -p 5003:5003 team3-app
 ```
+![image](https://github.com/user-attachments/assets/76c35557-dc8a-44bb-a3bc-44628df8ea27)
+
 This command starts the container in detached mode and maps port 5003 of the host to port 5003 of the container (used for Streamlit).
 
 Exposed Ports
