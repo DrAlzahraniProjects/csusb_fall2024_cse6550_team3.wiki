@@ -800,16 +800,13 @@ Use Cases:
 * Using templates to standardize issue reporting.
 * Example: A user discovers a bug in the application and creates an issue with a detailed description and steps to reproduce the error. The development team can then prioritize and assign the issue accordingly.<br/>
 
-### GitHub issues: The what,why and how ?
-![](https://www.7pace.com/wp-content/uploads/2022/06/01_Image_Track-Issues-scaled.jpg)<br>
-
 Learn More about issues: [Issues](https://docs.github.com/en/issues)
 ```bash
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 ```
 
-## PullRequests
+## Pull Requests
 ###
 Pull requests (PRs) are a core component of collaboration on GitHub. When a developer wants to propose changes to a repository, they create a pull request. This allows team members to review the changes, leave comments, and discuss the implementation before merging the code into the main branch. PRs also track the history of discussions and changes, making it easier to understand why specific decisions were made.
 
