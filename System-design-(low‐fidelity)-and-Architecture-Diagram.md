@@ -14,6 +14,11 @@
 
 ![Screenshot (44)](https://github.com/user-attachments/assets/c2fc4e03-79e8-43bb-a1ed-ebcac16ad858)
 
+Figma Link:
+``` bash
+https://www.figma.com/board/620mEbYJUWnsnXYpv1sPMI/Untitled?node-id=0-1&node-type=canvas&t=6sifGnHcdFBDIpbl-0
+```
+
 Description: 
 
 - Frontend (Streamlit): Represents the user interface where users submit queries
