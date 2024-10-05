@@ -1,7 +1,7 @@
 ## Table of Contents
 
-1. [Low-fidelity diagram](#Low-fidelitydiagram)
-2. [Architecture diagrams](#Architecturediagrams)
+### 1. [Low-fidelity diagram](#Low-fidelitydiagram)
+### 2. [Architecture diagrams](#Architecturediagrams)
 
 # Low-fidelity diagram:
 
@@ -11,7 +11,8 @@
 
 
 # **Architecture diagrams**
-![image](https://github.com/user-attachments/assets/363ccee9-19a5-4902-9caf-6bdb054a8172)
+
+![Screenshot (44)](https://github.com/user-attachments/assets/c2fc4e03-79e8-43bb-a1ed-ebcac16ad858)
 
 Description: 
 
