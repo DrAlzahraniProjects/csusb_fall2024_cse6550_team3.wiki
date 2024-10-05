@@ -26,6 +26,7 @@ You can directly create a Github Codespace by navigating to its codespaces page 
 * Choose a branch and click New Codespace. Within seconds, a new environment will be ready with your project preloaded.<br>
 
 **You can also create a codespace from the gihub. follow the below steps**
+
 Step 1: Login to your github account.
 First, login to your github account by using the appropriate authentication option.
 
