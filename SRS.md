@@ -1,69 +1,53 @@
 # Software Requirements Specification
-for ***SE textbook chatbot***
+for 
+
+***SE textbook chatbot***
 
 Prepared by
 
 ***Group Name***: - [csusb_fall2024_cse6550_team3](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3)
-## Prepared by
 
-| Name           | Student   | E-mail                  |
-|----------------|-----------|-------------------------|
-|   Kollipara, Ritesh Chowdary | 008764724 | 008764724@coyote.csusb.edu|
-|   Kommuri, Aneela | 008459523 | 008459523@coyote.csusb.edu|
-|   Kunchala, Pavan Kumar Reddy | 008436851 | 008436851@coyote.csusb.edu|
-|   Ladanyi, Fruzsina | 008455051 | 008455051@coyote.csusb.edu |
-|   Maddu, Ganesh Krishna Mohan | 008771081 | 008771081@coyote.csusb.edu |
-|   Mangireddygari Prakash | 008742429 | 008742429@coyote.csusb.edu |
-|   Muthavarapu, Parameswara Teja | 008444989 |008444989@coyote.csusb.edu |
-|   Nallagopu, Vamsi Kishore | 008743690 | 008743690@coyote.csusb.edu |
-|   Nandipati, Sumanth  | 008779661 |008779661@coyote.csusb.edu |
-|   Nandipati, Trinath Reddy | 008476956 | 008476956@coyote.csusb.edu|
-|   Navapara, Kaushalkumar Vipulbhai | 008492413 | 008492413@coyote.csusb.edu |
-|   Parab, Purav Prakash| 008418118 | 008418118@coyote.csusb.edu |
-|   Pilli, Durga Prakash| 008775215 |008775215@coyote.csusb.edu |
-|   Rajandla, Thrinethra Reddy | 008443494 | 008443494@coyote.csusb.edu |
-|   Ramidevi, Pavan Kalyan | 008732939 | 008732939@coyote.csusb.edu |
+
+
 
 ***Instructor***: - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
 
 ***Course***: - CSE 6550: Software Engineer Concepts - Fall 2024 
 
-## Contents
+## Table of Contents
 - [1 Introduction](#1-introduction)
 - [2 Overall Description](#2-overall-description)
-- [3 Specific Requirements](#3-specific-requirements)
-- [4 Other Non-functional Requirements](#4-other-non-functional-requirements)
-- [5 Validation and Verification](#5-Validation-and-Verification)
-- [Appendix - Group Log](#appendix---group-log)
+- [3 External Interface Requirements](#3-External-Interface-Requirements)
+- [4 System Features](#4-System-Features)
+- [5 Other Nonfunctional Requirements](#5-Other-Nonfunctional-Requirements)
+- [6 Other Requirements](#6-Other-Requirements)
+- [7 Appendices](#7-Appendices)
+
 
 --- 
 # 1. Introduction
 
 ### 1.1 Purpose
-Outlining the prerequisites for the creation of a textbook chatbot is the aim of this Software Requirements Specification (SRS) document. Users can ask questions about the textbook "Software Engineering: A Practitioner's Approach" and receive assistance from this chatbot. The goal of the chatbot is to serve as an instructional aid by offering data and references from the textbook. It can also be used to highlight important subjects and provide citations for its answers.
+This SRS outlines the prerequisites for developing the SE Textbook Chatbot. The chatbot will assist users in querying and retrieving information from the textbook "Software Engineering: A Practitioner's Approach." It serves as a learning aid by providing data, citations, and relevant textbook references to aid users in studying software engineering topics.
 
-### 1.2 Scope
-The Textbook Chatbot will:
+### 1.2 Document Conventions
+This document follows IEEE standards for software documentation. All functional requirements are given unique identifiers such as REQ-1, REQ-2, etc.
 
-* Permit users to post questions about software engineering subjects that are covered in the course material.
-* Provide responses that allude to particular sections of the text book.
-* Keep track of and present data on feedback, accuracy, and user involvement.
-* operate in a Dockerized environment and be reachable online.
-* possess mechanisms to prevent users from abusing the server's resources.
+### 1.3 Intended Audience and Reading Suggestions
+The SRS is intended for developers, testers, project managers, and users of the SE Textbook Chatbot. Developers should pay close attention to Sections 3 and 4 for detailed functional and non-functional requirements. Testers may focus on Section 5 for performance and security requirements.
 
-### 1.3 Definitions, Acronyms, and Abbreviations
-* **RAG (Retrieval-Augmented Generation):** A chatbot architecture that retrieves external information to generate answers.
-* **Docker:** A tool for creating and running containers to deploy applications.
-* **UI:** User Interface.
-* **NLP:** Natural Language Processing, a field of AI that deals with the interaction between computers and human languages.
-* **API:** Application Programming Interface, a set of functions and procedures for building software.
+### 1.4 Product Scope
+The SE Textbook Chatbot is designed to interact with students and teachers by providing textbook references in response to their questions. It operates within a Dockerized environment, accessible through a web interface.
 
+### 1.5 References
+* [GitHub Repo](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/tree/main)
+* [Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki)
 
 
 # 2. Overall Description
 
 ### 2.1 Product Perspective
-An independent web service called Textbook Chatbot responds to inquiries using a Retrieval-Augmented Generation (RAG) paradigm. It will use GitHub for version control and Docker for deployment. Security features will be incorporated into the chatbot to guard against misuse and guarantee efficient operation.
+The chatbot is an independent web service that employs a Retrieval-Augmented Generation (RAG) architecture for answering questions. It is Dockerized and integrates with GitHub for version control.
 
 ### 2.2 Product Features
 * **Query Answering:** The chatbot can answer questions from users by retrieving relevant information from the textbook.
@@ -72,70 +56,40 @@ An independent web service called Textbook Chatbot responds to inquiries using a
 * **Usage Statistics:** The chatbot tracks user questions, response times, accuracy rates, and feedback over time.
 * **Resource Usage Limits:** Prevents DoS attacks by limiting users to 10 questions per minute.
 
-### 2.3 User Characteristics
+### 2.3 User Classes and Characteristics
 The following are this system's main users:
 
 * **Students:** Looking for information to aid in their learning relating to the textbook.
 * **Teachers:** Making use of the chatbot to help with homework assignments and textbook references.
 
-### 2.4 Constraints
-* The chatbot must provide answers within 3 seconds.
-* Users will be restricted to asking 10 questions per minute.
-* All data will be contained within a Docker container and hosted on a university web server.
+### 2.4 Operating Environment
+The system will run on university servers using Docker containers. The frontend interface is built with Streamlit, and backend functionalities utilize LangChain and FAISS for text retrieval.
 
+### 2.5 Design and Implementation Constraints
+The system must handle up to 100 concurrent users, with a response time of less than 3 seconds. The chatbot must also comply with OWASP security standards.
+### 2.6 User Documentation
+Users will have access to an online manual covering how to interact with the chatbot and rate responses.
+### 2.7 Assumptions and Dependencies
+* The textbook is available in a digital format.
+* The system requires internet access for deployment and updates.
 
+# 3. External Interface Requirements
 
+### 3.1 User Interfaces
+The chatbot interface will allow users to enter text-based queries and rate responses. The admin dashboard will display statistics on chatbot performance and user engagement.
 
-# 3. Specific Requirements
+### 3.2 Hardware Interfaces
+The chatbot will be hosted on cloud or university servers, with standard specifications for handling the processing load.
 
-### 3.1 Functional Requirements
-* **User Interface (UI):**
+### 3.3 Software Interfaces
+The chatbot will interface with:
 
-> * The chatbot will have a simple UI that resembles popular chat interfaces like ChatGPT.
-> * The UI must include two feedback icons for users to rate the response as correct or incorrect.
-* **Backend Processing:**
+* **Docker** for containerization.
+* **LangChain** for query processing.
+* **FAISS** for document indexing.
+### 3.4 Communication Interfaces
+The system communicates via HTTP, using standard APIs for request handling.
 
-> * The system must retrieve relevant content from the textbook to generate responses.
-> * Implement LangChain to handle complex query processing and FAISS for fast document indexing.
-* **Citation and Highlighting:**
-
-> * When answering questions, the chatbot must provide citations with references to the textbook and highlight the relevant part of the content.
-* **Security:**
-
-> * Limit the number of queries per minute to prevent DoS attacks.
-> * Implement scanning for security vulnerabilities using Burp Suite Community Edition (BSCE) and Zed Attack Proxy (ZAP).
-* **Statistics and Metrics:**
-
-> * Track the following statistics and display them in the admin dashboard:
-> * Number of questions asked per user.
-> * Number of correct vs incorrect responses.
-> * Average response time.
-> * User satisfaction ratings.
-> * Common topics or keywords.
-> * Overall chatbot performance and feedback trends.
-
-
-
-
-### 3.2 Non-Functional Requirements
-* **Performance:**
-
-> * The chatbot must respond to user queries within 3 seconds.
-> * The system must handle up to 100 concurrent users without performance degradation.
-* **Security:**
-
-> * Use Docker Scout to scan the Docker image for vulnerabilities.
-> * Ensure that the application follows OWASP guidelines to prevent common vulnerabilities such as SQL injection and Cross-Site Scripting (XSS).
-* **Reliability and Availability:**
-
-> * The chatbot must be available 99.9% of the time during the academic year.
-> * Implement a backup and recovery process to handle system failures.
-* **Maintainability:**
-
-> * The codebase should be well-documented using Python docstrings and comments.
-> * Regular updates and patches must be applied to keep the software secure and up to date.
-
-### 3.3 System Models
 
 #### 3.3.1 Data Flow Diagram
 
@@ -154,7 +108,7 @@ https://www.plantuml.com/plantuml/png/TLHDRzim3BtxLt0vT2s6OlSTXcRDnm8aHUQqs5cHsL
 ![ Layered architecture diagram](https://www.plantuml.com/plantuml/png/TLHDRzim3BtxLt0vT2s6OlSTXcRDnm8aHUQqs5cHsLYeBNcYl3OhzjydAYPgnsjlV2IjznvVSqD1-T3MLVQXm4TZ4VBvxVtqRhcUWwuKKPPzXAr7GXjKCCx2MXtHPszJat5t0eg6IwyPnBzFy1FtyCsxPqBV8RUb2diNu67L0G-n1olRj04MpjSTcYCrpXB2p51JgMFsbubDcwOo-XrUmwRGwgElPnpMxc1qXzsjjp2t1sFndC4IBVhJ1oxpwH8shi3ggiz-XqJStYYh3bYZ3ObknFrlet5CTT18D0KHYjFj2fOguBCw2jA64cqGBHS9SDxyIRMGZYkmDhK9nXxWSkPsyIukeEOPuHnb7xXz4QLO4voFXJYZT9asSomCVTvWhIE2nTL9q4m5DLRJeI8bbQ9ZDuTxV8bkkoV8iN74xucanVJ729Gy1FGgiORlXdhj-KliM5MnGtHYbMELFA3ID9GDSdXz_NMGW2_ilIq8Mdx5SEeccGp8WjmY3aVpD18XWR8566RLU0m4lrhq1ccIoJ0lidBUMc3G9HHSFNfNWnUDQOEdpj_9CRJUGX2hUBV_xP4ABe-mRybO98AAavmueYsLZJk-Y-zOdXZKDqJ64VPAFq5moQ19-fyh2iEZgk8R3sypSdiWYYyvZkqWel_tBmPK3lJs5AWUpMZZJQJDlsF_0000)
 
 
-# 4. External Interface Requirements
+# 4. System Features
 
 ### 4.1 User Interface
 * A text input box on a web interface where users can type queries.
@@ -170,7 +124,7 @@ https://www.plantuml.com/plantuml/png/TLHDRzim3BtxLt0vT2s6OlSTXcRDnm8aHUQqs5cHsL
 * **LangChain** and **FAISS** for text retrieval and document processing.
 
 
-# 5. System Design Diagrams
+# 5. Other Nonfunctional Requirements
 
 ### 5.1 High-Level Architecture
 **Client** (Web browser) → **API Gateway** (nginx) → **Backend Processing** (app.py) → **RAG Model **(LangChain + FAISS) → **Textbook Data**.
@@ -181,12 +135,12 @@ https://www.plantuml.com/plantuml/png/TLHDRzim3BtxLt0vT2s6OlSTXcRDnm8aHUQqs5cHsL
 3. FAISS retrieves pertinent sections from the textbook.
 4. The user receives a response that includes a citation back.
 
-# 6. Assumptions and Dependencies
+# 6. Other Requirements
 * The system assumes that the textbook is available in a digital format that can be indexed for document retrieval.
 * Internet access is required for Docker image builds and security scans.
 * GitHub will be used for continuous integration and version control.
 
-# 7. Glossary
+# 7. Appendices
 * **LangChain:** A framework to integrate language models into applications.
 * **FAISS:** A library for efficient similarity search and clustering of dense vectors.
 * **DoS:** Denial-of-Service attack, which aims to overwhelm a system with excessive requests.
