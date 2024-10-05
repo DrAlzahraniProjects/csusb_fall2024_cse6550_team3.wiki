@@ -98,14 +98,14 @@ Mamba is used here for its faster dependency resolution compared to Conda.
 Building the Docker Image
 To build the Docker image based on the Dockerfile, run the following command:
 ```
-docker build -t my-mamba-app .
+docker build -t team3-app .
 ```
 This command will create an image tagged my-mamba-app.
 
 Running the Container
 Once the image is built, you can run it with the following command:
 ```
-docker run -d -p 5003:5003 my-mamba-app
+docker run -d -p 5003:5003 team3-app
 ```
 This command starts the container in detached mode and maps port 5003 of the host to port 5003 of the container (used for Streamlit).
 
