@@ -12,7 +12,7 @@
 
 ## Architecture diagram:
 
-![Screenshot (44)](https://github.com/user-attachments/assets/c2fc4e03-79e8-43bb-a1ed-ebcac16ad858)
+![Screenshot (63)](https://github.com/user-attachments/assets/fd7a43f9-c72e-4371-90c0-f08b8c8bc47f)
 
 Figma Link:
 ``` bash
