@@ -76,20 +76,42 @@ After updating the settings.json file, close and restart Docker Desktop to apply
 
 **Reference images**                                          
 
-![image](https://github.com/user-attachments/assets/bd763b27-c2bd-4c14-a21b-737a8253e134)
-recommendations for base image
+![image](https://github.com/user-attachments/assets/42be5b39-e62e-4da6-b24c-5312080578ee)
+This is how home page looks like and give a click on the images section on left side
 
-![image](https://github.com/user-attachments/assets/af09201c-4f69-48f6-8c8c-465a6027b459)
-Refreshing or updating base images according to our needs
+![image](https://github.com/user-attachments/assets/b9887342-f347-4b36-a76c-2e766a320558)
+After selecting the respective project from home page make sure you are on the same way and start analyzing the image
 
-![image](https://github.com/user-attachments/assets/d788c481-9286-4a6d-8d38-739abd8a40fb)
-Review each recommendation individually
+![image](https://github.com/user-attachments/assets/6616d14e-cbd3-40ab-ae44-e3d3e823daa4)
 
-![image](https://github.com/user-attachments/assets/7cab99d6-35e4-4220-9962-3f2596bb630e)
-Scan the new version for vulnerabilities
+![image](https://github.com/user-attachments/assets/6b991528-5cbd-40df-8c57-ce04e3f3ee3b)
 
-![image](https://github.com/user-attachments/assets/c65bb6c2-778c-484a-b4f4-99e2e2d4afcc)
-output on Docker Desktop 
+If you are facing errors go through this 
+![image](https://github.com/user-attachments/assets/bd1d044b-8783-4896-b9fe-793c89d92f0c)
+
+Check logs 
+![image](https://github.com/user-attachments/assets/1eae8db4-f387-4994-bce9-df43bff16a71)
+
+You will get recommended changes here 
+![image](https://github.com/user-attachments/assets/64d3baee-18e0-4215-8115-c5134d29ea03)
+
+check for number of images
+![image](https://github.com/user-attachments/assets/6f947fb1-e723-4038-9ed2-63578d02ca3d)
+
+Check for vulnerabilities
+![image](https://github.com/user-attachments/assets/bee35b71-60af-48c4-91fd-8e3ffd70bca6)
+
+Check for the number of packages 
+![image](https://github.com/user-attachments/assets/1072add2-8a21-4866-961d-f1d1f40e2706)
+
+needed fixes are shown in the above pictures 
+
+
+
+
+
+
+
 
  
 
