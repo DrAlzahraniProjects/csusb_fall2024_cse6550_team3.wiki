@@ -75,15 +75,16 @@ Step 6: Now just follow these steps carefully.
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
 
 
-![](https://private-user-images.githubusercontent.com/180589089/373609882-8fad98ae-0348-4864-b608-55bd6c9a6c66.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgwMzkyMTAsIm5iZiI6MTcyODAzODkxMCwicGF0aCI6Ii8xODA1ODkwODkvMzczNjA5ODgyLThmYWQ5OGFlLTAzNDgtNDg2NC1iNjA4LTU1YmQ2YzlhNmM2Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwNFQxMDQ4MzBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kYzI3OThjZTY5ODRhNmY5MmE3ZWJhYzIxMmUwYTdkYWQ0YzhiMTIzMjRiNGFjZmNlYzY4ZWY5ZGYzMDU2ODhiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.3akoBFxnblyQ79XpDou0AB2hUQ28-UmVd83wgCYxAu8)<br>
-
 Key Benefits:
 
 * Free hosting for static websites.
 * Easy integration with GitHub repositories.
 * Simple setup and customization options.
+* Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages).
 
-Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages)
+Below attached is the  screenshot for the pages created in my project.
+
+
 ```bash
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
