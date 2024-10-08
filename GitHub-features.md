@@ -11,7 +11,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 6. [Projects](#Projects)
 7. [Discussions](#Discussions)
 8. [Issues](#Issues)
-9. [Pull Requests](#PullRequests)
+9. [Pull Requests](#Pull-Requests)
 
 ## Pages
 Role : Host project website
