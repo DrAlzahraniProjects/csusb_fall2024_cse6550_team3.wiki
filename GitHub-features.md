@@ -6,7 +6,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 1. [Pages](#Pages)
 2. [Wiki](#Wiki)
 3. [GitHub Copilot](#GitHub-Copilot)
-4. [Copilot X](#CopilotX)
+4. [Copilot X](#Copilot-X)
 5. [Actions](#Actions)
 6. [Projects](#Projects)
 7. [Discussions](#Discussions)
@@ -199,7 +199,7 @@ GitHub Copilot includes a suite of features.
 
 Copilot is available:
 
-![](https://private-user-images.githubusercontent.com/180589089/374466228-c4565484-f238-4d77-9e47-7cf8002a20c6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzUwMDEsIm5iZiI6MTcyODM3NDcwMSwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDY2MjI4LWM0NTY1NDg0LWYyMzgtNGQ3Ny05ZTQ3LTdjZjgwMDJhMjBjNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwODA1MDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hOWZhZWM1M2VmYTI1YTFlNDdmMWQwNDMyMmYwZDBlZmQ2ZjIzODZjMGY0MzJhM2NlODM0Nzg2ODFjYzczY2NiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.T90QO1VluwAbVYiS6BC_joRe4jS12b-W63YHlvek2lA)
+![](https://private-user-images.githubusercontent.com/180589089/374471862-30a71328-36b8-4f9f-b2a4-24553076c4b9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzU5OTMsIm5iZiI6MTcyODM3NTY5MywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDcxODYyLTMwYTcxMzI4LTM2YjgtNGY5Zi1iMmE0LTI0NTUzMDc2YzRiOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwODIxMzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01ZjMwZjZjZGZkYmJmYmE2NDJhMTIyNzY5YjAzN2UwNzM3NzJkOTcxZDZiMjAyNWNkMDc4NDM2NmQzMDY4MGZjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Abj7Axfp-idVdQYUzjczOgpCILvVMZVsvQtdFtQgiBY)
 
 * In your IDE.
 * In GitHub Mobile, as a chat interface.
@@ -212,23 +212,19 @@ Prerequisites
 * One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
 * Basic familiarity with using plugins/extensions in your preferred IDE.
 
-### Installing GitHub Copilot
+****Installing GitHub Copilot****
 1. Visual Studio Code:
-
 * Open the Extensions view (Ctrl+Shift+X).
 * Search for “GitHub Copilot”.
 * Click “Install” to add GitHub Copilot to your IDE.<br>
 
-### Enabling GitHub Copilot in Your IDE
-After installing, sign in to your GitHub account through the IDE when prompted
-
+****Enabling GitHub Copilot in Your IDE****
+After installing, sign in to your GitHub account through the IDE when prompted.
 * Authorize GitHub Copilot to access your GitHub account and repositories.
 * Enable Copilot by following the setup prompts within the IDE.
 
-### Using GitHub Copilot
-**Basic Usage**
-GitHub Copilot operates within your IDE as a coding assistant.
-
+****Using GitHub Copilot****
+* GitHub Copilot operates within your IDE as a coding assistant.
 * As you type, Copilot will suggest code snippets inline.
 * You can cycle through suggestions using arrow keys and accept a suggestion by pressing Tab.
 
