@@ -167,7 +167,7 @@ Learn More about wiki: [Wiki](https://docs.github.com/en/communities/documenting
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki
 ```
 
-## GitHubCopilot
+## GitHub Copilot
 GitHub Copilot is an AI-powered code completion tool developed by [GitHub ](https://www.geeksforgeeks.org/introduction-to-github/)and OpenAI. It acts as a coding assistant, capable of suggesting code snippets, entire functions, and even documentation based on natural language prompts and the code context within your editor.<br>
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20240911101837/fff.jpg)<br>
