@@ -3,133 +3,15 @@
 GitHub has become an essential platform for developers and teams, providing a collaborative environment to manage projects efficiently. With a rich set of features designed to enhance productivity and streamline workflows, GitHub caters to both individual developers and large organizations. From code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code. Here’s a look at ten key features that make GitHub a powerful tool for software development.
 
 ## Features
-1. [Codespace](#Codespace) 
-2. [Pages](#Pages)
-3. [Wiki](#Wiki)
-4. [GitHub Copilot](#GitHubCopilot)
-5. [Copilot X](#CopilotX)
-6. [Actions](#Actions)
-7. [Projects](#Projects)
-8. [Discussions](#Discussions)
-9. [Issues](#Issues)
-10. [Pull Requests](#PullRequests)
-
-## Codespace
-Codespace provides a cloud-based development environment for managing, developing, and testing software projects. It integrates GitHub, Visual Studio Code, and various extensions to streamline development workflows.
-### Creating your codespace
-
-You can directly create a Github Codespace by navigating to its codespaces page and then create by selecting an existing template or repository.
-
-*To Create a Github Codespaces from repository, follow the below steps*
-* Navigate to your GitHub repository.
-* Click on the Code button, then the Codespaces tab.
-* Choose a branch and click New Codespace. Within seconds, a new environment will be ready with your project preloaded.<br>
-
-**You can also create a codespace from the gihub. follow the below steps**
-
-Step 1: Login to your github account.
-First, login to your github account by using the appropriate authentication option.
-
-Step 2: Navigate to codespace page.
-After login, Navigate to codespace page. you can find the codespace page in a side navigation bar.
-
-Step 3: Create a new codespace.
-Create a new codespace by clicking on the right side top button. You can also choose any template to create a codespace.<br>
-
-![](https://media.geeksforgeeks.org/wp-content/uploads/20240824150015/1-create.png)
-
-Step 4: codespace workpage.
-Now, It will display a VS Code UI from where you can write your code. It will provide you all the options that is provided by the VS Code.<br>
-
-![](https://media.geeksforgeeks.org/wp-content/uploads/20240824150319/2-codespace.png)
-
-### Accessing a Codespace from GitHub
-Once you have the prerequisites ready, follow these steps to create or access a Codespace:
-
-1. Login to GitHub:
-
-* Visit [github.com](https://github.com/) and sign in with your credentials.<br>
-
-2. Navigate to the Repository:
-
-* From the GitHub homepage, go to the repository where the Codespace is available.
-* You can either search for the repository in the search bar or find it in your list of repositories.
-3. Open the Codespace Menu:
-
-* On the repository's main page, click the green Code button located near the top right.
-* From the dropdown, select the Codespaces tab.
-* You’ll see a list of available Codespaces (if any exist) or the option to create a new one.<br>
-
-4. Create a New Codespace:
-
-* Click on Create Codespace on Main (or any other branch you want to work on). GitHub will start provisioning a new Codespace.
-* This process may take a minute or two as the environment is created and your repository is cloned into the new Codespace.<br>
-
-### Exploring the Codespace
-Once your Codespace is ready, you will be automatically taken into the Visual Studio Code interface within your web browser. Here’s a quick tour of the environment.
-
-* Explorer Panel: On the left side, you’ll see the project’s file structure, just like in a local VS Code setup.
-* Terminal Access: The integrated terminal is at the bottom. Use this to run commands, build your project, or interact with the environment.
-* Extensions: All pre-installed extensions for the project are listed in the Extensions panel (typically on the left sidebar). If any important extensions are missing, you can install them here.
-* Source Control: The Source Control view lets you manage git operations (commits, branches, pulls, pushes) directly in Codespace.<br>
-
-### Cloning the Repository 
-If you need to re-clone the repository (e.g., working on a different branch), follow these steps:
-
-* Open the Command Palette: Press Ctrl+Shift+P (Windows/Linux) or Cmd+Shift+P (Mac) to open the VS Code Command Palette.
-* Search for Git Clone: Type Git: Clone and select the option.
-* Provide the Repository URL: Enter the URL of the repository and choose a location in the Codespace to clone it.
-* Open the Folder: Once cloned, open the folder to start working.<br>
-
-### Running the Project
-
-Each project may have different steps for running or testing the code. Here’s a general guide to get started:
-
-1. Install Dependencies:
-
-* Open the terminal in the Codespace by selecting Terminal > New Terminal from the top menu.
-* If your project uses a package manager (like npm, pip, or yarn), run the following command to install the necessary dependencies:
-* For Node.js: npm install
-* For Python: pip install -r requirements.txt
-* For Ruby: bundle install<br>
-
-2. Run the Application:
-
-* Depending on the project type, use the appropriate command to start the application.
-* For example:
-* Node.js: npm start
-* Python (Flask/Django): python app.py or python manage.py runserver
-* React: npm start
-* Docker: docker-compose up<br>
-
-3. View in Browser:
-
-* If your application runs on a web server (like a React app or a Flask backend), Codespace automatically forwards the ports and provides a URL to view the running application.
-* You can click on the Ports tab at the bottom and then click the link to view the app in a browser.<br>
-
-### Using Git in Codespaces
-Codespace comes with Git pre-installed, so you can manage your project’s source code versioning right within the environment. Here’s how:
-
-1. Check the Git Status:
-* In the terminal, run git status to check the state of your files.
-2. Commit Changes:
-* Stage the changes: git add .
-* Commit the changes: git commit -m "Description of the change"
-3. Push to GitHub:
-* Push the changes to the remote repository: git push origin <branch-name>
-4. Pull New Changes:
-* To update your Codespace with the latest code, run: git pull origin <branch-name><br>
-
-### Stopping or Deleting a Codespace
-* When you’re done with your work for the day, you can stop or delete your Codespace to save resources.
-Stopping the Codespace:
-
-1. From the Codespace interface, click the Codespaces tab in the GitHub repository view.
-2. Find your active Codespace and click Stop.
-Deleting the Codespace:
-
-1. To delete a Codespace, navigate to your [GitHub Codespaces dashboard](https://github.com/codespaces).
-2. Find the Codespace you wish to delete, click the three dots (...), and select Delete Codespace.
+1. [Pages](#Pages)
+2. [Wiki](#Wiki)
+3. [GitHub Copilot](#GitHubCopilot)
+4. [Copilot X](#CopilotX)
+5. [Actions](#Actions)
+6. [Projects](#Projects)
+7. [Discussions](#Discussions)
+8. [Issues](#Issues)
+9. [Pull Requests](#PullRequests)
 
 ## Pages
 GitHub Pages allows users to create and host static websites directly from their repositories. This is particularly useful for project documentation, portfolios, or blogs. You can choose from various themes and customize the layout, making it easy to showcase your work.
