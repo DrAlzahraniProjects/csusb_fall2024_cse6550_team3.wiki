@@ -14,87 +14,31 @@ GitHub has become an essential platform for developers and teams, providing a co
 9. [Pull Requests](#PullRequests)
 
 ## Pages
-GitHub Pages allows users to create and host static websites directly from their repositories. This is particularly useful for project documentation, portfolios, or blogs. You can choose from various themes and customize the layout, making it easy to showcase your work.
+Role : Host project website
 
-### Creating a repository for your site
-You can either create a repository or choose an existing repository for your site.
+GitHub Pages allows you to host static websites directly from your GitHub repositories. This means you can showcase your projects, create documentation or build personal websites without needing a separate hosting service.
 
-If you want to create a GitHub Pages site for a repository where not all of the files in the repository are related to the site, you will be able to configure a publishing source for your site. For example, you can have a dedicated branch and folder to hold your site source files, or you can use a custom GitHub Actions workflow to build and deploy your site source files.
+**Steps to Host website on GitHub**
 
-If the account that owns the repository uses GitHub Free or GitHub Free for organizations, the repository must be public.
+Step 1:  Create/ Sign into your GitHub account
 
-If you want to create a site in an existing repository, skip to the "[Creating your site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-your-site)" section.
+Step 2:  Create a new GitHub Repository
 
-1. In the upper-right corner of any page, select +, then click New repository.<br>
+* Go into your dashboard and find a “New Repository” button. Click on it to create a new repository and name it whatever you want and in description you can give some information about your repository.<br>
 
-![](https://docs.github.com/assets/cb-29762/mw-1440/images/help/repository/repo-create-global-nav-update.webp)<br>
-
-2. Use the Owner dropdown menu to select the account you want to own the repository.<br>
-
-![](https://docs.github.com/assets/cb-26656/mw-1440/images/help/repository/create-repository-owner.webp)<br>
-
-3. Type a name for your repository and an optional description. If you're creating a user or organization site, your repository must be named <user>.github.io or <organization>.github.io. If your user or organization name contains uppercase letters, you must lowercase the letters. For more information, see "[About GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)."<br>
-
-![](https://docs.github.com/assets/cb-48480/mw-1440/images/help/pages/create-repository-name-pages.webp)
-
-4. Choose a repository visibility. For more information, see "[About repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility)."
-
-5. Select Initialize this repository with a README.
-
-6. Click Create repository.
-
-### Creating your site
-Before you can create your site, you must have a repository for your site on GitHub. If you're not creating your site in an existing repository, see "[Creating a repository for your site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-a-repository-for-your-site)."
-
-Warning: GitHub Pages sites are publicly available on the internet, even if the repository for the site is private (if your plan or organization allows it). If you have sensitive data in your site's repository, you may want to remove the data before publishing. For more information, see "[About repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility)."
-
-1. On GitHub, navigate to your site's repository.
-
-2. Decide which publishing source you want to use. For more information, see "[Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)."
-
-3. Create the entry file for your site. GitHub Pages will look for an index.html, index.md, or README.md file as the entry file for your site.
-
-If your publishing source is a branch and folder, the entry file must be at the top level of the source folder on the source branch. For example, if your publishing source is the /docs folder on the main branch, your entry file must be located in the /docs folder on a branch called main.
-
-If your publishing source is a GitHub Actions workflow, the artifact that you deploy must include the entry file at the top level of the artifact. Instead of adding the entry file to your repository, you may choose to have your GitHub Actions workflow generate your entry file when the workflow runs.
-
-4. Configure your publishing source. For more information, see "[Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)."
-
-5. Under your repository name, click  Settings. If you cannot see the "Settings" tab, select the  dropdown menu, then click Settings.<br>
-
-![](https://docs.github.com/assets/cb-28260/mw-1440/images/help/repository/repo-actions-settings.webp)<br>
-
-6. In the "Code and automation" section of the sidebar, click  Pages.
-
-7. To see your published site, under "GitHub Pages", click  Visit site.<br>
-
-![](https://docs.github.com/assets/cb-81119/mw-1440/images/help/pages/click-pages-url-to-preview.webp)<br>
-
-8. Your GitHub Pages site is built and deployed with a GitHub Actions workflow. For more information, see "[Viewing workflow run history](https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/viewing-workflow-run-history)".
-
-* You can add more pages to your site by creating more new files. Each file will be available on your site in the same directory structure as your publishing source. For example, if the publishing source for your project site is the gh-pages branch, and you create a new file called /about/contact-us.md on the gh-pages branch, the file will be available at https://<user>.github.io/<repository>/about/contact-us.html.
-
-### Steps to Host website on GitHub
-Step 1:  Create/ Sign into your GitHub account. 
-Step 2  Create a new GitHub Repository
-Go into your dashboard and find a “New Repository” button. Click on it to create a new repository and name it whatever you want and in description you can give some information about your repository.<br>
-
-![](https://media.geeksforgeeks.org/wp-content/uploads/20220326002134/screencapturegithubnew20220326001723-256x300.png)<br>
+![](https://blogs.siliconorchid.com/images/newbie-coder/git-series/creating-new-repo-using-github/github-repo-details.png)
 
 Step 3: Now we have to clone this repo on our local system, so for that click on the code and copy the url of this repository.<br>
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/20220326003917/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x246.png)<br>
-
 Step 4: Now open git bash or any terminal in system, make sure that git is already installed and configured properly. Now write the command for cloning the repository this will create a folder on your local system with the same name as of your Github Repository.
+
 ```bash
 git clone "url of repo that you have copied"
 ```
+* Now go inside this folder, here you have to create your webpage or a whole website, lets make a simple webpage here and host it on Github.
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/20220326004125/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x189.png)<br>
+* Make a index.html file and write “Hello World this is my first web page.” like this 
 
-Now go inside this folder, here you have to create your webpage or a whole website, lets make a simple webpage here and host it on Github.
-
-Make a index.html file and write “Hello World this is my first web page.” like this 
 ```bash
 <!DOCTYPE html>
 <html lang="en">
@@ -110,30 +54,23 @@ Make a index.html file and write “Hello World this is my first web page.” li
 </html>
 ```
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010248/fwef-300x127.png)<br>
-
 Step 5: Now run some basic commands and push this file to Github.<br>
+
 ```bash
 git add -A
 git commit -a -m "first commit"
 git push origin master
 ```
-![](https://media.geeksforgeeks.org/wp-content/uploads/20220326005214/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x225.png)<br>
-
-Now the webpage is pushed to Github you can see this index.html file in your repository, now we are good to go to host our webpage.<br>
-
-![](https://media.geeksforgeeks.org/wp-content/uploads/20220326005504/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x49.png)<br>
+* Now the webpage is pushed to Github you can see this index.html file in your repository, now we are good to go to host our webpage.<br>
 
 Step 6: Now just follow these steps carefully.
 
-Go to setting and scroll down to Github pages
+* Go to setting and scroll down to Github pages
 * Click on “check it out here”
 * Click on the dropdown currently showing none and select your branch in our case it is master.
 * Click on save, you can see a url on the top of it in the format of https://<username>.github.io/<repo name>. This is url of your hosted webpage.<br>
 
- ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326005833/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x109.png)<br>
-
-Congratulations you have hosted your first web page successfully for free.<br>
+* Congratulations you have hosted your first web page successfully for free.<br>
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
 
@@ -145,13 +82,6 @@ Key Benefits:
 * Free hosting for static websites.
 * Easy integration with GitHub repositories.
 * Simple setup and customization options.
-
-Use Cases:
-
-* Creating a project documentation site for users.
-* Building a personal portfolio to showcase your work.
-* Hosting blogs or informational sites.
-* Example: A developer uses GitHub Pages to host a portfolio site showcasing their projects, using Jekyll to manage the content and layout easily.<br/>
 
 Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages)
 ```bash
