@@ -145,7 +145,7 @@ Screenshot for the Low fidelity prototype.
 
 6. To commit your changes to the wiki, click Save Page.
 
-### Cloning wikis to your computer
+****Cloning wikis to your computer****
 Every wiki provides an easy way to clone its contents down to your computer. Once you've created an initial page on GitHub, you can clone the repository to your computer with the provided URL
 ```bash
 $ git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.wiki.git
@@ -232,9 +232,9 @@ Screenshot for the Github Copilot Chat.
 
 ![](https://private-user-images.githubusercontent.com/180589089/374466846-303a712d-ab6e-4a54-9c18-42178fd282d4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzUxMjksIm5iZiI6MTcyODM3NDgyOSwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDY2ODQ2LTMwM2E3MTJkLWFiNmUtNGE1NC05YzE4LTQyMTc4ZmQyODJkNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwODA3MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00YWE1YTYwYTdjY2ZlMzNkNDJmYmUyODJmOTU4NGMwMzZkYWM1MzRlZTk4YjE4NzJjMjFjYWUwYjNkMDBjZDI2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.azp1egPXrN8a6KcDufF-7LJs5Q5k8hHJ6BEqyhXU9WY)
 
-learn more about GitHub copilot: https:[GitHub Copilot](https://docs.github.com/en/copilot)
+Learn more about GitHub copilot: https:[GitHub Copilot](https://docs.github.com/en/copilot)
 
-## CopilotX
+## Copilot X
 Role:Code completion
 
 GitHub Copilot X enhances the code completion capabilities of the original Copilot, offering more advanced and context-aware suggestions to developers. Here's an overview of the role of code completion in GitHub Copilot X.
@@ -297,18 +297,28 @@ Here are some common issues and troubleshooting tips for GitHub Copilot X:
 * Solution: Ensure that your subscription or access includes GitHub Copilot X features. It may still be in a limited beta in some regions.
 This documentation provides a comprehensive overview of GitHub Copilot X and how to use it effectively in your development environment.
 
-Learm more about copilot x: https:[GitHub Copilot](https://docs.github.com/en/copilot)
+Learn more about copilot x: https:[GitHub Copilot](https://docs.github.com/en/copilot)
 
 ## Actions
-Role:
-GitHub Actions allows you to automate your development workflows directly within GitHub. You can create workflows that automatically run tests, build applications, or deploy code whenever specific events occur, such as pushing code or opening a pull request. This reduces manual work and helps maintain code quality.
+Role:Workflow automation
 
-### Choosing and using a workflow template
+GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity. Here are the key aspects of workflow automation using GitHub Actions.
+* Continuous Integration and Continuous Deployment (CI/CD)
+* Event-Driven Automation
+* Customizable Workflows
+* Integration with GitHub Ecosystem
+* Cross-Platform Support
+* Reusable Components
+* Resource Optimization
+* Advanced Testing Strategies
+* Security and Compliance
+
+****Choosing and using a workflow template****
 1. On GitHub, navigate to the main page of the repository.
 
 2. Under your repository name, click  Actions.<br>
 
-![](https://docs.github.com/assets/cb-12958/mw-1440/images/help/repository/actions-tab-global-nav-update.webp)<br>
+![](https://private-user-images.githubusercontent.com/180589089/374478340-5e5683f6-82c2-4d52-866b-d4c79d2589c0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzcwNjEsIm5iZiI6MTcyODM3Njc2MSwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDc4MzQwLTVlNTY4M2Y2LTgyYzItNGQ1Mi04NjZiLWQ0Yzc5ZDI1ODljMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwODM5MjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YjZjMGM2OTg0MDFhNWI5ZTMwMGZmZDc0ZmQ1ZWIyNGNhMGNhNGMwNzBmYjE3NDQzZmRiNjNmMDFhZGE1YWIxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.WytgytXKgc7nci7skY86h-jyA8-MMCyAOMpIGhoRvf4)
 
 3. If you already have a workflow in your repository, click New workflow.
 
@@ -316,9 +326,9 @@ GitHub Actions allows you to automate your development workflows directly within
 
 5. If the workflow template contains comments detailing additional setup steps, follow these steps.
 
-6. There are guides to accompany many of the workflow templates for building and testing projects. For more information, see "[Building and testing](https://docs.github.com/en/actions/automating-builds-and-tests)."
+6. There are guides to accompany many of the workflow templates for building and testing projects.
 
-7. Some workflow templates use secrets. For example, ${{ secrets.npm_token }}. If the workflow template uses a secret, store the value described in the secret name as a secret in your repository. For more information, see "[Using secrets in GitHub Actions](https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions)."
+7. Some workflow templates use secrets.
 
 8. Optionally, make additional changes. For example, you might want to change the value of on to change when the workflow runs.
 
@@ -326,20 +336,14 @@ GitHub Actions allows you to automate your development workflows directly within
 
 10. Write a commit message and decide whether to commit directly to the default branch or to open a pull request.
 
-### Running a workflow
+****Running a workflow****
 1. On GitHub, navigate to the main page of the repository.
 
 2. Under your repository name, click  Actions.<br>
 
-![](https://docs.github.com/assets/cb-12958/mw-1440/images/help/repository/actions-tab-global-nav-update.webp)<br>
-
 3. In the left sidebar, click the name of the workflow you want to run.<br>
 
-![](https://docs.github.com/assets/cb-60473/mw-1440/images/help/repository/actions-select-workflow-2022.webp)<br>
-
 4. Above the list of workflow runs, click the Run workflow button.<br>
-
-![](https://docs.github.com/assets/cb-52943/mw-1440/images/help/actions/actions-workflow-dispatch.webp)<br>
 
 5. Select the Branch dropdown menu and click a branch to run the workflow on.
 
@@ -347,42 +351,12 @@ GitHub Actions allows you to automate your development workflows directly within
 
 6.Click Run workflow.
 
-### getting Started with GitHub Actions
-1. Enabling GitHub Actions in Your Repository
-* To start using GitHub Actions, you don’t need to install any additional software. GitHub Actions is built into GitHub, and all you need is a GitHub repository.
+Learn More about GitHub actions: [GitHub Actions](https://docs.github.com/en/actions)
+```bash
 
-1. Navigate to the repository:
+Here's the screenshot for the actions.
 
-* Go to your GitHub repository where you want to set up the Actions workflow.
-2. Create a .github/workflows directory:
-
-* In the root of your repository, create a .github/workflows directory if it doesn’t already exist.
-3. Add a new workflow file:
-
-* Inside the .github/workflows directory, add a YAML file (e.g., ci.yml) to define your workflow.
-
-### Creating custom actions
-You can create custom actions to meet the specific needs of your workflows. Custom actions are typically stored in a GitHub repository and can be reused across different workflows or even shared publicly.
-
-1. Creating a Custom Action
-**Custom actions can be written in**
-
-* JavaScript (or any other programming language using Docker)
-* Composite actions (which combine existing actions into a reusable unit)
-
-Key Benefits:
-
-* Streamlines CI/CD processes.
-* Customizable workflows for different projects.
-* Integrates seamlessly with GitHub repositories.
-
-Use Cases:
-
-* Automatically running tests when code is pushed to the repository.
-* Deploying code to production after a successful pull request merge.
-* Sending notifications to team members on build failures.
-* Example: A workflow is created to automatically run unit tests whenever a pull request is opened. If any tests fail, the action can notify the team and prevent the merge until the issues are resolved.<br/>
-
+![](https://private-user-images.githubusercontent.com/180589089/374479258-1977af52-1bc2-4065-9dd7-250daefd22d4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzcyMjIsIm5iZiI6MTcyODM3NjkyMiwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDc5MjU4LTE5NzdhZjUyLTFiYzItNDA2NS05ZGQ3LTI1MGRhZWZkMjJkNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwODQyMDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yN2I0M2FjNTlmM2JkZDExNTFlZjk4NDhmMjc2MmMzYjQ0ZTc4NjBkYTM4MWRkNmQwNmZmZGMyNzliZjdkMGMzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.mksmUt2C4-MUk0vb-iNIv7-BxmG5HDokR5NXu57s7WY)
 Learn More about GitHub actions: [GitHub Actions](https://docs.github.com/en/actions)
 ```bash
 
@@ -390,7 +364,9 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
 ```
 
 ## Projects
-GitHub Projects provides kanban-style boards that help teams organize their workflow visually. You can create cards for issues or pull requests, allowing team members to see what needs attention. Projects can be customized with columns and labels to match your workflow, making it a flexible tool for project management.
+Role:Task organization
+
+GitHub Projects offers powerful task organization capabilities for managing work across repositories. 
 
 Key Benefits:
 
@@ -399,12 +375,9 @@ Key Benefits:
 * Enhances team coordination and transparency.
 * GitHub Projects allow teams to create boards to visualize their work. Each project board can contain cards representing issues or pull requests, which can be moved between columns to indicate their status (e.g., To Do, In Progress, Done).
 
-Use Cases:
+Screenshot for the projects page in Github.
 
-* Managing sprints or release cycles using kanban boards.
-* Visualizing the status of tasks across the team.
-* Customizing views for different team workflows or projects.
-* Example: A software team sets up a project board to track progress during a sprint, moving cards from "To Do" to "In Progress" and finally to "Done" as tasks are completed.<br/>
+![](https://private-user-images.githubusercontent.com/180589089/374481123-f277650c-96a1-4a16-b0c8-6a56f7fc5126.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzc0OTYsIm5iZiI6MTcyODM3NzE5NiwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDgxMTIzLWYyNzc2NTBjLTk2YTEtNGExNi1iMGM4LTZhNTZmN2ZjNTEyNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwODQ2MzZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wYjI1Zjg2MjVmMzE2Mjk0OTkwMjg0OThjMDljOWViYjEyOWYxZTVjYzAxM2YwYTNiNTY0MTc4ZjUwM2E3NzZmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.3tZTZLtfJ3BIBcNSO13ka5mlsMeGa1DYqOcKN1aUdeY)
 
 Learn More about projects: [Projects](https://docs.github.com/en/issues/organizing-your-issues/project-boards)
 ```bash
@@ -413,149 +386,89 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
 
 ## Discussions
-GitHub Discussions is a collaborative communication forum for the community around an open source or internal project. Discussions are for conversations that need to be transparent and accessible but do not need to be tracked on a project and are not related to code, unlike GitHub Issues. Discussions enable fluid, open conversation in a public forum.
+Role:General, Q&A, announcements, Ideas, and polls.
 
-Discussions give a space for more collaborative conversations by connecting and giving a more centralized area to connect and find information.
+GitHub Discussions offers various categories like general, Q&A, announcements, ideas, and polls to facilitate different types of community interactions. 
 
-### Enabling GitHub Discussions on your repository
+****General Discussions****
 
-Repository owners and people with write access can enable GitHub Discussions for a community on their public and private repositories. The visibility of a discussion is inherited from the repository the discussion is created in.
+![](https://private-user-images.githubusercontent.com/180589089/374487726-f7cf1622-0ff4-4522-b2ce-017c79c18613.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzg1MzMsIm5iZiI6MTcyODM3ODIzMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDg3NzI2LWY3Y2YxNjIyLTBmZjQtNDUyMi1iMmNlLTAxN2M3OWMxODYxMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTAzNTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZGUwMDM4ZGU4Mjk1MzZkMzIzMDJiNGE3ZmJiYmRiZmRkOWJjZmFkYTc5ZTQ5N2M3YmFhYjgxODdjZDk0NzgxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.ocl4oFuPLNFFa5D7bMK1tYsZCEHz4q8_CsCVwGRHTnk)
 
-When you first enable GitHub Discussions, you will be invited to configure a welcome post.
+General discussions serve as a flexible category for various topics.
+* They provide a space for open-ended conversations not fitting into other specific categories.
+* Community members can use this for introductions, casual conversations, or miscellaneous topics related to the project.
+****Q&A Discussions****
 
-1. On GitHub, navigate to the main page of the repository.
+![](https://private-user-images.githubusercontent.com/180589089/374487737-ebf2ccf3-add0-41b5-ac8b-0be41013f7b7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzg1MzMsIm5iZiI6MTcyODM3ODIzMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDg3NzM3LWViZjJjY2YzLWFkZDAtNDFiNS1hYzhiLTBiZTQxMDEzZjdiNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTAzNTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kNjJkNGU5MmFiZTZjNTQ5Zjc0NTU2ZWZkOWQ3MWIwM2Q1ZmRiZDc1ZTI4ZDA4NTk2Yzg3ZjgyZDJiYjE0OTlkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.oYMOhRasCjptG6goxhNdsV4jWlXGaQkKhQ6Jy_FGTsM)
 
-2. Under your repository name, click  Settings.<br>
+The Q&A category is designed for community support and knowledge sharing:
+* Users can ask questions about the project, its usage, or implementation details.
+* Community members and maintainers can provide answers, which can be marked as the official solution.
+* This helps build a searchable knowledge base for common queries.
+****Announcements****
 
-![](https://docs.github.com/assets/cb-51103/mw-1440/images/help/discussions/public-repo-settings-global-nav-update.webp)<br>
+![](https://private-user-images.githubusercontent.com/180589089/374487722-19a94c44-cb20-4021-abef-4e561830d68a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzg1MzMsIm5iZiI6MTcyODM3ODIzMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDg3NzIyLTE5YTk0YzQ0LWNiMjAtNDAyMS1hYmVmLTRlNTYxODMwZDY4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTAzNTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zM2JhYTFkM2FmNjE5Mjg3MGU0YTNmYWEyNmRmMDA4MGVlZjI0Y2JjYjRhN2NkYWU2M2FlMDgxOTg4NzAyZjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.du8NfP2hv0zrBPqCl1Ub3jec1b1rUHFW-QHlnWaD5oA)
 
-3. Scroll down to the "Features" section and click Set up discussions.<br>
+The announcements category is used for official project communications:
+* Maintainers can share important updates, release notes, or changes in project direction.
+* It provides a centralized place for users to stay informed about significant project developments.
+****Ideas****
 
-![](https://docs.github.com/assets/cb-36396/mw-1440/images/help/discussions/setup-discussions-button.webp)<br>
+![](https://private-user-images.githubusercontent.com/180589089/374487732-f088b002-feef-4d0c-b729-ff17e1d7fdaa.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzg1MzMsIm5iZiI6MTcyODM3ODIzMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDg3NzMyLWYwODhiMDAyLWZlZWYtNGQwYy1iNzI5LWZmMTdlMWQ3ZmRhYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTAzNTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iYzAxNDcyODVmOGY3ODE0ZDMyYTUzNGIzNjEwYzQ0YjUyZTNlNWVmNmE1MjY2ODcxNGY2YjVjNjMxNjAzNzA2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.cFhLKGUo2jGa5U4TU1HIr0mzVGcgQiL0yQkVgTaZdE4)
 
-4. Under "Start a new discussion," edit the template to align with the resources and tone you want to set for your community.
+The ideas category encourages community input for project improvement:
+* Users can suggest new features, enhancements, or changes to the project.
+* It allows for community voting and discussion on proposed ideas before they become formal feature requests.
+****Polls****
 
-5. Click Start discussion.
+![](https://private-user-images.githubusercontent.com/180589089/374487734-fcd2a98a-7aba-4a95-9659-a354a1211999.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzg1MzMsIm5iZiI6MTcyODM3ODIzMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDg3NzM0LWZjZDJhOThhLTdhYmEtNGE5NS05NjU5LWEzNTRhMTIxMTk5OS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTAzNTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMGU5Y2M4NzQyNDJiZDIzZTFhMTJmNWNkNDEyODdkNTQxZTU4NDljM2Q2OGQ3ODg0ZjJkZDQ1MjhiMmYwMjg0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.msEwNHKYGBEZhIL0olir7BEGS2SeLK3GxcvKv_-qQ6A)
 
-### Enabling GitHub Discussions on your organization
-
-1. On GitHub, navigate to the main page of your organization.
-
-2. Under your organization name, click  Settings.<br>
-
-![](https://docs.github.com/assets/cb-49309/mw-1440/images/help/discussions/org-settings-global-nav-update.webp)<br>
-
-3. Under "Discussions", select Enable discussions for this organization.
-
-4. Use the dropdown menu to select a repository to use as the source repository for your organization discussions.
-
-5. Click Save.
-
-### Creating a new discussion
-Any authenticated user who can view the repository can create a discussion in that repository. Similarly, since organization discussions are based on a source repository, any authenticated user who can view the source repository can create a discussion in that organization.
-
-1. On GitHub, navigate to the main page of the repository or organization where you want to start a discussion.
-
-2. Under your repository or organization name, click  Discussions.<br>
-
-![](https://docs.github.com/assets/cb-51242/mw-1440/images/help/discussions/repository-discussions-tab-global-nav-update.webp)<br>
-
-3. On the right side of the page, click New discussion.
-
-4. Select a discussion category by clicking Get started.<br>
-
-![](https://docs.github.com/assets/cb-39943/mw-1440/images/help/discussions/new-discussion-select-category-dropdown-menu.webp)<br.
-
-5. Under "Discussion title", type a title for your discussion, and under "Write", type the body of your discussion.<br>
-
-![](https://docs.github.com/assets/cb-64280/mw-1440/images/help/discussions/new-discussion-title-and-body-fields.webp)<br>
-
-6. Click Start discussion.
-
-### Creating a new poll
-Any authenticated user who can view a repository can create a poll. Similarly, since organization discussions are based on a source repository, any authenticated user who can view the source repository can create a poll in that organization.
-
-1. On GitHub, navigate to the main page of the repository.
-
-2. Under your repository or organization name, click  Discussions.<br>
-
-![](https://docs.github.com/assets/cb-51242/mw-1440/images/help/discussions/repository-discussions-tab-global-nav-update.webp)<br>
-
-3. In the list of categories, click Polls.<br>
-
-![](https://docs.github.com/assets/cb-29999/mw-1440/images/help/discussions/poll-category.webp)<br>
-
-4. On the right, click New discussion.
-
-5. Under "Discussion title", type a title and optionally, under "Write", type a body for your poll.<br>
-
-![](https://docs.github.com/assets/cb-58100/mw-1440/images/help/discussions/new-poll-title-and-body-fields.webp)<br>
-
-6. Under "Poll question", type a question for your poll.
-
-7. Under "Poll options", type at least two options for your poll.
-
-8. Optionally, to add an extra poll option, click  Add an option.<br>
-
-![](https://docs.github.com/assets/cb-11533/mw-1440/images/help/discussions/new-poll-add-option.webp)<br>
-
-9. Click Start poll.
+Polls enable quick community feedback on specific topics:
+* Maintainers can gather opinions on various aspects of the project, such as feature priorities or design choices.
+* It provides a structured way to gauge community sentiment on particular issues.
+By utilizing these different discussion categories, GitHub projects can:
+* Foster a more engaged and collaborative community.
+* Reduce noise in the Issues section by redirecting general queries and ideas to appropriate discussion channels.
+* Create a more organized and searchable knowledge base for the project.
+* Facilitate better decision-making by involving the community in ideation and feedback processes.
+* Implementing these discussion categories effectively can lead to improved project management, better community engagement, and a more robust ecosystem around the GitHub repository.
 
 Learn more about Discussions:[Discussions](https://docs.github.com/en/discussions)
 
 ## Issues
-Issues are a powerful way to track tasks, bugs, and feature requests. Each issue can have labels, assignees, and milestones, making it easy to categorize and prioritize work. Team members can comment on issues to discuss them, which keeps all relevant information in one place.
+Role:Assign tasks, track progress, and communicate.
 
-### Opening a blank issue
-First, create an issue. There are multiple ways to create an issue; you can choose the most convenient method for your workflow. This example will use the GitHub UI. For more information about other ways to create an issue, see "[Creating an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)."
+GitHub Issues provides powerful capabilities for assigning tasks, tracking progress, and facilitating communication within software development projects.
 
-1. On GitHub, navigate to the main page of the repository.
+![](https://private-user-images.githubusercontent.com/180589089/374491072-a48eaf4d-ccbb-4f1f-8e22-40e1c18b24e1.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzkwNjgsIm5iZiI6MTcyODM3ODc2OCwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDkxMDcyLWE0OGVhZjRkLWNjYmItNGYxZi04ZTIyLTQwZTFjMThiMjRlMS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTEyNDhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04YTZlYzVkNGNhMjI0NWRlMzJhMjJhMDFkZGU4NmIxYTRhZWZlNDI5OTY1ZGJlYWNmMzkxNTgwYWRlMGU5OTE2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.C2MOwS-T6_SSGUNG3i1A_qXgjZni3qUOl71SZW7cyKQ)
+ 
+****Assigning Tasks****
+GitHub Issues allows for efficient task assignment:
+* Issues can be assigned to specific team members or collaborators.
+* Multiple assignees can be added to an issue for shared responsibility.
+* Assignments help clarify ownership and accountability for tasks.
+****Tracking Progress****
+* Issues offer several ways to track progress:
+* Labels can be used to categorize and prioritize issues.
+* Milestones allow grouping related issues and tracking progress towards specific goals.
+* Project boards provide a visual representation of issue status and workflow.
+* Checklists within issues enable breaking down tasks into smaller, trackable steps.
+****Communication****
+GitHub Issues facilitates effective communication:
+* Comments on issues allow for discussions and updates.
+* @mentions can be used to notify specific team members.
+* Markdown support enables rich formatting of issue descriptions and comments.
+* File attachments and images can be added to provide additional context.
 
-2. Under your repository name, click  Issues.<br>
-![](https://docs.github.com/assets/cb-51267/mw-1440/images/help/repository/repo-tabs-issues-global-nav-update.webp)<br>
+Here's the screenshot for the issues page.
 
-3. Click New issue.
-
-4. In this example, we will start with a blank issue. Your repository may use issue templates and issue forms to encourage contributors to provide specific information. If your repository uses issue templates, click Open a blank issue.
-
-### Adding labels
-Add a label to categorize your issue. For example, you might use a bug label and a good first issue label to indicate that an issue is a bug that a first-time contributor could pick up. Users can filter issues by label to find all issues that have a specific label.
-
-You can use the default labels, or you can create a new label. For more information, see "[Managing labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels)." <br>
-
-![](https://docs.github.com/assets/cb-120194/mw-1440/images/help/issues/issue-with-label.webp)<br>
-
-### Adding milestones
-You can add a milestone to track the issue as part of a date based target. A milestone will show the progress of the issues as the target date approaches. For more information, see "[About milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones)."
-
-![](https://docs.github.com/assets/cb-120118/mw-1440/images/help/issues/issue-milestone.webp)<br>
-
-### Assigning the issue
-To communicate responsibility, you can assign the issue to a member of your organization. For more information, see "[Assigning issues and pull requests to other GitHub users](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users)." <br>
-
-![](https://docs.github.com/assets/cb-119861/mw-1440/images/help/issues/issue-assignees.webp)<br>
-
-### Adding issue to the project
-You can add the issue to an existing project and populate metadata for the project. For more information about projects, see "[About Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)." <br>
-
-![](https://docs.github.com/assets/cb-120012/mw-1440/images/help/issues/issue-project.webp)<br>
-
-### Submitting the issue 
-Click Submit new issue to create your issue. You can edit any of the above fields after creating the issue. Your issue has a unique URL that you can share with team members, or reference in other issues or pull requests.
-
+![](https://private-user-images.githubusercontent.com/180589089/374491079-d0997db1-c5cb-4ad4-8292-ac03d6fb04d5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzkwNjgsIm5iZiI6MTcyODM3ODc2OCwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDkxMDc5LWQwOTk3ZGIxLWM1Y2ItNGFkNC04MjkyLWFjMDNkNmZiMDRkNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTEyNDhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01NmQ5NDQxMzVhODRlZmRjNGMxZjBhNDkxMjAzZTgyMGVlZmUyZGRmYTIzNjYzY2MxNzNlY2EyMjJhNzlhOWJkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KZ7MExep96c4S9_rSgVJUzqL5We-l6yLMWiSFVCnRRA)
 
 Key Benefits:
 
 * Structured way to manage project tasks.
 * Easy categorization and prioritization.
 * Enhances communication among team members.
-
-Use Cases:
-
-* Reporting bugs or feature requests.
-* Keeping track of tasks in a project.
-* Using templates to standardize issue reporting.
-* Example: A user discovers a bug in the application and creates an issue with a detailed description and steps to reproduce the error. The development team can then prioritize and assign the issue accordingly.<br/>
 
 Learn More about issues: [Issues](https://docs.github.com/en/issues)
 ```bash
@@ -564,121 +477,31 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 ```
 
 ## Pull Requests
-###
-Pull requests (PRs) are a core component of collaboration on GitHub. When a developer wants to propose changes to a repository, they create a pull request. This allows team members to review the changes, leave comments, and discuss the implementation before merging the code into the main branch. PRs also track the history of discussions and changes, making it easier to understand why specific decisions were made.
+Role:Review and merge changes
 
-### Git Pull Request
+GitHub pull requests play a crucial role in reviewing and merging code changes.
+****Code Review****
+* Pull requests facilitate thorough code review:
+* Reviewers can examine proposed changes line by line.
+* They can leave comments, suggest specific code modifications, and engage in discussions about the changes.
+* Multiple reviewers can collaborate on the review process.
+****Review Statuses****
+* Reviewers can provide different types of feedback:
+* Comment: General feedback without explicit approval or rejection.
+* Approve: Indicate that the changes are acceptable and ready to merge.
+* Request changes: Suggest that modifications are needed before merging.
 
-A pull request is a request to merge changes from one branch into another branch in a Git repository. Typically, pull requests are used in collaborative workflows where multiple developers work on different features or fixes in separate branches. A pull request allows the team to review and discuss the proposed changes before they are merged into the main branch.
-
-Pull requests can be created on platforms like GitHub, GitLab, Bitbucket, and others, where they are often combined with code review tools and CI/CD pipelines.
-
-Pull requests offer several benefits:
-
-* Code Review: They provide peer reviews, allowing team members to review code, suggest improvements, and catch bugs before code is merged.
-* Collaboration: Pull requests provide a space for discussion, where developers can give feedback, discuss design choices, and agree on changes.
-* Ensuring Code Quality: Automated tests and CI/CD pipelines can be integrated with pull requests to ensure that only passing code is merged.
-* Tracking Changes: Pull requests provide a history of changes, making it easy to track why and when certain changes were made.
-
-### Working of Pull Requests 
-* Create a Feature Branch: Developers create a new branch from the main branch (e.g., main or master) to work on a specific feature or fix.
-* Develop and Commit Changes: Code changes are made and committed to the feature branch.
-* Push the Branch to the Remote Repository: The feature branch is pushed to the remote repository (e.g., GitHub).
-* Create a Pull Request: A pull request is created to merge the feature branch into the target branch (often main).
-* Review and Discussion: Team members review the changes, suggest modifications, and discuss the code.
-* Address Feedback: The author makes the requested changes and updates the pull request.
-
-### Creation of a Pull Request 
-**Step 1: Creating a Pull Request on GitHub**
-1. Push Your Feature Branch to GitHub:
-```bash
- git push origin feature-branch
-
-```
-2. Navigate to Your Repository on GitHub:
-
-* Go to the repository page where you pushed your branch.
-
-3. Click on “Pull Requests” Tab:
-
-* On the repository’s page, click the “Pull Requests” tab.
-
-4. Click “New Pull Request”:
-
-* GitHub will suggest comparing your feature branch with the base branch (e.g., main). Click “New Pull Request.”
-
-5. Select Base and Compare Branches:
-
-* Base branch: The branch you want to merge into (e.g., main).
-* Compare branch: The branch you want to merge (e.g., feature-branch).
-6. Review Changes and Add Details:
-
-* Review the changes, add a title and description for the pull request, and include relevant context.
-
-7. Submit the Pull Request:
-
-* Click “Create Pull Request” to submit it. Team members can now review, discuss, and approve your pull request.
-
-**Step 2: Creating a Pull Request on GitLab**
-
-In GitLab, pull requests are called “Merge Requests.”
-
-1. Push Your Feature Branch to GitLab:
-```bash
- git push origin feature-branch
-
-```
-2. Navigate to Your Repository on GitLab:
-
-* Go to the repository page where you pushed your branch.
-
-3. Click on “Merge Requests” Tab:
-
-* On the repository’s page, click the “Merge Requests” tab.
-
-4. Click “New Merge Request”:
-
-* GitLab will prompt you to select the source and target branches.
-
-5. Select Source and Target Branches:
-
-* Source branch: The branch with the changes (e.g., feature-branch).
-* Target branch: The branch you want to merge into (e.g., main).
-6. Review and Add Details:
-
-* Add a title, description, and any relevant tags or assignees for the merge request.
-
-7. Submit the Merge Request:
-
-* Click “Create Merge Request” to submit it.
-
-### Reviewing and Managing Pull Requests
+****Reviewing and Managing Pull Requests****
 Pull requests are more than just code merges—they involve collaboration and code quality checks.
-
-Code Reviews
+****Code Reviews****
 Code reviews are an important part of the pull request process.
 
 * Reviewers Leave Comments: Team members review the code and leave comments on specific lines, suggest changes, or ask questions.
 * Discussions: Developers discuss the code and decide on improvements or design changes.
 * Approvals: Once the code is satisfactory, reviewers approve the pull request.
-### Resolving Conflicts
-If there are conflicts between the branches, GitHub or GitLab will flag the pull request as “Conflicting.” The author needs to resolve these conflicts before merging.
 
-Steps to Resolve Conflicts:
-1. Fetch the latest changes from the base branch
-```bash
-git fetch origin
-```
-2. Merge the base branch into your feature branch locally
-```bash
-git checkout feature-branch
-git merge origin/main
-```
-3. Resolve any conflicts manually, commit the changes, and push the branch again.
 
-4. The pull request will automatically update with the resolved conflicts.
-
-### Merging a Pull Request
+****Merging a Pull Request****
 Once the pull request is reviewed, approved, and conflicts are resolved, it’s time to merge it.
 
 GitHub and GitLab provide multiple merging options:
@@ -689,18 +512,14 @@ GitHub and GitLab provide multiple merging options:
 
 Select the merge option that best suits your project’s workflow.
 
-Use Cases:
+Here's the screenshot for the pull requests.
 
-* Code reviews where team members can provide feedback on proposed changes.
-* Highlighting specific lines of code that require attention or clarification.
-* Merging features incrementally while maintaining a stable codebase.
-* Example: A developer adds a new feature to a web application and submits a pull request. Team members review the code, suggest improvements, and discuss the implementation before approving and merging.<br/>
+![](https://private-user-images.githubusercontent.com/180589089/374493964-e2bd9357-ffb9-41ee-b4ad-4e625efd329f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzk1MjksIm5iZiI6MTcyODM3OTIyOSwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDkzOTY0LWUyYmQ5MzU3LWZmYjktNDFlZS1iNGFkLTRlNjI1ZWZkMzI5Zi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTIwMjlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02MGE0ZDk3ZDdlODcwMzVlMzk2MDdlZWYxZGM4MmFiZTY1ODVjNzEzODMwMjVjYmRkMTlmNmI0NTkxNGM4MmNiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Z_hwvUYCVvxwKR3ymRgEISEfSrA-mDcW4maYAAk95pI)
 
 Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-requests)
 
 ```bash
-
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
+fhttps://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
 ```
 
 
