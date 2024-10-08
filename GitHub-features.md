@@ -5,7 +5,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 ## Features
 1. [Pages](#Pages)
 2. [Wiki](#Wiki)
-3. [GitHub Copilot](#GitHubCopilot)
+3. [GitHub Copilot](#GitHub-Copilot)
 4. [Copilot X](#CopilotX)
 5. [Actions](#Actions)
 6. [Projects](#Projects)
