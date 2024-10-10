@@ -70,9 +70,6 @@ The SE Textbook Chatbot is designed to interact with students and teachers by pr
 * GitHub Repository, "csusb_fall2024_cse6550_team3," [Online]. Available: https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.
 * GitHub Wiki, "Wiki for SE Textbook Chatbot," [Online]. Available: https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki.
 
-* [GitHub Repo](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/tree/main)
-* [Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki)
-
 
 # 2. Overall Description
 
@@ -209,8 +206,6 @@ REQ-4: The system shall store feedback for later analysis.
 
 
 
-# Meeting timings
-* From 12:00pm(PST) to 1:00pm(PST) on Every Monday and Friday 
 
 
 
