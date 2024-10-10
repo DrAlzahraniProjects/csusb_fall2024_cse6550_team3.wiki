@@ -18,6 +18,15 @@ LangChain is a framework designed to make it easier to build applications that l
 
 * Pip: Make sure pip, the Python package manager, is installed. It should come bundled with Python
 
+**Install LangChain:**
+
+Use pip to install LangChain and its dependencies:
+
+```bash
+pip install langchain
+```
+
+
 
 # Configuration
 
