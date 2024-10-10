@@ -67,6 +67,9 @@ The SRS is intended for developers, testers, project managers, and users of the 
 The SE Textbook Chatbot is designed to interact with students and teachers by providing textbook references in response to their questions. It operates within a Dockerized environment, accessible through a web interface.
 
 ### 1.5 References
+* GitHub Repository, "csusb_fall2024_cse6550_team3," [Online]. Available: https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.
+* GitHub Wiki, "Wiki for SE Textbook Chatbot," [Online]. Available: https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki.
+
 * [GitHub Repo](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/tree/main)
 * [Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki)
 
