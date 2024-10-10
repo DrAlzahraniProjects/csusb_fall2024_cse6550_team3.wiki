@@ -61,11 +61,13 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
 However, in the community edition, we’ll only get the option to start with a temporary project only. So let’s begin with a temporary project for this time.
 
-![BSCE 1](https://github.com/user-attachments/assets/af28f816-f21e-4a99-a876-ba115381b720)
+![BSCE 1](https://github.com/user-attachments/assets/c60d3f55-f3ca-4e2e-bdab-b1cba66840de)
+
 
 * As we hit the next button, we’ll be redirected to the next splash screen asking us for the configuration we would like to use. Although as we’re not having any specific, let’s choose the default one and hit the Start Burp button.
 
-![BSCE 2](https://github.com/user-attachments/assets/71bf3a5b-1a11-4da6-820b-25084492cfc5)
+![BSCE 2](https://github.com/user-attachments/assets/79fcb372-e8a5-4e6d-9a21-8bb785e49ca6)
+
 
 * As soon as Burp Suite initiates up, we’ll get redirected to its dashboard, where we got to see a number of pre-defined tabs that are developed for a specific purpose
 
@@ -73,13 +75,15 @@ However, in the community edition, we’ll only get the option to start with a t
 
 **2.Go to the Proxy tab and select proxy settings.**
 
-![BSCE 4](https://github.com/user-attachments/assets/76b748ad-dd5a-4c91-9c52-4c2f6eb585e9)
+![BSCE 4](https://github.com/user-attachments/assets/b3925c4c-8174-48ea-b4a2-b19c3f70c44f)
+
 
 **3.Ensure the proxy listener is enabled on the default port (usually 8080).**
 
 * Over there, you’ll find the default configuration as – the IP Address bound to 127.0.0.1 and the port with 8080. If you didn’t find such, hit the Add button and configure the same.
 
-![BSCE 5](https://github.com/user-attachments/assets/364003ea-3b8d-40e7-b029-1724d23f1de6)
+![BSCE 5](https://github.com/user-attachments/assets/6eb6225b-d1e4-49b8-837b-af82b32a21e1)
+
 
 
 **4.Configure your browser to use Burp as a proxy:**
@@ -108,20 +112,24 @@ However, in the community edition, we’ll only get the option to start with a t
 
 2.Follow the prompts to download and install the Burp CA certificate.
 
-![BSCE 7](https://github.com/user-attachments/assets/bd0caabe-15e3-4016-a3d6-4f3a8f9a9ced)
+![BSCE 7](https://github.com/user-attachments/assets/cf1de791-c733-4719-a555-80fd1fb8da47)
+
 
 * Back into the options section in firefox, click Privacy & Security on the left-hand side, and scroll down to Certificates Click the View Certificates… button in order to add up the downloaded certificate.
 
 
-![BSCE 9](https://github.com/user-attachments/assets/e22800f0-88ea-4354-b2f6-7761b6635066)
+![BSCE 9](https://github.com/user-attachments/assets/a91cb1f0-24f3-4324-92a8-c99eadaed0ca)
+
 
 * Move to the Authorities tab, click Import and thus select the downloaded Burp CA certificate file.
 
-![BSCE 10](https://github.com/user-attachments/assets/8d027a65-bd0b-442b-b7dd-af9fd4026a00)
+![BSCE 10](https://github.com/user-attachments/assets/daeb053f-48ca-4897-ad34-c49c56fd1b4c)
+
 
 * As soon as the certificate loads up, a dialogue box will get prompted up, there, check the Trust this CA to identify websites box, and fire up the OK button, in order to finish the configuration.
 
-![BSCE 11](https://github.com/user-attachments/assets/2aefa217-8577-4631-a296-fd246eb98863)
+![BSCE 11](https://github.com/user-attachments/assets/0e993f06-777c-4b21-b09e-c22b57351143)
+
 
 
 ## Usage
@@ -141,17 +149,19 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * In the Burp Suite interface, go to the Proxy tab.
 * Make sure the "Intercept HTTP requests" option is checked.
 
-![BSCE 8](https://github.com/user-attachments/assets/a90ed451-61ab-44e5-8067-c36feb3c1d95)
+![BSCE 8](https://github.com/user-attachments/assets/c1fa3f16-fdd4-4ca9-ac82-f1920396fbec)
+
 
 2.Start Browsing:
 
 * Open your web browser and navigate to the target website.
 
-![BSCE 12](https://github.com/user-attachments/assets/d6a88b08-f352-48d5-96ca-816b22fbf2f9)
+![BSCE 12](https://github.com/user-attachments/assets/a9993fc3-16b3-4912-b3fe-28a38dfc781d)
+
 
 * After that type any webapp on browser.
 
-![BSCE 13](https://github.com/user-attachments/assets/f9767375-6d3a-48e6-bb53-a093d15baf96)
+![BSCE 13](https://github.com/user-attachments/assets/03b2c8d3-d46c-4b31-b5ef-61f7f5e74653)
 
 
 3.View Intercepted Requests:
