@@ -147,50 +147,18 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 * The image above describes the homepage details of the project.
 * Wiki is mainly used for the documentation purpose which tells everything about the work and the project.
-* Creates and organizes the content for pages.
+* It also creates and organizes the content for pages.
 
 ## GitHub Copilot
 Role:Real-time coding assistance
 
-GitHub Copilot Chat provides real-time coding assistance to developers directly within their development environment. Here are the key roles and benefits of this feature.
+GitHub Copilot provides real-time coding assistance to developers directly within their development environment. 
 
-****Code Generation and Suggestions****
+****Setup****
 
-* Copilot Chat can generate code snippets and provide suggestions in real-time as developers work.
-* It can propose solutions to coding problems or implement requested functionality.
-Developers can ask for code to perform specific tasks, and Copilot Chat will generate relevant snippets.
-
-****Problem-Solving Assistance****
-
-* The chat interface allows developers to get help with coding challenges:
-* Developers can ask how to solve particular programming problems or implement certain features.
-* Copilot Chat can propose code fixes and suggest improvements to existing code.
-
-****Language Translation*****
-
-* Copilot Chat can assist with translating code between different programming languages.
-* It can help developers port code from one language to another, facilitating cross-language development.
-
-**Features**
-GitHub Copilot includes a suite of features.
-* Get code suggestions as you type in your IDE.
-* Chat with Copilot to ask for help with your code.
-* Ask Copilot for help using the command line.
-* Generate a description of the changes in a pull request.
-* Create and manage collections of documentation, called knowledge bases, to use as a context for chatting with Copilot.
-
-Copilot is available:
-
-![](https://private-user-images.githubusercontent.com/180589089/374471862-30a71328-36b8-4f9f-b2a4-24553076c4b9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzU5OTMsIm5iZiI6MTcyODM3NTY5MywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDcxODYyLTMwYTcxMzI4LTM2YjgtNGY5Zi1iMmE0LTI0NTUzMDc2YzRiOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwODIxMzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01ZjMwZjZjZGZkYmJmYmE2NDJhMTIyNzY5YjAzN2UwNzM3NzJkOTcxZDZiMjAyNWNkMDc4NDM2NmQzMDY4MGZjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Abj7Axfp-idVdQYUzjczOgpCILvVMZVsvQtdFtQgiBY)
-
-* In your IDE.
-* In GitHub Mobile, as a chat interface.
-* On the command line, through the GitHub CLI.
-* On the GitHub website.
-
-****Setting up GitHub Copilot****
 Prerequisites
-* A [GitHub account](https://www.geeksforgeeks.org/creating-repository-in-github/) (Free, Pro, or Enterprise).
+* A GitHub account.
+
 * One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
 * Basic familiarity with using plugins/extensions in your preferred IDE.
 
@@ -199,6 +167,8 @@ Prerequisites
 * Open the Extensions view (Ctrl+Shift+X).
 * Search for “GitHub Copilot”.
 * Click “Install” to add GitHub Copilot to your IDE.<br>
+
+![](https://private-user-images.githubusercontent.com/180589089/375674842-621f97c8-52a6-4fb8-b13e-bd44c2452b08.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzM5MTcsIm5iZiI6MTcyODYzMzYxNywicGF0aCI6Ii8xODA1ODkwODkvMzc1Njc0ODQyLTYyMWY5N2M4LTUyYTYtNGZiOC1iMTNlLWJkNDRjMjQ1MmIwOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODAwMTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kZjkyNjQxMDlmMTc5MWVlN2EzZTM3YmFhNTBkYzFkNTRjMmIxY2JlMWE4NzAxYTY4MTQ1OWNhYTU2NGQ3OGM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.t_wDMuV4oyhOK7ujCQe8x1oY95N8FOz0wpl6ZArxSgE)
 
 ****Enabling GitHub Copilot in Your IDE****
 After installing, sign in to your GitHub account through the IDE when prompted.
@@ -210,11 +180,10 @@ After installing, sign in to your GitHub account through the IDE when prompted.
 * As you type, Copilot will suggest code snippets inline.
 * You can cycle through suggestions using arrow keys and accept a suggestion by pressing Tab.
 
-Screenshot for the Github Copilot Chat.
+Screenshot for the Github Copilot .
 
-![](https://private-user-images.githubusercontent.com/180589089/374466846-303a712d-ab6e-4a54-9c18-42178fd282d4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzUxMjksIm5iZiI6MTcyODM3NDgyOSwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDY2ODQ2LTMwM2E3MTJkLWFiNmUtNGE1NC05YzE4LTQyMTc4ZmQyODJkNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwODA3MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00YWE1YTYwYTdjY2ZlMzNkNDJmYmUyODJmOTU4NGMwMzZkYWM1MzRlZTk4YjE4NzJjMjFjYWUwYjNkMDBjZDI2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.azp1egPXrN8a6KcDufF-7LJs5Q5k8hHJ6BEqyhXU9WY)
+![](https://private-user-images.githubusercontent.com/180589089/375676858-bd629014-af91-48b4-b753-1b47757f1a04.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzQzMTQsIm5iZiI6MTcyODYzNDAxNCwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njc2ODU4LWJkNjI5MDE0LWFmOTEtNDhiNC1iNzUzLTFiNDc3NTdmMWEwNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODA2NTRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMmFlNDcxYTJkODFlOWQ5ODFkZTI0YzgzYzUxYWEyYjBkNzk0NzBkM2UzZjI4ZmRjMGE5YzZhOTVmOGRjN2UzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lsofviBnY11_ITWtZVHc4JZC7oKKhgKCaERpINOZ0WE)
 
-Learn more about GitHub copilot: https:[GitHub Copilot](https://docs.github.com/en/copilot)
 
 ## Copilot X
 Role:Code completion
