@@ -129,6 +129,13 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 **Setup**
 
+* Go to your repository's settings page.
+* Scroll down to the "Features" section.
+* Check the "Wikis" box to enable it.
+* Click on the "Wiki" tab in your repository's menu.
+
+![](https://private-user-images.githubusercontent.com/180589089/375668565-7b914232-a797-468a-b589-3c7eba92e3af.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzI3NTIsIm5iZiI6MTcyODYzMjQ1MiwicGF0aCI6Ii8xODA1ODkwODkvMzc1NjY4NTY1LTdiOTE0MjMyLWE3OTctNDY4YS1iNTg5LTNjN2ViYTkyZTNhZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwNzQwNTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01ZGQyZjVlNDdlYjgyMGE4YmE3ZDNjMmQzMTQyZDVjOWM1MDE0ODE3YmY3ZDI1MDE3MTdkZGVjNWFhMjIzMTA0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.jQWeMUGE2tIY9U_KgXIhrulAVWkZf_sRjjPSTUkZ7Ro)
+
 
 
 
