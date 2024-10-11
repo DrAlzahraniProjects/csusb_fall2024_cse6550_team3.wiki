@@ -280,7 +280,7 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 7.Click Run workflow.
 
-**USage**
+**Usage**
 
 * Automates the workflows.
 * Details execution logs for troubleshooting
@@ -387,17 +387,14 @@ The ideas category encourages community input for project improvement:
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496893-14b5ade1-dc0f-4629-9af7-599b8df34242.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODkzLTE0YjVhZGUxLWRjMGYtNDYyOS05YWY3LTU5OWI4ZGYzNDI0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04ZmEzZDYyM2JhYzhlN2U3NTRhODg4YjhiZTY5NTJjODNjYmUxNGQ5N2M0NjY4NjFlZmU4ODZmNDZhZWQ0ZjQ5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Q2dAamYoGfHat5fpi-zde3FhW2oQmCzXNbD2uPRXJ68)
 
-Polls enable quick community feedback on specific topics:
-* Maintainers can gather opinions on various aspects of the project, such as feature priorities or design choices.
+**Usage**
+
 * It provides a structured way to gauge community sentiment on particular issues.
-By utilizing these different discussion categories, GitHub projects can:
-* Foster a more engaged and collaborative community.
 * Reduce noise in the Issues section by redirecting general queries and ideas to appropriate discussion channels.
 * Create a more organized and searchable knowledge base for the project.
 * Facilitate better decision-making by involving the community in ideation and feedback processes.
 * Implementing these discussion categories effectively can lead to improved project management, better community engagement, and a more robust ecosystem around the GitHub repository.
 
-Learn more about Discussions:[Discussions](https://docs.github.com/en/discussions)
 
 ## Issues
 Role:Assign tasks, track progress, and communicate.
