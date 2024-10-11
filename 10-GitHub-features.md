@@ -406,35 +406,24 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496880-bd72239e-1fd2-4344-b641-1d3f6d5825e0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODgwLWJkNzIyMzllLTFmZDItNDM0NC1iNjQxLTFkM2Y2ZDU4MjVlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jNzQzNGMyNzE2NDIyNzc4YWM0ZmQ4YmQwMTljNGUzY2ZhNjE5ZTU1YzIyZTdkM2Y5ODcwNWI3NjdmZDA2ZTk3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KJzRzjuED5dhpSBDAl6Zm8pTyopNP6w3o30hFl3lAVw)
  
-****Assigning Tasks****
-GitHub Issues allows for efficient task assignment:
+****Usage****
+* Easy categorization and prioritization.
+* Enhances communication among team members.
 * Issues can be assigned to specific team members or collaborators.
 * Multiple assignees can be added to an issue for shared responsibility.
-* Assignments help clarify ownership and accountability for tasks.
-****Tracking Progress****
-* Issues offer several ways to track progress:
 * Labels can be used to categorize and prioritize issues.
 * Milestones allow grouping related issues and tracking progress towards specific goals.
 * Project boards provide a visual representation of issue status and workflow.
 * Checklists within issues enable breaking down tasks into smaller, trackable steps.
-****Communication****
-GitHub Issues facilitates effective communication:
 * Comments on issues allow for discussions and updates.
 * @mentions can be used to notify specific team members.
 * Markdown support enables rich formatting of issue descriptions and comments.
 * File attachments and images can be added to provide additional context.
 
-Here's the screenshot for the issues page.
+Here's the example screenshot for the issues created,modified and solved.
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496885-a74ebb95-951e-4dca-9ae1-7c62a25353b6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODg1LWE3NGViYjk1LTk1MWUtNGRjYS05YWUxLTdjNjJhMjUzNTNiNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hNzUwN2MwYWJjY2UzNjNhY2NkNDlkYjQ1ZThhMGY3YmU5NTAwODczYTk0ZjAzNzQ2YTEyYTRlYWI1NTAyMmVkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4J7rTieA30VWy6PUmrqiTL6n3GbgnzD7TQJrKL1WYSQ)
 
-Key Benefits:
-
-* Structured way to manage project tasks.
-* Easy categorization and prioritization.
-* Enhances communication among team members.
-
-Learn More about issues: [Issues](https://docs.github.com/en/issues)
 ```bash
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
@@ -445,25 +434,24 @@ Role:Review and merge changes
 
 GitHub pull requests play a crucial role in reviewing and merging code changes.
 
-****Code Review****
-* Pull requests facilitate thorough code review:
+**Setup**
+1. Naviagte to your repository.
+
+2. Click on pull requests.
+
+![](https://private-user-images.githubusercontent.com/180589089/375705162-a81b7028-b6c3-447a-9d33-22d4ba5cb951.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzk1NDksIm5iZiI6MTcyODYzOTI0OSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NzA1MTYyLWE4MWI3MDI4LWI2YzMtNDQ3YS05ZDMzLTIyZDRiYTVjYjk1MS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTM0MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04NGViZGM3OWE1ZmM2YzQ1YTQyYzNiZmNlNGY2MTQzYjNiN2Y5N2RhN2NkYjVhZTA5MDAxZjMwY2RjNGY1ZmU0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.XRgXGYsYHg7qwkIUWBXbPYQlHX0l-ZnBhK4JCQhDcDc)
+
+3. Now click on new to create a pull request.
+
+![](https://private-user-images.githubusercontent.com/180589089/375705164-2b3638d0-fa54-46f3-aae4-a374bea140d6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzk1NDksIm5iZiI6MTcyODYzOTI0OSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NzA1MTY0LTJiMzYzOGQwLWZhNTQtNDZmMy1hYWU0LWEzNzRiZWExNDBkNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTM0MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMjc4OTViYzMyOGM1NmE4NDgwNDYzMzVhYjBjMmQwYzEzNjY3NTc5ZjNkNzFjYTBjMzNmN2UyOTBlZWIwOGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.tKFwLWvalIBxwqxrvI4ejnodnjqb4w9pR7xjqrw7avo)
+
+****Usage****
+* Pull requests facilitate thorough code review.
 * Reviewers can examine proposed changes line by line.
-* They can leave comments, suggest specific code modifications, and engage in discussions about the changes.
-* Multiple reviewers can collaborate on the review process.
-
-****Review Statuses****
-* Reviewers can provide different types of feedback:
-* Comment: General feedback without explicit approval or rejection.
-* Approve: Indicate that the changes are acceptable and ready to merge.
-* Request changes: Suggest that modifications are needed before merging.
-
-****Reviewing and Managing Pull Requests****
-Pull requests are more than just code merges—they involve collaboration and code quality checks.
-
-****Code Reviews****
-Code reviews are an important part of the pull request process.
-
-* Reviewers Leave Comments: Team members review the code and leave comments on specific lines, suggest changes, or ask questions.
+* Contributors can leave comments, suggest specific code modifications, and engage in discussions about the changes.
+* Multiple reviewers can collaborate on the review process like commenting,approval and request.
+* Pull requests are more than just code merges—they involve collaboration and code quality checks.
+* Reviewers Leave Comments,team members review the code and leave comments on specific lines, suggest changes, or ask questions.
 * Discussions: Developers discuss the code and decide on improvements or design changes.
 * Approvals: Once the code is satisfactory, reviewers approve the pull request.
 
@@ -478,11 +466,10 @@ GitHub and GitLab provide multiple merging options:
 
 Select the merge option that best suits your project’s workflow.
 
-Here's the screenshot for the pull requests.
+Here's the example screenshot for the pull requests.
 
-![](https://private-user-images.githubusercontent.com/180589089/374493964-e2bd9357-ffb9-41ee-b4ad-4e625efd329f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzk1MjksIm5iZiI6MTcyODM3OTIyOSwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDkzOTY0LWUyYmQ5MzU3LWZmYjktNDFlZS1iNGFkLTRlNjI1ZWZkMzI5Zi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTIwMjlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02MGE0ZDk3ZDdlODcwMzVlMzk2MDdlZWYxZGM4MmFiZTY1ODVjNzEzODMwMjVjYmRkMTlmNmI0NTkxNGM4MmNiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Z_hwvUYCVvxwKR3ymRgEISEfSrA-mDcW4maYAAk95pI)
+![](https://private-user-images.githubusercontent.com/180589089/375705231-44f67875-4937-441b-a47b-bc0ccb90997b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzk1NDksIm5iZiI6MTcyODYzOTI0OSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NzA1MjMxLTQ0ZjY3ODc1LTQ5MzctNDQxYi1hNDdiLWJjMGNjYjkwOTk3Yi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTM0MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01N2ZlODQ5N2EyNGNiNmUwYjZkYjllODllN2IyMmE4M2VhMTlmN2Q3YzdiYWM4YzU5ZTU2YTZiYjljMWQ5ODBjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.9KtqNM27upX0aL-HD5QAkMCr_y0_McQrHxhwZ29i2VU)
 
-Learn More about pull requests: [Pull Requests](https://docs.github.com/en/pull-requests)
 
 ```bash
 fhttps://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
