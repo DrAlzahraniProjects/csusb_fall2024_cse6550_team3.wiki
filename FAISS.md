@@ -213,6 +213,8 @@ print(f"Added {num_vectors} vectors to the index.")
     print("Index path:", index_path)
     print("FAISS index configuration:", index)
     ```
+![image](https://github.com/user-attachments/assets/6401cc55-568c-45be-bf3f-35d0dcf180b0)
+
 
 By following these troubleshooting steps, you can diagnose and resolve common issues when working with FAISS in your project.
 
