@@ -192,18 +192,14 @@ Role:Code completion
 
 GitHub Copilot X enhances the code completion capabilities of the original Copilot, offering more advanced and context-aware suggestions to developers.
 
-****Enhanced AI-Powered Suggestions****
-* Copilot X provides more sophisticated code completion by leveraging advanced AI models.
-* It uses OpenAI's GPT-4 model, which offers improved understanding of context and more accurate code suggestions.
-The system analyzes patterns and project requirements to offer tailored code snippets that align with the developer's coding style.
+****Setup***
 
-****Getting started with Copilot X****
 1. Prerequisites
 Before you can use GitHub Copilot X, ensure that you have
 
-* A GitHub Account: You need to have an active GitHub account. If you don’t have one, you can sign up at [GitHub](https://github.com/).
-* Copilot Subscription: Ensure you have access to GitHub Copilot X. This may require a subscription or an invitation if you are part of a private beta.
-* VS Code or Codespaces Setup: Copilot X is available within Visual Studio Code or GitHub Codespaces. Make sure you have one of these environments read.
+* GitHub Account..
+* Copilot Subscription: Ensure you have access to GitHub Copilot X.
+* VS Code or Codespaces Setup: Copilot X is available within Visual Studio Code or GitHub Codespaces.
 
 2. Installing GitHub Copilot X in Visual Studio Code
  1. Install VS Code.
@@ -212,25 +208,26 @@ Before you can use GitHub Copilot X, ensure that you have
 
  * In VS Code, open the Extensions panel (Ctrl + Shift + X).
  * Search for GitHub Copilot and install it. The latest version should include Copilot X features if you have access.
- 3. Sign In to GitHub:
+
+3. Sign In to GitHub:
 
  * After installing the extension, click on the GitHub icon in the bottom-left corner of VS Code.
  * Log in to your GitHub account to authenticate Copilot X.
- 4. Enable Copilot X:
+
+4. Enable Copilot X:
 
  * Once logged in, you may need to enable Copilot X from the GitHub Copilot settings or join the beta program if it’s still in a limited release.
-3. Using GitHub Copilot X in Codespaces
- 1. Accessing a Codespace
+
+5. Using GitHub Copilot X in Codespaces
 
  * Navigate to your repository in GitHub.
  * Click the Code button and choose Create Codespace on main.
  * This will open your repository in GitHub Codespaces with VS Code-like functionality.
- 2. Enable Copilot X
-
-* Similar to VS Code, once inside the Codespace, ensure the GitHub Copilot extension is installed.
-* Log in to GitHub within the Codespace to start using Copilot X.
+ *  Enable Copilot X
+ * Log in to GitHub within the Codespace to start using Copilot X.
 
 ****Usage****
+
 * Copilot X offers real-time code suggestions as developers type.
 * It provides context-aware completions and suggestions for numerous programming languages, with particularly strong support for Python, JavaScript, TypeScript, Ruby, Go, C#, and C++.
 * Developers can receive suggestions by writing natural language comments describing the desired functionality.
@@ -239,39 +236,34 @@ Before you can use GitHub Copilot X, ensure that you have
 ## Actions
 Role:Workflow automation
 
-GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity. Here are the key aspects of workflow automation using GitHub Actions.
-* Continuous Integration and Continuous Deployment (CI/CD)
-* Event-Driven Automation
-* Customizable Workflows
-* Integration with GitHub Ecosystem
-* Cross-Platform Support
-* Reusable Components
-* Resource Optimization
-* Advanced Testing Strategies
-* Security and Compliance
+GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity. 
 
-****Choosing and using a workflow template****
+****Setup****
+
 1. On GitHub, navigate to the main page of the repository.
 
 2. Under your repository name, click  Actions.<br>
 
-![](https://private-user-images.githubusercontent.com/180589089/374501300-92c2f92d-b78e-4432-ad56-db2fb00fae27.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODA3NDYsIm5iZiI6MTcyODM4MDQ0NiwicGF0aCI6Ii8xODA1ODkwODkvMzc0NTAxMzAwLTkyYzJmOTJkLWI3OGUtNDQzMi1hZDU2LWRiMmZiMDBmYWUyNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTQwNDZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03ZDg2MDU0ZWU3N2I1YTY0NjYxMzA0MDNiOGQ3ODlkOWZmYTk2ZjMzYjUxMzNmM2YxMGQyNjlmNjM5ZjE3YzUxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.-KCI3FYTty15xLzV10928jQkd-ODUGsRjPZkpj1D2p4)
+![](https://private-user-images.githubusercontent.com/180589089/375689062-b475d7fe-17b9-4e94-b32e-df5a2f99d071.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzY2MzEsIm5iZiI6MTcyODYzNjMzMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njg5MDYyLWI0NzVkN2ZlLTE3YjktNGU5NC1iMzJlLWRmNWEyZjk5ZDA3MS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODQ1MzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lNWJhNDViOTVjMWRjODkwMDg4MDNlNjQ4ZWZlMTcwZjZiZGNkNDI5NTRkMTBkOTM3MTkyNWFjODhlYjhhNTFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.cKyUlAMFPwrXVrqN9NKkFKC34PJLxAee6f5eEm-igxg)
 
 3. If you already have a workflow in your repository, click New workflow.
 
+![](https://private-user-images.githubusercontent.com/180589089/375689064-f3de536f-363f-4314-9f15-f0683960d472.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzY2MzEsIm5iZiI6MTcyODYzNjMzMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njg5MDY0LWYzZGU1MzZmLTM2M2YtNDMxNC05ZjE1LWYwNjgzOTYwZDQ3Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODQ1MzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01YjNhYTlmYjU3YTc4MjhlNWEyYzc5MTM5ZTU3NWI0ZTcyNDgyNDZmMTEwM2MxNTc4OWM2YWQ1ZGI3YzQxODM2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Wb3YuR4CldVYY-cou398I8q_qHWX8kxm5YPiB9RNX5Q)
+
 4. The "Choose a workflow" page shows a selection of recommended workflow templates. Find the workflow template that you want to use, then click Configure. To help you find the workflow template that you want, you can search for keywords or filter by category.
 
-5. If the workflow template contains comments detailing additional setup steps, follow these steps.
+![](https://private-user-images.githubusercontent.com/180589089/375689068-f8ba3812-a785-40d6-9133-fe8a0255d4f5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzY2MzEsIm5iZiI6MTcyODYzNjMzMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njg5MDY4LWY4YmEzODEyLWE3ODUtNDBkNi05MTMzLWZlOGEwMjU1ZDRmNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODQ1MzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kODBiZjhjYTBkNmEyYWQ0MjI4YmQ0ZThjNmRiYzc2ZDhmNDU4ZWYyNzEwMmFhMjk0Mjg5ZTU1Y2NhZGZmNmQ3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.FrnM1A4yIJlxNKI9SPxa_uucsJESTd4vWOc_tI1kLLE)
 
-6. There are guides to accompany many of the workflow templates for building and testing projects.
 
-7. Some workflow templates use secrets.
+5. Optionally, make additional changes. For example, you might want to change the value of on to change when the workflow runs.
 
-8. Optionally, make additional changes. For example, you might want to change the value of on to change when the workflow runs.
+6. Click Start commit.
 
-9. Click Start commit.
+![](https://private-user-images.githubusercontent.com/180589089/375689172-4b9cb3ad-76ee-4c1c-aeb6-9367ff93d354.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzY2MzEsIm5iZiI6MTcyODYzNjMzMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njg5MTcyLTRiOWNiM2FkLTc2ZWUtNGMxYy1hZWI2LTkzNjdmZjkzZDM1NC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODQ1MzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04M2RiMTIwMzZiODFjYzBmZjY1ZWZiZWYzY2M5NmI0ZTVkYTc4ZjYyNTljZDQwNjBkOTRmYTFlZWEzMzY5YWY4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.A82NdJM7_qAjCrtcbp01lOSf47Iy2bhLHLaMiVjJNlg)
 
-10. Write a commit message and decide whether to commit directly to the default branch or to open a pull request.
+7. Write a commit message and decide whether to commit directly to the default branch or to open a pull request.
+
+![](https://private-user-images.githubusercontent.com/180589089/375689175-3a2d6c32-59ff-40d8-8d21-3e21e8d71e16.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzY2MzEsIm5iZiI6MTcyODYzNjMzMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njg5MTc1LTNhMmQ2YzMyLTU5ZmYtNDBkOC04ZDIxLTNlMjFlOGQ3MWUxNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODQ1MzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01YWVkYWEwOWViYTZlODQ4YmVjMjUwZmY1NDBhOWIxMWJiODNhNzk0NjVkMTBkMGRlNGFmZTFmNDE1NGRkNDY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.5wW77N7VcmiMytwEuGPCgR_B21Ovc3h5E8O-9A4QKIo)
 
 ****Running a workflow****
 1. On GitHub, navigate to the main page of the repository.
