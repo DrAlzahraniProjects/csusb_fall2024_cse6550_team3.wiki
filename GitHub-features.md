@@ -18,6 +18,12 @@ GitHub has become an essential platform for developers and teams, providing a co
 GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
 
 **Usage**
+* It analyzes the code  and the context of the code in the containers.
+* It integrates directly into  Visual Studio Code editor.
+* Appears as an extension or plugin.
+* Always reviews and tests the suggested code.
+
+**Setup**
 
 
 ## Pages
