@@ -192,6 +192,7 @@ print(f"Added {num_vectors} vectors to the index.")
     ```bash
     pip install faiss-cpu numpy
     ```
+![image](https://github.com/user-attachments/assets/3442f978-9621-4b66-99f9-aa7446515f78)
 
 ### Debugging Tips
 
