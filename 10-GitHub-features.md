@@ -17,13 +17,6 @@ GitHub has become an essential platform for developers and teams, providing a co
 ## Codespace
 GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
 
-**Usage**
-* It analyzes the code  and the context of the code in the containers.
-* It integrates directly into  Visual Studio Code editor.
-* Appears as an extension or plugin.
-* Always reviews and tests the suggested code.
-* used for collaboration between teams.
-
 **Setup**
 
 1. Navigate to the GitHub repository.
@@ -41,6 +34,18 @@ GitHub Codespaces is a cloud-based development environment that allows you to co
 4. Wait for the codespace to be created.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375655566-01e0f85c-96c0-4050-95e4-c645fe85b8e3.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzAyMjcsIm5iZiI6MTcyODYyOTkyNywicGF0aCI6Ii8xODA1ODkwODkvMzc1NjU1NTY2LTAxZTBmODVjLTk2YzAtNDA1MC05NWU0LWM2NDVmZTg1YjhlMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwNjU4NDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xNDhiODQwZmFjNmQ2ZWEzYWU0NDNmZmIzMTIwMDUyZjFlODQ5Y2JmZmRjMmUyYjkxNmNlNjJjYWY4YzczZTAwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.AyE3Ea-kkpwJLcv3X8p-mmv1ktMcLxmdrqBgnCEEUiE)
+
+**Usage**
+
+* The repository will be automatically cloned into your codespace after creation.
+* After application run it can be accessed through port.
+* Accessed directly from the GitHub repository page or using the GitHub Codespaces extension in VS Code desktop.
+* It analyzes the code  and the context of the code in the containers.
+* It integrates directly into  Visual Studio Code editor.
+* Appears as an extension or plugin.
+* Always reviews and tests the suggested code.
+* used for collaboration between teams.
+ 
 
 ## Pages
 Role : Host project website
