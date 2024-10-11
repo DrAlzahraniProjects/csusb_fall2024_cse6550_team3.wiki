@@ -9,4 +9,11 @@ For your textbook chatbot project, you can explore how to use NeMo Guardrails to
 ---
 
 ## Installation
+### Prerequisites:
+- Python 3.11 (to avoid compatibility issues)
+- Git
+- Pip (latest version)
+
+### Steps:
+```bash
 
