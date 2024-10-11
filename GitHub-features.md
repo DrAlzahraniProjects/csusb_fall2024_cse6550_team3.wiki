@@ -3,6 +3,7 @@
 GitHub has become an essential platform for developers and teams, providing a collaborative environment to manage projects efficiently. With a rich set of features designed to enhance productivity and streamline workflows, GitHub caters to both individual developers and large organizations. From code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code. Here’s a look at  key features that make GitHub a powerful tool for software development.
 
 ## Features
+1. [Codespace](#Codespace)
 1. [Pages](#Pages)
 2. [Wiki](#Wiki)
 3. [GitHub Copilot](#GitHub-Copilot)
@@ -12,6 +13,12 @@ GitHub has become an essential platform for developers and teams, providing a co
 7. [Discussions](#Discussions)
 8. [Issues](#Issues)
 9. [Pull Requests](#Pull-Requests)
+
+## Codespace
+GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
+
+**Usage**
+
 
 ## Pages
 Role : Host project website
