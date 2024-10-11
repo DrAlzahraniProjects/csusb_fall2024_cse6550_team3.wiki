@@ -179,6 +179,8 @@ After installing, sign in to your GitHub account through the IDE when prompted.
 * GitHub Copilot operates within your IDE as a coding assistant.
 * As you type, Copilot will suggest code snippets inline.
 * You can cycle through suggestions using arrow keys and accept a suggestion by pressing Tab.
+* Copilot provides inline code suggestions.
+* Generate code documentation comments automatically.
 
 Screenshot for the Github Copilot .
 
