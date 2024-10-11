@@ -182,6 +182,8 @@ print(f"Added {num_vectors} vectors to the index.")
     if not os.path.exists(directory_path):
         os.makedirs(directory_path)
     ```
+![image](https://github.com/user-attachments/assets/a81bcdab-7eff-449d-a6c5-134d4d29bd10)
+
 
 - **Dimension Mismatch**  
   Ensure the dimensionality of the vectors matches the index configuration. For example, if you create an index with `dimension = 128`, make sure the vectors being added have 128 dimensions.
