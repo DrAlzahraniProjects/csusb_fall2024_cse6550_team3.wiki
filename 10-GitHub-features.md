@@ -112,14 +112,6 @@ Step 6: Now just follow these steps carefully.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
 
-
-Key Benefits:
-
-* Free hosting for static websites.
-* Easy integration with GitHub repositories.
-* Simple setup and customization options.
-* Learn More about GitHub pages: [GitHub Pages](https://docs.github.com/en/pages).
-
 Here's the  screenshot for the pages created.
 
 ![](https://private-user-images.githubusercontent.com/180589089/374424820-7a81e2b0-99b5-4d68-a84b-65e98e52728e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNjY5NTksIm5iZiI6MTcyODM2NjY1OSwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDI0ODIwLTdhODFlMmIwLTk5YjUtNGQ2OC1hODRiLTY1ZTk4ZTUyNzI4ZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwNTUwNTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00YzExMjc1ODY2ZTNiNzAxMjEwMzBmN2UzYjJmNDkzMDU0OGFlNmI1NDlmODkzY2Y5Njc4NmM2OWFhY2Y3OGUyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7Xr6xfuBkICtUOtLjI5MErq_BrX-Wfw9bWogBHSSK_k)
@@ -133,77 +125,12 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
 ## Wiki
 Role:Project documentation (SRS, overall architecture design, low-fidelity prototype)
 
-GitHub wikis play an important role in hosting and managing project documentation, including Software Requirements Specifications (SRS), overall architecture designs, and low-fidelity prototypes. Here's an overview of how wikis can be utilized for these types of project documentation.
+GitHub wikis play an important role in hosting and managing project documentation, including Software Requirements Specifications (SRS), overall architecture designs, and low-fidelity prototypes.
 
-****Software Requirements Specification (SRS)****
+**Setup**
 
-* GitHub wikis provide an excellent platform for hosting and maintaining an SRS document.
-* The wiki can contain a dedicated page or section for the SRS, allowing easy access and updates.
-* You can use markdown formatting to structure the SRS with headers, lists, and tables for better readability.
-* As requirements evolve, the wiki allows for easy updates and version tracking.
 
-Screenshot for the SRS documentation.
 
-![](https://private-user-images.githubusercontent.com/180589089/374453744-0bdc776b-70c4-4337-ab17-3a18acec074d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzI5NDAsIm5iZiI6MTcyODM3MjY0MCwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDUzNzQ0LTBiZGM3NzZiLTcwYzQtNDMzNy1hYjE3LTNhMThhY2VjMDc0ZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwNzMwNDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OTJiZjc0YzU3OGU1NWJjYTU3MDdlZjY4ODE3ZWU0MzE3MzA5M2Q2NDI0YTczZTAwMTFjNzY0MzI2YjYxZmQ2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.-Zbpalnzey4FJCoH-A28NL3tIQnbvGNdDhLQ_SZQP2Q)
-
-****Overall Architecture Design****
-
-* Wikis are well-suited for documenting the overall architecture of a project.
-* You can create separate pages for different components or layers of the architecture.
-Diagrams and visual representations can be embedded directly into the wiki pages.
-* The wiki's hierarchical structure allows for organizing complex architectural information logically.
-
-Screenshot for the Overall Architecture Design.
-
-![](https://private-user-images.githubusercontent.com/145173542/374251913-fd7a43f9-c72e-4371-90c0-f08b8c8bc47f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzMxMTYsIm5iZiI6MTcyODM3MjgxNiwicGF0aCI6Ii8xNDUxNzM1NDIvMzc0MjUxOTEzLWZkN2E0M2Y5LWM3MmUtNDM3MS05MGMwLWYwOGI4YzhiYzQ3Zi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwNzMzMzZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YmNjZjFjNzJkMjkxMzhiMTI1N2ZlMTgwZDIwYzBjZTNlMjc5YjJiMTJlOWEyNTg1ZWNjM2FiODdkYWQ2NTI5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.uXx63WiTeBCgtiRp_kbi_dwwFXnkJbtPhEtZX9sCErs)
-
-****Low-Fidelity Prototypes****
-
-* GitHub wikis can effectively showcase and document low-fidelity prototypes.
-* Images of wireframes or mockups can be uploaded and embedded directly into wiki pages.
-* You can provide context and explanations alongside the prototype images.
-* As the design evolves, you can easily update the prototypes and maintain a history of changes.
-
-Screenshot for the Low fidelity prototype.
-
-![](https://private-user-images.githubusercontent.com/47409476/369778223-3edf5359-99b6-4550-9800-6fe35c52d25c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzMxMTYsIm5iZiI6MTcyODM3MjgxNiwicGF0aCI6Ii80NzQwOTQ3Ni8zNjk3NzgyMjMtM2VkZjUzNTktOTliNi00NTUwLTk4MDAtNmZlMzVjNTJkMjVjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEwMDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMDA4VDA3MzMzNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE5MGIyYmNiZjBlODZmMDk4ZGEwNjU0MmU4MjRiOGNkYTc5MDkyMjQzMTA0MTYxYTNjZmJhNzJmOWU1NzNmZmYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.6Q-jG0yMmw1RwtXQsXTLH4htonqxhUOnkWsxIv5y2bc)
-
-****Editing wiki pages****
-1. On GitHub, navigate to the main page of the repository.
-
-2. Under your repository name, click  Wiki.<br>
-
-![](https://private-user-images.githubusercontent.com/180589089/374457191-b0285cc8-ed5d-45fe-b1b4-15a3b0b6f6d8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzNzM1MTIsIm5iZiI6MTcyODM3MzIxMiwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDU3MTkxLWIwMjg1Y2M4LWVkNWQtNDVmZS1iMWI0LTE1YTNiMGI2ZjZkOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwNzQwMTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00MTk2MzM1YTkzY2VlYmVjZjIzYjFjYWJhMTgxNjg5MjdmNmZlYzFiZmFiZDU3N2NmNTg5YzIwY2NlOWMwNzQyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.47cn_HCQlW-tAAKb_HX2lp6nhiO6D6ZvfEZj4X_Fil4)
-
-3. Using the wiki sidebar on the right, navigate to the page you want to change. In the upper-right corner of the page, click Edit.
-
-4. Use the text editor to edit the page's content.
-
-5. In the "Edit message" field, type a commit message describing the new file you’re adding.
-
-6. To commit your changes to the wiki, click Save Page.
-
-****Cloning wikis to your computer****
-Every wiki provides an easy way to clone its contents down to your computer. Once you've created an initial page on GitHub, you can clone the repository to your computer with the provided URL
-```bash
-$ git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.wiki.git
-# Clones the wiki locally
-```
-
-Once you have cloned the wiki, you can add new files, edit existing ones, and commit your changes. You and your collaborators can create branches when working on wikis, but only changes pushed to the default branch will be made live and available to your readers.
-
-Key Benefits:
-
-* Centralized documentation repository.
-* Collaborative editing and version history.
-* Easy navigation and organization of content.
-* Example: A team creates a wiki for their open-source project, detailing installation instructions, usage examples, and contributions guidelines, making it easy for new contributors to get involved.
-
-Learn More about wiki: [Wiki](https://docs.github.com/en/communities/documenting-your-projects-on-github/about-wikis)
-```bash
-
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki
-```
 
 ## GitHub Copilot
 Role:Real-time coding assistance
