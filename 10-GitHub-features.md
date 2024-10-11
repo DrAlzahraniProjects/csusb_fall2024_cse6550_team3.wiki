@@ -454,15 +454,7 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 * Reviewers Leave Comments,team members review the code and leave comments on specific lines, suggest changes, or ask questions.
 * Discussions: Developers discuss the code and decide on improvements or design changes.
 * Approvals: Once the code is satisfactory, reviewers approve the pull request.
-
-
-****Merging a Pull Request****
-Once the pull request is reviewed, approved, and conflicts are resolved, it’s time to merge it.
-
-GitHub and GitLab provide multiple merging options:
-* Merge Commit: Creates a merge commit that keeps the full history of changes.
-* Squash and Merge: Combines all commits into a single commit, cleaning up the commit history.
-* Rebase and Merge: Rebases the changes on top of the base branch, creating a linear history.
+* Once the pull request is reviewed, approved, and conflicts are resolved, it’s time to merge it.
 
 Select the merge option that best suits your project’s workflow.
 
