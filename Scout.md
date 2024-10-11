@@ -38,8 +38,6 @@ Step 4: Check updates using `docker pull docker/scout`
 # Configuration
 You can set the `DOCKER_SCOUT_OFFLINE` variable to true to run Docker Scout in offline mode. 
 
-# Usage
-
 See the [reference documentation](https://docs.docker.com/scout) to learn about Docker Scout including Docker Desktop and Docker Hub integrations.
 
 **Environment Variables**
@@ -61,20 +59,7 @@ The following environment variables are available to configure the Scout CLI:
 | `DOCKER_SCOUT_EXPERIMENTAL_WARN` | Warn about experimental features |
 | `DOCKER_SCOUT_EXPERIMENTAL_POLICY_OUTPUT` | Disable experimental policy output |
 
-# Troubleshooting
-Make sure certificates are setup correctly
-If the screen UI appears green or distorted or has visual artifacts?
-To work around this issue, disable hardware acceleration by creating a `"disableHardwareAcceleration": true` entry in Docker Desktop's `settings.json file`. You can find this file at:`
-
-Mac: `~/Library/Group Containers/group.com.docker/settings.json`
-
-Windows: `C:\Users\[USERNAME]\AppData\Roaming\Docker\settings.json`
-
-Linux: `~/.docker/desktop/settings.json.`
-
-After updating the settings.json file, close and restart Docker Desktop to apply the changes. 
-
-**Reference images**                                          
+# Usage
 
 ![image](https://github.com/user-attachments/assets/42be5b39-e62e-4da6-b24c-5312080578ee)
 This is how home page looks like and give a click on the images section on left side
@@ -105,6 +90,23 @@ Check for the number of packages
 ![image](https://github.com/user-attachments/assets/1072add2-8a21-4866-961d-f1d1f40e2706)
 
 needed fixes are shown in the above pictures 
+
+# Troubleshooting
+Make sure certificates are setup correctly
+If the screen UI appears green or distorted or has visual artifacts?
+To work around this issue, disable hardware acceleration by creating a `"disableHardwareAcceleration": true` entry in Docker Desktop's `settings.json file`. You can find this file at:`
+
+Mac: `~/Library/Group Containers/group.com.docker/settings.json`
+
+Windows: `C:\Users\[USERNAME]\AppData\Roaming\Docker\settings.json`
+
+Linux: `~/.docker/desktop/settings.json.`
+
+After updating the settings.json file, close and restart Docker Desktop to apply the changes. 
+
+                                         
+
+
 
 
 
