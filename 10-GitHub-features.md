@@ -278,9 +278,27 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 6. If the workflow requires input, fill in the fields.
 
-6.Click Run workflow.
+7.Click Run workflow.
 
-Here's the screenshot for the actions.
+**USage**
+
+* Automates the workflows.
+* Details execution logs for troubleshooting
+* Triggers events like push,pull request and commits.
+* Workflow files with YAMLand YML format stored in github/workflows.
+
+This is the example file named Docker pubish.yml that we used in the project.
+
+![](https://private-user-images.githubusercontent.com/180589089/375693807-45061f67-a2bc-4524-bfbf-44daec8edb1a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzc0NTMsIm5iZiI6MTcyODYzNzE1MywicGF0aCI6Ii8xODA1ODkwODkvMzc1NjkzODA3LTQ1MDYxZjY3LWEyYmMtNDUyNC1iZmJmLTQ0ZGFlYzhlZGIxYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODU5MTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lOTZiNDM1ZmMwMjRlNGNmYjc2ODYwOTgxOWZjZjNlODgyODRlNjc3NDFhOTI3ZWQ1MzZiYmYxZGQ0ODIzMWQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.0QT0-M-6qy_ZsubmpkEUBQBIrs-wMqcFsHep4nZL-qM)
+
+* It creates the image using dockerfile.
+* This command is used create an image from a Dockerfile.
+```bash
+Docker build
+```
+* Docker images serve as the foundation for containers. They contain all the necessary files, libraries, and dependencies to run an application.
+
+Here's the screenshot for the actions that are created.
 
 ![](https://private-user-images.githubusercontent.com/180589089/374499739-6b80cc58-7afe-4e60-8545-63dae41df561.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODA0ODEsIm5iZiI6MTcyODM4MDE4MSwicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk5NzM5LTZiODBjYzU4LTdhZmUtNGU2MC04NTQ1LTYzZGFlNDFkZjU2MS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTM2MjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zMWQ1YTU3YjhlODk3NmRlODg0YjA4YjNlNTUzZWU2NGE4N2Y1MzY1YmNjMTk5NDI3YzhhNTEzZjY5NjMzZGM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.5MB4OB6CbB6mklOlffuDpcgj-4ajBI3Q8clvEzJpfGU)
 
