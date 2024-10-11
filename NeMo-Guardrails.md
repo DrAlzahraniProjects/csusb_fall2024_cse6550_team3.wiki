@@ -92,7 +92,8 @@ pip install --upgrade pip
 > - Verify the NeMo Guardrails integration by logging responses.
 > - Ensure all dependencies are correctly installed and up to date.
 - Port Conflicts: 
-- If you're deploying the chatbot on a local server and facing port conflicts, ensure the port (e.g., 5003) is free or configure a different one in your Flask or Streamlit settings.
+> - If you're deploying the chatbot on a local server and facing port conflicts, ensure the port (e.g., 5003) is free or configure a different 
+one in your Flask or Streamlit settings.
 
 
 
