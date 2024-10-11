@@ -202,6 +202,8 @@ print(f"Added {num_vectors} vectors to the index.")
     ```python
     print("Number of vectors in the index:", index.ntotal)
     ```
+![image](https://github.com/user-attachments/assets/5b9cc0ab-c927-44fd-a640-e2ea72a9de36)
+
 
 - **Use Print Statements for Confirmation**  
   Add print statements to confirm the directory path, index configuration, and other important variables:
