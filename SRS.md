@@ -53,18 +53,18 @@ Prepared by
 
 --- 
 # 1. Introduction
-
+The Software Requirements Specification (SRS) for the SE Textbook Chatbot outlines the system’s goals, constraints, and functional requirements. This chatbot is developed to assist users primarily students and educator in retrieving relevant information from the textbook "Software Engineering: A Practitioner’s Approach". By answering user queries, the chatbot aims to enhance learning by making textbook material more accessible. This document provides essential details for developers, testers, project managers, and other stakeholders, ensuring the successful delivery of a functional, reliable, and secure chatbot.
 ### 1.1 Purpose
-This SRS outlines the prerequisites for developing the SE Textbook Chatbot. The chatbot will assist users in querying and retrieving information from the textbook "Software Engineering: A Practitioner's Approach." It serves as a learning aid by providing data, citations, and relevant textbook references to aid users in studying software engineering topics.
+The SE Textbook Chatbot is designed to simplify the process of querying information from the textbook. Its core purpose is to enable users to ask questions related to the textbook content and receive accurate, relevant answers. This chatbot will serve as an educational tool for students and teachers, enabling a smoother learning experience. By providing real-time answers, citation references, and relevant sections of the textbook, the chatbot minimizes the time spent searching for specific information. The system operates through a web interface, powered by LangChain and FAISS for processing queries, and Docker for containerization, ensuring ease of deployment and scaling.
 
 ### 1.2 Document Conventions
-This document follows IEEE standards for software documentation. All functional requirements are given unique identifiers such as REQ-1, REQ-2, etc.
+This document adheres to IEEE standards for software requirements documentation. Each functional requirement is assigned a unique identifier such as REQ-1, REQ-2, etc., for easy reference and tracking. Headings follow a hierarchical format to distinguish between sections and subsections, providing a clear and structured presentation of the system’s requirements. Important terms and definitions are explained in the appendices to provide additional clarity for readers.
 
 ### 1.3 Intended Audience and Reading Suggestions
-The SRS is intended for developers, testers, project managers, and users of the SE Textbook Chatbot. Developers should pay close attention to Sections 3 and 4 for detailed functional and non-functional requirements. Testers may focus on Section 5 for performance and security requirements.
+The primary audience for this SRS includes developers, testers, project managers, and end-users involved with the SE Textbook Chatbot. Developers should refer to Sections 3 and 4 for a comprehensive understanding of both functional and non-functional requirements. Testers will find performance and security specifications in Section 5 particularly useful, while project managers can focus on Section 2 to understand the overall product description and scope. Users who wish to understand the chatbot’s behavior and capabilities can review Sections 4 and 5.
 
 ### 1.4 Product Scope
-The SE Textbook Chatbot is designed to interact with students and teachers by providing textbook references in response to their questions. It operates within a Dockerized environment, accessible through a web interface.
+The SE Textbook Chatbot is a tool designed to interact with users by answering their queries about the textbook "Software Engineering: A Practitioner’s Approach." Its scope covers responding to textbook-related questions, providing citations, highlighting relevant content, and offering real-time feedback to enhance the learning process. This system is built to handle a high volume of users concurrently and is deployed through Docker, ensuring seamless integration into various environments. The chatbot's key objective is to improve access to textbook material by offering a quick, efficient method for retrieving information. By implementing a robust and scalable architecture, the chatbot ensures a fast and responsive experience for all users.
 
 ### 1.5 References
 * GitHub Repository, "csusb_fall2024_cse6550_team3," [Online]. Available: https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.
@@ -74,48 +74,36 @@ The SE Textbook Chatbot is designed to interact with students and teachers by pr
 # 2. Overall Description
 
 ### 2.1 Product Perspective
-The chatbot is an independent web service that employs a Retrieval-Augmented Generation (RAG) architecture for answering questions. It is Dockerized and integrates with GitHub for version control.
+The SE Textbook Chatbot is part of a broader initiative to enhance educational tools for students. It fits into an ecosystem of learning aids designed to simplify the process of retrieving educational material. The chatbot is a stand-alone service, designed to function independently, yet capable of integration with university systems via Docker containerization. Its primary function is to enable users to query the textbook by asking questions through a web interface. The chatbot uses a Retrieval-Augmented Generation (RAG) architecture to pull relevant sections of the textbook and deliver concise, accurate responses to user queries. The system’s design emphasizes ease of use and deployment, making it accessible on multiple platforms and ensuring that users experience minimal downtime.
 
 ### 2.2 Product Features
-* **Query Answering:** The chatbot can answer questions from users by retrieving relevant information from the textbook.
-* **Source Highlighting:** The chatbot will provide citations and highlight the relevant section of the textbook in its response.
-* **Feedback Mechanism:** Users can rate the responses as "Right" or "Wrong."
-* **Usage Statistics:** The chatbot tracks user questions, response times, accuracy rates, and feedback over time.
-* **Resource Usage Limits:** Prevents DoS attacks by limiting users to 10 questions per minute.
+The SE Textbook Chatbot offers a range of features to improve user interaction and engagement. Users can submit text-based queries, and the system will retrieve relevant sections from the textbook to provide an answer. Additionally, the chatbot provides citation information, ensuring that users can verify and locate the sources of the answers. A feedback mechanism allows users to rate the quality of responses, which the system uses to improve its accuracy over time. The chatbot also tracks key performance metrics such as response time and accuracy to optimize its functionality. Furthermore, security measures, including a query limit per user, are implemented to prevent denial-of-service (DoS) attacks and ensure the system’s availability.
 
 ### 2.3 User Classes and Characteristics
-The following are this system's main users:
-
-* **Students:** Looking for information to aid in their learning relating to the textbook.
-* **Teachers:** Making use of the chatbot to help with homework assignments and textbook references.
+The chatbot is designed for two main classes of users: students and teachers. Students will use the chatbot to assist with learning software engineering concepts and finding textbook references for homework, projects, and exam preparation. Teachers, on the other hand, may use the chatbot to aid in preparing lectures or to assist students with queries about the textbook. Both user classes are expected to interact with the chatbot through a web-based interface, making it easy to access the system from different browsers. Each user class is expected to have some level of familiarity with software engineering topics, but no advanced technical knowledge is required to use the chatbot.
 
 ### 2.4 Operating Environment
-The system will run on university servers using Docker containers. The frontend interface is built with Streamlit, and backend functionalities utilize LangChain and FAISS for text retrieval.
+The SE Textbook Chatbot operates in a Dockerized environment, ensuring platform independence and ease of deployment. It can be accessed via common web browsers such as Chrome, Edge, and Brave, allowing users to interact with the system from their desktop or mobile devices. The system is designed to handle up to 100 concurrent users, with a response time of less than 3 seconds. University or cloud servers are used to host the chatbot, providing reliable infrastructure to ensure consistent performance.
 
 ### 2.5 Design and Implementation Constraints
-The system must handle up to 100 concurrent users, with a response time of less than 3 seconds. The chatbot must also comply with OWASP security standards.
+The chatbot must meet several design and implementation constraints to function efficiently within the university’s system. It is required to be deployed via Docker, utilizing LangChain for language processing and FAISS for fast document retrieval. Additionally, the system must meet security and performance standards, including OWASP compliance to protect against vulnerabilities and ensuring that the average response time does not exceed 3 seconds. The system must also be scalable, allowing it to handle increased user load during peak periods, such as exam weeks.
 ### 2.6 User Documentation
-Users will have access to an online manual covering how to interact with the chatbot and rate responses.
+The system will be accompanied by comprehensive user documentation that outlines how to install, interact with, and troubleshoot the chatbot. The documentation will cover everything from setting up the Docker environment to navigating the user interface. Detailed instructions will be provided on how to ask queries, interpret responses, and submit feedback. Additionally, administrators will have access to a dashboard that tracks system performance, usage statistics, and feedback.
 ### 2.7 Assumptions and Dependencies
-* The textbook is available in a digital format.
-* The system requires internet access for deployment and updates.
+Several assumptions are made regarding the operating environment and user behavior. It is assumed that users will have internet access and be able to interact with the chatbot via a web browser. The system also depends on the availability of the textbook in a digital format, as this forms the core content from which answers are drawn. Moreover, the chatbot relies on access to university servers or cloud services to ensure high availability and performance. Lastly, it assumes that users will have a basic understanding of querying systems and will not intentionally overload the system with repetitive or malicious requests.
 
 # 3. External Interface Requirements
 
 ### 3.1 User Interfaces
-The chatbot interface will allow users to enter text-based queries and rate responses. The admin dashboard will display statistics on chatbot performance and user engagement.
+The user interface will be web-based, allowing users to interact with the chatbot through text-based input fields. Users will submit queries in natural language, and the chatbot will display answers in a clean, readable format, along with citations from the textbook. The interface will also include a feedback mechanism, allowing users to rate the quality of the answers. Additionally, administrators will have access to a dashboard for managing system performance, monitoring user activity, and reviewing feedback.
 
 ### 3.2 Hardware Interfaces
-The chatbot will be hosted on cloud or university servers, with standard specifications for handling the processing load.
+The SE Textbook Chatbot does not require any specialized hardware beyond the standard infrastructure for web-based systems. The chatbot will be deployed on university or cloud-based servers, using Docker containers to manage its environment. The servers should be capable of handling up to 100 concurrent users, with sufficient memory and processing power to ensure a fast response time of under 3 seconds. Standard server hardware is required to support the chatbot's containerization and scaling needs, ensuring that the system remains operational even under high usage periods.
 
 ### 3.3 Software Interfaces
-The chatbot will interface with:
-
-* **Docker** for containerization.
-* **LangChain** for query processing.
-* **FAISS** for document indexing.
+The chatbot interfaces with several software systems to deliver its functionalities. It relies on Docker for containerization, LangChain for natural language processing, and FAISS for document retrieval. These tools work together to ensure that the chatbot processes user queries efficiently and retrieves the appropriate sections of the textbook. Additionally, the chatbot interacts with the university's authentication systems to verify users, ensuring that only authorized students and teachers can access the service. All these software systems must be compatible and integrated seamlessly to deliver the expected performance.
 ### 3.4 Communication Interfaces
-The system communicates via HTTP, using standard APIs for request handling.
+Communication between the chatbot and its users occurs over standard HTTP/HTTPS protocols. The system will provide an API for handling user requests and delivering responses. The chatbot will also use WebSockets or similar real-time communication methods to ensure fast, interactive responses to user queries. Additionally, the system will maintain secure communication channels, adhering to encryption standards to protect user data and ensure privacy. The chatbot’s communication with backend services like FAISS and LangChain will be handled through internal APIs that are optimized for fast, efficient data retrieval and processing.
 
 
 
@@ -123,50 +111,43 @@ The system communicates via HTTP, using standard APIs for request handling.
 # 4. System Features
 
 ### 4.1 System Feature 1: Query Answering
-* **Description:** The chatbot retrieves relevant content from the textbook based on user queries.
-* **Priority: High**
-* **Functional Requirements:**
-REQ-1: The system shall retrieve information from the textbook,
-REQ-2: The response time must not exceed 3 seconds.
+The primary feature of the SE Textbook Chatbot is its ability to answer user queries based on textbook content. Users will be able to submit questions in natural language, and the chatbot will process these queries using its retrieval-augmented generation (RAG) architecture. The system will locate relevant sections of the textbook, extract the necessary information, and present it in a user-friendly format. This feature allows students to quickly access specific content without manually searching through the textbook. Additionally, the chatbot will provide source citations to help users reference the material. The query-answering feature is designed for high accuracy, with performance targets ensuring that most queries are processed within 3 seconds, even under load.
 
 ### 4.2 System Feature 2: Feedback Mechanism
-* **Description:** Users can rate the responses provided by the chatbot.
-* **Priority:** Medium
-* **Functional Requirements:**
-REQ-3: The system shall allow users to rate responses as "Correct" or "Incorrect",
-REQ-4: The system shall store feedback for later analysis.
+The feedback mechanism is an essential feature that allows users to rate the responses they receive from the chatbot. After receiving an answer, users can mark the response as either "Correct" or "Incorrect," providing valuable data that helps improve the system's accuracy over time. Feedback is stored and analyzed to identify areas where the chatbot's performance can be enhanced. This feature also enables the development team to track user satisfaction and make necessary adjustments to the system's algorithms. The feedback mechanism ensures that the chatbot continuously evolves, offering more accurate responses with each iteration.
 
 
 # 5. Other Nonfunctional Requirements
 
 ### 5.1 Performance Requirements
-* The chatbot must handle up to 100 concurrent users without performance degradation.
-* The average response time must be less than 3 seconds.
+The SE Textbook Chatbot is required to maintain high performance, even under heavy usage. It must be able to handle up to 100 concurrent users, with each query processed and responded to within 3 seconds. To achieve this, the system utilizes efficient text retrieval technologies like FAISS and a scalable architecture powered by Docker containers. Regular load testing will be conducted to ensure that the system meets its performance benchmarks, even during peak times, such as exam periods. The chatbot must also maintain optimal performance across various platforms and web browsers to provide a seamless user experience.
 
 ### 5.2 Safety Requirements
-* Regular security checks must be conducted to ensure data safety.
+The system must be designed with safety in mind, especially when handling user data and interactions. It is essential that the chatbot adheres to university data protection policies, ensuring that all user data is stored securely and is only accessible to authorized personnel. The system should be able to recover quickly from crashes or other failures, employing backup and recovery mechanisms to prevent data loss. Furthermore, the chatbot should have safeguards in place to ensure that inappropriate or harmful content is filtered out of responses, promoting a safe and educational environment for all users.
 ### 5.3 Security Requirements
-* The system must limit user requests to prevent Denial-of-Service (DoS) attacks.
-* Use Docker Scout for vulnerability scans.
+The SE Textbook Chatbot must adhere to stringent security standards to protect against common threats such as denial-of-service (DoS) attacks, data breaches, and unauthorized access. To prevent overuse of system resources, the chatbot limits the number of queries a user can make within a given timeframe, typically 10 queries per minute. Additionally, Docker Scout is employed to scan for vulnerabilities within the system’s containers. Regular security audits and updates are conducted to ensure that the system remains compliant with university policies and industry standards, such as OWASP guidelines for web security.
 ### 5.4 Software Quality Attributes
-* Availability: 99.9% uptime during the academic year.
-* Reliability: Backup and recovery mechanisms in place.
+The software must meet high standards of reliability, maintainability, and scalability. The chatbot is expected to maintain 99.9% uptime during the academic year, ensuring it is available whenever students and teachers need to access it. Backup and recovery systems will be in place to ensure data integrity in the event of a system failure. The chatbot is designed to be modular and maintainable, allowing developers to easily update individual components without disrupting the entire system. Furthermore, the system should be scalable, able to handle increasing loads as the number of users grows over time.
 
 # 6. Other Requirements
-* Compliance with university data protection policies.
-* Use of GitHub for continuous integration and version control.
+In addition to the functional and non-functional requirements outlined in previous sections, the SE Textbook Chatbot must comply with university guidelines regarding the use of third-party libraries and services. The chatbot integrates with GitHub for version control, enabling continuous integration and development. It also relies on cloud infrastructure for hosting and must be optimized for cost-efficient resource usage. Any updates or changes to the chatbot must be thoroughly tested and documented to ensure system stability and maintain user trust. Moreover, the system should provide administrators with tools to monitor usage, track performance, and manage user feedback.
 
 # 7. Appendices
 **Appendix A:** **Glossary**
-* **RAG:** Retrieval-Augmented Generation.
-* **LangChain:** A language processing framework.
-* **FAISS:** A library for fast similarity search.
+* **RAG (Retrieval-Augmented Generation):** A system architecture used for combining retrieval-based and generative techniques to provide answers based on existing documents.
+* **LangChain:** A framework for building language model-powered applications.
+* **FAISS:** A library for fast similarity search, used for efficient document indexing and retrieval.
 
 **Appendix B: Analysis Models**
-* Include diagrams like Data Flow and Layered Architecture.
+This appendix contains various diagrams, including the Data Flow Diagram (DFD) and the Layered Architecture Diagram, which detail how the chatbot processes queries and interacts with backend services. These diagrams provide a low-level overview of the system’s design and implementation, offering insights into how data flows through the system.
 
 
 **Appendix C:**
+This section includes variable descriptions, states, operations, and requirements for different components of the chatbot. For instance:
+
+* **chatbotResponseTime:** The time taken by the chatbot to respond to a query, with a target of less than 3 seconds.
+* **concurrentUsers:** The number of users interacting with the system simultaneously, with a limit of 100 users.
+* **DoSProtection:** A security measure that prevents denial-of-service attacks by limiting query rates and monitoring system usage.
 
 ##  Project Data
 
