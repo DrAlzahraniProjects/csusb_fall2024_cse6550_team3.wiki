@@ -18,13 +18,41 @@ LangChain is a framework designed to make it easier to build applications that l
 
 * Pip: Make sure pip, the Python package manager, is installed. It should come bundled with Python
 
-**Install LangChain:**
 
-Use pip to install LangChain and its dependencies:
+### Windows:
+
+* During installation, check the box for "Add Python to PATH". Install pip: pip is bundled with Python, but if you need to reinstall or upgrade it.
 
 ```bash
-pip install langchain
+   python -m ensurepip --upgrade
 ```
+**Create a Virtual Environment** 
+
+* Virtual environments isolate Python packages and their dependencies, preventing conflicts.
+
+* To create a virtual environment, run the following command
+
+```bash
+   python -m venv langchain-env
+```
+
+**Activate the Virtual Environment**
+
+* If you created a virtual environment, activate it using the following command
+
+```bash
+   langchain-env\Scripts\activate
+```
+![image](https://github.com/user-attachments/assets/5277e49e-b1c7-4c35-beee-81fcea6983fb)
+
+**Install LangChain**
+
+* Use pip to install LangChain and its dependencies
+
+```bash
+   pip install langchain
+```
+
 
 
 
