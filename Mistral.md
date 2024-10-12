@@ -81,6 +81,7 @@ def load_llm_api():
     )
  ⁠   
 ```
+![image](https://github.com/user-attachments/assets/2dc54a91-b284-4d8e-b8eb-8843156663da)
 
 ## Implementation
 
