@@ -2,10 +2,10 @@
 This documentation guides you through the process of containerizing a Streamlit application using Docker
 
 # Table of Contents
-1. Configuration
-2. Implementation
-3. Handling State
-4. Common Issues & Troubleshooting
+1. [Configuration](#Configuration)
+2. [Implementation](#Implementation)
+3. [Handling State](#Handling-State)
+4. [Common Issues & Troubleshooting](#Common Issues-&-Troubleshooting)
 
 # 1. Configuration
 
