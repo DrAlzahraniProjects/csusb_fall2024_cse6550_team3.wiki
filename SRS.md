@@ -8,12 +8,12 @@ Prepared by
 ***Name***: Maddu, Ganesh (008771081@coyote.csusb.edu)
 
 
-***Group Name***: - [csusb_fall2024_cse6550_team3](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3)
+***Group Name***: [csusb_fall2024_cse6550_team3](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3)
 
 
 
 
-***Instructor***: - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
+***Instructor***: [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
 
 ***Course***: - CSE 6550: Software Engineer Concepts - Fall 2024 
 
