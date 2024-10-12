@@ -4,6 +4,8 @@ This documentation guides you through the process of containerizing a Streamlit 
 # Table of Contents
 1. Configuration
 2. Implementation
+3. Handling State
+4. Common Issues & Troubleshooting
 
 # 1. Configuration
 
@@ -135,3 +137,33 @@ def load_css(file_name):
 load_css("Styles/style.css")
 
 ```
+
+# 3. Handling State
+
+To maintain state across different user interactions within the container, use st.session_state:
+
+<img width="1206" alt="Screenshot 2024-10-11 at 5 09 24 PM" src="https://github.com/user-attachments/assets/5f727e03-e458-41c8-9c56-28bd4b584b49">
+
+# Common Issues & Troubleshooting
+
+## 1. Access Issues:
+If you cannot access the application, verify the ports specified in the Dockerfile and ensure there are no conflicts with other applications
+
+Ex. Match the port exposed with the port of URL
+
+<img width="691" alt="Screenshot 2024-10-11 at 5 16 44 PM" src="https://github.com/user-attachments/assets/a908aa5d-e232-4aa1-98bd-5034a82df321">
+
+
+<img width="312" alt="Screenshot 2024-10-11 at 5 17 37 PM" src="https://github.com/user-attachments/assets/d87ec634-9f73-4c83-887a-2f9b2909e80d">
+
+Both has to be same
+
+## 2. Check for errors
+
+Usually it shows errors in the terminal and on the browser screen when running the app
+
+![3ae2f46a2945b420ad4327c51293288c80be40bb](https://github.com/user-attachments/assets/4904318a-f79a-47fd-b591-8bfb752b48b0)
+
+
+
+
