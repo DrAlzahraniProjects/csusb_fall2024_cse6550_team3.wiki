@@ -146,7 +146,12 @@ In addition to the functional and non-functional requirements outlined in previo
 
 **Appendix A:** **Glossary**
 
-The term **RAG (Retrieval-Augmented Generation)** refers to a hybrid system that combines document retrieval techniques with generative AI models to provide users with answers based on existing documents. **LangChain** is a language processing framework designed for building applications that use large language models like ChatGPT. **FAISS** is a library developed by Facebook AI for efficient similarity search, used to retrieve relevant documents in real-time. **Docker** is a platform that enables developers to package applications and their dependencies into containers, ensuring that the application runs consistently across different environments. **StreamLit** is a framework used to develop user interfaces for data science and machine learning applications, and it powers the chatbot’s frontend.** DoS** Protection is a security mechanism designed to prevent Denial-of-Service attacks, ensuring that the system is not overwhelmed by excessive requests.
+* **RAG (Retrieval-Augmented Generation):** A system combining document retrieval and generative AI for answering queries based on existing documents.
+* **LangChain:** A language processing framework used for building applications powered by large language models.
+* **FAISS:** A library for efficient similarity search and clustering of dense vectors, essential for quick document retrieval.
+* **Docker:** A platform used to develop, ship, and run applications inside containers, providing a lightweight environment for consistent deployment.
+* **StreamLit:** An open-source Python framework used to create web applications for machine learning and data science.
+* **DoS Protection:** A security measure to prevent Denial-of-Service attacks by limiting the rate of user queries.
 
 **Appendix B: Analysis Models**
 
@@ -155,5 +160,11 @@ This appendix will include diagrams such as the Data Flow Diagram (DFD) and the 
 
 **Appendix C: Project Data**
 
-Key data variables within the chatbot system include **chatbotResponseTime**, which tracks how long the system takes to respond to a user query, with the target being less than 3 seconds. The concurrentUsers variable monitors how many users are interacting with the chatbot at the same time, with the system expected to handle up to 100 users concurrently. feedbackRating stores user feedback, which includes whether a response was rated as correct or incorrect. DoSProtection is another critical variable that limits the number of queries each user can make, with a threshold of 10 questions per minute to prevent server overload. The citationList contains the references and citations from the textbook, ensuring that every response can be traced back to its source.
+Key variables and their descriptions:
+
+* **chatbotResponseTime:** Measures the time taken for the chatbot to respond to a user query (target: under 3 seconds).
+* **concurrentUsers:** The number of users interacting with the system at once (target: up to 100 users).
+* **feedbackRating:** Tracks user feedback on the chatbot’s responses using ‘right’ or ‘wrong’ icons.
+* **DoSProtection:** Prevents server overload by limiting users to 10 queries per minute.
+* **citationList:** Stores textbook citations retrieved for each query.
 
