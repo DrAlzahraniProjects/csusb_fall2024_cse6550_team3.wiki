@@ -5,7 +5,7 @@ for
 
 Prepared by
 
-***Name***: - Maddu, Ganesh (008771081@coyote.csusb.edu)
+***Name***: Maddu, Ganesh (008771081@coyote.csusb.edu)
 
 
 ***Group Name***: - [csusb_fall2024_cse6550_team3](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3)
