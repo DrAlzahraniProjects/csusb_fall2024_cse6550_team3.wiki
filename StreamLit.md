@@ -2,12 +2,13 @@
 This documentation guides you through the process of containerizing a Streamlit application using Docker
 
 # Table of Contents
-1. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#1-configuration)
-2. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#2-implementation)
-3. [Handling State](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#3-handling-state)
-4. [Common Issues & Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#4-common-issues--troubleshooting)
+1. Prerequisites
+2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#1-configuration)
+3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#2-implementation)
+4. [Handling State](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#3-handling-state)
+5. [Common Issues & Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#4-common-issues--troubleshooting)
 
-# 1. Configuration
+# 2. Configuration
 
 ## Step 1. Include StreamLit inside the requirements.txt
 requirements.txt should include the necessary dependencies such as Streamlit, jupyter, langchain and others:
@@ -67,7 +68,7 @@ http://0.0.0.0:5003/team3
 
 ```
 
-# 2. Implementation
+# 3. Implementation
 
 ## Step 1. Import 
 To import Streamlit into app.py, use:
@@ -138,13 +139,13 @@ load_css("Styles/style.css")
 
 ```
 
-# 3. Handling State
+# 4. Handling State
 
 To maintain state across different user interactions within the container, use st.session_state:
 
 <img width="1206" alt="Screenshot 2024-10-11 at 5 09 24 PM" src="https://github.com/user-attachments/assets/5f727e03-e458-41c8-9c56-28bd4b584b49">
 
-# 4. Common Issues & Troubleshooting
+# 5. Common Issues & Troubleshooting
 
 ## 1. Access Issues:
 If you cannot access the application, verify the ports specified in the Dockerfile and ensure there are no conflicts with other applications
