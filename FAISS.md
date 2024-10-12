@@ -21,6 +21,9 @@ pip install faiss-cpu
 ```
 ![FAISS Installation](https://github.com/user-attachments/assets/379886ff-3c2e-46de-aa9b-e589f2a41acd)
 
+In our project, we installed FAISS using Docker by listing it in the `requirements.txt` file, and then installing those requirements through Docker.
+![Installation Faiss](https://github.com/user-attachments/assets/aa78f55e-450a-4e7f-8677-5af0e3c967ff)
+
 ## Configuration
 
 ### Step 1: Directory Setup for FAISS Indexes
@@ -110,6 +113,17 @@ print(f"FAISS index loaded from {index_path}.")
 ```
 ![Saving and Loading](https://github.com/user-attachments/assets/570c2dcd-7e77-4afc-8667-7c98f3084ddb)
 
+In our project, the `load_or_create_faiss_vector_store` function manages the FAISS vector store by:
+
+1. **Checking for an Existing Index**: It constructs a file path and checks for a pre-existing FAISS index to load, avoiding redundant computations.
+2. **Creating and Saving a New Index**: If no index exists, it creates one by processing documents into vector embeddings and saves it to the designated directory for future use.
+
+This approach ensures efficient and scalable data storage for our document retrieval system.
+This concise format provides a quick overview of the main steps involved in handling data storage for the FAISS vector store in your project.
+
+![image](https://github.com/user-attachments/assets/824b6415-dd83-4b9f-bd88-ee8f5d7d92d3)
+
+
 ## Usage
 
 ### Example 1: Performing a Similarity Search
@@ -168,6 +182,11 @@ index.add(vectors)
 print(f"Added {num_vectors} vectors to the index.")
 ```
 ![Adding More Data](https://github.com/user-attachments/assets/71ca9d27-d742-491e-892f-3ea0cdf32867)
+
+In our project, similarity searches are conducted through the get_hybrid_retriever function found in the document_loading.py module. This function creates a hybrid retrieval system that uses both a BM25 retriever for keyword-based searches and a vector retriever from a FAISS vector store for semantic similarity searches. The ensemble approach ensures robust document retrieval by considering both contextual and semantic alignments with the user’s query.
+
+![image](https://github.com/user-attachments/assets/6d8150dc-fcfa-4c4e-aea6-46a082229799)
+
 
 ---
 
