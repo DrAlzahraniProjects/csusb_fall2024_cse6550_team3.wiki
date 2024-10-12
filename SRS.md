@@ -155,7 +155,13 @@ In addition to the functional and non-functional requirements outlined in previo
 
 **Appendix B: Analysis Models**
 
-This appendix will include diagrams such as the Data Flow Diagram (DFD) and the Layered Architecture Diagram, which depict how the chatbot processes user queries and communicates with backend systems like LangChain and FAISS. These diagrams provide a comprehensive view of the system's structure and interactions, showcasing how data flows from the user query to the retrieval and generation of the response.
+The SE Textbook Chatbot follows a modular system design, ensuring that various components interact seamlessly to provide accurate and fast responses to user queries. The chatbot uses a **Retrieval-Augmented Generation (RAG)** architecture, which integrates document retrieval with AI-based generation of responses.
+
+When a user submits a query through the chatbot interface, the backend processes the input using **LangChain**, which is responsible for understanding the query and determining the appropriate response. The system then utilizes **FAISS** to retrieve relevant sections from the e-version of "Software Engineering: A Practitioner’s Approach." After retrieving the necessary information, a generative AI model like ChatGPT creates a detailed response, which is presented to the user along with citations and highlighted sections from the textbook.
+
+Throughout this process, **NeMo Guardrails** ensures that the chatbot operates within predefined safety and content guidelines, providing accurate and appropriate answers. Additionally, a feedback mechanism allows users to rate the correctness of the responses, with all feedback collected and stored for performance improvements. Various performance metrics, such as response times and accuracy rates, are tracked continuously to ensure that the chatbot remains responsive and efficient under varying loads.
+
+Security is a crucial component of the chatbot’s architecture. **DoS Protection** is implemented to limit users to 10 queries per minute, preventing system overload and ensuring fair resource allocation. Furthermore, vulnerability scanning tools such as **Burp Suite Community Edition (BSCE)**, **Zed Attack Proxy (ZAP)**, and **Docker Scout **are used to identify and mitigate security risks. These tools ensure that the system operates securely and complies with the institution's data protection policies.
 
 
 **Appendix C: Project Data**
@@ -167,4 +173,4 @@ Key variables and their descriptions:
 * **feedbackRating:** Tracks user feedback on the chatbot’s responses using ‘right’ or ‘wrong’ icons.
 * **DoSProtection:** Prevents server overload by limiting users to 10 queries per minute.
 * **citationList:** Stores textbook citations retrieved for each query.
-
+* **userEngagementMetrics:** Data collected to analyze user interactions, including the number of questions asked, user satisfaction ratings, and response accuracy over time.
