@@ -1,15 +1,15 @@
 # Mamba Dockerfile Documentation
 
 ## Table of Contents
-1. [Installation](#1-installation)
-2. [Configuration](#2-configuration)
-3. [Implementation](#3-implementation)
-4. [Usage](#4-usage)
-5. [Troubleshooting](#5-troubleshooting)
+1. [Installation](#installation)
+2. [Configuration](#configuration)
+3. [Implementation](#implementation)
+4. [Usage](#usage)
+5. [Troubleshooting](#troubleshooting)
 
 ---
 
-## 1. Installation
+## Installation
 
 ### Base Image
 The Dockerfile uses `python:3.11-slim` as the base image, which provides a minimal, efficient Python 3.11 environment.
@@ -51,7 +51,7 @@ RUN arch=$(uname -m) && \
 
 This installs Mambaforge in /opt/miniforge and adds it to the system’s PATH.
 
-2. Configuration
+## Configuration
 Environment Variables
 Several environment variables are set to improve the behavior of Python and apt during the build process:
 
@@ -90,7 +90,7 @@ Explanation:
 
 This ensures that binaries (e.g., python, pip, streamlit) from the team3_env environment are available without needing to specify the full path.
 It allows running commands like python app.py or streamlit run directly, without needing to reference /opt/miniforge/envs/team3_env/bin/python.
-3. Implementation
+## Implementation
 Setting Up Environment
 Once Mambaforge is installed, the Dockerfile creates a Python 3.11 environment:
 ```
@@ -108,7 +108,7 @@ RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 
 Mamba is used here for its faster dependency resolution compared to Conda.
 
-4. Usage
+## Usage
 Building the Docker Image
 To build the Docker image based on the Dockerfile, run the following command:
 ```
@@ -132,7 +132,7 @@ Port 5003: Exposes the port for a Streamlit application to the host system.
 ```
 EXPOSE 5003
 ```
-5. Troubleshooting
+## Troubleshooting
 Common Issues
 Unsupported Architecture Error:
 
