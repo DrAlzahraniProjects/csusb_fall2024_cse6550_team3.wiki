@@ -15,7 +15,8 @@ We use `python:3.10-slim` as the base image for a lightweight container:
 FROM python:3.10-slim
 ENV DEBIAN_FRONTEND=noninteractive
 ```
-#Install System Dependencies
+Install System Dependencies
+
 Install essential system dependencies:
 ```
 RUN apt-get update && apt-get install -y wget
