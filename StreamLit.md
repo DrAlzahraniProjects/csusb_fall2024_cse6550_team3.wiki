@@ -5,7 +5,7 @@ This documentation guides you through the process of containerizing a Streamlit 
 1. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#1-configuration)
 2. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#2-implementation)
 3. [Handling State](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#3-handling-state)
-4. Common Issues & Troubleshooting
+4. [Common Issues & Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#common-issues--troubleshooting)
 
 # 1. Configuration
 
@@ -144,7 +144,7 @@ To maintain state across different user interactions within the container, use s
 
 <img width="1206" alt="Screenshot 2024-10-11 at 5 09 24 PM" src="https://github.com/user-attachments/assets/5f727e03-e458-41c8-9c56-28bd4b584b49">
 
-# Common Issues & Troubleshooting
+# 4. Common Issues & Troubleshooting
 
 ## 1. Access Issues:
 If you cannot access the application, verify the ports specified in the Dockerfile and ensure there are no conflicts with other applications
