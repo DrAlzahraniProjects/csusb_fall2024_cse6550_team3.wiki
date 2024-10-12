@@ -51,7 +51,36 @@ LangChain is a framework designed to make it easier to build applications that l
 
 ```bash
    pip install langchain
+   pip install transformers
+   pip install torch
 ```
+
+![image](https://github.com/user-attachments/assets/bc59f590-6df3-4245-9f95-87c4befc1476)
+
+![image](https://github.com/user-attachments/assets/5946d9cb-abbc-40f9-9395-555c7e05eb4c)
+
+### MacOS:
+
+* Install Python: macOS comes with Python, but it might be outdated. It’s recommended to install a modern version via [Homebrew](https://brew.sh/):
+
+ ```bash
+   brew install python
+```  
+* Set Up Virtual Environment:
+
+```bash
+   python3 -m venv langchain-env
+   source langchain-env/bin/activate
+```
+
+* Install LangChain and any additional dependencies:
+
+```bash
+   pip install langchain
+   pip install transformers
+   pip install torch
+```
+
 
 
 
