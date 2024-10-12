@@ -33,6 +33,7 @@ Create a ⁠ .env ⁠ file in your project’s root directory with the follo
 ```
 MISTRAL_API_KEY=<your-mistral-api-key>
 ```
+![image](https://github.com/user-attachments/assets/f98d3a33-3e74-42b1-9183-3cb094ceb97c)
 
 This API key is used to authenticate requests to the Mistral API.
 
