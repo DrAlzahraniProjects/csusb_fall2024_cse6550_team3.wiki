@@ -37,8 +37,7 @@ Prepared by
 >  * 3.2 Hardware Interfaces
 >  * 3.3 Software Interfaces
 >  * 3.4 Communication Interfaces
->  * 3.4.1 Data Flow Diagram
->  * 3.4.2 Layered architecture diagram:
+
 - [4 System Features](#4-System-Features)
 >  * 4.1 System Feature 1: Query Answering
 >  * 4.2 System Feature 2: Feedback Mechanism
