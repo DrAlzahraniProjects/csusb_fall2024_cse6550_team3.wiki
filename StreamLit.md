@@ -3,6 +3,7 @@ This documentation guides you through the process of containerizing a Streamlit 
 
 # Table of Contents
 1. Configuration
+2. Implementation
 
 # 1. Configuration
 
@@ -40,4 +41,97 @@ CMD ["streamlit", "run", "app.py"]
 
 ```
 
+## Step 3. Building the Docker Image
+To build the Docker image, run the following command in the directory containing your Dockerfile:
+```bash
+docker build -t team3-app .
 
+```
+This command creates a Docker image named "team3-app"
+
+<img width="821" alt="Screenshot 2024-10-11 at 3 35 28 PM" src="https://github.com/user-attachments/assets/6895250e-57c6-4df8-ba5b-1630754340d8">
+
+To view the build details you can access that URL
+
+## Step 4. Running the Docker Container
+Once the image is built, you can run the container with the following command:
+```bash
+docker run --env-file .env -p 5003:5003 -v $(pwd):/app team3-app
+
+```
+This exposes the Streamlit app on port 5003 so you can now view your Streamlit app in your browser using the following URL:
+```bash
+http://0.0.0.0:5003/team3
+
+```
+
+# 2. Implementation
+
+## Step 1. Import 
+To import Streamlit into app.py, use:
+```bash
+import streamlit as st
+
+```
+<img width="979" alt="Screenshot 2024-10-11 at 4 11 34 PM" src="https://github.com/user-attachments/assets/e843d6a4-95f8-4a39-a732-0561b0e361ad">
+
+
+## Step 2. Add widgets
+* Container
+
+st.container() is a layout element that allows you to create a section (or container) within your app where you can group and add multiple components (like text, buttons, charts, etc.)
+ 
+
+<img width="846" alt="Screenshot 2024-10-11 at 4 15 58 PM" src="https://github.com/user-attachments/assets/f85f17ca-bb75-4da5-aee7-422e3b6a8181">
+
+
+* Markdown
+
+st.markdown() is a function used to display formatted text using Markdown syntax
+
+
+<img width="810" alt="Screenshot 2024-10-11 at 4 19 36 PM" src="https://github.com/user-attachments/assets/42fed75b-e988-4ff0-a281-e5b6c039e88e">
+
+* Sidebar
+
+It allows you to add widgets (e.g., sliders, text inputs, buttons) to a sidebar
+> For example
+
+```bash
+st.sidebar.markdown(f'<h1 class="title-stat">Statistics Reports</h1>', unsafe_allow_html=True)
+
+```
+
+<img width="1461" alt="Screenshot 2024-10-11 at 4 55 33 PM" src="https://github.com/user-attachments/assets/7437e9b6-4dd8-48a9-aa66-f9d6d8f5d83a">
+
+
+```bash
+st.sidebar.markdown(f"""
+            <div class='btn-stat-container'>
+                <a href="#" class="btn-stat">{stat}</a>
+            </div>
+        """, unsafe_allow_html=True)
+
+```
+
+<img width="1466" alt="Screenshot 2024-10-11 at 4 57 03 PM" src="https://github.com/user-attachments/assets/aca88930-1a96-43c9-8e8f-30a491cb2475">
+
+
+
+## Step 3. Add styling
+
+* This is the file structure we followed for the styling in order to stay organized
+
+<img width="253" alt="Screenshot 2024-10-11 at 4 27 11 PM" src="https://github.com/user-attachments/assets/e1e89314-0017-430d-afcd-aecc3c4ca547">
+
+* To include the CSS file for styling the website, add the following code in app.py:
+
+
+```bash
+def load_css(file_name):
+        with open(file_name) as f:
+            st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
+
+load_css("Styles/style.css")
+
+```
