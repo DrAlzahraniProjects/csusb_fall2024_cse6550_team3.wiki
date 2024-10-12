@@ -4,7 +4,7 @@ This documentation guides you through the process of containerizing a Streamlit 
 # Table of Contents
 1. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#1-configuration)
 2. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#2-implementation)
-3. Handling State
+3. [Handling State](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#3-handling-state)
 4. Common Issues & Troubleshooting
 
 # 1. Configuration
