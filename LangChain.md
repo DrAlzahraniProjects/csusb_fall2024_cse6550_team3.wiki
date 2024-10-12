@@ -34,7 +34,7 @@ LangChain is a framework designed to make it easier to build applications that l
 * To create a virtual environment, run the following command
 
 ```bash
-   python -m venv langchain-env
+   python -m venv langchainenv
 ```
 
 **Activate the Virtual Environment**
@@ -42,7 +42,7 @@ LangChain is a framework designed to make it easier to build applications that l
 * If you created a virtual environment, activate it using the following command
 
 ```bash
-   langchain-env\Scripts\activate
+   langchainenv\Scripts\activate
 ```
 ![image](https://github.com/user-attachments/assets/5277e49e-b1c7-4c35-beee-81fcea6983fb)
 
