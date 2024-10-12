@@ -17,7 +17,8 @@ The Dockerfile uses `python:3.11-slim` as the base image, which provides a minim
 ```
 FROM python:3.11-slim
 ```
-![image](https://github.com/user-attachments/assets/f08e2793-cd86-4bee-983c-2096aad5c53d)Slim Version: This is a lightweight version of Python, ideal for production environments where minimizing image size is important.
+![image](https://github.com/user-attachments/assets/f08e2793-cd86-4bee-983c-2096aad5c53d)
+Slim Version: This is a lightweight version of Python, ideal for production environments where minimizing image size is important.
 System Dependencies
 Before installing Mamba, the Dockerfile installs essential system packages using apt-get:
 
@@ -33,6 +34,7 @@ RUN apt-get update && apt-get install -y \
 ![image](https://github.com/user-attachments/assets/3a16d808-6074-4b99-961e-1af2e1b538d5)
 
 Mambaforge Installation
+
 The Dockerfile installs Mambaforge based on the system's architecture. It checks whether the system is x86_64 or aarch64, downloads the appropriate version, and installs it.
 ```
 RUN arch=$(uname -m) && \
@@ -89,7 +91,9 @@ ENV PATH=/opt/miniforge/envs/team3_env/bin:$PATH
 Explanation:
 
 This ensures that binaries (e.g., python, pip, streamlit) from the team3_env environment are available without needing to specify the full path.
+
 It allows running commands like python app.py or streamlit run directly, without needing to reference /opt/miniforge/envs/team3_env/bin/python.
+
 ## Implementation
 Setting Up Environment
 Once Mambaforge is installed, the Dockerfile creates a Python 3.11 environment:
