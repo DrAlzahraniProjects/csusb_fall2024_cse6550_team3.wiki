@@ -40,17 +40,23 @@ Set environment variables for NeMo Curator:
 ```
 ENV NEMO_DATA_PATH=/data
 ```
+![image](https://github.com/user-attachments/assets/6f1c7bdf-3547-4115-be33-4d2c44f9da18)
+
 ## ⁠Implementation
 Create Directory Structure
 Create directories for data storage and configuration:
 ```
 RUN mkdir -p /data /app
 ```
+![image](https://github.com/user-attachments/assets/329c1db5-71bc-4e8c-b884-a5795c4d2db0)
+
 Copy Configuration Files
 If you have configuration files for NeMo Curator (such as model configs), copy them into the container:
 ```
 COPY config.yaml /app/config.yaml
 ```
+![image](https://github.com/user-attachments/assets/e80c6513-8210-4e05-ba4b-24199267e683)
+
 ## Usage
 Running NeMo Curator
 Run NeMo Curator by executing a command like the one below, depending on the model and task (e.g., ASR model):
@@ -58,17 +64,23 @@ Run NeMo Curator by executing a command like the one below, depending on the mod
 ```
 python -m nemo.collections.asr.models.automatic_speech_recognition --config-path /app/config.yaml
 ```
+![image](https://github.com/user-attachments/assets/b08565fa-3f70-48a4-a2da-d09b0b8ad98c)
+
 Expose Ports
 Expose necessary ports (if you are running a server or API):
 ```
 EXPOSE 5003
 ```
+![image](https://github.com/user-attachments/assets/8dd6ca15-2355-42e1-aaf8-c0d33ecbbae1)
+
 Running the Application
 To execute your application with Python:
 ```
 ENTRYPOINT ["python"]
 CMD ["app.py"]
 ```
+![image](https://github.com/user-attachments/assets/4ac106b5-9aaf-407f-afc2-b8dcbba40fb3)
+
 ## Troubleshooting
 NeMo Installation Issues
 If you face issues with NeMo installation, check for package conflicts and permissions:
