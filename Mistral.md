@@ -59,6 +59,9 @@ document_path = "data/textbook"
 documents = load_documents_from_directory(document_path)
 faiss_store = load_or_create_faiss_vector_store(documents, "pdf_collection", "faiss_indexes")
 ```
+![image](https://github.com/user-attachments/assets/76c82160-74c5-4eb3-8587-0a433508b2b8)
+
+![image](https://github.com/user-attachments/assets/d2282b03-6228-41fd-ade2-8ac60ff8be8e)
 
 ### Mistral API Configuration:
 
