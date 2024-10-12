@@ -120,24 +120,24 @@ LangChain is a framework designed to make it easier to build applications that l
 * Langchain may require API keys or configuration parameters based on the services you use. Create a .env file in your project directory and add your configurations:
 
 ```bash
-   OPENAI_API_KEY=your_openai_api_key
-   FAISS_INDEX_PATH=path_to_your_faiss_index
+   MISTRAL_API_KEY= = <Mistral AI key>
    # Add other relevant environment variables here
 ```
 
 * For no API keys:
 
 ```bash
-   from transformers import pipeline
+   if prompt := st.chat_input("Ask your question?"):
+    # Append user message
+    st.session_state.messages.append({"role": "user", "content": prompt})
+    st.markdown(f"<div class='user-message'>{prompt}</div>", unsafe_allow_html=True)
 
-   # Load a local GPT-2 model
-   generator = pipeline('text-generation', model='gpt2')
-
-   # Example usage
-   prompt = "Explain the importance of machine learning."
-   response = generator(prompt, max_length=100, num_return_sequences=1)
-
-   print(response[0]['generated_text'])
+    # Generate a response (for example, from an LLM)
+    response = generate_bot_response(prompt)  # Replace with your logic or model
+    
+    # Append bot response
+    st.session_state.messages.append({"role": "bot", "content": response})
+    st.markdown(f"<div class='bot-message'>{response}</div>", unsafe_allow_html=True)
 ```
 
 ![image](https://github.com/user-attachments/assets/526f8210-4c9c-409b-9206-d151fa514b33)
