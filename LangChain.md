@@ -6,9 +6,10 @@ LangChain is a framework designed to make it easier to build applications that l
 
 1. [Installation](#installation)
 2. [Configuration](#configuration)
-3. [Usage](#usage)
-4. [Troubleshooting](#troubleshooting)
-5. [Resources](#resources)
+3. [Implementation](#Implementation)
+4. [Usage](#usage)
+5. [Troubleshooting](#troubleshooting)
+
 
 # Installation
 
@@ -81,17 +82,174 @@ LangChain is a framework designed to make it easier to build applications that l
    pip install torch
 ```
 
+### Linux:
 
+* Install Python: Most Linux distributions have Python pre-installed, but ensure it's the correct version:
 
+```bash
+   python3 --version
+```
 
+* Install pip: Install pip if it’s not already installed:
+
+```bash
+   sudo apt-get update
+   sudo apt-get install python3-pip
+```
+
+* Set Up Virtual Environment:
+```bash
+   python3 -m venv chatbot-env
+   source chatbot-env/bin/activate
+```
+
+* Install LangChain and additional dependencies:
+
+```bash
+   pip install langchain
+   pip install transformers
+   pip install torch
+```
 
 # Configuration
 
+* After installation, you need to set up your environment for Langchain.
+
+## Environment Variables
+
+* Langchain may require API keys or configuration parameters based on the services you use. Create a .env file in your project directory and add your configurations:
+
+```bash
+   OPENAI_API_KEY=your_openai_api_key
+   FAISS_INDEX_PATH=path_to_your_faiss_index
+   # Add other relevant environment variables here
+```
+
+* For no API keys:
+
+```bash
+   from transformers import pipeline
+
+   # Load a local GPT-2 model
+   generator = pipeline('text-generation', model='gpt2')
+
+   # Example usage
+   prompt = "Explain the importance of machine learning."
+   response = generator(prompt, max_length=100, num_return_sequences=1)
+
+   print(response[0]['generated_text'])
+```
+
+![image](https://github.com/user-attachments/assets/526f8210-4c9c-409b-9206-d151fa514b33)
+
+![image](https://github.com/user-attachments/assets/f4128e81-c265-4c64-ae9b-84dafec52c71)
+
+# Implenmentation
+
+### Basic Setup
+
+* Here's a simple example of setting up a chatbot using Langchain:
+
+```bash
+   from langchain import HuggingFacePipeline
+   from transformers import pipeline
+   from langchain.prompts import PromptTemplate
+   from langchain.chains import LLMChain
+
+   # Load a local model (GPT-2 in this case)
+   generator = pipeline('text-generation', model='gpt2')
+
+   # Wrap Hugging Face pipeline for LangChain compatibility
+   llm = HuggingFacePipeline(pipeline=generator)
+
+   # Create a prompt template
+   template = "You are an academic assistant. Answer the following question: {question}"
+   prompt = PromptTemplate(input_variables=["question"], template=template)
+
+   # Create a LangChain instance
+   llm_chain = LLMChain(llm=llm, prompt=prompt)
+
+   # Example question
+   question = "What is the difference between artificial intelligence and machine learning?"
+   response = llm_chain.run(question)
+
+   # Print the result
+   print(response)
+```
+
+![image](https://github.com/user-attachments/assets/26a1411c-5e5b-41e5-806d-5b3e8fe1559d)
+
+![image](https://github.com/user-attachments/assets/d0123fbf-0b7b-4047-aac1-957c353825e2)
+
+### Adding Memory
+
+* If you want your chatbot to remember context across conversations, you can implement memory:
+
+```bash
+   from langchain.memory import ConversationBufferMemory
+
+   # Initialize memory
+   memory = ConversationBufferMemory()
+
+   # Integrate memory with your chatbot
+   chatbot_with_memory = LLMChain(llm=llm, memory=memory)
+
+   # Use the chatbot with memory
+   response = chatbot_with_memory.run(prompt)
+   print(response)
+```
+
+### FAISS for Retrieval
+
+```bash
+   If you are using FAISS for retrieval, you can set it up like this:
+   from langchain.vectorstores import FAISS
+   from langchain.embeddings import OpenAIEmbeddings
+
+   # Initialize embeddings and FAISS
+   embeddings = OpenAIEmbeddings(openai_api_key=api_key)
+   faiss_index = FAISS(embedding_function=embeddings)
+
+   # Add documents to FAISS
+   faiss_index.add_documents(["Document 1 content", "Document 2 content"])
+
+   # Query the FAISS index
+   retrieved_docs = faiss_index.similarity_search("What is Document 1 about?")
+   print(retrieved_docs)
+```
+
 # Usage
+
+* Activate the virtual environment:
+
+```bash
+ .\langchain-env\Scripts\activate
+```
+* Run the python script without API key:
+
+```bash
+ python chatbot.py
+```
+
+* You can now use your Langchain-powered chatbot in various ways:
+
+Interactive Chatbot: Create a loop to continuously accept user input and provide responses.
+
+Integrations: Integrate with web frameworks (e.g., Flask or FastAPI) for deploying your chatbot as a web app.
+
+Logging: Implement logging to keep track of interactions for future analysis.
+
+![image](https://github.com/user-attachments/assets/9831edc5-74bd-4b85-a5a5-cae7c218fbe5)
+
 
 # Troubleshooting
 
-# Resources
+* API Key Errors: Ensure your API keys are correct and that you have sufficient permissions for the services.
+* Dependency Conflicts: Use a virtual environment (e.g., venv or conda) to avoid package conflicts.
+* Memory Issues: If your chatbot doesn’t remember context, check the memory implementation.
+* FAISS Errors: Ensure the FAISS index path is correctly set and that you’ve indexed your documents.
+
+
 
 
 
