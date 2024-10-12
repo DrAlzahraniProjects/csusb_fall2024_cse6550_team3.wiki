@@ -69,7 +69,9 @@ The SE Textbook Chatbot is a tool designed to interact with users by answering t
 ### 1.5 References
 * GitHub Repository, "csusb_fall2024_cse6550_team3," [Online]. Available: https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.
 * GitHub Wiki, "Wiki for SE Textbook Chatbot," [Online]. Available: https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki.
-* SRS WiKi, "SRS in IEEE standards format," [Online].     Available:https://dspmuranchi.ac.in/pdf/Blog/srs_template-ieee.pdf.
+* SRS WiKi, "SRS in IEEE standards format," [Online].    
+
+ Available:https://dspmuranchi.ac.in/pdf/Blog/srs_template-ieee.pdf.
 
 # 2. Overall Description
 
