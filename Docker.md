@@ -13,13 +13,6 @@
   
 
 ## Installation
-
-### Prerequisites
-•⁠  ⁠*OS Requirements*: Docker supports macOS, Linux, and Windows.
-•⁠  ⁠*System Requirements*:
-  - Minimum 4 GB RAM
-  - CPU: 64-bit processor
-
 ### Steps for Installation
 
 #### macOS:
