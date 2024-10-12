@@ -160,7 +160,11 @@ You can further configure the LLM by adjusting parameters like ⁠ temperature
 -   *Document Retrieval Fails*: If the FAISS index is not created properly or documents aren't loaded:
     
     -   Verify the ⁠ document_path ⁠ is correct.
+![image](https://github.com/user-attachments/assets/6b542abc-3192-4193-8c97-ec6540a75550)
+
     -   Check if FAISS and required Python packages are installed correctly.
+![image](https://github.com/user-attachments/assets/68934b8b-0deb-4dce-a8fb-78b477f87f47)
+
 -   *API Key Authentication Fails*: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage.
     
 
