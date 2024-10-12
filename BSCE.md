@@ -16,34 +16,34 @@ Follow the steps to install Burp Suite Community Edition in your PC.
 
 ### For macOS:
 
-1.Download: Visit the PortSwigger website (https://portswigger.net/burp/communitydownload) and download the macOS installer (.dmg file).
+1. Download: Visit the PortSwigger website (https://portswigger.net/burp/communitydownload) and download the macOS installer (.dmg file).
 
-2.Mount the Image: Double-click the downloaded .dmg file to mount it.
+2. Mount the Image: Double-click the downloaded .dmg file to mount it.
 
-3.Drag and Drop: Drag the Burp Suite icon to the "Applications" folder.
+3. Drag and Drop: Drag the Burp Suite icon to the "Applications" folder.
 
-4.Launch: Open "Applications" and double-click the Burp Suite icon to start the application
+4. Launch: Open "Applications" and double-click the Burp Suite icon to start the application
 
 ### For Windows:
 
-1.Download: Visit the PortSwigger website and download the Windows installer (.exe file).
+1. Download: Visit the PortSwigger website and download the Windows installer (.exe file).
 
-2.Run the Installer: Double-click the downloaded .exe file.
+2. Run the Installer: Double-click the downloaded .exe file.
 
-3.Follow the Instructions: Follow the on-screen instructions to install Burp Suite.
+3. Follow the Instructions: Follow the on-screen instructions to install Burp Suite.
 
-4.Launch: After installation is complete, you can launch Burp Suite from the Start menu.
+4. Launch: After installation is complete, you can launch Burp Suite from the Start menu.
 
 ### For Linux:
 
-1.Download: Visit the PortSwigger website and download the Linux installer (.jar file).
+1. Download: Visit the PortSwigger website and download the Linux installer (.jar file).
 
-2.Make Executable: Open a terminal and use the following command to make the .jar file executable:
+2. Make Executable: Open a terminal and use the following command to make the .jar file executable:
 
 ```bash
 chmod +x burpsuite_community.jar
 ```
-3.Run: Run the following command to start Burp Suite:
+3. Run: Run the following command to start Burp Suite:
 
 ```bash
 java -jar burpsuite_community.jar
@@ -55,9 +55,9 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
 ### Proxy Configuration:
 
-**1.Launch Burp Suite.**
+**1. Launch Burp Suite.**
 
-* you can see that we got several sections for the project files to begin with, either by opting the Temporary project, or starting with the New project on disk, or even by resuming by opening the existing project.
+* You can see that we got several sections for the project files to begin with, either by opting the Temporary project, or starting with the New project on disk, or even by resuming by opening the existing project.
 
 However, in the community edition, we’ll only get the option to start with a temporary project only. So let’s begin with a temporary project for this time.
 
@@ -73,12 +73,12 @@ However, in the community edition, we’ll only get the option to start with a t
 
 ![BSCE 3](https://github.com/user-attachments/assets/63630929-bc47-4303-8e3f-9e7896bfc726)
 
-**2.Go to the Proxy tab and select proxy settings.**
+**2. Go to the Proxy tab and select proxy settings.**
 
 ![BSCE 4](https://github.com/user-attachments/assets/b3925c4c-8174-48ea-b4a2-b19c3f70c44f)
 
 
-**3.Ensure the proxy listener is enabled on the default port (usually 8080).**
+**3. Ensure the proxy listener is enabled on the default port (usually 8080).**
 
 * Over there, you’ll find the default configuration as – the IP Address bound to 127.0.0.1 and the port with 8080. If you didn’t find such, hit the Add button and configure the same.
 
@@ -86,7 +86,7 @@ However, in the community edition, we’ll only get the option to start with a t
 
 
 
-**4.Configure your browser to use Burp as a proxy:**
+**4. Configure your browser to use Burp as a proxy:**
 
    * Boot inside your Firefox browser and go to Options.
 
@@ -99,7 +99,7 @@ However, in the community edition, we’ll only get the option to start with a t
 
 ![BSCE 6](https://github.com/user-attachments/assets/2aeddd9f-189a-4163-bc8f-e9fed334883c)
 
-* we can thus now capture the HTTP traffic, but wait, what about the HTTPS one? Although we’ve configured the proxy for that too, but still our burp would not intercept the HTTPS Requests.
+* We can thus now capture the HTTP traffic, but wait, what about the HTTPS one? Although we’ve configured the proxy for that too, but still our burp would not intercept the HTTPS Requests.
 
 * Thereby, in order to capture such traffic, we need to establish trust between Burp, the target’s web application and the client’s browser. And for this, we need to install the PortSwigger’s certificate as a trusted authority within the browser
 
@@ -108,9 +108,9 @@ However, in the community edition, we’ll only get the option to start with a t
 
    * To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 
-1.Open your browser and navigate to http://burpsuite/.
+1. Open your browser and navigate to http://burpsuite/.
 
-2.Follow the prompts to download and install the Burp CA certificate.
+2. Follow the prompts to download and install the Burp CA certificate.
 
 ![BSCE 7](https://github.com/user-attachments/assets/cf1de791-c733-4719-a555-80fd1fb8da47)
 
@@ -144,7 +144,7 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 * Here's how to intercept requests:
 
-1.Ensure Intercept Mode is Enabled:
+1. Ensure Intercept Mode is Enabled:
 
 * In the Burp Suite interface, go to the Proxy tab.
 * Make sure the "Intercept HTTP requests" option is checked.
@@ -152,7 +152,7 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 ![BSCE 8](https://github.com/user-attachments/assets/c1fa3f16-fdd4-4ca9-ac82-f1920396fbec)
 
 
-2.Start Browsing:
+2. Start Browsing:
 
 * Open your web browser and navigate to the target website.
 
@@ -164,38 +164,38 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 ![BSCE 13](https://github.com/user-attachments/assets/03b2c8d3-d46c-4b31-b5ef-61f7f5e74653)
 
 
-3.View Intercepted Requests:
+3. View Intercepted Requests:
 
 * Burp Suite will intercept all HTTP(s) requests and display them in the Proxy tab. You can see the request method, URL, headers, and body.
 
 ![image](https://github.com/user-attachments/assets/e73cee77-8628-4d5a-b1bd-d754d5b8debf)
 
 
-4.Modify Requests:
+4. Modify Requests:
 
 * Right-click on a request and select Send to Repeater to modify it in a separate tab.
 * You can edit the request method, URL, headers, and body to test different scenarios.
 * Click Send to send the modified request.
 
-5.Continue or Stop Intercepting:
+5. Continue or Stop Intercepting:
 
 * To continue intercepting all requests, click the Intercept is On button in the Burp Suite interface.
 * To temporarily stop intercepting, click the Intercept is Off button.
 
 ### Spidering a Website:
 
-1.Navigate to the Target tab.
+1. Navigate to the Target tab.
 
-2.Right-click on the target site and select Spider this host.
+2. Right-click on the target site and select Spider this host.
 
-3.Burp will start crawling the website to discover additional endpoints.
+3. Burp will start crawling the website to discover additional endpoints.
 
 ### Scanning for Vulnerabilities:
 
 * Burp Suite provides a powerful scanner tool to automatically identify potential vulnerabilities in web applications. Here's a detailed guide on how to 
   use it:
 
-1.Configure Scanner Settings:
+1. Configure Scanner Settings:
 
 * Access Scanner Settings: Go to the Scanner tab and click the Options button.
 * Customize Settings: Adjust the scanner settings to suit your needs. Consider factors like:
@@ -204,23 +204,23 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * Threads: Specify the number of threads to use for parallel scanning.
 * Checks: Select the types of vulnerabilities you want to scan for (e.g., SQL injection, XSS, CSRF).
 
-2.Start Scan:
+2. Start Scan:
 
 * Select Target: In the Target tab, select the target website or specific URLs.
 * Start Scan: Click the Active Scan button.
 
-3.Monitor Progress:
+3. Monitor Progress:
 
 * The Scanner tab will display the progress of the scan, including discovered issues and their severity.
 * You can pause or stop the scan at any time.
 
-4.Analyze Findings:
+4. Analyze Findings:
 
 * Review the identified vulnerabilities in the Scanner tab.
 * Each issue will have a description, severity level, and potential impact.
 * Use the Request and Response tabs to examine the relevant HTTP traffic.
 
-5.Verify and Remediate:
+5. Verify and Remediate:
 
 * Manually verify the identified vulnerabilities by testing them with different inputs and scenarios.
 * Prioritize vulnerabilities based on their severity and potential impact.
@@ -228,21 +228,20 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 ## Troubleshooting
 
-* If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
 
-1.Proxy Issues: Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
+1. Proxy Issues: Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
 
-2.SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
+2. SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
 
-3.Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
+3. Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
 
 ## Resources
 
-1.Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
+1. Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
 
-2.Burp Suite Community Forum: bash (https://community.portswigger.net/)
+2. Burp Suite Community Forum: bash (https://community.portswigger.net/)
 
-3.Burp Suite Tutorials: bash (https://portswigger.net/web-security)
+3. Burp Suite Tutorials: bash (https://portswigger.net/web-security)
 
 
 
