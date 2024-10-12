@@ -98,6 +98,8 @@ retriever = get_hybrid_retriever(
 )
 
 ```
+![image](https://github.com/user-attachments/assets/50b3fc87-cff4-44e0-8c41-c8798ba92e2b)
+
 ### Mistral Model Chain:
 
 The Mistral model generates answers by processing the retrieved documents along with the user’s query:
@@ -119,6 +121,8 @@ def chat_completion(question):
     return response['answer']
     ⁠
 ```
+![image](https://github.com/user-attachments/assets/0a8c0dd4-2eeb-4bca-ae61-12a544c16116)
+
 ----------
 
 ## Usage
@@ -132,6 +136,8 @@ response = chat_completion(question)
 print(response)
 
 ```
+![image](https://github.com/user-attachments/assets/d24c813c-70f5-46c5-89b7-c34c7aec2cd8)
+
 This will retrieve the most relevant documents and generate a concise answer based on the Mistral AI model.
 
 ### Adding Additional Configuration:
