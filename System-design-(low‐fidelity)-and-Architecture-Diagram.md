@@ -12,12 +12,8 @@
 
 ## Architecture diagram:
 
-![Screenshot (63)](https://github.com/user-attachments/assets/fd7a43f9-c72e-4371-90c0-f08b8c8bc47f)
+![Screenshot (70)](https://github.com/user-attachments/assets/3eb2fc83-1a05-4705-ae0c-a5668b83787a)
 
-Figma Link:
-``` bash
-https://www.figma.com/board/620mEbYJUWnsnXYpv1sPMI/Untitled?node-id=0-1&node-type=canvas&t=6sifGnHcdFBDIpbl-0
-```
 
 Description: 
 
