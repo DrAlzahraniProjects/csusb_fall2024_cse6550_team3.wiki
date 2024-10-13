@@ -106,7 +106,8 @@ Ensures that the Jupyter Notebook runs using the Python environment set up by Ma
 - Check logs: Review the terminal output when starting the container for any error messages related to Jupyter
 - Ensure correct CMD: Verify that the command to start Jupyter Notebook is correctly specified in the Dockerfile
 
-![image](https://github.com/user-attachments/assets/7b380631-b447-4d11-b745-8a6c17018dff)
+![image](https://github.com/user-attachments/assets/55d2b9ed-fb17-43d9-a99e-75a7e7643f87)
+
 
 
 2. **Unable to access jupyter in browser:**
@@ -121,7 +122,8 @@ mamba install ipykernel
 ```
 - Recreate kernel: If there are issues with the existing kernel, recreate it:
 
-![image](https://github.com/user-attachments/assets/767e139d-f534-4ec9-8746-a68b6072cafc)
+![image](https://github.com/user-attachments/assets/cedc90dd-e428-401e-a084-6c993ee1e662)
+
 
 
 4. **Package installation errors:**
