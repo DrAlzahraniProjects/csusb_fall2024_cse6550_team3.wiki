@@ -1,6 +1,8 @@
 # Jupyter
 
-This Wiki provides a guide to setting up and running **Jupyter Notebook** inside a Docker container.
+This Wiki provides a guide to setting up and running **Jupyter Notebook** inside a docker container
+
+
 ---
 
 ## Table of Contents
