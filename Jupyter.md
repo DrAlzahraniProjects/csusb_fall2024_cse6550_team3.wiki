@@ -66,18 +66,19 @@ The config lines ensure Jupyter is accessible from outside the container that it
 
 This command modifies the Jupyter Notebook configuration to set the logging level for the application
 
+# Implementation
+
+Jupyter implementation
+
+![image](https://github.com/user-attachments/assets/f4aa7e17-50bb-4945-8983-c7c370c9fd8e)
+
+
+The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
 ![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
 
 
 **Accessing jupyter notebook**: Open your web browser and navigate to http://localhost:6003.
 
-# Implementation
-
-Jupyter implementation
-
-![image](https://github.com/user-attachments/assets/cff9c3db-b598-4d84-81ef-25ebbf89cc4c)
-
-The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
 ##
 ###
 
@@ -85,7 +86,8 @@ The line ensures that JupyterLab and Jupyter Notebook are implemented in the spe
 
 **Usage of Jupyter in the docker file:**
 
-![image](https://github.com/user-attachments/assets/a465e38e-8a21-4e62-a022-6149cd9a0600)
+![image](https://github.com/user-attachments/assets/853406f1-8959-4c86-bca6-4279ba436571)
+
 
 - This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment.
 - **Environment path:**
