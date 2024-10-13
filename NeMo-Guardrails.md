@@ -10,111 +10,90 @@ For your textbook chatbot project, you can explore how to use NeMo Guardrails to
 
 ## Installation
 ### Prerequisites:
-- Python 3.12 (to avoid compatibility issues)
-<img width="564" alt="Screenshot 2024-10-11 at 1 37 06 PM" src="https://github.com/user-attachments/assets/d9fab842-c40c-4fb6-9169-3519b0de3bb3">
+- Install Python 3.12 to avoid compatibility issues
+```bash
+FROM python:3.12-slim
+ENV DEBIAN_FRONTEND=noninteractive
+```
+<img width="492" alt="Screenshot 2024-10-13 at 12 36 36 PM" src="https://github.com/user-attachments/assets/11452c74-70bc-4230-8b87-eb8d57faedbe">
 
-- Git
-<img width="564" alt="Screenshot 2024-10-11 at 1 37 22 PM" src="https://github.com/user-attachments/assets/fd4eece5-ad51-4a5d-94a5-e37bf3354277">
-
-- Pip (latest version)
-<img width="568" alt="Screenshot 2024-10-11 at 1 38 06 PM" src="https://github.com/user-attachments/assets/7a4ace69-510b-442d-876b-9d04aa669748">
+- Check the git is installation
+```bash
+git --version
+```
+<img width="561" alt="Screenshot 2024-10-13 at 1 47 32 PM" src="https://github.com/user-attachments/assets/afc95fdc-54e9-4ca7-a43c-59de72b8a0b3">
 
 ### Steps:
 - Clone the project repository:
 ```bash
 git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.git
 ```
+<img width="570" alt="Screenshot 2024-10-13 at 12 41 02 PM" src="https://github.com/user-attachments/assets/f429a2a6-8387-4bcc-b76d-dd998bf010a4">
+
 - Install the required dependencies: 
 ```bash
-pip install --upgrade pip setuptools
+RUN apt-get update && apt-get install -y \
+	wget \
+	bzip2 \
+	ca-certificates \
+	build-essential \
+	cmake \
+	&& rm -rf /var/lib/apt/lists/*
 ```
-<img width="570" alt="Screenshot 2024-10-11 at 12 28 07 PM" src="https://github.com/user-attachments/assets/6dfefd85-5917-4f43-8d6d-4a3a79126a75">
+<img width="502" alt="Screenshot 2024-10-13 at 12 42 36 PM" src="https://github.com/user-attachments/assets/e7523493-9d4f-4c73-88bf-ae7c8c24d343">
 
-- Check that the dependencies are up to date
 - Install NeMo and other dependencies:
 ```bash
-pip install 'nemo_toolkit[all]'
+pip3 install 'nemo_toolkit[all]'
 ```
-<img width="808" alt="Screenshot 2024-10-11 at 12 50 40 PM" src="https://github.com/user-attachments/assets/7fc8f7d4-21e9-4e9f-b50c-c5300f6a7f51">
+<img width="570" alt="Screenshot 2024-10-13 at 12 44 52 PM" src="https://github.com/user-attachments/assets/34265ba4-29c7-409d-a979-f07302660bc5">
 
 ## Configuration
-- Create a YAML file for guardrails Define rules for chatbot behavior, safety filters, and conversational context limits
+- Set Environment Variables Set environment variables for NeMo Guardrials
 ``` bash
-chatbot:
-  settings:
-    safety:
-      - prevent_inappropriate_language: true
-    control:
-      - keep_conversation_within_textbook_chapters: true
-
-  conversational_rules:
-    - question: "What is Chapter 1 about?"
-      response: "Chapter 1 focuses on..."
-
-  responses:
-    default: "I'm here to help you with the textbook. Please ask me about any chapter!"
-    inappropriate_language: "Let's keep our conversation respectful and focused on the textbook."
-    chapter_reference: "Please provide the chapter name you'd like to discuss."
+ENV NEMO_DATA_PATH=/data
 ```
-<img width="957" alt="Screenshot 2024-10-11 at 1 02 02 PM" src="https://github.com/user-attachments/assets/262a9f8e-4f23-40ad-806b-aa96a24b8597">
-
-- Link Guardrails to Chatbot: In your chatbot’s Python script, import the Guardrails functionality
-```bash
-from nemo_guardrails import configure_guardrails
-```
-- Sample code
-<img width="717" alt="Screenshot 2024-10-11 at 1 17 42 PM" src="https://github.com/user-attachments/assets/8506de5f-4f1a-4dfb-b357-3713c8791579">
+<img width="391" alt="Screenshot 2024-10-13 at 1 17 15 PM" src="https://github.com/user-attachments/assets/b71a7007-7aa7-4120-80a7-e3c4fcbf983d">
 
 ## Implementation
-### Textbook Chatbot Framework:
-#### The main components include:
-- Question Processing: Extract chapter names from user input.
-- Guardrails Integration: Ensure conversations stay relevant to the textbook content.
-- Response Generation: Map input to predefined answers.
-#### Here’s how you integrate NeMo Guardrails:
+- Create Directory Structure Create directories for data storage and configuration:
 ```bash
-from nemo_guardrails import Guardrails
-chatbot = Guardrails.load('Nemo.yaml')
-
-while True:
-    user_input = input("Ask me something: ")
-    response = chatbot.respond(user_input)
-    print(response)
+RUN mkdir -p /data /app
 ```
-- Sample Code 
-<img width="632" alt="Screenshot 2024-10-11 at 1 23 17 PM" src="https://github.com/user-attachments/assets/8f05c158-c8cd-41d4-bec0-ac3032797c3b">
+<img width="508" alt="Screenshot 2024-10-13 at 1 21 48 PM" src="https://github.com/user-attachments/assets/36e1d653-a853-4d6d-a42d-3ac4964f1b7f">
+
+- Copy Configuration Files If you have configuration files for NeMo Guardrails, copy them into the container:
+```bash
+COPY config.yaml /app/config.yaml
+````
+<img width="581" alt="Screenshot 2024-10-13 at 1 28 34 PM" src="https://github.com/user-attachments/assets/c866509f-e46a-4075-8d29-e9274b2c042a">
 
 ## Usage
-### Activate your environment:
-- Open the environment
+- using NeMo Guardrails Depending on the model and job, use a command similar to the one below to launch NeMo Guardrails.
 ```bash
-python3 -m venv venv
-ls venv
+python -m nemo.collections.asr.models.automatic_speech_recognition --config-path /app/config.yaml
 ```
-<img width="566" alt="Screenshot 2024-10-11 at 1 41 47 PM" src="https://github.com/user-attachments/assets/043796e0-137b-4e23-8674-d1befd6f1581">
+<img width="862" alt="Screenshot 2024-10-13 at 1 32 21 PM" src="https://github.com/user-attachments/assets/825b5cc1-a302-41d3-ac3e-0b1be93b749e">
 
-- Activate the environment:
+- Expose necessary ports (eg: 5003)
 ```bash
-source venv/bin/activate  
+Expose 5003
 ```
-<img width="569" alt="Screenshot 2024-10-11 at 1 28 40 PM" src="https://github.com/user-attachments/assets/a0315c7c-834f-4aaa-b808-1b1724d36bd5">
+<img width="570" alt="Screenshot 2024-10-13 at 1 38 03 PM" src="https://github.com/user-attachments/assets/cd47c7fb-5f08-466f-beb7-d68f3a1f8acf">
 
-- Start the chatbot:
-```bash
-python Implement.py
-```
+- Launching the Program To use Python to run your application
+
+<img width="523" alt="Screenshot 2024-10-13 at 1 40 23 PM" src="https://github.com/user-attachments/assets/82e42b23-939e-4be7-8211-3937182fa044">
 
 # Troubleshooting
-- Dependency Errors: If you encounter package installation issues (e.g., wheel errors), ensure you're using Python 3.11 and update pip
-- Guardrails Not Working:
-> - Check that the .yaml file is properly formatted.
-> - Ensure that the correct conversational flows are mapped in the configuration file.
-- Chatbot Unresponsive:
-> - Verify the NeMo Guardrails integration by logging responses.
-> - Ensure all dependencies are correctly installed and up to date.
-- Port Conflicts: 
-> - If you're deploying the chatbot on a local server and facing port conflicts, ensure the port (e.g., 5003) is free or configure a different 
-one in your Flask or Streamlit settings.
-
+- NeMo Installation Issues If you face issues with NeMo installation, check for package conflicts and permissions:
+```bash
+pip check
+```
+- Examining the Installed Libraries Import the library and access the container to confirm that NeMo is installed correctly:
+```bash
+docker exec -it <container_name> /bin/bash
+python -c "import nemo"
+```
 
 
