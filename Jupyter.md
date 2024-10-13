@@ -1,7 +1,6 @@
 # Jupyter
 
-This Wiki provides a guide to setting up and running **Jupyter Notebook** inside a Docker container. Jupyter Notebook is an interactive coding environment useful for data science, teaching, and software development.
-
+This Wiki provides a guide to setting up and running **Jupyter Notebook** inside a Docker container.
 ---
 
 ## Table of Contents
@@ -34,11 +33,15 @@ ipykernel
 
 - Copy requirements into the docker by following command
 
-![image](https://github.com/user-attachments/assets/0864c1a2-5db1-4b40-8968-bd05caf3ecde)
+![image](https://github.com/user-attachments/assets/aeb56547-9278-43dd-b3d0-c0195ee0c3fb)
+
+
+
 
 - Install jupyter to docker by using following commands
 
-![image](https://github.com/user-attachments/assets/611035c9-6fac-44e4-b735-8f1bd0257e65)
+![image](https://github.com/user-attachments/assets/49eed9f9-7586-48d1-a1ae-ed35e1611034)
+
 
 
 
@@ -53,11 +56,13 @@ This generates the default Jupyter configuration.
 - This appends a configuration line to the ```jupyter_notebook_config.py``` file that allows the Jupyter notebook to be run as the root user
 
 
-![image](https://github.com/user-attachments/assets/90d9da3e-7566-47bc-995a-853d350fa290)
+![image](https://github.com/user-attachments/assets/f55dbbaa-8065-4834-b241-9fca09e7f15d)
+
 
 The config lines ensure Jupyter is accessible from outside the container that it runs on port ```6004```, and that the browser doesn't auto-open 
 
-![image](https://github.com/user-attachments/assets/aade7e4c-a8f4-4bf8-a5f3-84bb1cf4ed50)
+![image](https://github.com/user-attachments/assets/392fe41f-b163-4ade-99f5-fd8df6899d12)
+
 
 This command modifies the Jupyter Notebook configuration to set the logging level for the application
 
