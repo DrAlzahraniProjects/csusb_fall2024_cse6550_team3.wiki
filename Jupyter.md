@@ -36,7 +36,7 @@ ipykernel
 
 
 
-**3. Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup. Here's the part of the Dockerfile you need to modify:
+**3. Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup.
 
 - Copy requirements into the docker by following command
 
