@@ -167,8 +167,22 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 ### Usage
 
+### Project Documentation
+* Give a brief description of the project, including what it does and its main features.
+* Provide easy-to-follow steps for setting up the project on local machines or in production.
+* Explain how to use the project, with examples and any necessary settings.
+
 * Wiki in github used in creation texts, headings, lists, links, and images.
 * It is used for reviewing and updation of wiki content regularly.
+* Share best practices and coding standards to help team members work together smoothly.
+* Keep track of discussions, decisions, and action items from team meetings.
+* Write helpful tutorials on specific topics or tools related to the project.
+* Offer tips and suggestions for coding, testing, and deployment.
+* It shows upcoming features and project timelines to keep everyone informed about what’s next.
+* Keep a list of suggested features and improvements to encourage input from users.
+* Explain how new contributors can get involved, including how to report issues or submit changes.
+* List changes, updates, and fixes for each version of the project, so users know what’s new or improved.
+* GitHub wikis this way helps create a helpful resource for both project contributors and users, making it easier for everyone to find information and collaborate.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375671744-330b997a-4556-492c-b798-23c7621ee983.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzMzMzQsIm5iZiI6MTcyODYzMzAzNCwicGF0aCI6Ii8xODA1ODkwODkvMzc1NjcxNzQ0LTMzMGI5OTdhLTQ1NTYtNDkyYy1iNzk4LTIzYzc2MjFlZTk4My5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwNzUwMzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YjQ1NmI1ZDNkZTkwNjI3ZTg2M2ViMTZlYjA3NDJlZjA1YjBhMjQ4NDQ2MDZiYjAxYjkwNzVlYTIyYjU0YjY5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.8nyBQjHSgqr1zHNxyKVGK7bhXZTmxZm86k_ccEjRM3M)
 
