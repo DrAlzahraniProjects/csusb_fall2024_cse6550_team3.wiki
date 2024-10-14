@@ -125,6 +125,8 @@ Once Mambaforge is installed, the next step is to create a Python environment wh
 ```
 RUN mamba create -n team3_env python=3.11 -y
 ```
+![image](https://github.com/user-attachments/assets/c2be99f6-77be-494c-a88b-511d140ddbc6)
+
 This command creates a new environment named team3_env with Python 3.11. Mamba installs Python in this isolated environment, ensuring that any additional dependencies installed later will not interfere with other projects.
 
 3.2 Managing Python Dependencies
