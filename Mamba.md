@@ -17,7 +17,8 @@ The Dockerfile uses `python:3.11-slim` as the base image, which provides a minim
 ```
 FROM python:3.11-slim
 ```
-![image](https://github.com/user-attachments/assets/f08e2793-cd86-4bee-983c-2096aad5c53d)
+![image](https://github.com/user-attachments/assets/d322025e-941f-4147-9849-459a02981412)
+
 Slim Version: This is a lightweight version of Python, ideal for production environments where minimizing image size is important.
 System Dependencies
 Before installing Mamba, the Dockerfile installs essential system packages using apt-get:
