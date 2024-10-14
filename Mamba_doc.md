@@ -135,6 +135,8 @@ Managing dependencies in a containerized environment requires careful attention 
 COPY requirements.txt /app/requirements.txt
 RUN mamba install --yes --file /app/requirements.txt && mamba clean --all -f -y
 ```
+![image](https://github.com/user-attachments/assets/03942bb6-6475-4d34-86d8-6977b08d4218)
+
 COPY requirements.txt /app/requirements.txt: Copies the requirements.txt file (which contains all Python dependencies) from the host machine into the container.
 mamba install --file /app/requirements.txt: Installs the dependencies specified in the requirements.txt file. The --yes flag automatically accepts any prompts during installation.
 mamba clean --all -f -y: Cleans up all cached files and metadata to reduce the image size, which is crucial for optimized deployment.
