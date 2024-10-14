@@ -221,7 +221,10 @@ After installing, sign in to your GitHub account through the IDE when prompted.
 * GitHub Copilot will provide real-time code suggestions. You can accept these suggestions by pressing the Tab key or customize them to fit your needs.
 * You can type comments or function names, and Copilot will suggest code that matches your description.
 
-Example:  writing ```` bash // function to calculate sum ``` will prompt Copilot to suggest a function for that task.
+Example:  writing this `1prompt Copilot to suggest a function for that task.
+```bash 
+// function to calculate sum 
+```
 
 * Copilot uses the context of your code to offer relevant suggestions. It understands variables, libraries, and frameworks you are using, making its recommendations more accurate.
 * If you’re working on complex functions, Copilot can provide multi-line code suggestions. Just start typing, and it may complete larger blocks of code based on your input.
