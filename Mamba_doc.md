@@ -172,6 +172,8 @@ Once the image has been built, you can run it using the following command:
 ```
 docker run -d -p 5003:5003 team3-app
 ```
+![image](https://github.com/user-attachments/assets/fa50c58e-f1d9-45ab-9a7b-333b616389b0)
+
 -d: Runs the container in detached mode, meaning it will run in the background.
 -p 5003:5003: Maps port 5003 on the host machine to port 5003 in the container. This allows you to access the application running inside the container by visiting http://localhost:5003.
 4.3 Managing Docker Containers
