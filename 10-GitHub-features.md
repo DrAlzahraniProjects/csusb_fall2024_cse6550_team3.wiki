@@ -127,6 +127,18 @@ Step 6: Now just follow these steps carefully.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
 
+## Usages
+
+* Describe what the project is about, its purpose, and its main features.
+* Give clear, step-by-step directions for setting up the project on a local machine.
+* It explains how to use the project, including command-line options, API details, and examples.
+* Shares the practices and coding standards that team members should follow while working together.
+* Keep a record of what was discussed and decided in team meetings.
+* Create helpful guides on specific topics related to the project or technologies used.
+* Keep a list of suggested features and improvements where users can add their ideas.
+* It explains how new contributors can get involved, including how to report issues or suggest features.
+* Provide details on how to reach project maintainers or support channels.
+
 Here's the  screenshot for the pages created.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375666414-9255ca84-8886-4483-b0f2-43007fb7e0ab.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzIzMDgsIm5iZiI6MTcyODYzMjAwOCwicGF0aCI6Ii8xODA1ODkwODkvMzc1NjY2NDE0LTkyNTVjYTg0LTg4ODYtNDQ4My1iMGYyLTQzMDA3ZmI3ZTBhYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwNzMzMjhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hOWRhZTM3MWVkY2ExZDQ2YjVkYzU4OTUxYjhmMjZiZTg0ZDg2ZDE4ZDRiZmFlOTJkMDc1MTY0NmU0NWIzNDA1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4tjiStaKnrJoPM6gekV_5BFRl7MwK69Ss0DxbVOr-TA)
