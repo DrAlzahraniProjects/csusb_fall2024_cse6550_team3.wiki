@@ -6,7 +6,7 @@ This documentation guides you through the process of containerizing a Streamlit 
 2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#2-configuration)
 3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#3-implementation)
 4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#4-handling-state)
-5. [Common Issues & Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#5-common-issues--troubleshooting)
+5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#5-common-issues--troubleshooting)
 
 # 1. Installation
 
@@ -174,7 +174,17 @@ To maintain state across different user interactions within the container, use s
 
 <img width="1206" alt="Screenshot 2024-10-11 at 5 09 24 PM" src="https://github.com/user-attachments/assets/5f727e03-e458-41c8-9c56-28bd4b584b49">
 
-# 5. Common Issues & Troubleshooting
+Running the Application:
+
+Start the application using the command specified in the Dockerfile. Access the app through your web browser using the provided URLs. If you see this message then the server is running and streamlet is working.
+
+<img width="1080" alt="Screenshot 2024-10-13 at 5 26 14 PM" src="https://github.com/user-attachments/assets/008f7adb-7196-4221-9e88-979db7bc0900">
+
+Interacting with the Chatbot:
+
+Users can input their questions, receive responses, and navigate through various features of the application.
+
+# 5. Troubleshooting
 
 ## 1. Access Issues:
 If you cannot access the application, verify the ports specified in the Dockerfile and ensure there are no conflicts with other applications
