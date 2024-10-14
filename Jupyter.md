@@ -79,8 +79,13 @@ Jupyter implementation
 
 ![image](https://github.com/user-attachments/assets/f4aa7e17-50bb-4945-8983-c7c370c9fd8e)
 
+- The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
 
-The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
+![image](https://github.com/user-attachments/assets/d7b7d75a-e323-4ddf-be6e-d9aad5fba152)
+
+- These steps collectively set up Jupyter notebook within a conda environment in the docker container
+
+
 ![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
 
 
