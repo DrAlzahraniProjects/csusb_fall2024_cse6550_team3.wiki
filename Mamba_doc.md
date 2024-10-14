@@ -79,6 +79,8 @@ RUN apt-get update && apt-get install -y \
     ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 ```
+![image](https://github.com/user-attachments/assets/f893938b-c4c4-4416-a255-2bc2ac549fd4)
+
 The apt-get update command updates the package lists, while install -y installs the specified packages without prompting for user input. Cleaning up unnecessary files afterward helps keep the image size small.
 
 2.1.3 Installing Mambaforge
