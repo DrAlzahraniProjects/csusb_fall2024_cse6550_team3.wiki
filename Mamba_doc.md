@@ -157,6 +157,8 @@ To build the Docker image based on the Dockerfile you’ve created, use the foll
 ```
 docker build -t team3-app .
 ```
+![image](https://github.com/user-attachments/assets/503345cc-a0b8-4035-9224-a0787dbcb6d5)
+
 -t team3-app: Tags the image with the name team3-app.
 The . at the end indicates the current directory as the build context, meaning Docker will use the current folder to locate the Dockerfile and other required files.
 4.1.1 Using Docker Build Cache
