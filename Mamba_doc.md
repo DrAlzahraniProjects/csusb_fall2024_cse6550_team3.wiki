@@ -225,4 +225,6 @@ To debug a running container, you can open an interactive shell inside it using 
 ```
 docker exec -it <container_id> /bin/bash
 ```
+![image](https://github.com/user-attachments/assets/b6267765-ebaa-4f44-a969-03d0a68a60b4)
+
 This allows you to explore the container’s file system, check logs, and manually run commands to diagnose issues.
