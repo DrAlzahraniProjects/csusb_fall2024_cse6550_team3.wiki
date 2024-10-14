@@ -48,14 +48,14 @@ Create directories for data storage and configuration:
 ```
 RUN mkdir -p /data /app
 ```
-![image](https://github.com/user-attachments/assets/329c1db5-71bc-4e8c-b884-a5795c4d2db0)
+![375927078-329c1db5-71bc-4e8c-b884-a5795c4d2db0](https://github.com/user-attachments/assets/b5afdaf3-96b8-4f0e-ae00-b5364f27493f)
 
 Copy Configuration Files
 If you have configuration files for NeMo Curator (such as model configs), copy them into the container:
 ```
 COPY config.yaml /app/config.yaml
 ```
-![image](https://github.com/user-attachments/assets/e80c6513-8210-4e05-ba4b-24199267e683)
+![375927109-e80c6513-8210-4e05-ba4b-24199267e683](https://github.com/user-attachments/assets/a0ed4e86-45f4-4292-9d91-17b9e7c6cc95)
 
 ## Usage
 Running NeMo Curator
@@ -64,14 +64,14 @@ Run NeMo Curator by executing a command like the one below, depending on the mod
 ```
 python -m nemo.collections.asr.models.automatic_speech_recognition --config-path /app/config.yaml
 ```
-![image](https://github.com/user-attachments/assets/b08565fa-3f70-48a4-a2da-d09b0b8ad98c)
+![375927143-b08565fa-3f70-48a4-a2da-d09b0b8ad98c](https://github.com/user-attachments/assets/c18623cc-b502-4c9f-b735-0cb599222cd2)
 
 Expose Ports
 Expose necessary ports (if you are running a server or API):
 ```
 EXPOSE 5003
 ```
-![image](https://github.com/user-attachments/assets/8dd6ca15-2355-42e1-aaf8-c0d33ecbbae1)
+![375927168-8dd6ca15-2355-42e1-aaf8-c0d33ecbbae1](https://github.com/user-attachments/assets/72219aca-0364-4ef7-bce3-127d7dd3accf)
 
 Running the Application
 To execute your application with Python:
