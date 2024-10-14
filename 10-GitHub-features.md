@@ -196,9 +196,8 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 
 ### Setup
 
-Prerequisites
+### Prerequisites
 * A GitHub account.
-
 * One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
 * Basic familiarity with using plugins/extensions in your preferred IDE.
 
@@ -213,11 +212,20 @@ Prerequisites
 ### Enabling GitHub Copilot in Your IDE
 
 After installing, sign in to your GitHub account through the IDE when prompted.
+
 * Authorize GitHub Copilot to access your GitHub account and repositories.
 * Enable Copilot by following the setup prompts within the IDE.
 
 ### Using GitHub Copilot
 
+* GitHub Copilot will provide real-time code suggestions. You can accept these suggestions by pressing the Tab key or customize them to fit your needs.
+* You can type comments or function names, and Copilot will suggest code that matches your description.
+
+Example:  writing ```` bash // function to calculate sum ``` will prompt Copilot to suggest a function for that task.
+
+* Copilot uses the context of your code to offer relevant suggestions. It understands variables, libraries, and frameworks you are using, making its recommendations more accurate.
+* If you’re working on complex functions, Copilot can provide multi-line code suggestions. Just start typing, and it may complete larger blocks of code based on your input.
+* You can give feedback on Copilot’s suggestions by accepting, rejecting, or modifying them. This helps improve its future suggestions.
 * GitHub Copilot operates within your IDE as a coding assistant.
 * As you type, Copilot will suggest code snippets inline.
 * You can cycle through suggestions using arrow keys and accept a suggestion by pressing Tab.
