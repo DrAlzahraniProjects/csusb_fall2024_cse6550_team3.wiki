@@ -14,7 +14,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 8. [Issues](#Issues)
 9. [Pull Requests](#Pull-Requests)
 
-## Codespace
+## 1 Codespace
 Role:Cloud-based development environment.
 
 GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
@@ -39,15 +39,18 @@ GitHub Codespaces is a cloud-based development environment that allows you to co
 
 ### Usage
 
-Running Applications: 
+### Running Applications: 
 
-After you start your application in Codespaces, it can be accessed through specific ports that Codespaces automatically sets up for you. This makes testing your application simple and straightforward.
+* After you start your application in Codespaces, it can be accessed through specific ports that Codespaces automatically sets up for you. This makes testing your application simple and straightforward.
 
-Accessing Codespaces:
+### Accessing Codespaces:
 
-You can access Codespaces directly from the GitHub repository page.
+* You can access Codespaces directly from the GitHub repository page.
 You can also use the GitHub Codespaces extension in the Visual Studio Code (VS Code) desktop app. This allows you to easily switch between working in your browser or in the VS Code desktop environment.
 
+* Codespaces removes the need to set up a local development environment, making it easier for developers to get started quickly.
+* It offers a consistent setup for everyone, which helps avoid compatibility issues and makes it easier for new team members to onboard.
+* Codespaces is great for teams working on projects together. It allows for easy coding, reviewing, and testing as a group.
 * The repository will be automatically cloned into your codespace after creation.
 * After application run it can be accessed through port.
 * Accessed directly from the GitHub repository page or using the GitHub Codespaces extension in VS Code desktop.
@@ -56,18 +59,9 @@ You can also use the GitHub Codespaces extension in the Visual Studio Code (VS C
 * Appears as an extension or plugin.
 * Always reviews and tests the suggested code.
 * used for collaboration between teams.
- 
 * Codespaces works smoothly with Visual Studio Code, acting like an extension. This means developers can use the same shortcuts, tools, and setup they’re used to, making it easy to get started.
-
 * Codespaces can analyze your code and the environment where it's running. This helps keep things consistent and makes it quicker to find and fix issues.
-
 * It’s easy for developers to work together in Codespaces. You can share your workspace, get feedback on your code in real-time, and test out suggestions, which makes teamwork more straightforward.
-
-* Codespaces removes the need to set up a local development environment, making it easier for developers to get started quickly.
-* It offers a consistent setup for everyone, which helps avoid compatibility issues and makes it easier for new team members to onboard.
-* Codespaces is great for teams working on projects together. It allows for easy coding, reviewing, and testing as a group.
-
-
 
 ![](https://private-user-images.githubusercontent.com/180589089/375664594-4cbceb8e-b95a-4afb-81ae-dab3481dac8a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzE5MjEsIm5iZiI6MTcyODYzMTYyMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NjY0NTk0LTRjYmNlYjhlLWI5NWEtNGFmYi04MWFlLWRhYjM0ODFkYWM4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwNzI3MDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03YjNhZWU2ZGI5NWE2ZTg3Mzk3YmNkZWEyOGI5YjQ1ZWVkZTQ0NWU2ODcyZDQ2MzdiNzg3NTYyOTZhNWZhZDU2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.YZyjemjtSd5-1FtgaQFL0sqMPsio5FF2MZeKctKlxfw)
 
