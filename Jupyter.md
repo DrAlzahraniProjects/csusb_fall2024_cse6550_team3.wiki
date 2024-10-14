@@ -41,7 +41,10 @@ ipykernel
 
 - Copy requirements into the docker by following command
 
--4. Install jupyter to docker by using following commands
+![image](https://github.com/user-attachments/assets/6c1170c8-f064-4580-b7a9-c7742f7dd9f5)
+
+
+4. Install jupyter to docker by using following commands
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
 
 
