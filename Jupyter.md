@@ -85,12 +85,6 @@ Jupyter implementation
 
 - These steps collectively set up Jupyter notebook within a conda environment in the docker container
 
-
-![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
-
-
-**Accessing jupyter notebook**: Open your web browser and navigate to http://localhost:6003.
-
 ##
 ###
 
@@ -102,11 +96,23 @@ Jupyter implementation
 
 
 - This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment.
-- **Environment path:**
-Ensures that the Jupyter Notebook runs using the Python environment set up by Mamba, utilizing the specific packages installed in the Conda environment
-- **Python environment variables:**
-```ENV PYTHONUNBUFFERED=1``` Ensures that Python output is sent straight to the terminal without being buffered. This is useful for logging.
-```ENV PYTHONDONTWRITEBYTECODE=1``` Prevents Python from writing ```.pyc``` files to disk, which can save space and is often unnecessary in containerized environments.
+
+```bash
+docker build -t team3-app .
+```
+- The command docker build -t team3-app . is used to build a docker image
+
+```bash
+docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
+```
+- The command is used to create and start a container from the ```team3-app``` docker image
+
+![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
+
+
+- Accessing jupyter notebook**: Open your web browser and navigate to http://localhost:6003.
+
+
 ##
 ###
 
