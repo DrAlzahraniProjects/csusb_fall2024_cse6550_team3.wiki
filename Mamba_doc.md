@@ -8,7 +8,7 @@ Table of Contents
 
 ## Installation
 
-1.1 Docker and Mamba Overview
+### 1.1 Docker and Mamba Overview
 Docker is a platform that allows developers to package applications into containers. These containers include the application code, system libraries, and runtime dependencies, ensuring that the application behaves consistently across various environments. This containerization eliminates "it works on my machine" issues by standardizing the environment.
 
 In this guide, we leverage Docker to containerize a Python application using Mambaforge, a version of Miniforge that uses Mamba for managing Python environments. Mamba is a fast package manager that helps install, resolve, and manage dependencies in Python projects more efficiently than Conda.
