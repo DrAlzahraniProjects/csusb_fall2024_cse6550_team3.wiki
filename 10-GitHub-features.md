@@ -171,7 +171,6 @@ GitHub wikis play an important role in hosting and managing project documentatio
 * Give a brief description of the project, including what it does and its main features.
 * Provide easy-to-follow steps for setting up the project on local machines or in production.
 * Explain how to use the project, with examples and any necessary settings.
-
 * Wiki in github used in creation texts, headings, lists, links, and images.
 * It is used for reviewing and updation of wiki content regularly.
 * Share best practices and coding standards to help team members work together smoothly.
