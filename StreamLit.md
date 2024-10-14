@@ -186,7 +186,7 @@ Users can input their questions, receive responses, and navigate through various
 
 # 5. Troubleshooting
 
-## 1. Access Issues:
+## 1. Access Issues
 If you cannot access the application, verify the ports specified in the Dockerfile and ensure there are no conflicts with other applications
 
 Ex. Match the port exposed with the port of URL
