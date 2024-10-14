@@ -17,7 +17,10 @@ The Dockerfile uses `python:3.11-slim` as the base image, which provides a minim
 ```
 FROM python:3.11-slim
 ```
-![image](https://github.com/user-attachments/assets/d322025e-941f-4147-9849-459a02981412)
+![1](https://github.com/user-attachments/assets/57964f44-14c6-4e13-98a1-c64e4a6a8b15)
+
+
+
 
 Slim Version: This is a lightweight version of Python, ideal for production environments where minimizing image size is important.
 System Dependencies
@@ -119,7 +122,9 @@ To build the Docker image based on the Dockerfile, run the following command:
 ```
 docker build -t team3-app .
 ```
-![image](https://github.com/user-attachments/assets/fa1c1a26-d4c1-402b-b264-8d3e91f16f27)
+![373848994-fa1c1a26-d4c1-402b-b264-8d3e91f16f27](https://github.com/user-attachments/assets/c1fcf896-18d4-4a00-a6f1-33cbb69ec53e)
+
+
 
 This command will create an image tagged team3-app.
 
@@ -128,7 +133,8 @@ Once the image is built, you can run it with the following command:
 ```
 docker run -d -p 5003:5003 team3-app
 ```
-![image](https://github.com/user-attachments/assets/76c35557-dc8a-44bb-a3bc-44628df8ea27)
+![373849041-76c35557-dc8a-44bb-a3bc-44628df8ea27](https://github.com/user-attachments/assets/48d1dbf8-6247-4524-8bda-c4950a2b113a)
+
 
 This command starts the container in detached mode and maps port 5003 of the host to port 5003 of the container (used for Streamlit).
 
