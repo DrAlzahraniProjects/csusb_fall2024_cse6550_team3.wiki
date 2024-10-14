@@ -112,6 +112,8 @@ ENV DEBIAN_FRONTEND=noninteractive
 ENV PYTHONUNBUFFERED=1
 ENV PYTHONDONTWRITEBYTECODE=1
 ```
+![image](https://github.com/user-attachments/assets/2c3b78ac-06a6-47dd-b974-5ae95578a4d5)
+
 DEBIAN_FRONTEND=noninteractive: Prevents any apt-get prompts during installation, which is crucial for automated builds.
 PYTHONUNBUFFERED=1: Forces Python to flush outputs immediately, helping to capture logs in real time.
 PYTHONDONTWRITEBYTECODE=1: Prevents the creation of .pyc files, reducing the number of files written to the container’s file system.
