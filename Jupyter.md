@@ -27,7 +27,6 @@ Make sure to add Jupyter to your `requirements.txt` file so that it gets install
 ```bash
 jupyter
 ipykernel
-
 ```
 ![image](https://github.com/user-attachments/assets/b543bcfa-861c-4512-b724-61ba652f341b)
 
@@ -44,7 +43,7 @@ ipykernel
 ![image](https://github.com/user-attachments/assets/6c1170c8-f064-4580-b7a9-c7742f7dd9f5)
 
 
-4. Install jupyter to docker by using following commands
+4. Install Jupyter to docker by using following commands
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
 
 
