@@ -61,7 +61,7 @@ faiss_store = load_or_create_faiss_vector_store(documents, "pdf_collection", "fa
 ```
 ![image](https://github.com/user-attachments/assets/76c82160-74c5-4eb3-8587-0a433508b2b8)
 
-![image](https://github.com/user-attachments/assets/d2282b03-6228-41fd-ade2-8ac60ff8be8e)
+<img width="1281" alt="Screenshot 2024-10-11 at 10 01 16 PM" src="https://github.com/user-attachments/assets/9c1206a2-b411-4223-9c7f-8193fd78ca3b">
 
 ### Mistral API Configuration:
 
@@ -163,7 +163,7 @@ You can further configure the LLM by adjusting parameters like ⁠ temperature
 ![image](https://github.com/user-attachments/assets/6b542abc-3192-4193-8c97-ec6540a75550)
 
     -   Check if FAISS and required Python packages are installed correctly.
-![image](https://github.com/user-attachments/assets/68934b8b-0deb-4dce-a8fb-78b477f87f47)
+<img width="989" alt="Screenshot 2024-10-11 at 10 19 24 PM" src="https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526">
 
 -   *API Key Authentication Fails*: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage.
     
