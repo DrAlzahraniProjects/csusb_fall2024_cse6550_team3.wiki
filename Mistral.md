@@ -166,6 +166,11 @@ You can further configure the LLM by adjusting parameters like ⁠ temperature
 <img width="989" alt="Screenshot 2024-10-11 at 10 19 24 PM" src="https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526">
 
 -   *API Key Authentication Fails*: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage.
+
+![image](https://github.com/user-attachments/assets/1bcc1304-74b7-447d-850f-e0905dfa13a1)
+
+![image](https://github.com/user-attachments/assets/daa27660-3488-4e7a-9842-fa35771f4652)
+
     
 
 ### Debugging:
