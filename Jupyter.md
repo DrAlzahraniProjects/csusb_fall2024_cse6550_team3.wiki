@@ -31,21 +31,18 @@ ipykernel
 ```
 ![image](https://github.com/user-attachments/assets/b543bcfa-861c-4512-b724-61ba652f341b)
 
+2. Check dependencies:
 
-**2. Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup. Here's the part of the Dockerfile you need to modify:
+![image](https://github.com/user-attachments/assets/42b8b123-fd79-4502-82c7-222ebdcb2eaa)
+
+
+
+**3. Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup. Here's the part of the Dockerfile you need to modify:
 
 - Copy requirements into the docker by following command
 
-![image](https://github.com/user-attachments/assets/aeb56547-9278-43dd-b3d0-c0195ee0c3fb)
-
-
-
-
-- Install jupyter to docker by using following commands
-
-![image](https://github.com/user-attachments/assets/49eed9f9-7586-48d1-a1ae-ed35e1611034)
-
-
+-4. Install jupyter to docker by using following commands
+![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
 
 
 ## 
@@ -53,8 +50,15 @@ ipykernel
 # Configuration
 
 ## **Steps to configure Jupyter in the Dockerfile:**
+1. Environment activation:
 
-This generates the default Jupyter configuration.
+- The environment path is set to include ```team3_env.```
+
+- The activation command is appended to .bashrc to activate the environment
+![image](https://github.com/user-attachments/assets/2104e508-2c52-4068-9e8a-50a09ba9bdb9)
+
+2. Jupyter configuration: 
+
 - Creates a directory at ```/root/.jupyter.``` The ```-p``` option ensures that no error is thrown if the directory already exists, and it will also create any necessary parent directories
 - This appends a configuration line to the ```jupyter_notebook_config.py``` file that allows the Jupyter notebook to be run as the root user
 
