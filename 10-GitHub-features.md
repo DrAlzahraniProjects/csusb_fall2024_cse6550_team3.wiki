@@ -280,7 +280,16 @@ Before you can use GitHub Copilot X, ensure that you have
  * Log in to GitHub within the Codespace to start using Copilot X.
 
 ### Usage
-
+1. Better Code Suggestions
+Smart Autocompletion: Copilot X offers more accurate code suggestions, helping you with not just single lines but also entire functions based on your coding style and what you’re working on.
+* You can ask Copilot X questions or give it commands in plain language. For example, saying “Create a function to sort an array” will prompt it to generate that code for you.
+* If you have a tricky piece of code, you can ask Copilot X to explain it. Just type “Explain this code” followed by the code, and it will give you a breakdown.
+* Copilot X can help you write tests for your code. You can ask it to “Write tests for this function,” and it will create relevant test cases for you.
+* It works with several programming languages, adjusting its suggestions based on the language you’re using, whether it’s Python, JavaScript, or others.
+* Copilot X integrates well with common IDEs, providing a smooth experience. You can use it in editors like Visual Studio Code.
+* You can give feedback on its suggestions, which helps Copilot X learn and improve over time to better suit your style.
+* When you’re reviewing code changes, Copilot X can suggest improvements or point out potential problems, making the review process quicker.
+* GitHub Copilot X can make coding faster and easier, helping you produce better code and work more efficiently.
 * Copilot X offers real-time code suggestions as developers type.
 * It provides context-aware completions and suggestions for numerous programming languages, with particularly strong support for Python, JavaScript, TypeScript, Ruby, Go, C#, and C++.
 * Developers can receive suggestions by writing natural language comments describing the desired functionality.
