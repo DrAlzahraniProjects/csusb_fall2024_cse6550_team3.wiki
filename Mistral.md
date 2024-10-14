@@ -169,11 +169,10 @@ You can further configure the LLM by adjusting parameters like ⁠ temperature
 
 ![image](https://github.com/user-attachments/assets/1bcc1304-74b7-447d-850f-e0905dfa13a1)
 
-![image](https://github.com/user-attachments/assets/daa27660-3488-4e7a-9842-fa35771f4652)
-
-    
 
 ### Debugging:
 
 -   *Logging Output*: Add print statements or logging within the ⁠ chat_completion ⁠ function to see real-time interactions between retrieval and generation.
--   *Token Limits*: Ensure that ⁠ max_tokens ⁠ is not set too low to avoid cutting off answers. Adjust accordingly based on the query length.
+-   *Token Limits*: Ensure that ⁠ max_tokens ⁠ is not set too low to avoid cutting off answers. Adjust accordingly based on the query length
+
+![image](https://github.com/user-attachments/assets/daa27660-3488-4e7a-9842-fa35771f4652)
