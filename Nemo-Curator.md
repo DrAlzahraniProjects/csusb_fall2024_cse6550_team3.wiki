@@ -40,7 +40,7 @@ Set environment variables for NeMo Curator:
 ```
 ENV NEMO_DATA_PATH=/data
 ```
-![image](https://github.com/user-attachments/assets/6f1c7bdf-3547-4115-be33-4d2c44f9da18)
+![375927023-6f1c7bdf-3547-4115-be33-4d2c44f9da18](https://github.com/user-attachments/assets/bf8f974e-b62a-4b9e-85ef-b45a6802b483)
 
 ## ⁠Implementation
 Create Directory Structure
