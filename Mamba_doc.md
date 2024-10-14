@@ -100,6 +100,8 @@ RUN arch=$(uname -m) && \
     bash miniforge.sh -b -p /opt/miniforge && \
     rm miniforge.sh
 ```
+![image](https://github.com/user-attachments/assets/4947f789-f903-4527-b70e-56f414008eac)
+
 This script ensures compatibility with different hardware architectures and uses wget to download the Mambaforge installer from Conda-Forge’s official releases. The bash miniforge.sh -b -p /opt/miniforge command installs Mambaforge in /opt/miniforge.
 
 2.1.4 Setting Environment Variables
