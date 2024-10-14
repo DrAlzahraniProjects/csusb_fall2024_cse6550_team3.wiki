@@ -145,7 +145,7 @@ List running containers:
 ```
 docker ps
 ```
-![image](https://github.com/user-attachments/assets/62cef791-5677-49ac-82e7-fd2a1413d753)Stop a container:
+<img width="1168" alt="Screenshot 2024-10-05 at 12 09 26 AM" src="https://github.com/user-attachments/assets/1eba3374-2529-4972-858e-3bb5efe5f104">
 
 
 ```
