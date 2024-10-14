@@ -106,15 +106,16 @@ Build the image:
 ```
 docker build -t team3-app .
 ```
-![image](https://github.com/user-attachments/assets/9ab4199e-fab5-46cc-a00b-ced6e28c5c3a)
+<img width="1039" alt="Screenshot 2024-10-04 at 11 48 04 PM" src="https://github.com/user-attachments/assets/4256ec58-96e9-4576-8e5a-0ab897915140">
+
 ```
 docker run -d -p 5003:5003 team3-app
 ```
-![image](https://github.com/user-attachments/assets/c5d6e8f0-24cb-42a7-8691-a6909af77ddc)
+<img width="1036" alt="Screenshot 2024-10-04 at 11 49 37 PM" src="https://github.com/user-attachments/assets/739391ac-29f9-4290-9fd1-5804b2a464a8">
 
 Can confirm the docker container running in docker app
 
-![image](https://github.com/user-attachments/assets/d0e44edc-83d3-410a-98cf-98633fa878a2)
+<img width="1345" alt="Screenshot 2024-10-04 at 11 50 40 PM" src="https://github.com/user-attachments/assets/f31da9ac-8642-42c7-a437-5b1fe9a121b8">
 
 Sample docker-compose.yml:
 ⁠```
