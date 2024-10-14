@@ -2,19 +2,39 @@
 This documentation guides you through the process of containerizing a Streamlit application using Docker
 
 # Table of Contents
-1. [Prerequisites](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit/#1-prerequisites)
+1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit/#1-prerequisites)
 2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#2-configuration)
 3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#3-implementation)
 4. [Handling State](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#4-handling-state)
 5. [Common Issues & Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#5-common-issues--troubleshooting)
 
-# 1. Prerequisites
+# 1. Installation
 
-Before starting with Streamlit, ensure you have the following:
-* Basic knowledge of Python programming
-* Docker installed (for containerized deployment)
-  > Installation guide for docker: https://docs.docker.com/engine/install/
+## Step 1. Ensure that Python is installed on your machine
+Streamlit requires Python 3.7 or later
 
+### Instructions:
+1. Check if Python is installed by running the command below:
+```bash
+python --version
+
+```
+<img width="570" alt="Screenshot 2024-10-13 at 5 13 39 PM" src="https://github.com/user-attachments/assets/64a25448-474e-49bd-a19b-0b81537fc9bd">
+
+
+## Step 2. Install Streamlit
+Now you can install Streamlit using the following command.
+### Instructions:
+1. Run the command to install Streamlit:
+```bash
+pip install streamlit
+
+```
+2. After the installation completes, verify the installation by checking the Streamlit version:
+```bash
+streamlit --version
+
+```
 
 
 # 2. Configuration
