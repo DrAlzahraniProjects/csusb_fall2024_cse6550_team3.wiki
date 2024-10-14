@@ -64,6 +64,8 @@ In the Dockerfile, we use python:3.11-slim as the base image. Slim images reduce
 ```
 FROM python:3.11-slim
 ```
+![image](https://github.com/user-attachments/assets/796ee714-cb03-43ce-8f38-5161316e9cd4)
+
 Why Python 3.11? 
 Python 3.11 introduces several performance improvements, such as enhanced error messages, better asynchronous I/O performance, and improved memory management. These improvements make Python 3.11 ideal for modern application development, particularly for data science, web development, and machine learning workloads.
 
