@@ -145,6 +145,8 @@ If the Python application is a web service (for example, a Flask or Streamlit ap
 ```
 EXPOSE 5003
 ```
+![image](https://github.com/user-attachments/assets/c6ef4d9d-f293-4216-9973-aaf179906990)
+
 In this example, port 5003 is exposed because Streamlit, by default, serves applications on port 5003. Depending on your application, you may need to expose different ports.
 
 # Usage
