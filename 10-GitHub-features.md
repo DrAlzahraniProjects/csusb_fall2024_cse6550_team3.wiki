@@ -127,7 +127,7 @@ Step 6: Now just follow these steps carefully.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
 
-## Usages
+### Usages
 
 * Describe what the project is about, its purpose, and its main features.
 * Give clear, step-by-step directions for setting up the project on a local machine.
@@ -433,7 +433,14 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ## Discussions
 Role:General, Q&A, announcements, Ideas, and polls.
 
-GitHub Discussions offers various categories like general, Q&A, announcements, ideas, and polls to facilitate different types of community interactions. 
+GitHub Discussions offers various categories like general, Q&A, announcements, ideas, and polls to facilitate different types of community interactions.
+
+### Creating a Discussion
+
+1. Navigate to the "Discussions" tab in your repository.
+2. Click on "New Discussion."
+3. Choose a category and provide a clear title and description for your discussion.
+4. Submit to start the conversation. 
 
 ### General Discussions
 
@@ -477,16 +484,40 @@ The ideas category encourages community input for project improvement:
 * Create a more organized and searchable knowledge base for the project.
 * Facilitate better decision-making by involving the community in ideation and feedback processes.
 * Implementing these discussion categories effectively can lead to improved project management, better community engagement, and a more robust ecosystem around the GitHub repository.
+*  Users can post questions about the project, whether they’re facing technical issues, want to know about features, or have general inquiries. This lets the community help each other out.
+* Contributors can propose new features or improvements, allowing others to discuss their ideas and how they might benefit the project.
+* Users can share their thoughts on existing features or suggest changes, which helps keep the project improving over time.
+* Talk about issues related to project documentation, like clarity and structure. This helps keep everything up to date and user-friendly.
+* Users can discuss bugs and issues they encounter, helping to identify and fix problems together.
+* Discussions are used to outline project goals and future plans, keeping everyone aligned on what needs to be done.
+* Discussions are used to connect with others interested in working together on specific features or projects.
 
 
 ## Issues
+
 Role:Assign tasks, track progress, and communicate.
 
 GitHub Issues provides powerful capabilities for assigning tasks, tracking progress, and facilitating communication within software development projects.
 
+### Creating an Issue
+
+1. Go to the "Issues" tab in your repository.
+2. Click on "New Issue."
+3. Fill in the title and provide a detailed description of the issue.
+4. Optionally, add labels, assign team members, or set a milestone.
+5. Submit to create the issue.
+
 ![](https://private-user-images.githubusercontent.com/180589089/374496880-bd72239e-1fd2-4344-b641-1d3f6d5825e0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODgwLWJkNzIyMzllLTFmZDItNDM0NC1iNjQxLTFkM2Y2ZDU4MjVlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jNzQzNGMyNzE2NDIyNzc4YWM0ZmQ4YmQwMTljNGUzY2ZhNjE5ZTU1YzIyZTdkM2Y5ODcwNWI3NjdmZDA2ZTk3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KJzRzjuED5dhpSBDAl6Zm8pTyopNP6w3o30hFl3lAVw)
  
 ### Usage
+* Isuues can report any bugs they find while using the project, allowing developers to fix them.
+* Contributors can suggest new features or improvements, creating a space for discussion and feedback.
+* Each issue can represent a specific task that needs to be done, helping teams organize their work.
+* Issues can suggest updates or additions to the project documentation to keep it clear and helpful.
+* Issues to set milestones or project goals, helping the team track their progress.
+* Issues can serve as a space for team members to discuss topics and collaborate on solutions.
+* Developers can create issues to ask for reviews on specific code changes before they are merged.
+* Issues with GitHub Actions to automate tasks, like changing their status or assigning them to team members.
 * Easy categorization and prioritization.
 * Enhances communication among team members.
 * Issues can be assigned to specific team members or collaborators.
@@ -514,8 +545,7 @@ Role:Review and merge changes
 
 GitHub pull requests play a crucial role in reviewing and merging code changes.
 
-### Setup
-
+### Creating a pull request
 1. Naviagte to your repository.
 
 2. Click on pull requests.
@@ -525,6 +555,19 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 3. Now click on new to create a pull request.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375705164-2b3638d0-fa54-46f3-aae4-a374bea140d6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzk1NDksIm5iZiI6MTcyODYzOTI0OSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NzA1MTY0LTJiMzYzOGQwLWZhNTQtNDZmMy1hYWU0LWEzNzRiZWExNDBkNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTM0MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMjc4OTViYzMyOGM1NmE4NDgwNDYzMzVhYjBjMmQwYzEzNjY3NTc5ZjNkNzFjYTBjMzNmN2UyOTBlZWIwOGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.tKFwLWvalIBxwqxrvI4ejnodnjqb4w9pR7xjqrw7avo)
+
+### Reviewing a Pull Request:
+
+* Team members can review the code by adding comments, approving the changes, or requesting modifications.
+* You can highlight specific lines of code and add comments or questions about them.
+### Merging a Pull Request:
+
+* Once the changes are reviewed and approved, the pull request can be merged into the main branch.
+* Choose a merging method (such as a merge commit, squash merge, or rebase) to integrate the changes.
+### Resolving Merge Conflicts:
+
+* If there are conflicts between your branch and the base branch, GitHub will prompt you to resolve them before merging.
+* You can resolve conflicts directly in GitHub or locally on your machine.
 
 ### Usage
 
