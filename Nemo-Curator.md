@@ -185,6 +185,7 @@ To run the container based on your Dockerfile, use the following command:
 ```
 docker run -it --rm -p 5003:5003 team3-app
 ```
+![image](https://github.com/user-attachments/assets/a3a86909-ac42-46b7-bfae-6201cb3ab082)
 
 #### Explanation of the Run Command
 
