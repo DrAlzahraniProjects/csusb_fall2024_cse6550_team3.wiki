@@ -148,6 +148,7 @@ Using custom networks helps isolate different applications, control how they int
 ```
 docker network ls
 ```
+![image](https://github.com/user-attachments/assets/9db8b354-de5f-4004-90b7-b9e142ebb86f)
 
 This command lists all Docker networks. To inspect a specific network and view its settings and connected containers, use:
 ```
