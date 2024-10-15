@@ -173,6 +173,8 @@ To build the Docker image, use the following command:
 ```
 docker build -t team3-app .
 ```
+![image](https://github.com/user-attachments/assets/e6db678d-c15c-4193-b0d7-d390a1815a13)
+
 This command reads the instructions from the Dockerfile and creates an image named team3-app. Building a Docker image involves several steps, including:
 
 Downloading the base image (python:3.11-slim).
