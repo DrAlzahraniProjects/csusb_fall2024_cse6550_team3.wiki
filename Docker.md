@@ -217,6 +217,7 @@ docker run -d -p 5003:5003 team3-app
 ![image](https://github.com/user-attachments/assets/2a5b9f01-fa11-441f-923f-506d9d005178)
 
 Here, the  `-d`  flag runs the container in detached mode, allowing it to run in the background. The  `-p`  flag maps port 5003 on your host to port 5003 on the container, enabling you to access the application via your host's IP address.
+![image](https://github.com/user-attachments/assets/6fb29643-8a5d-4ab3-bc9e-85ccab2c8583)
 
 **Verify the Container is Running**: You can confirm that your container is running by executing:
 ```
