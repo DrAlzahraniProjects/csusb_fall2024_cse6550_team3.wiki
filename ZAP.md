@@ -59,6 +59,12 @@
 - It’s typically used for web proxies, development servers, and testing environments.
 - ZAP listens on port ```8080``` by default to intercept traffic sent from the browser, acting as a proxy server between the browser and the target web application.
 
+#### Why is this Configuration Important in ZAP?
+When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
+- ZAP is running locally on your machine.
+- It listens to and intercepts traffic from your browser to any external website, allowing you to analyze the HTTP/HTTPS requests and responses in real-time.
+- This configuration makes it safe for testing web applications without affecting external servers or other users because the traffic is isolated to your machine.
+
 ## Step 2: Configure Firefox to Use ZAP as a Proxy
 
 - Open Firefox and go to the Settings. <img width="1277" alt="Screenshot 2024-10-02 at 4 11 20 PM" src="https://github.com/user-attachments/assets/03ddf3ee-0198-41bb-ba45-9ca838fdada6">
