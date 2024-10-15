@@ -172,6 +172,7 @@ To execute your application using Python, specify the entry point and command to
 ENTRYPOINT ["python"]
 CMD ["app.py"]
 ```
+![image](https://github.com/user-attachments/assets/b357b6cc-fc27-4884-a1e1-09f26b4ac5e0)
 
 #### Explanation of ENTRYPOINT and CMD
 
