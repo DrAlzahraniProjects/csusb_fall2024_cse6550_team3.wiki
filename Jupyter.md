@@ -55,7 +55,8 @@ COPY requirements.txt /app/requirements.txt
 - ```requirements.txt```: This is the source file located on your host machine. It typically lists all the Python packages and dependencies that need to be installed in the container
 - ```/app/requirements.txt```: This is the destination path inside the Docker container where the ```requirements.txt``` file will be placed
 
-4. Install Jupyter to docker by using following commands
+4. ### Jupyter installation
+- Install Jupyter to docker by using following commands
 
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
 
