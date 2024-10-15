@@ -3,19 +3,19 @@
 GitHub has become an essential platform for developers and teams, providing a collaborative environment, from code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code.
 
 ## Features
-- [1 Codespace](#1-Codespace)
+- [1 Codespace](#1.-Codespace)
 >  * 1.1 
-- [2 Pages](#2-Pages)
-- [3 Wiki](#3-Wiki)
-- [4 GitHub Copilot](#4-GitHub-Copilot)
-- [5 Copilot X](#5-Copilot-X)
-- [6 Actions](#6-Actions)
-- [7 Projects](#7-Projects)
-- [8 Discussions](#8-Discussions)
-- [9 Issues](#9-Issues)
-- [10 Pull Requests](#10-Pull-Requests)
+- [2 Pages](#2.-Pages)
+- [3 Wiki](#3.-Wiki)
+- [4 GitHub Copilot](#4.-GitHub-Copilot)
+- [5 Copilot X](#5.-Copilot-X)
+- [6 Actions](#6.-Actions)
+- [7 Projects](#7.-Projects)
+- [8 Discussions](#8.-Discussions)
+- [9 Issues](#9.-Issues)
+- [10 Pull Requests](#10.-Pull-Requests)
 
-## 1 Codespace
+## 1. Codespace
 Role:Cloud-based development environment.
 
 GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
@@ -44,7 +44,7 @@ GitHub Codespaces is a cloud-based development environment that allows you to co
 
 * After you start your application in Codespaces, it can be accessed through specific ports that Codespaces automatically sets up for you. This makes testing your application simple and straightforward.
 
-### 1.4 Accessing Codespaces:
+### 1.4 Accessing Codespaces
 
 * You can access Codespaces directly from the GitHub repository page.
 You can also use the GitHub Codespaces extension in the Visual Studio Code (VS Code) desktop app. This allows you to easily switch between working in your browser or in the VS Code desktop environment.
@@ -67,12 +67,12 @@ You can also use the GitHub Codespaces extension in the Visual Studio Code (VS C
 ![](https://private-user-images.githubusercontent.com/180589089/375664594-4cbceb8e-b95a-4afb-81ae-dab3481dac8a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzE5MjEsIm5iZiI6MTcyODYzMTYyMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NjY0NTk0LTRjYmNlYjhlLWI5NWEtNGFmYi04MWFlLWRhYjM0ODFkYWM4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwNzI3MDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03YjNhZWU2ZGI5NWE2ZTg3Mzk3YmNkZWEyOGI5YjQ1ZWVkZTQ0NWU2ODcyZDQ2MzdiNzg3NTYyOTZhNWZhZDU2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.YZyjemjtSd5-1FtgaQFL0sqMPsio5FF2MZeKctKlxfw)
 
 
-## 2 Pages
+## 2. Pages
 Role : Host project website
 
 GitHub Pages allows you to host static websites directly from your GitHub repositories. This means you can showcase your projects, create documentation or build personal websites without needing a separate hosting service.
 
-### 2.1 Steps to Host website on GitHub
+### 2.1 Steps to Host website in gitHub
 
 Step 1:  Create/ Sign into your GitHub account
 
@@ -150,7 +150,7 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
 
 ```
 
-## 3 Wiki
+## 3. Wiki
 Role:Project documentation (SRS, overall architecture design, low-fidelity prototype)
 
 GitHub wikis play an important role in hosting and managing project documentation, including Software Requirements Specifications (SRS), overall architecture designs, and low-fidelity prototypes.
@@ -166,7 +166,7 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 * This will be your wiki's home page.
 
-### 3.2 Wiki usage
+### 3.2 Wiki usages
 
 ### Project Documentation
 * Give a brief description of the project, including what it does and its main features.
@@ -190,12 +190,12 @@ GitHub wikis play an important role in hosting and managing project documentatio
 * Wiki is mainly used for the documentation purpose which tells everything about the work and the project.
 * It also creates and organizes the content for pages.
 
-## 4 GitHub Copilot
+## 4. GitHub copilot
 Role:Real-time coding assistance
 
 GitHub Copilot provides real-time coding assistance to developers directly within their development environment. 
 
-### 4.1 Setup for Github copilot
+### 4.1 Setup for github copilot
 
 1. Prerequisites
 
@@ -203,7 +203,7 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 * One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
 * Basic familiarity with using plugins/extensions in your preferred IDE.
 
-2. Installing GitHub Copilot
+2. Installing gitHub copilot
 
 * Open visual Studio Code.
 * Open the Extensions view (Ctrl+Shift+X).
@@ -212,14 +212,14 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 
 ![](https://private-user-images.githubusercontent.com/180589089/375674842-621f97c8-52a6-4fb8-b13e-bd44c2452b08.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzM5MTcsIm5iZiI6MTcyODYzMzYxNywicGF0aCI6Ii8xODA1ODkwODkvMzc1Njc0ODQyLTYyMWY5N2M4LTUyYTYtNGZiOC1iMTNlLWJkNDRjMjQ1MmIwOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODAwMTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kZjkyNjQxMDlmMTc5MWVlN2EzZTM3YmFhNTBkYzFkNTRjMmIxY2JlMWE4NzAxYTY4MTQ1OWNhYTU2NGQ3OGM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.t_wDMuV4oyhOK7ujCQe8x1oY95N8FOz0wpl6ZArxSgE)
 
-### 4.2 Enabling GitHub Copilot in Your IDE
+### 4.2 Enabling gitHub copilot in your IDE
 
 After installing, sign in to your GitHub account through the IDE when prompted.
 
 * Authorize GitHub Copilot to access your GitHub account and repositories.
 * Enable Copilot by following the setup prompts within the IDE.
 
-### 4.3 Using GitHub Copilot
+### 4.3 Using gitHub copilot
 
 * GitHub Copilot will provide real-time code suggestions. You can accept these suggestions by pressing the Tab key or customize them to fit your needs.
 * You can type comments or function names, and Copilot will suggest code that matches your description.
@@ -238,12 +238,12 @@ Example:  writing this `1prompt Copilot to suggest a function for that task.
 * Copilot provides inline code suggestions.
 * Generate code documentation comments automatically.
 
-Screenshot for the Github Copilot .
+Screenshot for the github copilot.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375676858-bd629014-af91-48b4-b753-1b47757f1a04.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzQzMTQsIm5iZiI6MTcyODYzNDAxNCwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njc2ODU4LWJkNjI5MDE0LWFmOTEtNDhiNC1iNzUzLTFiNDc3NTdmMWEwNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODA2NTRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMmFlNDcxYTJkODFlOWQ5ODFkZTI0YzgzYzUxYWEyYjBkNzk0NzBkM2UzZjI4ZmRjMGE5YzZhOTVmOGRjN2UzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lsofviBnY11_ITWtZVHc4JZC7oKKhgKCaERpINOZ0WE)
 
 
-## 5 Copilot X
+## 5. Copilot X
 Role:Code completion
 
 GitHub Copilot X enhances the code completion capabilities of the original Copilot, offering more advanced and context-aware suggestions to developers.
@@ -298,7 +298,7 @@ Before you can use GitHub Copilot X, ensure that you have
 * Developers can receive suggestions by writing natural language comments describing the desired functionality.
 
 
-## 6 Actions
+## 6. Actions
 Role:Workflow automation
 
 GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity. 
@@ -346,7 +346,7 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 7.Click Run workflow.
 
-### 6.3 Actions Usage in github
+### 6.3 Actions usages in github
 
 1. Automated Testing: Set up tests to run automatically whenever you push code or create a pull request. This helps catch any issues early.
 2. Compiling Code: Automate the building process so that your project is always up to date whenever changes are made.
@@ -383,7 +383,7 @@ Here's the screenshot for  the workflows in actions.
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
 ```
 
-## 7 Projects
+## 7. Projects
 Role:Task organization
 
 GitHub Projects offers powerful task organization capabilities for managing work across repositories. 
@@ -434,7 +434,7 @@ Learn More about projects: [Projects](https://docs.github.com/en/issues/organizi
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
 
-## 8 Discussions
+## 8. Discussions
 Role:General, Q&A, announcements, Ideas, and polls.
 
 GitHub Discussions offers various categories like general, Q&A, announcements, ideas, and polls to facilitate different types of community interactions.
@@ -483,7 +483,7 @@ The ideas category encourages community input for project improvement:
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496893-14b5ade1-dc0f-4629-9af7-599b8df34242.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODkzLTE0YjVhZGUxLWRjMGYtNDYyOS05YWY3LTU5OWI4ZGYzNDI0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04ZmEzZDYyM2JhYzhlN2U3NTRhODg4YjhiZTY5NTJjODNjYmUxNGQ5N2M0NjY4NjFlZmU4ODZmNDZhZWQ0ZjQ5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Q2dAamYoGfHat5fpi-zde3FhW2oQmCzXNbD2uPRXJ68)
 
-### 8.7 Discussions Usage 
+### 8.7 Discussions usages 
 
 * It provides a structured way to gauge community sentiment on particular issues.
 * Reduce noise in the Issues section by redirecting general queries and ideas to appropriate discussion channels.
@@ -499,13 +499,13 @@ The ideas category encourages community input for project improvement:
 * Discussions are used to connect with others interested in working together on specific features or projects.
 
 
-## 9 Issues
+## 9. Issues
 
 Role:Assign tasks, track progress, and communicate.
 
 GitHub Issues provides powerful capabilities for assigning tasks, tracking progress, and facilitating communication within software development projects.
 
-### 9.1 Creating an Issue
+### 9.1 Creating an issue
 
 1. Go to the "Issues" tab in your repository.
 2. Click on "New Issue."
@@ -547,7 +547,8 @@ Here's the example screenshot for the issues created,modified and solved.
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 ```
 
-## 10 Pull Requests
+## 10. Pull requests
+
 Role:Review and merge changes
 
 GitHub pull requests play a crucial role in reviewing and merging code changes.
@@ -564,17 +565,17 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375705164-2b3638d0-fa54-46f3-aae4-a374bea140d6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzk1NDksIm5iZiI6MTcyODYzOTI0OSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NzA1MTY0LTJiMzYzOGQwLWZhNTQtNDZmMy1hYWU0LWEzNzRiZWExNDBkNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTM0MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMjc4OTViYzMyOGM1NmE4NDgwNDYzMzVhYjBjMmQwYzEzNjY3NTc5ZjNkNzFjYTBjMzNmN2UyOTBlZWIwOGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.tKFwLWvalIBxwqxrvI4ejnodnjqb4w9pR7xjqrw7avo)
 
-### 10.2 Reviewing a Pull Request:
+### 10.2 Reviewing a pull request
 
 * Team members can review the code by adding comments, approving the changes, or requesting modifications.
 * You can highlight specific lines of code and add comments or questions about them.
 
-### 10.3 Merging a Pull Request:
+### 10.3 Merging a Pull Request
 
 * Once the changes are reviewed and approved, the pull request can be merged into the main branch.
 * Choose a merging method (such as a merge commit, squash merge, or rebase) to integrate the changes.
 
-### 10.4 Resolving Merge Conflicts:
+### 10.4 Resolving Merge Conflicts
 
 * If there are conflicts between your branch and the base branch, GitHub will prompt you to resolve them before merging.
 * You can resolve conflicts directly in GitHub or locally on your machine.
