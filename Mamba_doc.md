@@ -198,6 +198,8 @@ After building the Docker image, you can run the container using the following c
 ```
 docker run -d -p 5003:5003 team3-app
 ```
+![image](https://github.com/user-attachments/assets/9c10a760-6232-4588-92b6-6d7bb4359a55)
+
 Explanation:
 docker run: This command starts a new container from the Docker image.
 -d: The -d flag runs the container in detached mode, meaning it runs in the background, allowing you to continue using your terminal while the container runs.
