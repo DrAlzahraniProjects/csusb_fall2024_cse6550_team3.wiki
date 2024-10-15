@@ -213,6 +213,7 @@ To verify that NeMo is correctly installed, enter the container and attempt to i
 docker exec -it <container_name> /bin/bash
 python -c "import nemo"
 ```
+![image](https://github.com/user-attachments/assets/cffab6d6-bc64-4ccd-9fce-38a9b779d32e)
 
 #### Why Testing the Installation is Important
 
