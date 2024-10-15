@@ -1,5 +1,19 @@
 # What is ZAP?
-A free and open-source web application security scanner is called ZAP (Zed Attack Proxy). By simulating different attacks, it aids in the detection of vulnerabilities in online applications.
+- A free and open-source web application security scanner is called ZAP (Zed Attack Proxy). By simulating different attacks, it aids in the detection of vulnerabilities in online applications.
+- ZAP serves as a "man-in-the-middle" proxy, monitoring and examining all online traffic that passes between a web server and a web client (such as a browser). ZAP may identify and reveal a variety of security flaws, including those included in the OWASP Top 10 vulnerabilities, by examining this traffic.
+- ZAP’s primary goal is to help security testers find vulnerabilities in web applications during both development and production.
+
+# Why ZAP?
+- Free and Open-Source
+- Ease of Use
+- Active Community
+- Extensible
+
+# Key Features
+- Intercepting Proxy
+- Automated Scanning
+- Manual Testing Tools
+- API Integration
 
 1. [Installation](#Installation)
 2. [Configuration](#Configuration)
@@ -21,6 +35,8 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 - Open Finder and navigate to the Applications folder
 
 # Configuration
+## Proxy Interception
+- Fundamentally, ZAP serves as an intercepting proxy. In other words, ZAP intercepts and examines all HTTP/S communication while positioned in between the browser and the web application. If you set up ZAP as your browser's proxy, ZAP will track, examine, and even alter requests and answers in real time.
 ## Step 1: Set up ZAP Proxy
 
 - Open ZAP on your machine <img width="1440" alt="Screenshot 2024-10-02 at 3 58 43 PM" src="https://github.com/user-attachments/assets/66738d56-0f52-4444-9d46-a62eee9a3817">
@@ -52,6 +68,17 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 - In ZAP, you should see the traffic captured in the Sites or History tab.  <img width="1437" alt="Screenshot 2024-10-02 at 4 22 17 PM" src="https://github.com/user-attachments/assets/685be166-faed-4945-b63e-4ee9017ad59f">
 
 # Implementation
+## Automated Scanning
+- ZAP provides a variety of automated scanning capabilities, including as spidering, active scanning, and passive scanning. These enable users to swiftly conduct security evaluations.
+#### Passive Scan:
+- The passive scanner does not change or interfere with the application; instead, it examines requests and answers as they move through the proxy.
+- Passive scanning is safer for production situations because it doesn't transmit any extra traffic to the server.
+- Typically, the passive scan searches for common problems such as information leakage, inadequate SSL/TLS setups, and missing security headers.
+#### Active Scan:
+- To check for vulnerabilities, the active scanner makes more queries to the target web application. 
+- Active scanning should normally be used with caution, especially on production systems, as it can be obtrusive and may disrupt specific web application functionality.
+#### Spidering:
+- To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
 ## Step 1: Scanning a Target Website
 ### Spider the Website:
 
@@ -108,6 +135,11 @@ A free and open-source web application security scanner is called ZAP (Zed Attac
 #### ZAP Add-ons Marketplace
 - ZAP has a built-in marketplace where you can find add-ons to extend ZAP's functionality. You can access it directly in the ZAP UI by going to:
 - [ZAP Marketplace](https://www.zaproxy.org/addons/)
+- Popular Extensions:
+> > - Advanced SQL Injection Scanner: Provides more in-depth testing for SQL injection vulnerabilities.
+> > - Port Scanner: A built-in port scanner to find open ports on a target.
+> > - HUD (Heads Up Display): A new UI that provides contextual security information as you browse.
+
 
 
 
