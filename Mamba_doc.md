@@ -13,7 +13,7 @@ The Dockerfile begins by specifying the base image, which acts as the foundation
 ```
 FROM python:3.11-slim
 ```
-<img width="552" alt="Screenshot 2024-10-14 at 10 01 20 PM" src="https://github.com/user-attachments/assets/0ed82bfc-2119-47d8-bbea-f5586a0658f5">
+![image](https://github.com/user-attachments/assets/189b3dc7-90bb-44b9-9d2e-2c17ce27be68)
 
 Why Choose Python 3.11-Slim?
 Using the slim variant of Python as a base image is an excellent choice for production-ready Docker containers. Here's why:
@@ -34,7 +34,7 @@ RUN apt-get update && apt-get install -y \
     ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 ```
-<img width="548" alt="Screenshot 2024-10-14 at 10 05 49 PM" src="https://github.com/user-attachments/assets/ea31dbad-e63c-43d0-bbab-3de0aa6f2bc9">
+![image](https://github.com/user-attachments/assets/cb518795-57e0-4f97-a3f3-068b725dac15)
 
 Explanation:
 apt-get update: This command updates the package list for the apt-get package manager, ensuring that the latest versions of packages are available.
@@ -68,7 +68,7 @@ RUN arch=$(uname -m) && \
     bash miniforge.sh -b -p /opt/miniforge && \
     rm miniforge.sh
  ```
-<img width="1045" alt="Screenshot 2024-10-14 at 10 07 21 PM" src="https://github.com/user-attachments/assets/5f717a98-7c61-413a-9e91-bf00f46eb011">
+![image](https://github.com/user-attachments/assets/db8207fc-cd87-4795-95d0-8bf34b1bc076)
 
 Explanation:
 Architecture Detection: The script dynamically checks the architecture of the system using the uname -m command. It then uses conditional logic to download the correct version of Mambaforge, depending on whether the system is x86_64 (64-bit architecture for Intel/AMD CPUs) or aarch64 (64-bit ARM architecture, often found in Raspberry Pi or some cloud servers).
@@ -89,7 +89,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 ENV PYTHONUNBUFFERED=1
 ENV PYTHONDONTWRITEBYTECODE=1
 ```
-<img width="547" alt="Screenshot 2024-10-14 at 10 09 20 PM" src="https://github.com/user-attachments/assets/7bac336a-93ee-4b93-b437-1f5f57fc3a9f">
+![image](https://github.com/user-attachments/assets/0de11157-f18a-40f2-b183-ea5ca6ec6474)
 
 Explanation:
 DEBIAN_FRONTEND=noninteractive: This environment variable ensures that the apt-get package manager runs in a non-interactive mode. In a Docker build context, interactive prompts are not ideal because there is no user to provide input. Setting this variable avoids interruptions during the build process, making it smooth and automated.
@@ -121,7 +121,7 @@ To ensure that the executables from the team3_env environment are accessible sys
 ```
 ENV PATH=/opt/miniforge/envs/team3_env/bin:$PATH
 ```
-<img width="549" alt="Screenshot 2024-10-14 at 10 14 34 PM" src="https://github.com/user-attachments/assets/63237db9-47ce-41fc-8ac2-642adb362b08">
+![image](https://github.com/user-attachments/assets/e3723d8d-275b-4db7-b0d5-b3b77175d282)
 
 Why is this important?
 By adding the environment’s bin directory to PATH, you make it possible to execute commands like python, pip, or streamlit without specifying their full paths. This simplifies running your application and ensures that the correct versions of Python and other tools from the environment are used.
@@ -134,7 +134,7 @@ With the PATH modification, you can simply run:
 ```
 python app.py
 ```
-<img width="558" alt="Screenshot 2024-10-14 at 10 16 34 PM" src="https://github.com/user-attachments/assets/340c4691-33da-461a-ac38-e8334b6ea3a0">
+![image](https://github.com/user-attachments/assets/36681681-f285-4892-a8fc-b1ba81f885bd)
 
 This small change significantly improves usability and reduces the chance of errors when running commands inside the container.
 
