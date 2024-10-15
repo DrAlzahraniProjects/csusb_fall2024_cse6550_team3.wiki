@@ -47,6 +47,7 @@ Once the base image and system dependencies are in place, we proceed to install 
 ```
 RUN pip install nemo_toolkit[all]
 ```
+![image](https://github.com/user-attachments/assets/264c5c53-f415-4cc2-bb84-c0622ecfc253)
 
 #### Understanding the NeMo Toolkit
 
@@ -61,6 +62,7 @@ After installing the necessary software, we need to configure our environment fo
 ```
 ENV NEMO_DATA_PATH=/data
 ```
+![image](https://github.com/user-attachments/assets/4132ea80-dd7b-4d21-b93c-190e456c6f06)
 
 #### Importance of Environment Variables
 
