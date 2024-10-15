@@ -33,6 +33,7 @@ To prepare the environment for running NeMo, we need to install essential system
 ```
 RUN apt-get update && apt-get install -y wget
 ```
+![image](https://github.com/user-attachments/assets/102e5a11-d871-46b6-97d4-72e0d2928a41)
 
 #### Explanation of Each Command
 
