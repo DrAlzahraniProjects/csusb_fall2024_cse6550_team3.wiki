@@ -137,7 +137,7 @@ git clone "url of repo that you have copied"
 </html>
 ```
 
-Step 5: Now run some basic commands and push this file to Github.<br>
+Step 5: Now run some basic commands and push this file to Github.
 
 ```bash
 git add -A
@@ -151,9 +151,9 @@ Step 6: Now just follow these steps carefully.
 * Go to setting and scroll down to Github pages
 * Click on “check it out here”
 * Click on the dropdown currently showing none and select your branch in our case it is master.
-* Click on save, you can see a url on the top of it in the format of https://<username>.github.io/<repo name>. This is url of your hosted webpage.<br>
+* Click on save, you can see a url on the top of it in the format of https://<username>.github.io/<repo name>. This is url of your hosted webpage.
 
-* Congratulations you have hosted your first web page successfully for free.<br>
+* Congratulations you have hosted your first web page successfully for free.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
 
@@ -285,7 +285,7 @@ GitHub Copilot X enhances the code completion capabilities of the original Copil
 1. Prerequisites
 Before you can use GitHub Copilot X, ensure that you have
 
-* GitHub Account..
+* GitHub Account.
 * Copilot Subscription: Ensure you have access to GitHub Copilot X.
 * VS Code or Codespaces Setup: Copilot X is available within Visual Studio Code or GitHub Codespaces.
 
@@ -297,22 +297,22 @@ Before you can use GitHub Copilot X, ensure that you have
  * In VS Code, open the Extensions panel (Ctrl + Shift + X).
  * Search for GitHub Copilot and install it. The latest version should include Copilot X features if you have access.
 
-3. Sign In to GitHub:
+3. Sign In to GitHub
 
  * After installing the extension, click on the GitHub icon in the bottom-left corner of VS Code.
  * Log in to your GitHub account to authenticate Copilot X.
 
-4. Enable Copilot X:
+4. Enable Copilot X
 
  * Once logged in, you may need to enable Copilot X from the GitHub Copilot settings or join the beta program if it’s still in a limited release.
 
-5. Using GitHub Copilot X in Codespaces
+5. Using GitHub Copilot X in codespaces
 
  * Navigate to your repository in GitHub.
- * Click the Code button and choose Create Codespace on main.
- * This will open your repository in GitHub Codespaces with VS Code-like functionality.
- *  Enable Copilot X
- * Log in to GitHub within the Codespace to start using Copilot X.
+ * Click the Code button and choose Create codespace on main.
+ * This will open your repository in GitHub codespaces with VS Code-like functionality.
+ *  Enable Copilot X.
+ * Log in to GitHub within the codespace to start using Copilot X.
 
 ### 5.2 Copilot x usage
 
@@ -340,11 +340,11 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 1. On GitHub, navigate to the main page of the repository.
 
-2. Under your repository name, click  Actions.<br>
+2. Under your repository name, click  actions.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441876-4036b88f-91e7-4256-960e-1fcba46eafb2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc2LTQwMzZiODhmLTkxZTctNDI1Ni05NjBlLTFmY2JhNDZlYWZiMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMDMyMjMzMDkwNmEyY2E1MzVlNzkyOWJjOWY1ZDQ3ZTg5YzQxNGU4ZmIzMmJhMThiMWJlNjA5MDFiNTRhOTI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1jHXjLfiYifvcNHhcRYet-_8-z_OkwS9BDBZDFfxtms)
 
-3. If you already have a workflow in your repository, click New workflow.
+3. If you already have a workflow in your repository, click new workflow.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441878-fcd81492-4ccd-4dfe-9df3-7f58f8e0c5ba.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc4LWZjZDgxNDkyLTRjY2QtNGRmZS05ZGYzLTdmNThmOGUwYzViYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lOWYzODVjMjU0YzU0ZjkzNzZiMjk1ZDE5Yzc5ZjcwMWM1YjY0MjBlNjUyODVmNDk4YzQ2MzU4OTQ4M2MxMmZkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Xrre10hv1tFlaPeAU0HBYa5TQW-vM_Z8AE4gzGoudeM)
 
@@ -367,17 +367,17 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 1. On GitHub, navigate to the main page of the repository.
 
-2. Under your repository name, click  Actions.<br>
+2. Under your repository name, click Actions.
 
-3. In the left sidebar, click the name of the workflow you want to run.<br>
+3. In the left sidebar, click the name of the workflow you want to run.
 
-4. Above the list of workflow runs, click the Run workflow button.<br>
+4. Above the list of workflow runs, click the Run workflow button.
 
 5. Select the Branch dropdown menu and click a branch to run the workflow on.
 
 6. If the workflow requires input, fill in the fields.
 
-7.Click Run workflow.
+7. Click Run workflow.
 
 ### 6.3 Actions usages in github
 
@@ -392,22 +392,22 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 * Automate the setup of development or testing environments to keep everything consistent for the team.
 * Automates the workflows.
 * Details execution logs for troubleshooting
-* Triggers events like push,pull request and commits.
-* Workflow files with YAMLand YML format stored in github/workflows.
+* Triggers events like push, pull request and commits.
+* Workflow files with YAML and YML format stored in github/workflows.
 * GitHub Actions, you can make your development process smoother, improve teamwork, and ensure better quality in your projects through automation.
 
 This is the example file named Docker pubish.yml that we used in the project.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441884-4e000206-b8d5-4835-bbd6-da495bb89381.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg0LTRlMDAwMjA2LWI4ZDUtNDgzNS1iYmQ2LWRhNDk1YmI4OTM4MS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04ZGIzMmU4NjZjNTBmNTFmZTlmOTE4YTNiYjM3YWNlZmNmZmYyOTc3MDYzOGFkMzM1NjRlZjE4NjI1YjZjOGYxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.EzrD7pbyh8sg5u0JVcavkAmj_q8bDQOm6Z3RWB1YkDc)
 
-* It creates the image using dockerfile.
-* This command is used create an image from a Dockerfile.
+* It creates the image using docker file.
+* This command is used create an image from a docker file.
 ```bash
 Docker build
 ```
 * Docker images serve as the foundation for containers. They contain all the necessary files, libraries, and dependencies to run an application.
 
-Here's the screenshot for  the workflows in actions.
+Here's the screenshot for the workflows in actions.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375696648-950501f8-073c-49ed-8693-4f089704dbf9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzc5NjQsIm5iZiI6MTcyODYzNzY2NCwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njk2NjQ4LTk1MDUwMWY4LTA3M2MtNDllZC04NjkzLTRmMDg5NzA0ZGJmOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTA3NDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yNjJkZjUxMzczMDI0ZDIwZDM1MGNlYjE2NzUyMWVmNWJlNDkyMzBkZGZlZDU2Zjc3N2RmZDk2ZmQ0M2MwZGJlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Wh50UA3cTFXUTBafyGzMbolpJSbHIDPBFGGrsTIzSxU)
 
@@ -424,7 +424,7 @@ GitHub Projects offers powerful task organization capabilities for managing work
 
 ### 7.1 Setup for projects
 
-1. Navigate to your repositary.
+1. Navigate to your repository.
 
 2. Click on projects.
 
@@ -434,11 +434,11 @@ GitHub Projects offers powerful task organization capabilities for managing work
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441888-c42ae1ba-95ad-4a81-85b7-80c38c748af7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg4LWM0MmFlMWJhLTk1YWQtNGE4MS04NWI3LTgwYzM4Yzc0OGFmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTQwOGQwZGYwNmMzODdkMzE0NTkzNjNkZjVhYjczNTJiZDBiNGFmODc4MWE3ZDExN2YwOWEwNjEzMGZlOGRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GlV6E2PRY4lL_EobGTIImHcGj5bGn55fZzVypTpv2mo)
 
-4. Now,click on your linked project to view the status of project.
+4. Now, click on your linked project to view the status of project.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441889-eab2ae1b-2385-4b6e-bb26-29350714ac84.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg5LWVhYjJhZTFiLTIzODUtNGI2ZS1iYjI2LTI5MzUwNzE0YWM4NC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mMjk3NzMzZGU5YjJmNmY3ZTdhYWNkN2NiMjFjODNjMWYwYTQ0OWNjYTMzODIzNjAyMmFlNzk1MTI4NWRjZjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.UG1jDLbv30n0dJW48X2q7t7kry3fSJjQB_YNoGqxyjE)
 
-5. Now you can see  the status of your project in table view.
+5. Now you can see the status of your project in table view.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375701916-9f6d6d2d-b0cb-4a4f-8d43-fed7fe44b38a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzg5MjcsIm5iZiI6MTcyODYzODYyNywicGF0aCI6Ii8xODA1ODkwODkvMzc1NzAxOTE2LTlmNmQ2ZDJkLWIwY2ItNGE0Zi04ZDQzLWZlZDdmZTQ0YjM4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTIzNDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YzRhNzZkMTdiNmQ5NmVmMmM1OTliOTQ2ZWMwZGRkOWNhNzU0NmI5MzI1ZDJmYzFhODE0ZjY2NzFjODBlOGZhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rlx-Fwcu1t9_r4kJJwMUwqa2-sEOZJf47meBE3AvVdM)
 
@@ -458,7 +458,7 @@ GitHub Projects offers powerful task organization capabilities for managing work
 * Customizable to fit team workflows.
 * Enhances team coordination and transparency.
 
-Here's the exampls Screenshot for the projects status page in board view.
+Here's the example Screenshot for the project status page in board view.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375700823-944df6ba-edd5-4fb7-b69e-647bddc88f8d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzg3MzUsIm5iZiI6MTcyODYzODQzNSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NzAwODIzLTk0NGRmNmJhLWVkZDUtNGZiNy1iNjllLTY0N2JkZGM4OGY4ZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTIwMzVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01NWU0ODU4Y2I3NDVmNDM4ZDBlOGMyMmQ5ODZiNWNmZTg5NzhkMGQxMWNkY2VhZDM2NmY2ZWRkMjBlYzQ5MmY3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.qeoYbLcGSOpFuqunZBIzEmJo-lwl4ILALUyj5G1gfmo)
 
@@ -553,7 +553,7 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
  
 ### 9.2 Issues usages
 
-* Isuues can report any bugs they find while using the project, allowing developers to fix them.
+* Issues can report any bugs they find while using the project, allowing developers to fix them.
 * Contributors can suggest new features or improvements, creating a space for discussion and feedback.
 * Each issue can represent a specific task that needs to be done, helping teams organize their work.
 * Issues can suggest updates or additions to the project documentation to keep it clear and helpful.
@@ -574,7 +574,7 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 * Markdown support enables rich formatting of issue descriptions and comments.
 * File attachments and images can be added to provide additional context.
 
-Here's the example screenshot for the issues created,modified and solved.
+Here's the example screenshot for the issues created, modified and solved.
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496885-a74ebb95-951e-4dca-9ae1-7c62a25353b6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODg1LWE3NGViYjk1LTk1MWUtNGRjYS05YWUxLTdjNjJhMjUzNTNiNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hNzUwN2MwYWJjY2UzNjNhY2NkNDlkYjQ1ZThhMGY3YmU5NTAwODczYTk0ZjAzNzQ2YTEyYTRlYWI1NTAyMmVkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4J7rTieA30VWy6PUmrqiTL6n3GbgnzD7TQJrKL1WYSQ)
 
@@ -591,7 +591,7 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 
 ### 10.1 Creating a pull request
 
-1. Naviagte to your repository.
+1. Navigate to your repository.
 
 2. Click on pull requests.
 
@@ -621,9 +621,9 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 * Pull requests facilitate thorough code review.
 * Reviewers can examine proposed changes line by line.
 * Contributors can leave comments, suggest specific code modifications, and engage in discussions about the changes.
-* Multiple reviewers can collaborate on the review process like commenting,approval and request.
+* Multiple reviewers can collaborate on the review process like commenting, approval and request.
 * Pull requests are more than just code merges—they involve collaboration and code quality checks.
-* Reviewers Leave Comments,team members review the code and leave comments on specific lines, suggest changes, or ask questions.
+* Reviewers Leave Comments, team members review the code and leave comments on specific lines, suggest changes, or ask questions.
 * Discussions: Developers discuss the code and decide on improvements or design changes.
 * Approvals: Once the code is satisfactory, reviewers approve the pull request.
 * Once the pull request is reviewed, approved, and conflicts are resolved, it’s time to merge it.
