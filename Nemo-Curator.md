@@ -114,6 +114,7 @@ Next, we need to copy any configuration files required by NeMo Curator into the 
 ```
 COPY config.yaml /app/config.yaml
 ```
+![image](https://github.com/user-attachments/assets/c28914ed-4f88-4364-ba1a-33c8cec6ca5e)
 
 #### Why Use Configuration Files?
 
