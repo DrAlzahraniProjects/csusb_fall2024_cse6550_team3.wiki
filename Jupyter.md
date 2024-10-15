@@ -26,12 +26,13 @@ This Wiki provides a guide to setting up and running **Jupyter Notebook** inside
 jupyter
 ipykernel
 ```
-![image](https://github.com/user-attachments/assets/b543bcfa-861c-4512-b724-61ba652f341b)
+![image](https://github.com/user-attachments/assets/795444f9-8220-4d5d-8d4f-c03c5b3940a3)
+
 **Add Jupyter to ```requirements.txt```**
 
 2. ### Check dependencies
 
-![image](https://github.com/user-attachments/assets/42b8b123-fd79-4502-82c7-222ebdcb2eaa)
+![image](https://github.com/user-attachments/assets/ee929146-3fb0-43a5-840b-1727dbdd534e)
 
 **Check dependencies and base image**
 - This specifies the base image for the Docker container. It uses the python:3.11-slim image, which is a lightweight version of Python 3.11
@@ -82,7 +83,7 @@ COPY requirements.txt /app/requirements.txt
 
 - The activation command is appended to ```.bashrc``` to activate the environment
 
-![image](https://github.com/user-attachments/assets/2104e508-2c52-4068-9e8a-50a09ba9bdb9)
+![image](https://github.com/user-attachments/assets/dc16e840-0186-4ce2-85ba-6e369f708381)
 
   **Activate the environment**
 
@@ -129,7 +130,8 @@ COPY requirements.txt /app/requirements.txt
 
 ### Jupyter implementation
 
-![image](https://github.com/user-attachments/assets/f4aa7e17-50bb-4945-8983-c7c370c9fd8e)
+![image](https://github.com/user-attachments/assets/6f6efd2e-bec4-45f3-91fb-884c57415009)
+
   **Jupyter implementation in docker file**
 - The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
 - This command performs several tasks in a Dockerfile to set up a Jupyter Notebook environment and install Nginx, a web server. Here’s a breakdown of the command
@@ -148,7 +150,8 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter"
 - ```install -y```: Installs the Nginx web server without prompting for confirmation (the ```-y``` flag automatically answers "yes" to any prompts)
 - ```nginx```: The name of the package being installed, which is a popular open-source web server known for its high performance and scalability
 
-![image](https://github.com/user-attachments/assets/d7b7d75a-e323-4ddf-be6e-d9aad5fba152)
+![image](https://github.com/user-attachments/assets/10c525cb-e571-4c8a-8ffb-f3fcddf11348)
+
 **Steps to setup Jupyter Notebook**
 - These steps collectively set up Jupyter notebook within a conda environment in the docker container
 - This Dockerfile snippet outlines several commands to set up a Conda environment with Jupyter Notebook and Nginx
@@ -200,7 +203,8 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter" \
 
 **Usage of Jupyter in the docker file:**
 
-![image](https://github.com/user-attachments/assets/853406f1-8959-4c86-bca6-4279ba436571)
+![image](https://github.com/user-attachments/assets/1f6236e2-4db1-4652-aa69-8ae63cdadd25)
+
  **Jupyter Notebook, Streamlit, and NGINX service Launch**
 - This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment
 
