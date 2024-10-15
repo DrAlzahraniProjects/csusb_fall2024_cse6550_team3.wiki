@@ -104,7 +104,7 @@ After Mambaforge has been installed, the Dockerfile creates a dedicated Python e
 ```
 RUN mamba create -n team3_env python=3.11 -y
 ```
-<img width="548" alt="Screenshot 2024-10-14 at 10 12 35 PM" src="https://github.com/user-attachments/assets/22a74492-84ad-4d7d-b882-835d84c08a70">
+![image](https://github.com/user-attachments/assets/cdba9c4e-fa9a-4737-8053-2a3ecab81d3f)
 
 ### Why Use an Isolated Environment?
 
@@ -134,6 +134,8 @@ With the PATH modification, you can simply run:
 ```
 python app.py
 ```
+<img width="558" alt="Screenshot 2024-10-14 at 10 16 34 PM" src="https://github.com/user-attachments/assets/340c4691-33da-461a-ac38-e8334b6ea3a0">
+
 This small change significantly improves usability and reduces the chance of errors when running commands inside the container.
 
 # Implementation
@@ -143,6 +145,8 @@ After installing Mambaforge and setting up the Python environment, the Dockerfil
 ```
 RUN mamba create -n team3_env python=3.11 -y
 ```
+![image](https://github.com/user-attachments/assets/ad5af895-c241-4cce-a0bc-0f3c90ccad41)
+
 This step is crucial to create an isolated environment, ensuring that the application and its dependencies are kept separate from the system-wide Python installation. This isolation reduces the risk of version conflicts and ensures that the environment can be reproduced across different machines.
 
 ### Installing Dependencies
