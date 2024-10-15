@@ -40,8 +40,7 @@ ipykernel
 - ```apt-get install -y wget```: Installs the wget package, a tool used to download files from the web. The ```-y``` flag automatically answers "yes" to any prompts, making the installation process non-interactive
 
 
-
-**3. Modify the Dockerfile:** To install Jupyter, you need to ensure that it's included in the environment setup.
+3. ### Modify the Dockerfile: To install Jupyter, you need to ensure that it's included in the environment setup.
 
 - Copy requirements into the docker by following command
 
