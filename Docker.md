@@ -310,6 +310,7 @@ To stop a running container, execute:
 ```
 docker stop <container_id>
 ```
+![image](https://github.com/user-attachments/assets/6db0e6a5-2f7b-48a8-90c1-a89c76f36ee3)
 
 You can find the  `<container_id>`  from the output of  `docker ps`. This command sends a SIGTERM signal to the container, allowing it to shut down gracefully. If the container does not stop after a grace period, you can forcefully terminate it using:
 ```
