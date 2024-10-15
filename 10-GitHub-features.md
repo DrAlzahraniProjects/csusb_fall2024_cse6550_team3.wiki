@@ -67,7 +67,7 @@ GitHub Codespaces is a cloud-based development environment that allows you to co
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441866-1a56b296-4d5f-4c12-b0cd-15d98700080d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODY2LTFhNTZiMjk2LTRkNWYtNGMxMi1iMGNkLTE1ZDk4NzAwMDgwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNjM5ZGE2NGFlOTM2NWVlMTViZTUzNGJjNjlmNzBiMjc4MDQ3MjkzNGMwZTQwZWNlYTg2MThmNjMwZjI0OGY4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rQtLEiPJuzCKa6IjfbOKAt9SINL3DkaDbUJch8Dj4q4)
 
-### 1.2  Codespace Usages
+### 1.2  Codespace usages
 
 1. Running Applications 
 
@@ -101,7 +101,7 @@ Role : Host project website
 
 GitHub Pages allows you to host static websites directly from your GitHub repositories. This means you can showcase your projects, create documentation or build personal websites without needing a separate hosting service.
 
-### 2.1 Steps to Host website in gitHub
+### 2.1 Steps to host website in gitHub
 
 Step 1:  Create/ Sign into your GitHub account
 
@@ -157,7 +157,7 @@ Step 6: Now just follow these steps carefully.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
 
-### 2.2 Usages for pages in Github
+### 2.2 Usages for pages in github
 
 * Describe what the project is about, its purpose, and its main features.
 * Give clear, step-by-step directions for setting up the project on a local machine.
@@ -180,7 +180,8 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
 ```
 
 ## 3. Wiki
-Role:Project documentation (SRS, overall architecture design, low-fidelity prototype)
+
+Role: Project documentation (SRS, overall architecture design, low-fidelity prototype)
 
 GitHub wikis play an important role in hosting and managing project documentation, including Software Requirements Specifications (SRS), overall architecture designs, and low-fidelity prototypes.
 
@@ -219,8 +220,9 @@ GitHub wikis play an important role in hosting and managing project documentatio
 * Wiki is mainly used for the documentation purpose which tells everything about the work and the project.
 * It also creates and organizes the content for pages.
 
-## 4. GitHub copilot
-Role:Real-time coding assistance
+## 4. GitHub Copilot
+
+Role: Real-time coding assistance
 
 GitHub Copilot provides real-time coding assistance to developers directly within their development environment. 
 
@@ -273,7 +275,8 @@ Screenshot for the github copilot.
 
 
 ## 5. Copilot X
-Role:Code completion
+
+Role: Code completion
 
 GitHub Copilot X enhances the code completion capabilities of the original Copilot, offering more advanced and context-aware suggestions to developers.
 
@@ -328,7 +331,8 @@ Before you can use GitHub Copilot X, ensure that you have
 
 
 ## 6. Actions
-Role:Workflow automation
+
+Role: Workflow automation
 
 GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity. 
 
@@ -413,7 +417,8 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
 ```
 
 ## 7. Projects
-Role:Task organization
+
+Role: Task organization
 
 GitHub Projects offers powerful task organization capabilities for managing work across repositories. 
 
@@ -464,7 +469,8 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
 
 ## 8. Discussions
-Role:General, Q&A, announcements, Ideas, and polls.
+
+Role: General, Q&A, announcements, Ideas, and polls
 
 GitHub Discussions offers various categories like general, Q&A, announcements, ideas, and polls to facilitate different types of community interactions.
 
@@ -531,7 +537,7 @@ The ideas category encourages community input for project improvement:
 
 ## 9. Issues
 
-Role:Assign tasks, track progress, and communicate.
+Role: Assign tasks, track progress, and communicate
 
 GitHub Issues provides powerful capabilities for assigning tasks, tracking progress, and facilitating communication within software development projects.
 
@@ -579,7 +585,7 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 
 ## 10. Pull requests
 
-Role:Review and merge changes
+Role: Review and merge changes
 
 GitHub pull requests play a crucial role in reviewing and merging code changes.
 
@@ -600,7 +606,7 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 * Team members can review the code by adding comments, approving the changes, or requesting modifications.
 * You can highlight specific lines of code and add comments or questions about them.
 
-### 10.3 Merging a Pull Request
+### 10.3 Merging a pull request
 
 * Once the changes are reviewed and approved, the pull request can be merged into the main branch.
 * Choose a merging method (such as a merge commit, squash merge, or rebase) to integrate the changes.
