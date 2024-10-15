@@ -45,8 +45,11 @@
 - Click on the Tools menu and choose Options <img width="929" alt="Screenshot 2024-10-02 at 4 00 56 PM" src="https://github.com/user-attachments/assets/6ebb5089-2e9d-41a5-accf-de16725a2cd9">
 
 - Under the Local Proxy settings, ensure that the default proxy port is set (e.g., 8080). You can change this if needed <img width="762" alt="Screenshot 2024-10-02 at 4 03 16 PM" src="https://github.com/user-attachments/assets/78a9370f-773a-47d2-ae69-15854072d045">
-
-- Take note of the proxy IP (usually 127.0.0.1) and port.
+#### Why IP address 127.0.0.1 and port 8080 are used?
+- 127.0.0.1 is the loopback address, also known as localhost. It is a reserved IP address that refers to your own computer, allowing your machine to communicate with itself.
+- When you configure 127.0.0.1 in any network tool such as OWASP ZAP or a browser, you are telling the tool to route traffic through your local machine. 
+- This is useful for capturing and analyzing traffic locally, without sending it out over the actual network.
+- In this case, ZAP acts as a man-in-the-middle proxy, where traffic from your browser is sent to ZAP running on your machine at 127.0.0.1 instead of directly to the web server.
 
 ## Step 2: Configure Firefox to Use ZAP as a Proxy
 
