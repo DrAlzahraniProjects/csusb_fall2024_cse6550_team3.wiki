@@ -159,6 +159,7 @@ To allow communication between your application and external systems, it's essen
 ```
 EXPOSE 5003
 ```
+![image](https://github.com/user-attachments/assets/b520ec18-2838-4645-b413-877facb09608)
 
 #### Why Expose Ports?
 
