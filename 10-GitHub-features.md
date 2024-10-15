@@ -44,7 +44,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 >  * 10.4 Resolving merge conflicts
 >  * 10.5 Pull request usages
 
-## 1 Codespace
+## 1. Codespace
 Role: Cloud-based development environment.
 
 GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
