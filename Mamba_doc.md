@@ -104,6 +104,8 @@ After Mambaforge has been installed, the Dockerfile creates a dedicated Python e
 ```
 RUN mamba create -n team3_env python=3.11 -y
 ```
+<img width="548" alt="Screenshot 2024-10-14 at 10 12 35 PM" src="https://github.com/user-attachments/assets/22a74492-84ad-4d7d-b882-835d84c08a70">
+
 ### Why Use an Isolated Environment?
 
 In Python, package dependency conflicts are a common issue, particularly in large projects or when using multiple projects on the same system. By creating a dedicated environment for each project (using tools like Mamba or Conda), you ensure that:
@@ -119,6 +121,8 @@ To ensure that the executables from the team3_env environment are accessible sys
 ```
 ENV PATH=/opt/miniforge/envs/team3_env/bin:$PATH
 ```
+<img width="549" alt="Screenshot 2024-10-14 at 10 14 34 PM" src="https://github.com/user-attachments/assets/63237db9-47ce-41fc-8ac2-642adb362b08">
+
 Why is this important?
 By adding the environment’s bin directory to PATH, you make it possible to execute commands like python, pip, or streamlit without specifying their full paths. This simplifies running your application and ensures that the correct versions of Python and other tools from the environment are used.
 
