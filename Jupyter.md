@@ -241,7 +241,7 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 
 ## Common Issues and Troubleshooting Steps
 
-1. **Jupyter notebook not starting:**
+1. **Jupyter notebook not starting**:
 If Jupyter Notebook fails to start, there are several possible causes. Here are some troubleshooting steps:
 
 - Check logs: Review the terminal output when starting the container for any error messages related to Jupyter
@@ -249,14 +249,22 @@ If Jupyter Notebook fails to start, there are several possible causes. Here are 
 
 ![image](https://github.com/user-attachments/assets/55d2b9ed-fb17-43d9-a99e-75a7e7643f87)
 
-2. **Unable to access jupyter in browser:**
+- Ensure this command specified to start Jupyter Notebook is correct, confirm that:
+
+- ```Nginx``` is starting successfully before the Streamlit app and Jupyter Notebook
+
+- ```Streamlit``` is not blocking the execution of Jupyter Notebook. The command runs sequentially, so if the Streamlit app encounters an issue, it may prevent Jupyter from starting
+
+- The options used for Jupyter Notebook ```--ip=0.0.0.0, --port=6003, --no-browser, --allow-root``` are appropriate for your container setup
+
+2. **Unable to access jupyter in browser**:
 If you cannot access Jupyter Notebook from your browser, try the following steps:
 
 - Check port exposure: Ensure that port ```6003``` is exposed and mapped correctly in your Docker run command
 - Firewall settings: Ensure that no firewall rules are blocking access to port ```6003```
 - IP address: Verify that you are using the correct IP address (or localhost if running locally)
 
-3. **Kernel not starting:**
+3. **Kernel not starting**:
 - Check installed kernels: Ensure that the necessary Python kernel is installed in the Conda environment. You can install it using:
 ```bash
 mamba install ipykernel
@@ -265,6 +273,8 @@ mamba install ipykernel
 
 ![image](https://github.com/user-attachments/assets/cedc90dd-e428-401e-a084-6c993ee1e662)
 
+-This line creates and installs a new Jupyter kernel for the ```team3_env``` Conda environment, allowing users to select it in Jupyter Notebook as ```Python (team3_env)``` 
+- This ensures that the correct environment and dependencies are used when running Python code in Jupyter
 
 
 4. **Package installation errors:**
