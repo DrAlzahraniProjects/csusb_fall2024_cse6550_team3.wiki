@@ -29,6 +29,8 @@
 ```
 docker --version
 ```
+![image](https://github.com/user-attachments/assets/65f8c1cb-cec6-4f1d-a8b7-afc445eff636)
+
 You should see the version number of Docker displayed in your terminal, confirming that the installation was successful.
 
 #### Linux:
