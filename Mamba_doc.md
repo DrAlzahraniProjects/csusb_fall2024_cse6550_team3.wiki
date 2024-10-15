@@ -13,6 +13,8 @@ The Dockerfile begins by specifying the base image, which acts as the foundation
 ```
 FROM python:3.11-slim
 ```
+<img width="552" alt="Screenshot 2024-10-14 at 10 01 20 PM" src="https://github.com/user-attachments/assets/0ed82bfc-2119-47d8-bbea-f5586a0658f5">
+
 Why Choose Python 3.11-Slim?
 Using the slim variant of Python as a base image is an excellent choice for production-ready Docker containers. Here's why:
 Minimized Image Size: The slim version of Python is stripped down to the bare essentials, making it significantly smaller than the standard Python images. This reduction in size results in faster image builds, quicker pulls from container registries, and lower overall storage consumption.
@@ -32,6 +34,8 @@ RUN apt-get update && apt-get install -y \
     ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 ```
+<img width="548" alt="Screenshot 2024-10-14 at 10 05 49 PM" src="https://github.com/user-attachments/assets/ea31dbad-e63c-43d0-bbab-3de0aa6f2bc9">
+
 Explanation:
 apt-get update: This command updates the package list for the apt-get package manager, ensuring that the latest versions of packages are available.
 
@@ -64,6 +68,8 @@ RUN arch=$(uname -m) && \
     bash miniforge.sh -b -p /opt/miniforge && \
     rm miniforge.sh
  ```
+<img width="1045" alt="Screenshot 2024-10-14 at 10 07 21 PM" src="https://github.com/user-attachments/assets/5f717a98-7c61-413a-9e91-bf00f46eb011">
+
 Explanation:
 Architecture Detection: The script dynamically checks the architecture of the system using the uname -m command. It then uses conditional logic to download the correct version of Mambaforge, depending on whether the system is x86_64 (64-bit architecture for Intel/AMD CPUs) or aarch64 (64-bit ARM architecture, often found in Raspberry Pi or some cloud servers).
 
@@ -83,6 +89,8 @@ ENV DEBIAN_FRONTEND=noninteractive
 ENV PYTHONUNBUFFERED=1
 ENV PYTHONDONTWRITEBYTECODE=1
 ```
+<img width="547" alt="Screenshot 2024-10-14 at 10 09 20 PM" src="https://github.com/user-attachments/assets/7bac336a-93ee-4b93-b437-1f5f57fc3a9f">
+
 Explanation:
 DEBIAN_FRONTEND=noninteractive: This environment variable ensures that the apt-get package manager runs in a non-interactive mode. In a Docker build context, interactive prompts are not ideal because there is no user to provide input. Setting this variable avoids interruptions during the build process, making it smooth and automated.
 
