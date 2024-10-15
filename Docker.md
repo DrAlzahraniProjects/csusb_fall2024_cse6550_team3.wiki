@@ -223,6 +223,7 @@ Here, the  `-d`  flag runs the container in detached mode, allowing it to run in
 ```
 docker ps
 ```
+![image](https://github.com/user-attachments/assets/d8e119a7-6ad2-401e-905d-98a2b7c98b8e)
 
 This command lists all currently running containers, displaying their IDs, names, and the ports they’re using.
 
@@ -294,6 +295,7 @@ To see a list of all currently running containers, use:
 ```
 docker ps
 ```
+![image](https://github.com/user-attachments/assets/60e2fff7-4e4d-4520-b6cf-f64842ececd9)
 
 This command displays useful information, including container IDs, names, status, and the ports they are using. If you want to see all containers, including those that are stopped, you can use:
 ```
