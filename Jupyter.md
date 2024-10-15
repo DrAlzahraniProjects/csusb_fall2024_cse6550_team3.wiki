@@ -20,7 +20,7 @@ This Wiki provides a guide to setting up and running **Jupyter Notebook** inside
 ### To install Jupyter in the Dockerfile provided, follow these steps:
 
 
-1. Add Jupyter to ```requirements.txt```**
+1. Add Jupyter to ```requirements.txt```
 
 Make sure to add Jupyter to your `requirements.txt` file so that it gets installed with the other Python packages:
 
@@ -51,7 +51,7 @@ ipykernel
 COPY requirements.txt /app/requirements.txt
 ```
 - This is a Docker instruction used to copy files from the host machine (the machine where you're building the Docker image) into the Docker container
-- ```requirements.txt``` : This is the source file located on your host machine. It typically lists all the Python packages and dependencies that need to be installed in the container
+- ```requirements.txt```: This is the source file located on your host machine. It typically lists all the Python packages and dependencies that need to be installed in the container
 - ```/app/requirements.txt```: This is the destination path inside the Docker container where the ```requirements.txt``` file will be placed
 
 4. Install Jupyter to docker by using following commands
@@ -62,10 +62,10 @@ COPY requirements.txt /app/requirements.txt
 - ```RUN```: This Docker instruction is used to execute commands in the container during the build process
 - ```/bin/bash -c```: This ensures that the command is run in a Bash shell. The ```-c``` option tells Bash to execute the following command string
 - ```source ~/.bashrc```: This reloads the environment variables from the .bashrc file, which may contain necessary paths or environment settings for the container. It makes sure that the current shell has access to all the configurations that were set up earlier.
-```mamba install```: ```mamba``` is a fast package manager (similar to conda). This command installs the necessary packages inside the environment. It’s faster and more efficient than ```conda``` but works similarly.
+```mamba install```: ```mamba``` is a fast package manager (similar to conda), this command installs the necessary packages inside the environment, it’s faster and more efficient than ```conda``` but works similarly
 - ```-c conda-forge```: This tells ```mamba``` to download and install the packages from the ```conda-forge channel```, which is a widely-used repository for Python and data science tools. It’s a trusted source for getting Jupyter and other related packages
 - ```jupyter```: This is the main Jupyter Notebook application, which provides a web-based interface for writing and running Python code interactively
-- ```ipykernel```: This package provides the IPython kernel, which allows Jupyter to run Python code in the notebooks. Without it, Jupyter won’t be able to execute Python code
+- ```ipykernel```: This package provides the IPython kernel, which allows Jupyter to run Python code in the notebooks. Without it, Jupyter won’t be able to execute python code
 
 ## 
 ### 
@@ -125,10 +125,66 @@ Jupyter implementation
 ![image](https://github.com/user-attachments/assets/f4aa7e17-50bb-4945-8983-c7c370c9fd8e)
 
 - The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
+- This command performs several tasks in a Dockerfile to set up a Jupyter Notebook environment and install Nginx, a web server. Here’s a breakdown of the command
+
+```bash
+RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter"
+```
+
+- ```/bin/bash -c```: Executes the following command string in a new bash shell
+- ```source ~/.bashrc```: Loads the environment settings defined in the ```.bashrc file```. This is essential to ensure that the Conda environment and any custom settings are applied before running subsequent commands
+- ```mamba install -c conda-forge jupyter```: ```mamba```: A fast alternative to conda for package management, specifically designed to speed up installation processes
+- ```install -c conda-forge jupyter```: Installs Jupyter Notebook from the conda-forge channel, which is a community-maintained repository for ```Conda``` packages. This command ensures that Jupyter and its dependencies are properly installed in the active ```Conda``` environment
+- ```&& apt-get update && apt-get install -y nginx```: ```&&```: Ensures that the next command only runs if the previous command was successful
+- ```apt-get update```: Updates the package list for the Advanced Package Tool (APT), allowing the installation of the latest versions of packages and their dependencies
+- ```apt-get install -y nginx```:
+- ```install -y```: Installs the Nginx web server without prompting for confirmation (the ```-y``` flag automatically answers "yes" to any prompts)
+- ```nginx```: The name of the package being installed, which is a popular open-source web server known for its high performance and scalability
 
 ![image](https://github.com/user-attachments/assets/d7b7d75a-e323-4ddf-be6e-d9aad5fba152)
 
 - These steps collectively set up Jupyter notebook within a conda environment in the docker container
+- This Dockerfile snippet outlines several commands to set up a Conda environment with Jupyter Notebook and Nginx
+
+-1. Installing Jupyter and IPython Kernel:
+
+```bash
+RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter ipykernel"
+```
+- ```/bin/bash -c```: Executes the command within a new bash shell.
+- ```source ~/.bashrc```: Loads the user's Bash configuration to ensure that the ```Conda``` environment is activated properly
+-````mamba install -c conda-forge jupyter ipykernel```: Installs both Jupyter Notebook and the IPython kernel (needed to run Python code in Jupyter) from the conda-forge channel. Mamba is used for faster package management
+
+2. Installing the kernel for the environment:
+
+```bash
+RUN /root/miniconda3/envs/team3_env/bin/python -m ipykernel install --name team3_env --display-name "Python (team3_env)"
+```
+
+- ```/root/miniconda3/envs/team3_env/bin/python```: Specifies the Python interpreter from the ```team3_env``` Conda environment
+
+- ```m ipykernel install```: Uses the ipykernel module to install the IPython kernel
+
+- ```--name team3_env```: Sets the kernel name to ```team3_env```, which will be used internally
+
+- ```--display-name "Python (team3_env)"```: Sets the display name that will appear in the Jupyter Notebook interface. This helps users easily identify the correct kernel to use when running notebooks
+
+3. Installing Nginx:
+
+```bash
+RUN apt-get update && apt-get install -y nginx
+```
+- ```apt-get update```: Updates the package list for APT, ensuring that you can install the latest available packages.
+- ```apt-get install -y nginx```: Installs the Nginx web server without prompting for confirmation. Nginx is often used to serve web content and can act as a reverse proxy for Jupyter Notebook
+
+4.
+ ```bash
+RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter" \
+    && apt-get update && apt-get install -y nginx
+```
+
+- This line repeats the installation of Jupyter Notebook using Mamba and updates and installs Nginx again
+
 
 ##
 ###
@@ -140,12 +196,14 @@ Jupyter implementation
 ![image](https://github.com/user-attachments/assets/853406f1-8959-4c86-bca6-4279ba436571)
 
 
-- This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment.
+- This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment
+
+- Building a Docker image:
 
 ```bash
 docker build -t team3-app .
 ```
-- The command docker build -t team3-app . is used to build a docker image
+- The command docker build -t team3-app. is used to build a docker image
 
 ```bash
 docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
