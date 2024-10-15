@@ -155,7 +155,7 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter ipyke
 ```
 - ```/bin/bash -c```: Executes the command within a new bash shell.
 - ```source ~/.bashrc```: Loads the user's Bash configuration to ensure that the ```Conda``` environment is activated properly
--````mamba install -c conda-forge jupyter ipykernel```: Installs both Jupyter Notebook and the IPython kernel (needed to run Python code in Jupyter) from the conda-forge channel. Mamba is used for faster package management
+- ```mamba install -c conda-forge jupyter ipykernel```: Installs both Jupyter Notebook and the IPython kernel (needed to run Python code in Jupyter) from the conda-forge channel. Mamba is used for faster package management
 
 2. ### Installing the kernel for the environment:
 
@@ -217,9 +217,9 @@ CMD service nginx start && streamlit run app.py --server.port=5003 && jupyter no
 **Building a Docker image**:
 
 ```bash
-docker build -t team3-app .
+docker build -t team3-app.
 ```
-- The command docker build -t team3-app. is used to build a docker image
+- The command ```docker build -t team3-app.``` is used to build a docker image
 
 **Run the Docker container**
 ```bash
@@ -273,7 +273,7 @@ mamba install ipykernel
 
 ![image](https://github.com/user-attachments/assets/cedc90dd-e428-401e-a084-6c993ee1e662)
 
--This line creates and installs a new Jupyter kernel for the ```team3_env``` Conda environment, allowing users to select it in Jupyter Notebook as ```Python (team3_env)``` 
+- This line creates and installs a new Jupyter kernel for the ```team3_env``` Conda environment, allowing users to select it in Jupyter Notebook as ```Python (team3_env)``` 
 - This ensures that the correct environment and dependencies are used when running Python code in Jupyter
 
 
