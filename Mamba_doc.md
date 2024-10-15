@@ -155,6 +155,8 @@ Once the environment is created, the Dockerfile installs the Python dependencies
 COPY requirements.txt /app/requirements.txt
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
+![image](https://github.com/user-attachments/assets/72fc043d-c85e-4ab3-b10b-24a40396eb2c)
+
 Why Use Mamba for Dependency Management?
 Speed: Mamba is much faster than Conda when it comes to solving dependencies. For large projects with many dependencies, Mamba can resolve conflicts and install packages significantly faster than Conda.
 
