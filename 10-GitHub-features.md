@@ -20,7 +20,7 @@ Role:Cloud-based development environment.
 
 GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
 
-### 1.1 Codespace setup
+### 1.1  Codespace setup
 
 1. Navigate to the GitHub repository.
 
