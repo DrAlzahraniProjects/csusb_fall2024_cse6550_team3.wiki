@@ -100,6 +100,7 @@ A well-defined directory structure is critical for managing files and resources 
 ```
 RUN mkdir -p /data /app
 ```
+![image](https://github.com/user-attachments/assets/c1b9dee1-d52c-4817-803d-a7176bf184a2)
 
 #### Benefits of a Structured Directory Layout
 
