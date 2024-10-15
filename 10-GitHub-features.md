@@ -344,11 +344,20 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 7.Click Run workflow.
 
 ### Usage
-
+1. Automated Testing: Set up tests to run automatically whenever you push code or create a pull request. This helps catch any issues early.
+2. Compiling Code: Automate the building process so that your project is always up to date whenever changes are made.
+3. Static Analysis: Run tools that check your code for quality and style issues before merging changes to ensure everything looks good.
+* Configure actions to send alerts to your team via email or messaging apps like Slack for important events like successful deployments or failed builds.
+* Create workflows that trigger when specific events happen, such as when an issue is created or a pull request is merged.
+* Use actions to work with outside services, allowing for automated tasks like sending data to different platforms.
+* Schedule actions to run at specific times, like nightly builds or regular backups.
+* Automatically label, assign, or close issues based on certain triggers.
+* Automate the setup of development or testing environments to keep everything consistent for the team.
 * Automates the workflows.
 * Details execution logs for troubleshooting
 * Triggers events like push,pull request and commits.
 * Workflow files with YAMLand YML format stored in github/workflows.
+* GitHub Actions, you can make your development process smoother, improve teamwork, and ensure better quality in your projects through automation.
 
 This is the example file named Docker pubish.yml that we used in the project.
 
@@ -398,6 +407,15 @@ GitHub Projects offers powerful task organization capabilities for managing work
 ### Usage
 
 * GitHub Projects allow teams to create boards to visualize their work. Each project board can contain cards representing issues or pull requests, which can be moved between columns to indicate their status (e.g., To Do, In Progress, Done).
+* Use boards that show tasks visually, letting you move items from one column to another based on their status. This makes tracking progress easy.
+* Outline your project’s goals and milestones. This keeps everyone focused on what needs to be achieved over time.
+* Projects help teams work together by allowing you to assign tasks to different people and track progress collectively.
+* Connect issues and pull requests to your projects. This makes it easier to see what needs to be done and follow changes related to each task.
+* Rank tasks by importance or urgency so your team can focus on the most critical ones first.
+* Set deadlines for tasks and milestones to keep your project on track.
+* Includes notes, links, or important documents in your project to provide context for team members.
+* Manage code reviews within projects, ensuring all tasks go through necessary checks before completion.
+* Customize how you view your projects by filtering and sorting tasks based on labels or assignees to fit your workflow.
 * Visual representation of project status.
 * Customizable to fit team workflows.
 * Enhances team coordination and transparency.
