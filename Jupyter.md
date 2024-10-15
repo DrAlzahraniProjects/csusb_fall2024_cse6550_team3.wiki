@@ -33,6 +33,11 @@ ipykernel
 2. Check dependencies:
 
 ![image](https://github.com/user-attachments/assets/42b8b123-fd79-4502-82c7-222ebdcb2eaa)
+- This specifies the base image for the Docker container. It uses the python:3.11-slim image, which is a lightweight version of Python 3.11.
+- ```WORKDIR /app``` this sets the working directory inside the Docker container to ```/app.```
+- ```RUN apt-get update && apt-get install -y wget``` : This line uses the RUN command to execute shell commands during the Docker build process.
+- ```apt-get update```: Updates the list of available packages and their versions, ensuring that the container has access to the latest package information.
+- ```apt-get install -y wget```: Installs the wget package, a tool used to download files from the web. The -y flag automatically answers "yes" to any prompts, making the installation process non-interactive.
 
 
 
@@ -42,10 +47,25 @@ ipykernel
 
 ![image](https://github.com/user-attachments/assets/6c1170c8-f064-4580-b7a9-c7742f7dd9f5)
 
+```bash
+COPY requirements.txt /app/requirements.txt
+```
+- This is a Docker instruction used to copy files from the host machine (the machine where you're building the Docker image) into the Docker container
+- ```requirements.txt``` : This is the source file located on your host machine. It typically lists all the Python packages and dependencies that need to be installed in the container
+- ```/app/requirements.txt```: This is the destination path inside the Docker container where the ```requirements.txt``` file will be placed. 
 
 4. Install Jupyter to docker by using following commands
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
 
+- This line installs Jupyter Notebook along with the required IPython kernel inside the Docker container
+
+- ```RUN```: This Docker instruction is used to execute commands in the container during the build process.
+- ```/bin/bash -c```: This ensures that the command is run in a Bash shell. The ```-c``` option tells Bash to execute the following command string.
+- ```source ~/.bashrc```: This reloads the environment variables from the .bashrc file, which may contain necessary paths or environment settings for the container. It makes sure that the current shell has access to all the configurations that were set up earlier.
+```mamba install```: ```mamba``` is a fast package manager (similar to conda). This command installs the necessary packages inside the environment. It’s faster and more efficient than ```conda``` but works similarly.
+- ```-c conda-forge```: This tells ```mamba``` to download and install the packages from the ```conda-forge channel```, which is a widely-used repository for Python and data science tools. It’s a trusted source for getting Jupyter and other related packages.
+- ```jupyter``` : This is the main Jupyter Notebook application, which provides a web-based interface for writing and running Python code interactively.
+- ```ipykernel```: This package provides the IPython kernel, which allows Jupyter to run Python code in the notebooks. Without it, Jupyter won’t be able to execute Python code
 
 ## 
 ### 
@@ -56,7 +76,7 @@ ipykernel
 
 - The environment path is set to include ```team3_env.```
 
-- The activation command is appended to .bashrc to activate the environment
+- The activation command is appended to ```.bashrc``` to activate the environment
 ![image](https://github.com/user-attachments/assets/2104e508-2c52-4068-9e8a-50a09ba9bdb9)
 
 2. Jupyter configuration: 
@@ -123,17 +143,19 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 ## Common Issues and Troubleshooting Steps
 
 1. **Jupyter notebook not starting:**
+If Jupyter Notebook fails to start, there are several possible causes. Here are some troubleshooting steps:
+
 - Check logs: Review the terminal output when starting the container for any error messages related to Jupyter
-- Ensure correct CMD: Verify that the command to start Jupyter Notebook is correctly specified in the Dockerfile
+- Verify CMD: Ensure that the command to start Jupyter Notebook is correctly specified in the Dockerfile
 
 ![image](https://github.com/user-attachments/assets/55d2b9ed-fb17-43d9-a99e-75a7e7643f87)
 
-
-
 2. **Unable to access jupyter in browser:**
-- Check port exposure: Ensure that port ```6004``` is exposed and mapped correctly in your Docker run command.
-- Firewall settings: Make sure no firewall rules are blocking access to port ```6004.```
-- IP address: Confirm that you are using the correct IP address (or localhost if running locally) to access Jupyter.
+If you cannot access Jupyter Notebook from your browser, try the following steps:
+
+- Check port exposure: Ensure that port ```6003``` is exposed and mapped correctly in your Docker run command
+- Firewall settings: Ensure that no firewall rules are blocking access to port ```6003```
+- IP address: Verify that you are using the correct IP address (or localhost if running locally)
 
 3. **Kernel not starting:**
 - Check installed kernels: Ensure that the necessary Python kernel is installed in the Conda environment. You can install it using:
