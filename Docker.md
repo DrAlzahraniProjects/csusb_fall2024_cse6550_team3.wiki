@@ -181,6 +181,7 @@ EXPOSE 5003
 # Run the application
 CMD ["python", "app.py"]
 ```
+![image](https://github.com/user-attachments/assets/50fefba4-f696-46d4-9194-15265a7eab40)
 
 ### Breakdown of the Dockerfile:
 
