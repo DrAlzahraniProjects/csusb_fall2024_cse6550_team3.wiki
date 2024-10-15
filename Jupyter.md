@@ -20,19 +20,20 @@ This Wiki provides a guide to setting up and running **Jupyter Notebook** inside
 **To install Jupyter in the Dockerfile provided, follow these steps:**
 
 
-1. Add Jupyter to ```requirements.txt```
-
-- Make sure to add Jupyter to your `requirements.txt` file so that it gets installed with the other Python packages:
+1 Make sure to add Jupyter to your `requirements.txt` file so that it gets installed with the other Python packages:
 
 ```bash
 jupyter
 ipykernel
 ```
 ![image](https://github.com/user-attachments/assets/b543bcfa-861c-4512-b724-61ba652f341b)
+**Add Jupyter to ```requirements.txt```**
 
 2. ### Check dependencies
 
 ![image](https://github.com/user-attachments/assets/42b8b123-fd79-4502-82c7-222ebdcb2eaa)
+
+**Check dependencies and base image**
 - This specifies the base image for the Docker container. It uses the python:3.11-slim image, which is a lightweight version of Python 3.11
 - ```WORKDIR /app``` this sets the working directory inside the Docker container to ```/app```
 - ```RUN apt-get update && apt-get install -y wget```: This line uses the ```RUN``` command to execute shell commands during the Docker build process
@@ -44,9 +45,9 @@ ipykernel
 
 - To install Jupyter, you need to ensure that it's included in the environment setup
 
-- Copy requirements into the docker by following command
-
 ![image](https://github.com/user-attachments/assets/6c1170c8-f064-4580-b7a9-c7742f7dd9f5)
+
+- **Copy requirements** into the docker by following command
 
 ```bash
 COPY requirements.txt /app/requirements.txt
@@ -59,7 +60,7 @@ COPY requirements.txt /app/requirements.txt
 - Install Jupyter to docker by using following commands
 
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
-
+  **Jupyter installation in the docker file**
 - This line installs Jupyter Notebook along with the required IPython kernel inside the Docker container
 
 - ```RUN```: This Docker instruction is used to execute commands in the container during the build process
@@ -80,7 +81,10 @@ COPY requirements.txt /app/requirements.txt
 - The environment path is set to include ```team3_env```
 
 - The activation command is appended to ```.bashrc``` to activate the environment
+
 ![image](https://github.com/user-attachments/assets/2104e508-2c52-4068-9e8a-50a09ba9bdb9)
+
+  **Activate the environment**
 
 - This Dockerfile snippet sets up a Python environment using Conda (specifically Miniconda) and installs packages specified in a ```requirements.txt``` file:
 - ```ENV PATH```: Adds the ```team3_env``` conda environment's binaries to the system's ```PATH```, so tools installed in that environment can be used directly
@@ -96,7 +100,7 @@ COPY requirements.txt /app/requirements.txt
 - This appends a configuration line to the ```jupyter_notebook_config.py``` file that allows the Jupyter notebook to be run as the root user
 
 ![image](https://github.com/user-attachments/assets/f55dbbaa-8065-4834-b241-9fca09e7f15d)
-
+  **Steps to configure Jupyter Notebook within a Docker file** 
 
 - The config lines ensure Jupyter is accessible from outside the container that it runs on port ```6004```, and that the browser doesn't auto-open
 - ```RUN mkdir -p /root/.jupyter```: Creates the ```.jupyter directory``` under the root user's home directory. The ```-p``` flag ensures that the directory is created if it doesn't already exist
@@ -115,7 +119,7 @@ COPY requirements.txt /app/requirements.txt
 - These commands configure Jupyter Notebook to run without authentication, on a specific port, and accessible from outside the container, making it easier to connect to from a browser
 
 ![image](https://github.com/user-attachments/assets/392fe41f-b163-4ade-99f5-fd8df6899d12)
-
+  **Logging level of jupyter**
 - This command modifies the Jupyter Notebook configuration to set the logging level for the application
 - This sets the logging level of Jupyter Notebook to ```DEBUG``` mode by adding a line to the configuration file ```(jupyter_notebook_config.py)```
 - ```RUN echo "c.NotebookApp.log_level = 'DEBUG'"```: Appends the configuration to set the logging level to ```DEBUG``` in Jupyter Notebook
@@ -126,7 +130,7 @@ COPY requirements.txt /app/requirements.txt
 ### Jupyter implementation
 
 ![image](https://github.com/user-attachments/assets/f4aa7e17-50bb-4945-8983-c7c370c9fd8e)
-
+  **Jupyter implementation in docker file**
 - The line ensures that JupyterLab and Jupyter Notebook are implemented in the specified Conda environment ```(team3_env).```
 - This command performs several tasks in a Dockerfile to set up a Jupyter Notebook environment and install Nginx, a web server. Here’s a breakdown of the command
 
@@ -145,7 +149,7 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter"
 - ```nginx```: The name of the package being installed, which is a popular open-source web server known for its high performance and scalability
 
 ![image](https://github.com/user-attachments/assets/d7b7d75a-e323-4ddf-be6e-d9aad5fba152)
-
+**Steps to setup Jupyter Notebook**
 - These steps collectively set up Jupyter notebook within a conda environment in the docker container
 - This Dockerfile snippet outlines several commands to set up a Conda environment with Jupyter Notebook and Nginx
 
@@ -197,8 +201,7 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter" \
 **Usage of Jupyter in the docker file:**
 
 ![image](https://github.com/user-attachments/assets/853406f1-8959-4c86-bca6-4279ba436571)
-
-
+ **Jupyter Notebook, Streamlit, and NGINX service Launch**
 - This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment
 
 ```bash 
@@ -243,12 +246,14 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 ## Common Issues and Troubleshooting Steps
 
 1. ### Jupyter notebook not starting
-If Jupyter Notebook fails to start, there are several possible causes. Here are some troubleshooting steps:
+  If Jupyter Notebook fails to start, there are several possible causes. Here are some troubleshooting steps:
 
 - Check logs: Review the terminal output when starting the container for any error messages related to Jupyter
 - Verify CMD: Ensure that the command to start Jupyter Notebook is correctly specified in the Dockerfile
 
 ![image](https://github.com/user-attachments/assets/55d2b9ed-fb17-43d9-a99e-75a7e7643f87)
+
+ **Start NGINX, Streamlit, and Jupyter with Port Verification for Jupyter**
 
 - Ensure this command specified to start Jupyter Notebook is correct, confirm that:
 
@@ -273,7 +278,7 @@ mamba install ipykernel
 - Recreate kernel: If there are issues with the existing kernel, recreate it:
 
 ![image](https://github.com/user-attachments/assets/cedc90dd-e428-401e-a084-6c993ee1e662)
-
+**Check kernel**
 - This line creates and installs a new Jupyter kernel for the ```team3_env``` Conda environment, allowing users to select it in Jupyter Notebook as ```Python (team3_env)``` 
 - This ensures that the correct environment and dependencies are used when running Python code in Jupyter
 
