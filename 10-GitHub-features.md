@@ -3,19 +3,19 @@
 GitHub has become an essential platform for developers and teams, providing a collaborative environment, from code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code.
 
 ## Features
-- [1. Codespace](#1.-Codespace)
+- [1 Codespace](#1-Codespace)
 >  * 1.1 
-- [2 Pages](#2.-Pages)
-- [3 Wiki](#3.-Wiki)
-- [4 GitHub Copilot](#4.-GitHub-Copilot)
-- [5 Copilot X](#5.-Copilot-X)
-- [6 Actions](#6.-Actions)
-- [7 Projects](#7.-Projects)
-- [8 Discussions](#8.-Discussions)
-- [9 Issues](#9.-Issues)
-- [10 Pull Requests](#10.-Pull-Requests)
+- [2 Pages](#2-Pages)
+- [3 Wiki](#3-Wiki)
+- [4 GitHub Copilot](#4-GitHub-Copilot)
+- [5 Copilot X](#5-Copilot-X)
+- [6 Actions](#6-Actions)
+- [7 Projects](#7-Projects)
+- [8 Discussions](#8-Discussions)
+- [9 Issues](#9-Issues)
+- [10 Pull Requests](#10-Pull-Requests)
 
-## 1. Codespace
+## 1 Codespace
 Role:Cloud-based development environment.
 
 GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
