@@ -73,7 +73,7 @@ COPY requirements.txt /app/requirements.txt
 ### 
 # Configuration
 
-## **Steps to configure Jupyter in the Dockerfile:**
+**Steps to configure Jupyter in the Dockerfile:**
 1. ### Environment activation:
 
 - The environment path is set to include ```team3_env```
@@ -200,17 +200,33 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter" \
 
 - This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment
 
-- Building a Docker image:
+```bash 
+CMD service nginx start && \
+    streamlit run app.py --server.port=5003 & \
+    jupyter notebook --ip=0.0.0.0 --port=6003 --no-browser --allow-root
+```
+- This command starts the Nginx web server, then runs a Streamlit app on port ```5003``` in the background, and finally starts a Jupyter Notebook server on port ```6003```. The ```&``` allows the Streamlit app to run concurrently with the Jupyter server
+
+```bash
+CMD service nginx start && streamlit run app.py --server.port=5003 && jupyter notebook --ip=0.0.0.0 --port=6003 --no-browser --allow-root
+```
+- This command also starts Nginx and runs the Streamlit app, but it waits for the Streamlit app to finish before starting the Jupyter Notebook server. Both services run sequentially
+
+- The first command runs the Streamlit app and Jupyter Notebook simultaneously, while the second runs them one after the other
+
+**Building a Docker image**:
 
 ```bash
 docker build -t team3-app .
 ```
 - The command docker build -t team3-app. is used to build a docker image
 
+**Run the Docker container**
 ```bash
 docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 ```
 - The command is used to create and start a container from the ```team3-app``` docker image
+
 
 ![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
 
