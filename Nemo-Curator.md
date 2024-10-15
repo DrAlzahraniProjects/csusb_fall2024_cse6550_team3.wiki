@@ -17,6 +17,8 @@ We use  `python:3.10-slim`  as the base image for our Docker container. This lig
 FROM python:3.10-slim
 ENV DEBIAN_FRONTEND=noninteractive
 ```
+![image](https://github.com/user-attachments/assets/7775e522-e92b-41b8-bcd3-a0f4621d3f0a)
+
 
 #### Benefits of Using a Slim Base Image
 
