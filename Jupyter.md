@@ -22,7 +22,7 @@ This Wiki provides a guide to setting up and running **Jupyter Notebook** inside
 
 1. Add Jupyter to ```requirements.txt```
 
-Make sure to add Jupyter to your `requirements.txt` file so that it gets installed with the other Python packages:
+- Make sure to add Jupyter to your `requirements.txt` file so that it gets installed with the other Python packages:
 
 ```bash
 jupyter
@@ -30,14 +30,14 @@ ipykernel
 ```
 ![image](https://github.com/user-attachments/assets/b543bcfa-861c-4512-b724-61ba652f341b)
 
-2. Check dependencies:
+2. ### Check dependencies:
 
 ![image](https://github.com/user-attachments/assets/42b8b123-fd79-4502-82c7-222ebdcb2eaa)
 - This specifies the base image for the Docker container. It uses the python:3.11-slim image, which is a lightweight version of Python 3.11
 - ```WORKDIR /app``` this sets the working directory inside the Docker container to ```/app```
-- ```RUN apt-get update && apt-get install -y wget```: This line uses the RUN command to execute shell commands during the Docker build process
+- ```RUN apt-get update && apt-get install -y wget```: This line uses the ```RUN``` command to execute shell commands during the Docker build process
 - ```apt-get update```: Updates the list of available packages and their versions, ensuring that the container has access to the latest package information
-- ```apt-get install -y wget```: Installs the wget package, a tool used to download files from the web. The -y flag automatically answers "yes" to any prompts, making the installation process non-interactive
+- ```apt-get install -y wget```: Installs the wget package, a tool used to download files from the web. The ```-y``` flag automatically answers "yes" to any prompts, making the installation process non-interactive
 
 
 
@@ -55,6 +55,7 @@ COPY requirements.txt /app/requirements.txt
 - ```/app/requirements.txt```: This is the destination path inside the Docker container where the ```requirements.txt``` file will be placed
 
 4. Install Jupyter to docker by using following commands
+
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
 
 - This line installs Jupyter Notebook along with the required IPython kernel inside the Docker container
@@ -72,7 +73,7 @@ COPY requirements.txt /app/requirements.txt
 # Configuration
 
 ## **Steps to configure Jupyter in the Dockerfile:**
-1. Environment activation:
+1. ### Environment activation:
 
 - The environment path is set to include ```team3_env```
 
@@ -120,7 +121,7 @@ COPY requirements.txt /app/requirements.txt
 
 # Implementation
 
-Jupyter implementation
+### Jupyter implementation
 
 ![image](https://github.com/user-attachments/assets/f4aa7e17-50bb-4945-8983-c7c370c9fd8e)
 
@@ -146,7 +147,7 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter"
 - These steps collectively set up Jupyter notebook within a conda environment in the docker container
 - This Dockerfile snippet outlines several commands to set up a Conda environment with Jupyter Notebook and Nginx
 
--1. Installing Jupyter and IPython Kernel:
+1. ### Installing Jupyter and IPython Kernel:
 
 ```bash
 RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter ipykernel"
@@ -155,7 +156,7 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter ipyke
 - ```source ~/.bashrc```: Loads the user's Bash configuration to ensure that the ```Conda``` environment is activated properly
 -````mamba install -c conda-forge jupyter ipykernel```: Installs both Jupyter Notebook and the IPython kernel (needed to run Python code in Jupyter) from the conda-forge channel. Mamba is used for faster package management
 
-2. Installing the kernel for the environment:
+2. ### Installing the kernel for the environment:
 
 ```bash
 RUN /root/miniconda3/envs/team3_env/bin/python -m ipykernel install --name team3_env --display-name "Python (team3_env)"
@@ -169,7 +170,7 @@ RUN /root/miniconda3/envs/team3_env/bin/python -m ipykernel install --name team3
 
 - ```--display-name "Python (team3_env)"```: Sets the display name that will appear in the Jupyter Notebook interface. This helps users easily identify the correct kernel to use when running notebooks
 
-3. Installing Nginx:
+3. ### Installing Nginx:
 
 ```bash
 RUN apt-get update && apt-get install -y nginx
