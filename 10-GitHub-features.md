@@ -3,23 +3,24 @@
 GitHub has become an essential platform for developers and teams, providing a collaborative environment, from code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code.
 
 ## Features
-1.[Codespace](#1.-Codespace)
-1. [Pages](#Pages)
-2. [Wiki](#Wiki)
-3. [GitHub Copilot](#GitHub-Copilot)
-4. [Copilot X](#Copilot-X)
-5. [Actions](#Actions)
-6. [Projects](#Projects)
-7. [Discussions](#Discussions)
-8. [Issues](#Issues)
-9. [Pull Requests](#Pull-Requests)
+- [1 Codespace](#1-Codespace)
+>  * 1.1 
+- [2 Pages](#2-Pages)
+- [3 Wiki](#3-Wiki)
+- [4 GitHub Copilot](#4-GitHub-Copilot)
+- [5 Copilot X](#5-Copilot-X)
+- [6 Actions](#6-Actions)
+- [7 Projects](#7-Projects)
+- [8 Discussions](#8-Discussions)
+- [9 Issues](#9-Issues)
+- [10 Pull Requests](#10-Pull-Requests)
 
-## 1. Codespace
+## 1 Codespace
 Role:Cloud-based development environment.
 
 GitHub Codespaces is a cloud-based development environment that allows you to code directly in your web browser without needing to set up a local development environment.
 
-### Setup
+### 1.1 Codespace setup
 
 1. Navigate to the GitHub repository.
 
@@ -37,13 +38,13 @@ GitHub Codespaces is a cloud-based development environment that allows you to co
 
 ![](https://private-user-images.githubusercontent.com/180589089/375655566-01e0f85c-96c0-4050-95e4-c645fe85b8e3.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzAyMjcsIm5iZiI6MTcyODYyOTkyNywicGF0aCI6Ii8xODA1ODkwODkvMzc1NjU1NTY2LTAxZTBmODVjLTk2YzAtNDA1MC05NWU0LWM2NDVmZTg1YjhlMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwNjU4NDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xNDhiODQwZmFjNmQ2ZWEzYWU0NDNmZmIzMTIwMDUyZjFlODQ5Y2JmZmRjMmUyYjkxNmNlNjJjYWY4YzczZTAwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.AyE3Ea-kkpwJLcv3X8p-mmv1ktMcLxmdrqBgnCEEUiE)
 
-### Usage
+### 1.2 Codespace Usage
 
-### Running Applications: 
+### 1.3 Running Applications 
 
 * After you start your application in Codespaces, it can be accessed through specific ports that Codespaces automatically sets up for you. This makes testing your application simple and straightforward.
 
-### Accessing Codespaces:
+### 1.4 Accessing Codespaces:
 
 * You can access Codespaces directly from the GitHub repository page.
 You can also use the GitHub Codespaces extension in the Visual Studio Code (VS Code) desktop app. This allows you to easily switch between working in your browser or in the VS Code desktop environment.
@@ -66,12 +67,12 @@ You can also use the GitHub Codespaces extension in the Visual Studio Code (VS C
 ![](https://private-user-images.githubusercontent.com/180589089/375664594-4cbceb8e-b95a-4afb-81ae-dab3481dac8a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzE5MjEsIm5iZiI6MTcyODYzMTYyMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NjY0NTk0LTRjYmNlYjhlLWI5NWEtNGFmYi04MWFlLWRhYjM0ODFkYWM4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwNzI3MDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03YjNhZWU2ZGI5NWE2ZTg3Mzk3YmNkZWEyOGI5YjQ1ZWVkZTQ0NWU2ODcyZDQ2MzdiNzg3NTYyOTZhNWZhZDU2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.YZyjemjtSd5-1FtgaQFL0sqMPsio5FF2MZeKctKlxfw)
 
 
-## Pages
+## 2 Pages
 Role : Host project website
 
 GitHub Pages allows you to host static websites directly from your GitHub repositories. This means you can showcase your projects, create documentation or build personal websites without needing a separate hosting service.
 
-### Steps to Host website on GitHub
+### 2.1 Steps to Host website on GitHub
 
 Step 1:  Create/ Sign into your GitHub account
 
@@ -127,7 +128,7 @@ Step 6: Now just follow these steps carefully.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20220326010308/screencapturegithubarpit456jainfirstrepogfg20220326003141-300x88.png)
 
-### Usages
+### 2.2 Usages for pages in Github
 
 * Describe what the project is about, its purpose, and its main features.
 * Give clear, step-by-step directions for setting up the project on a local machine.
@@ -149,12 +150,12 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
 
 ```
 
-## Wiki
+## 3 Wiki
 Role:Project documentation (SRS, overall architecture design, low-fidelity prototype)
 
 GitHub wikis play an important role in hosting and managing project documentation, including Software Requirements Specifications (SRS), overall architecture designs, and low-fidelity prototypes.
 
-### Setup
+### 3.1 Wiki setup
 
 1. Go to your repository's settings page.
 2. Scroll down to the "Features" section.
@@ -165,7 +166,7 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 * This will be your wiki's home page.
 
-### Usage
+### 3.2 Wiki usage
 
 ### Project Documentation
 * Give a brief description of the project, including what it does and its main features.
@@ -189,34 +190,36 @@ GitHub wikis play an important role in hosting and managing project documentatio
 * Wiki is mainly used for the documentation purpose which tells everything about the work and the project.
 * It also creates and organizes the content for pages.
 
-## GitHub Copilot
+## 4 GitHub Copilot
 Role:Real-time coding assistance
 
 GitHub Copilot provides real-time coding assistance to developers directly within their development environment. 
 
-### Setup
+### 4.1 Setup for Github copilot
 
-### Prerequisites
+1. Prerequisites
+
 * A GitHub account.
 * One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
 * Basic familiarity with using plugins/extensions in your preferred IDE.
 
-****Installing GitHub Copilot****
-1. Visual Studio Code:
+2. Installing GitHub Copilot
+
+* Open visual Studio Code.
 * Open the Extensions view (Ctrl+Shift+X).
 * Search for “GitHub Copilot”.
 * Click “Install” to add GitHub Copilot to your IDE.<br>
 
 ![](https://private-user-images.githubusercontent.com/180589089/375674842-621f97c8-52a6-4fb8-b13e-bd44c2452b08.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzM5MTcsIm5iZiI6MTcyODYzMzYxNywicGF0aCI6Ii8xODA1ODkwODkvMzc1Njc0ODQyLTYyMWY5N2M4LTUyYTYtNGZiOC1iMTNlLWJkNDRjMjQ1MmIwOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODAwMTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kZjkyNjQxMDlmMTc5MWVlN2EzZTM3YmFhNTBkYzFkNTRjMmIxY2JlMWE4NzAxYTY4MTQ1OWNhYTU2NGQ3OGM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.t_wDMuV4oyhOK7ujCQe8x1oY95N8FOz0wpl6ZArxSgE)
 
-### Enabling GitHub Copilot in Your IDE
+### 4.2 Enabling GitHub Copilot in Your IDE
 
 After installing, sign in to your GitHub account through the IDE when prompted.
 
 * Authorize GitHub Copilot to access your GitHub account and repositories.
 * Enable Copilot by following the setup prompts within the IDE.
 
-### Using GitHub Copilot
+### 4.3 Using GitHub Copilot
 
 * GitHub Copilot will provide real-time code suggestions. You can accept these suggestions by pressing the Tab key or customize them to fit your needs.
 * You can type comments or function names, and Copilot will suggest code that matches your description.
@@ -240,12 +243,12 @@ Screenshot for the Github Copilot .
 ![](https://private-user-images.githubusercontent.com/180589089/375676858-bd629014-af91-48b4-b753-1b47757f1a04.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzQzMTQsIm5iZiI6MTcyODYzNDAxNCwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njc2ODU4LWJkNjI5MDE0LWFmOTEtNDhiNC1iNzUzLTFiNDc3NTdmMWEwNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODA2NTRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMmFlNDcxYTJkODFlOWQ5ODFkZTI0YzgzYzUxYWEyYjBkNzk0NzBkM2UzZjI4ZmRjMGE5YzZhOTVmOGRjN2UzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lsofviBnY11_ITWtZVHc4JZC7oKKhgKCaERpINOZ0WE)
 
 
-## Copilot X
+## 5 Copilot X
 Role:Code completion
 
 GitHub Copilot X enhances the code completion capabilities of the original Copilot, offering more advanced and context-aware suggestions to developers.
 
-### Setup
+### 5.1 Copilot x setup
 
 1. Prerequisites
 Before you can use GitHub Copilot X, ensure that you have
@@ -279,9 +282,9 @@ Before you can use GitHub Copilot X, ensure that you have
  *  Enable Copilot X
  * Log in to GitHub within the Codespace to start using Copilot X.
 
-### Usage
-1. Better Code Suggestions
-Smart Autocompletion: Copilot X offers more accurate code suggestions, helping you with not just single lines but also entire functions based on your coding style and what you’re working on.
+### 5.2 Copilot x usage
+
+* Copilot X offers more accurate code suggestions, helping you with not just single lines but also entire functions based on your coding style and what you’re working on.
 * You can ask Copilot X questions or give it commands in plain language. For example, saying “Create a function to sort an array” will prompt it to generate that code for you.
 * If you have a tricky piece of code, you can ask Copilot X to explain it. Just type “Explain this code” followed by the code, and it will give you a breakdown.
 * Copilot X can help you write tests for your code. You can ask it to “Write tests for this function,” and it will create relevant test cases for you.
@@ -295,12 +298,12 @@ Smart Autocompletion: Copilot X offers more accurate code suggestions, helping y
 * Developers can receive suggestions by writing natural language comments describing the desired functionality.
 
 
-## Actions
+## 6 Actions
 Role:Workflow automation
 
 GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity. 
 
-### Setup
+### 6.1 Actions setup
 
 1. On GitHub, navigate to the main page of the repository.
 
@@ -327,7 +330,7 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 ![](https://private-user-images.githubusercontent.com/180589089/375689175-3a2d6c32-59ff-40d8-8d21-3e21e8d71e16.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2MzY2MzEsIm5iZiI6MTcyODYzNjMzMSwicGF0aCI6Ii8xODA1ODkwODkvMzc1Njg5MTc1LTNhMmQ2YzMyLTU5ZmYtNDBkOC04ZDIxLTNlMjFlOGQ3MWUxNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwODQ1MzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01YWVkYWEwOWViYTZlODQ4YmVjMjUwZmY1NDBhOWIxMWJiODNhNzk0NjVkMTBkMGRlNGFmZTFmNDE1NGRkNDY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.5wW77N7VcmiMytwEuGPCgR_B21Ovc3h5E8O-9A4QKIo)
 
-### Running a workflow
+### 6.2 Running a workflow
 
 1. On GitHub, navigate to the main page of the repository.
 
@@ -343,7 +346,8 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 7.Click Run workflow.
 
-### Usage
+### 6.3 Actions Usage in github
+
 1. Automated Testing: Set up tests to run automatically whenever you push code or create a pull request. This helps catch any issues early.
 2. Compiling Code: Automate the building process so that your project is always up to date whenever changes are made.
 3. Static Analysis: Run tools that check your code for quality and style issues before merging changes to ensure everything looks good.
@@ -379,12 +383,12 @@ Here's the screenshot for  the workflows in actions.
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
 ```
 
-## Projects
+## 7 Projects
 Role:Task organization
 
 GitHub Projects offers powerful task organization capabilities for managing work across repositories. 
 
-### Setup
+### 7.1 Setup for projects
 
 1. Navigate to your repositary.
 
@@ -404,7 +408,7 @@ GitHub Projects offers powerful task organization capabilities for managing work
 
 ![](https://private-user-images.githubusercontent.com/180589089/375701916-9f6d6d2d-b0cb-4a4f-8d43-fed7fe44b38a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzg5MjcsIm5iZiI6MTcyODYzODYyNywicGF0aCI6Ii8xODA1ODkwODkvMzc1NzAxOTE2LTlmNmQ2ZDJkLWIwY2ItNGE0Zi04ZDQzLWZlZDdmZTQ0YjM4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTIzNDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YzRhNzZkMTdiNmQ5NmVmMmM1OTliOTQ2ZWMwZGRkOWNhNzU0NmI5MzI1ZDJmYzFhODE0ZjY2NzFjODBlOGZhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rlx-Fwcu1t9_r4kJJwMUwqa2-sEOZJf47meBE3AvVdM)
 
-### Usage
+### 7.2 Usage for projects
 
 * GitHub Projects allow teams to create boards to visualize their work. Each project board can contain cards representing issues or pull requests, which can be moved between columns to indicate their status (e.g., To Do, In Progress, Done).
 * Use boards that show tasks visually, letting you move items from one column to another based on their status. This makes tracking progress easy.
@@ -430,19 +434,19 @@ Learn More about projects: [Projects](https://docs.github.com/en/issues/organizi
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
 
-## Discussions
+## 8 Discussions
 Role:General, Q&A, announcements, Ideas, and polls.
 
 GitHub Discussions offers various categories like general, Q&A, announcements, ideas, and polls to facilitate different types of community interactions.
 
-### Creating a Discussion
+### 8.1 Creating a Discussion
 
 1. Navigate to the "Discussions" tab in your repository.
 2. Click on "New Discussion."
 3. Choose a category and provide a clear title and description for your discussion.
 4. Submit to start the conversation. 
 
-### General Discussions
+### 8.2 General Discussions
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496870-7117095a-d7ea-4fa6-8b13-e1e92503148b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODcwLTcxMTcwOTVhLWQ3ZWEtNGZhNi04YjEzLWUxZTkyNTAzMTQ4Yi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kMThkN2FiMDZhOGE2YjVjNGU3ODAzMWVjMWE1ZDU0YzMyODUxN2QzZTQwZDEyMmQ3Zjc0YzBjMzViNTMxOWUwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7iNsBpjtSN_K8OcTFwzgvfXD8b1mT-xYc2_TzZ9IXwk)
 
@@ -450,7 +454,7 @@ General discussions serve as a flexible category for various topics.
 * They provide a space for open-ended conversations not fitting into other specific categories.
 * Community members can use this for introductions, casual conversations, or miscellaneous topics related to the project.
 
-### Q&A Discussions
+### 8.3 Q&A Discussions
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496907-d3d42498-e174-4166-8503-21ea4f9a29c8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2OTA3LWQzZDQyNDk4LWUxNzQtNDE2Ni04NTAzLTIxZWE0ZjlhMjljOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02MjgzYzkzNGVjMmQ3MGRiMmY4ODI0NWIyMDY4Nzk1MjhhZjExZjU0NDY2MGNhNGZkMGUyYWNiNzRkYjI5NDk2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.2YUGZ8zzia0QucBCNVlxof8B_gQm2hrX-E4YGS6dih4)
 
@@ -458,14 +462,16 @@ The Q&A category is designed for community support and knowledge sharing:
 * Users can ask questions about the project, its usage, or implementation details.
 * Community members and maintainers can provide answers, which can be marked as the official solution.
 * This helps build a searchable knowledge base for common queries.
-****Announcements****
+
+### 8.4 Announcements
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496866-3c4d5729-2a3b-429f-ac63-30d9d110beac.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODY2LTNjNGQ1NzI5LTJhM2ItNDI5Zi1hYzYzLTMwZDlkMTEwYmVhYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wMDllZDI4ZDYxM2VmNWY3NzMzZDkzNTVkZTc1NWY1M2Y5ZDVlOTUyMWU5MTQ0OGY4Nzc4OTE0ZDVlNjk3YzE5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MAqj1P6sqwhG5dk2j1rrIlrXmjlzAMnH5HuH6ubZL7A)
 
 The announcements category is used for official project communications:
 * Maintainers can share important updates, release notes, or changes in project direction.
 * It provides a centralized place for users to stay informed about significant project developments.
-****Ideas****
+
+### 8.5 Ideas
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496876-d157d6e8-b2cf-4c0a-b853-2d032a0e3ea9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODc2LWQxNTdkNmU4LWIyY2YtNGMwYS1iODUzLTJkMDMyYTBlM2VhOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00NTM2ZTI1ZDNkOGNhYTAxNzRlNDgxY2Y4OTg3MjUyOGRkYjg0MTI3ZWIxYmY3MTMzMDQ5M2JhNjYxODFlYTA3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.zZj9Sxl1wIxoO17pWSnByXBBI4M0z-ypSpnudwFGpSs)
 
@@ -473,11 +479,11 @@ The ideas category encourages community input for project improvement:
 * Users can suggest new features, enhancements, or changes to the project.
 * It allows for community voting and discussion on proposed ideas before they become formal feature requests.
 
-### Polls
+### 8.6 Polls
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496893-14b5ade1-dc0f-4629-9af7-599b8df34242.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODkzLTE0YjVhZGUxLWRjMGYtNDYyOS05YWY3LTU5OWI4ZGYzNDI0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04ZmEzZDYyM2JhYzhlN2U3NTRhODg4YjhiZTY5NTJjODNjYmUxNGQ5N2M0NjY4NjFlZmU4ODZmNDZhZWQ0ZjQ5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Q2dAamYoGfHat5fpi-zde3FhW2oQmCzXNbD2uPRXJ68)
 
-### Usage
+### 8.7 Discussions Usage 
 
 * It provides a structured way to gauge community sentiment on particular issues.
 * Reduce noise in the Issues section by redirecting general queries and ideas to appropriate discussion channels.
@@ -493,13 +499,13 @@ The ideas category encourages community input for project improvement:
 * Discussions are used to connect with others interested in working together on specific features or projects.
 
 
-## Issues
+## 9 Issues
 
 Role:Assign tasks, track progress, and communicate.
 
 GitHub Issues provides powerful capabilities for assigning tasks, tracking progress, and facilitating communication within software development projects.
 
-### Creating an Issue
+### 9.1 Creating an Issue
 
 1. Go to the "Issues" tab in your repository.
 2. Click on "New Issue."
@@ -509,7 +515,8 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 
 ![](https://private-user-images.githubusercontent.com/180589089/374496880-bd72239e-1fd2-4344-b641-1d3f6d5825e0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjgzODAwMDMsIm5iZiI6MTcyODM3OTcwMywicGF0aCI6Ii8xODA1ODkwODkvMzc0NDk2ODgwLWJkNzIyMzllLTFmZDItNDM0NC1iNjQxLTFkM2Y2ZDU4MjVlMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwOFQwOTI4MjNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jNzQzNGMyNzE2NDIyNzc4YWM0ZmQ4YmQwMTljNGUzY2ZhNjE5ZTU1YzIyZTdkM2Y5ODcwNWI3NjdmZDA2ZTk3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KJzRzjuED5dhpSBDAl6Zm8pTyopNP6w3o30hFl3lAVw)
  
-### Usage
+### 9.2 Issues usages
+
 * Isuues can report any bugs they find while using the project, allowing developers to fix them.
 * Contributors can suggest new features or improvements, creating a space for discussion and feedback.
 * Each issue can represent a specific task that needs to be done, helping teams organize their work.
@@ -540,12 +547,13 @@ Here's the example screenshot for the issues created,modified and solved.
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 ```
 
-## Pull Requests
+## 10 Pull Requests
 Role:Review and merge changes
 
 GitHub pull requests play a crucial role in reviewing and merging code changes.
 
-### Creating a pull request
+### 10.1 Creating a pull request
+
 1. Naviagte to your repository.
 
 2. Click on pull requests.
@@ -556,20 +564,22 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 
 ![](https://private-user-images.githubusercontent.com/180589089/375705164-2b3638d0-fa54-46f3-aae4-a374bea140d6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg2Mzk1NDksIm5iZiI6MTcyODYzOTI0OSwicGF0aCI6Ii8xODA1ODkwODkvMzc1NzA1MTY0LTJiMzYzOGQwLWZhNTQtNDZmMy1hYWU0LWEzNzRiZWExNDBkNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDExJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxMVQwOTM0MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMjc4OTViYzMyOGM1NmE4NDgwNDYzMzVhYjBjMmQwYzEzNjY3NTc5ZjNkNzFjYTBjMzNmN2UyOTBlZWIwOGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.tKFwLWvalIBxwqxrvI4ejnodnjqb4w9pR7xjqrw7avo)
 
-### Reviewing a Pull Request:
+### 10.2 Reviewing a Pull Request:
 
 * Team members can review the code by adding comments, approving the changes, or requesting modifications.
 * You can highlight specific lines of code and add comments or questions about them.
-### Merging a Pull Request:
+
+### 10.3 Merging a Pull Request:
 
 * Once the changes are reviewed and approved, the pull request can be merged into the main branch.
 * Choose a merging method (such as a merge commit, squash merge, or rebase) to integrate the changes.
-### Resolving Merge Conflicts:
+
+### 10.4 Resolving Merge Conflicts:
 
 * If there are conflicts between your branch and the base branch, GitHub will prompt you to resolve them before merging.
 * You can resolve conflicts directly in GitHub or locally on your machine.
 
-### Usage
+### 10.5 Pull request usages
 
 * Pull requests facilitate thorough code review.
 * Reviewers can examine proposed changes line by line.
