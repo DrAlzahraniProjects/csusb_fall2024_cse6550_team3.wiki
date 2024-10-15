@@ -206,6 +206,7 @@ Once you have created your Dockerfile, you can build an image from it.
 ```
 docker build -t team3-app .
 ```
+![image](https://github.com/user-attachments/assets/32c782b4-04c1-48f7-a1ad-06532d77d449)
 
 The  `-t`  flag tags your image with a name (`team3-app`), making it easier to reference later. The  `.`  specifies the build context, which is the current directory.
 
@@ -213,6 +214,7 @@ The  `-t`  flag tags your image with a name (`team3-app`), making it easier to r
 ```
 docker run -d -p 5003:5003 team3-app
 ```
+![image](https://github.com/user-attachments/assets/2a5b9f01-fa11-441f-923f-506d9d005178)
 
 Here, the  `-d`  flag runs the container in detached mode, allowing it to run in the background. The  `-p`  flag maps port 5003 on your host to port 5003 on the container, enabling you to access the application via your host's IP address.
 
