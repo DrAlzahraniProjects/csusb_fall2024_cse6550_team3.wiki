@@ -20,7 +20,7 @@ This Wiki provides a guide to setting up and running **Jupyter Notebook** inside
 ### To install Jupyter in the Dockerfile provided, follow these steps:
 
 
-**1. Add Jupyter to ```requirements.txt```**
+1. Add Jupyter to ```requirements.txt```**
 
 Make sure to add Jupyter to your `requirements.txt` file so that it gets installed with the other Python packages:
 
@@ -33,11 +33,11 @@ ipykernel
 2. Check dependencies:
 
 ![image](https://github.com/user-attachments/assets/42b8b123-fd79-4502-82c7-222ebdcb2eaa)
-- This specifies the base image for the Docker container. It uses the python:3.11-slim image, which is a lightweight version of Python 3.11.
-- ```WORKDIR /app``` this sets the working directory inside the Docker container to ```/app.```
-- ```RUN apt-get update && apt-get install -y wget``` : This line uses the RUN command to execute shell commands during the Docker build process.
-- ```apt-get update```: Updates the list of available packages and their versions, ensuring that the container has access to the latest package information.
-- ```apt-get install -y wget```: Installs the wget package, a tool used to download files from the web. The -y flag automatically answers "yes" to any prompts, making the installation process non-interactive.
+- This specifies the base image for the Docker container. It uses the python:3.11-slim image, which is a lightweight version of Python 3.11
+- ```WORKDIR /app``` this sets the working directory inside the Docker container to ```/app```
+- ```RUN apt-get update && apt-get install -y wget```: This line uses the RUN command to execute shell commands during the Docker build process
+- ```apt-get update```: Updates the list of available packages and their versions, ensuring that the container has access to the latest package information
+- ```apt-get install -y wget```: Installs the wget package, a tool used to download files from the web. The -y flag automatically answers "yes" to any prompts, making the installation process non-interactive
 
 
 
@@ -52,19 +52,19 @@ COPY requirements.txt /app/requirements.txt
 ```
 - This is a Docker instruction used to copy files from the host machine (the machine where you're building the Docker image) into the Docker container
 - ```requirements.txt``` : This is the source file located on your host machine. It typically lists all the Python packages and dependencies that need to be installed in the container
-- ```/app/requirements.txt```: This is the destination path inside the Docker container where the ```requirements.txt``` file will be placed. 
+- ```/app/requirements.txt```: This is the destination path inside the Docker container where the ```requirements.txt``` file will be placed
 
 4. Install Jupyter to docker by using following commands
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
 
 - This line installs Jupyter Notebook along with the required IPython kernel inside the Docker container
 
-- ```RUN```: This Docker instruction is used to execute commands in the container during the build process.
-- ```/bin/bash -c```: This ensures that the command is run in a Bash shell. The ```-c``` option tells Bash to execute the following command string.
+- ```RUN```: This Docker instruction is used to execute commands in the container during the build process
+- ```/bin/bash -c```: This ensures that the command is run in a Bash shell. The ```-c``` option tells Bash to execute the following command string
 - ```source ~/.bashrc```: This reloads the environment variables from the .bashrc file, which may contain necessary paths or environment settings for the container. It makes sure that the current shell has access to all the configurations that were set up earlier.
 ```mamba install```: ```mamba``` is a fast package manager (similar to conda). This command installs the necessary packages inside the environment. It’s faster and more efficient than ```conda``` but works similarly.
-- ```-c conda-forge```: This tells ```mamba``` to download and install the packages from the ```conda-forge channel```, which is a widely-used repository for Python and data science tools. It’s a trusted source for getting Jupyter and other related packages.
-- ```jupyter``` : This is the main Jupyter Notebook application, which provides a web-based interface for writing and running Python code interactively.
+- ```-c conda-forge```: This tells ```mamba``` to download and install the packages from the ```conda-forge channel```, which is a widely-used repository for Python and data science tools. It’s a trusted source for getting Jupyter and other related packages
+- ```jupyter```: This is the main Jupyter Notebook application, which provides a web-based interface for writing and running Python code interactively
 - ```ipykernel```: This package provides the IPython kernel, which allows Jupyter to run Python code in the notebooks. Without it, Jupyter won’t be able to execute Python code
 
 ## 
@@ -74,26 +74,49 @@ COPY requirements.txt /app/requirements.txt
 ## **Steps to configure Jupyter in the Dockerfile:**
 1. Environment activation:
 
-- The environment path is set to include ```team3_env.```
+- The environment path is set to include ```team3_env```
 
 - The activation command is appended to ```.bashrc``` to activate the environment
 ![image](https://github.com/user-attachments/assets/2104e508-2c52-4068-9e8a-50a09ba9bdb9)
 
-2. Jupyter configuration: 
+- This Dockerfile snippet sets up a Python environment using Conda (specifically Miniconda) and installs packages specified in a ```requirements.txt``` file:
+- ```ENV PATH```: Adds the ```team3_env``` conda environment's binaries to the system's ```PATH```, so tools installed in that environment can be used directly
+- ```SHELL```: Changes the shell to bash, allowing bash commands to be executed in the following steps
+- ```RUN echo```: Appends a command to activate the ```team3_env``` environment to the ```.bashrc``` file, so the environment is activated whenever a shell session starts
+- ```COPY```: Copies the ```requirements.txt``` file (which lists Python dependencies) into the container at ```/app/requirements.txt```
+- ```RUN /bin/bash -c```: Activates the environment, installs the Python packages listed in ```requirements.txt``` using Mamba (a faster Conda alternative), and then cleans up unnecessary files to reduce the image size
+- This process ensures that all necessary dependencies for the project are installed in a controlled environment within the container
+
+2. ### Jupyter configuration: 
 
 - Creates a directory at ```/root/.jupyter.``` The ```-p``` option ensures that no error is thrown if the directory already exists, and it will also create any necessary parent directories
 - This appends a configuration line to the ```jupyter_notebook_config.py``` file that allows the Jupyter notebook to be run as the root user
 
-
 ![image](https://github.com/user-attachments/assets/f55dbbaa-8065-4834-b241-9fca09e7f15d)
 
 
-The config lines ensure Jupyter is accessible from outside the container that it runs on port ```6004```, and that the browser doesn't auto-open 
+- The config lines ensure Jupyter is accessible from outside the container that it runs on port ```6004```, and that the browser doesn't auto-open
+- ```RUN mkdir -p /root/.jupyter```: Creates the ```.jupyter directory``` under the root user's home directory. The ```-p``` flag ensures that the directory is created if it doesn't already exist
+
+- ```echo "c.NotebookApp.allow_root = True"```: Allows Jupyter Notebook to run as the root user, which is often necessary when running inside a container
+
+- ```echo "c.NotebookApp.ip = '0.0.0.0'"```: Configures Jupyter Notebook to listen on all network interfaces (not just localhost), making it accessible externally
+
+- ```echo "c.NotebookApp.port = 6003"```: Sets the port for Jupyter Notebook to 6003 
+
+- ```echo "c.NotebookApp.open_browser = False"```: Prevents Jupyter Notebook from trying to open a web browser automatically when it starts, which is useful for a containerized environment where there's no GUI
+
+- ```echo "c.NotebookApp.token = ''"```: Disables the authentication token, so users don't need to provide a token to access the notebook (not recommended in production without securing it in other ways)
+
+- ```echo "c.NotebookApp.password = ''"```: Disables password protection for the Jupyter Notebook (also not secure, but useful in a development or trusted environment)
+- These commands configure Jupyter Notebook to run without authentication, on a specific port, and accessible from outside the container, making it easier to connect to from a browser
 
 ![image](https://github.com/user-attachments/assets/392fe41f-b163-4ade-99f5-fd8df6899d12)
 
-
-This command modifies the Jupyter Notebook configuration to set the logging level for the application
+- This command modifies the Jupyter Notebook configuration to set the logging level for the application
+- This sets the logging level of Jupyter Notebook to ```DEBUG``` mode by adding a line to the configuration file ```(jupyter_notebook_config.py)```
+- ```RUN echo "c.NotebookApp.log_level = 'DEBUG'"```: Appends the configuration to set the logging level to ```DEBUG``` in Jupyter Notebook
+- The file path ```/root/.jupyter/jupyter_notebook_config.py``` refers to the configuration file for Jupyter Notebook located in the ```.jupyter``` directory within the home directory of the root user ```(/root)```
 
 # Implementation
 
