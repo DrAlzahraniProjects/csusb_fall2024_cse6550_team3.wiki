@@ -130,6 +130,8 @@ By default, Docker uses a bridge network, which allows containers to communicate
 ```
 docker network create my_network
 ```
+![image](https://github.com/user-attachments/assets/6054d720-a318-46de-ac8f-9075486734de)
+
 
 This command creates a new network named  `my_network`.
 
