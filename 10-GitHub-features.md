@@ -117,6 +117,7 @@ Step 2:  Create a new GitHub Repository
 * Go into your dashboard and find a “New Repository” button. Click on it to create a new repository and name it whatever you want and in description you can give some information about your repository.<br>
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441869-e3ee5757-4d44-433a-834f-0de6a7e3ede8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODY5LWUzZWU1NzU3LTRkNDQtNDMzYS04MzRmLTBkZTZhN2UzZWRlOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNzdiZTE2NWFhMzRhNjYzN2VjNjE3YjYyNzA2NWNiNGI4MmRiOGFhMDE2ZThjMmU0MDczNmZlOWY1ZDQwNDI3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.XVqFzwGTd_g5r3w_f3lKj1qVkROAxn4WNzK0urWfGws)
+<p align="center">Image 6: Hosting a website</p>
 
 Step 3: Now we have to clone this repo on our local system, so for that click on the code and copy the url of this repository.<br>
 
