@@ -82,7 +82,7 @@ In this code:
 
 ![image](https://github.com/user-attachments/assets/ed2c4a12-0e36-4b90-81b5-a1646a58a9f9)
 
-![FAISS Document Loading Screenshot](https://github.com/user-attachments/assets/9c1206a2-b411-4223-9c7f-8193fd78ca3b)
+![image](https://github.com/user-attachments/assets/5a13ca7f-1a82-4f1d-8c75-7c2602449e58)
 
 ### Mistral API Configuration:
 
