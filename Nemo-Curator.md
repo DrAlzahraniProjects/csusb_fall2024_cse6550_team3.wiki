@@ -19,6 +19,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 ```
 ![image](https://github.com/user-attachments/assets/7775e522-e92b-41b8-bcd3-a0f4621d3f0a)
 
+*Figure 1: The base image python:3.10-slim used for the Docker container.*
 
 #### Benefits of Using a Slim Base Image
 
@@ -35,6 +36,8 @@ RUN apt-get update && apt-get install -y wget
 ```
 ![image](https://github.com/user-attachments/assets/102e5a11-d871-46b6-97d4-72e0d2928a41)
 
+*Figure 2: Installing system dependencies using apt-get in the Docker container.*
+
 #### Explanation of Each Command
 
 -   **apt-get update**: This command updates the list of available packages and their versions. It's crucial to run this command before any package installations to ensure you are getting the latest versions of the packages available in the repositories.
@@ -48,6 +51,8 @@ Once the base image and system dependencies are in place, we proceed to install 
 RUN pip install nemo_toolkit[all]
 ```
 ![image](https://github.com/user-attachments/assets/264c5c53-f415-4cc2-bb84-c0622ecfc253)
+
+*Figure 3: Installing the NeMo toolkit and its dependencies using pip.*
 
 #### Understanding the NeMo Toolkit
 
@@ -63,6 +68,8 @@ After installing the necessary software, we need to configure our environment fo
 ENV NEMO_DATA_PATH=/data
 ```
 ![image](https://github.com/user-attachments/assets/4132ea80-dd7b-4d21-b93c-190e456c6f06)
+
+*Figure 4: Setting environment variables for NeMo, specifying the data path.*
 
 #### Importance of Environment Variables
 
@@ -102,6 +109,8 @@ RUN mkdir -p /data /app
 ```
 ![image](https://github.com/user-attachments/assets/c1b9dee1-d52c-4817-803d-a7176bf184a2)
 
+*Figure 5: Creating a structured directory layout for data and application code.*
+
 #### Benefits of a Structured Directory Layout
 
 -   **Clarity**: Organizing files into specific directories helps maintain clarity, especially as the number of files and resources grows. This makes it easier for developers and operators to locate necessary files quickly.
@@ -115,6 +124,8 @@ Next, we need to copy any configuration files required by NeMo Curator into the 
 COPY config.yaml /app/config.yaml
 ```
 ![image](https://github.com/user-attachments/assets/c28914ed-4f88-4364-ba1a-33c8cec6ca5e)
+
+*Figure 6: Copying configuration files into the container for NeMo.*
 
 #### Why Use Configuration Files?
 
@@ -161,6 +172,8 @@ EXPOSE 5003
 ```
 ![image](https://github.com/user-attachments/assets/b520ec18-2838-4645-b413-877facb09608)
 
+*Figure 7: Exposing port 5003 for external access to the application.*
+
 #### Why Expose Ports?
 
 -   **Client Access**: Exposing ports allows external clients to communicate with the application running inside the container. This is especially important for web applications or APIs that need to interact with other services.
@@ -175,6 +188,8 @@ CMD ["app.py"]
 ```
 ![image](https://github.com/user-attachments/assets/b357b6cc-fc27-4884-a1e1-09f26b4ac5e0)
 
+*Figure 8: Setting the default command for the container to run the ASR model.*
+
 #### Explanation of ENTRYPOINT and CMD
 
 -   **ENTRYPOINT**: This command defines the primary executable that will run when the container starts. In this case, we set it to  `python`, ensuring that the Python interpreter is always used to run our application.
@@ -187,6 +202,8 @@ To run the container based on your Dockerfile, use the following command:
 docker run -it --rm -p 5003:5003 team3-app
 ```
 ![image](https://github.com/user-attachments/assets/a3a86909-ac42-46b7-bfae-6201cb3ab082)
+
+*Figure 9: Command to run the Docker container.*
 
 #### Explanation of the Run Command
 
@@ -215,6 +232,8 @@ docker exec -it <container_name> /bin/bash
 python -c "import nemo"
 ```
 ![image](https://github.com/user-attachments/assets/cffab6d6-bc64-4ccd-9fce-38a9b779d32e)
+
+*Figure 10: Testing the import of the NeMo library within the Docker container.*
 
 #### Why Testing the Installation is Important
 
