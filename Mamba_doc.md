@@ -161,6 +161,9 @@ RUN mamba create -n team3_env python=3.11 -y
 ```
 ![image](https://github.com/user-attachments/assets/ad5af895-c241-4cce-a0bc-0f3c90ccad41)
 
+*Figure 8: Creation of a new isolated environment using Mambaforge with Python 3.11 to prevent dependency conflicts.*
+
+
 This step is crucial to create an isolated environment, ensuring that the application and its dependencies are kept separate from the system-wide Python installation. This isolation reduces the risk of version conflicts and ensures that the environment can be reproduced across different machines.
 
 ### Installing Dependencies
@@ -170,6 +173,8 @@ COPY requirements.txt /app/requirements.txt
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
 ![image](https://github.com/user-attachments/assets/72fc043d-c85e-4ab3-b10b-24a40396eb2c)
+*Figure 9: Installation of Python dependencies from requirements.txt using Mamba to streamline package management.*
+
 
 Why Use Mamba for Dependency Management?
 Speed: Mamba is much faster than Conda when it comes to solving dependencies. For large projects with many dependencies, Mamba can resolve conflicts and install packages significantly faster than Conda.
