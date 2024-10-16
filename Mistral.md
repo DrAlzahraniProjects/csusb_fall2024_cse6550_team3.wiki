@@ -45,7 +45,7 @@ MISTRAL_API_KEY=<your-mistral-api-key>
 
 Replace  `<your-mistral-api-key>`  with your actual Mistral API key. Storing sensitive data like API keys in a  `.env`  file helps keep them private and reduces the risk of accidental exposure in your codebase.
 
-![Screenshot of .env file](https://github.com/user-attachments/assets/f91060a2-4c54-4040-a11f-ac06d8e9c32f)
+![image](https://github.com/user-attachments/assets/6f6ed98f-5aad-43e9-afc2-2abf0582ab83)
 
 This API key will be used to authenticate requests made to the Mistral API, allowing your application to access its text generation capabilities securely.
 
