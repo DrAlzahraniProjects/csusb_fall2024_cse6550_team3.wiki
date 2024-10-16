@@ -50,7 +50,7 @@ ipykernel
 
 ![image](https://github.com/user-attachments/assets/6c1170c8-f064-4580-b7a9-c7742f7dd9f5)
 
-- **Copy requirements** into the docker by following command
+**Copy requirements** into the docker by following command
 
 ```bash
 COPY requirements.txt /app/requirements.txt
@@ -219,7 +219,7 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter" \
 
 ![image](https://github.com/user-attachments/assets/1f6236e2-4db1-4652-aa69-8ae63cdadd25)
 
- **Jupyter Notebook, Streamlit, and NGINX service Launch**
+ **Jupyter Notebook, Streamlit, and NGINX service launch**
 - This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment
 
 ```bash 
