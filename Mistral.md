@@ -210,7 +210,7 @@ Ensure that your  `.env`  file is correctly set up and contains the necessary AP
     -   Make sure that FAISS and the required Python packages are installed correctly. Use  `pip show`  to verify installations.
         
 
-![Document Retrieval Fail Screenshot](https://github.com/user-attachments/assets/6b542abc-3192-4193-8c97-ec6540a75550)
+![image](https://github.com/user-attachments/assets/6169c1e2-c768-4152-b1b5-9857d15b1d10)
 
 ![Package Installation Screenshot](https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526)
 
