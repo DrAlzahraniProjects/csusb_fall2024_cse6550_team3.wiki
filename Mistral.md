@@ -80,7 +80,7 @@ In this code:
 -   **`load_documents_from_directory`**: This function fetches documents from the specified path, preparing them for processing.
 -   **`load_or_create_faiss_vector_store`**: This function creates a FAISS vector store, storing the document embeddings for quick access during the retrieval process.
 
-![FAISS Configuration Screenshot](https://github.com/user-attachments/assets/76c82160-74c5-4eb3-8587-0a433508b2b8)
+![image](https://github.com/user-attachments/assets/ed2c4a12-0e36-4b90-81b5-a1646a58a9f9)
 
 ![FAISS Document Loading Screenshot](https://github.com/user-attachments/assets/9c1206a2-b411-4223-9c7f-8193fd78ca3b)
 
