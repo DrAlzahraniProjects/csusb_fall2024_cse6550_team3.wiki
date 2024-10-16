@@ -131,7 +131,7 @@ retriever = get_hybrid_retriever(
 
 Here,  `k`  specifies the number of relevant documents to retrieve from the vector store, allowing for flexibility in the volume of information provided to the Mistral model. This setup ensures that the AI has access to the most pertinent information, enhancing the quality of its responses.
 
-![Hybrid Retriever Screenshot](https://github.com/user-attachments/assets/50b3fc87-cff4-44e0-8c41-c8798ba92e2b)
+![image](https://github.com/user-attachments/assets/361886fb-9c32-430e-b795-3c8f404fe94f)
 
 ### Mistral Model Chain:
 
