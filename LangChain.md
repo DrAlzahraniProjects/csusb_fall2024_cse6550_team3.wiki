@@ -88,7 +88,7 @@ pip install langchain
 ```bash
 conda install -c conda-forge langchain
 ```
-2.** Verify Installation**
+3. **Verify Installation**
 
 * To verify that Langchain has been installed, open a Python shell
 ```bash
@@ -99,59 +99,95 @@ python
 import langchain
 print(langchain.__version__)
 ```
+### 3.Installation on macOS:
 
+1. **Install Python (if not installed)**
 
+* macOS usually comes with Python pre-installed, but it may be an older version. To install the latest version, use Homebrew (a package manager for macOS):
 
-### MacOS:
-
-* Install Python: macOS comes with Python, but it might be outdated. It’s recommended to install a modern version via [Homebrew](https://brew.sh/):
-
- ```bash
-   brew install python
-```  
-* Set Up Virtual Environment:
+1. First, install Homebrew by running:
 
 ```bash
-   python3 -m venv langchain-env
-   source langchain-env/bin/activate
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-
-* Install LangChain and any additional dependencies:
+2. Once Homebrew is installed, use it to install Python:
 
 ```bash
-   pip install langchain
-   pip install transformers
-   pip install torch
+brew install python
 ```
+2. **Install pip**
 
-### Linux:
-
-* Install Python: Most Linux distributions have Python pre-installed, but ensure it's the correct version:
-
+* After installing Python via Homebrew, pip should come pre-installed. Verify its installation:
 ```bash
-   python3 --version
+pip3 --version
 ```
+3. **Install Langchain using pip**
 
-* Install pip: Install pip if it’s not already installed:
-
+* Once Python and pip are set up, install Langchain using:
 ```bash
-   sudo apt-get update
-   sudo apt-get install python3-pip
+pip3 install langchain
 ```
+4. **Verify Installation**
 
-* Set Up Virtual Environment:
+* Open the terminal and start a Python shell:
 ```bash
-   python3 -m venv chatbot-env
-   source chatbot-env/bin/activate
+python3
 ```
-
-* Install LangChain and additional dependencies:
-
+* Import Langchain to verify installation:
 ```bash
-   pip install langchain
-   pip install transformers
-   pip install torch
+import langchain
+print(langchain.__version__)
 ```
+### Installation on Linux (Ubuntu/Debian)
+
+1. **Update Your Package List**
+
+* Before installing anything, ensure your package list is updated:
+```bash
+sudo apt update && sudo apt upgrade
+```
+2. **Install Python (if not installed)**
+
+* Most Linux distributions come with Python pre-installed. If not, you can install Python 3 with:
+```bash
+sudo apt install python3
+```
+* Verify the installation:
+```bash
+python3 --version
+```
+3. **Install pip (Package Manager)**
+
+* If pip isn’t installed, you can install it with:
+```bash
+sudo apt install python3-pip
+```
+4. **Install Langchain using pip**
+
+* Now, install Langchain using pip:
+```bash
+pip3 install langchain
+```
+5. **Verify Installation**
+
+* Launch a Python shell:
+```bash
+python3
+```
+* Import Langchain and check the version:
+```bash
+import langchain
+print(langchain.__version__)
+```
+
+
+
+
+
+
+
+
+
 
 # Configuration
 
