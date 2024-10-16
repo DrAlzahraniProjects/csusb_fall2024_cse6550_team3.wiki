@@ -176,7 +176,7 @@ print(response)
 
 This snippet sends a query to the model, which will retrieve relevant documents and generate a concise answer based on the Mistral AI model’s capabilities.
 
-![Querying the Model Screenshot](https://github.com/user-attachments/assets/d24c813c-70f5-46c5-89b7-c34c7aec2cd8)
+![image](https://github.com/user-attachments/assets/2f2837b3-d30b-4ded-8bf1-10a9a5445376)
 
 This process exemplifies how Mistral can be used in real-world applications, providing users with accurate and relevant information derived from a vast document corpus.
 
