@@ -14,6 +14,7 @@ The Dockerfile begins by specifying the base image, which acts as the foundation
 FROM python:3.11-slim
 ```
 ![image](https://github.com/user-attachments/assets/189b3dc7-90bb-44b9-9d2e-2c17ce27be68)
+*Image 1: Command to use python:3.11-slim as base image*
 
 Why Choose Python 3.11-Slim?
 Using the slim variant of Python as a base image is an excellent choice for production-ready Docker containers. Here's why:
