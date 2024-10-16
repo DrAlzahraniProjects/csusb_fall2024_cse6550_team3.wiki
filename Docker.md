@@ -433,6 +433,7 @@ If containers cannot communicate with each other, it may be due to network misco
 ```
 docker network ls
 ```
+![image](https://github.com/user-attachments/assets/eac49948-d3fc-4b69-9fd4-89edaf1bb1bc)
 
 To inspect a specific network and see which containers are connected, use:
 ```
