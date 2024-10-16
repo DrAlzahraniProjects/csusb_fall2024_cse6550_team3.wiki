@@ -133,6 +133,8 @@ ENV PATH=/opt/miniforge/envs/team3_env/bin:$PATH
 ```
 ![image](https://github.com/user-attachments/assets/e3723d8d-275b-4db7-b0d5-b3b77175d282)
 
+*Figure 6: Adding team3_env's bin directory to the system PATH for global access to executables.*
+
 Why is this important?
 By adding the environment’s bin directory to PATH, you make it possible to execute commands like python, pip, or streamlit without specifying their full paths. This simplifies running your application and ensures that the correct versions of Python and other tools from the environment are used.
 
