@@ -41,6 +41,8 @@ ipykernel
 - ```apt-get update```: Updates the list of available packages and their versions, ensuring that the container has access to the latest package information
 - ```apt-get install -y wget```: Installs the wget package, a tool used to download files from the web. The ```-y``` flag automatically answers "yes" to any prompts, making the installation process non-interactive
 
+- It’s crucial to test whether the base image provides all the dependencies needed for your application to function smoothly, and additional system dependencies (like compilers or dev tools) might be necessary for certain packages.
+
 
 3. ### Modify the Dockerfile
 
@@ -94,6 +96,9 @@ COPY requirements.txt /app/requirements.txt
 - ```COPY```: Copies the ```requirements.txt``` file (which lists Python dependencies) into the container at ```/app/requirements.txt```
 - ```RUN /bin/bash -c```: Activates the environment, installs the Python packages listed in ```requirements.txt``` using Mamba (a faster Conda alternative), and then cleans up unnecessary files to reduce the image size
 - This process ensures that all necessary dependencies for the project are installed in a controlled environment within the container
+
+- Setting up environment variables correctly is essential for the Docker container's smooth operation. By adding the environment variables to the ```.bashrc``` or ```.bash_profile``` files, you ensure that the environment is consistently activated during container runs.
+
 
 2. ### Jupyter configuration
 
@@ -268,7 +273,7 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 - The options used for Jupyter Notebook ```--ip=0.0.0.0, --port=6003, --no-browser, --allow-root``` are appropriate for your container setup
 
 2. ### Unable to access Jupyter in browser
-If you cannot access Jupyter Notebook from your browser, try the following steps:
+   If you cannot access Jupyter Notebook from your browser, try the following steps:
 
 - Check port exposure: Ensure that port ```6003``` is exposed and mapped correctly in your Docker run command
 - Firewall settings: Ensure that no firewall rules are blocking access to port ```6003```
@@ -297,6 +302,20 @@ mamba install ipykernel
 /root/.jupyter/jupyter_notebook_config.py
 ``` 
 - Re-generate configuration: If necessary, re-generate the Jupyter configuration and ensure it contains the correct settings.
+
+6. Runtime errors and kernel failures:
+
+- Occasionally, kernel failures may arise due to misconfigured environments or missing dependencies. 
+- Installing ipykernel properly, as discussed, mitigates some of these issues, but it’s important to monitor logs for errors related to the kernel.
+- If you're running into issues where the kernel is not starting, manually checking the installed kernels within Jupyter's interface can help ensure that the right environment is active
+
+7. Docker image optimization
+- Image size reduction: Reducing the Docker image size can help speed up deployment and minimize resource usage. After package installation, use the following to clean up unnecessary files:
+
+```bash
+RUN apt-get clean && rm -rf /var/lib/apt/lists/*
+```
+8. Layer caching: Docker caches image layers, so ordering commands logically (e.g., placing ```COPY requirements.txt``` before ```RUN pip install```) ensures that layers don't need to be rebuilt unless something changes.
 ##
 ###
 
