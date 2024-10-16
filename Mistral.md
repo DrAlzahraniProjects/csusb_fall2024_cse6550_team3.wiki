@@ -112,7 +112,7 @@ In this code:
     -   **`max_tokens`**: Defines the maximum number of tokens in the generated output. Adjust this based on your needs.
     -   **`top_p`**: Another parameter to control diversity. It uses nucleus sampling, where the model considers only the top  `p`  proportion of probability mass.
 
-![Mistral API Configuration Screenshot](https://github.com/user-attachments/assets/2dc54a91-b284-4d8e-b8eb-8843156663da)
+![image](https://github.com/user-attachments/assets/3c2c872e-29a1-4e74-9407-2c7f314f1d0c)
 
 ## Implementation
 
