@@ -193,6 +193,8 @@ To build the Docker image, use the following command:
 docker build -t team3-app .
 ```
 ![image](https://github.com/user-attachments/assets/e6db678d-c15c-4193-b0d7-d390a1815a13)
+*Figure 10: Command to build the Docker image named team3-app from the Dockerfile.*
+
 
 This command reads the instructions from the Dockerfile and creates an image named team3-app. Building a Docker image involves several steps, including:
 
@@ -218,6 +220,8 @@ After building the Docker image, you can run the container using the following c
 docker run -d -p 5003:5003 team3-app
 ```
 ![image](https://github.com/user-attachments/assets/9c10a760-6232-4588-92b6-6d7bb4359a55)
+*Figure 11: Command to run the Docker container in detached mode, mapping port 5003 of the host to port 5003 of the container.*
+
 
 Explanation:
 docker run: This command starts a new container from the Docker image.
