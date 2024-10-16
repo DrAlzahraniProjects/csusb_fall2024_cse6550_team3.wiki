@@ -113,6 +113,9 @@ RUN mamba create -n team3_env python=3.11 -y
 ```
 ![image](https://github.com/user-attachments/assets/cdba9c4e-fa9a-4737-8053-2a3ecab81d3f)
 
+*Figure 5: Creating a dedicated Python environment, "team3_env", using Mamba to ensure isolated project dependencies in the Dockerfile.*
+
+
 ### Why Use an Isolated Environment?
 
 In Python, package dependency conflicts are a common issue, particularly in large projects or when using multiple projects on the same system. By creating a dedicated environment for each project (using tools like Mamba or Conda), you ensure that:
