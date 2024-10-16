@@ -338,6 +338,7 @@ To view all Docker images currently on your system, run:
 ```
 docker images
 ```
+![image](https://github.com/user-attachments/assets/e5e6fdb3-b744-4d42-aa04-49988a810e6c)
 
 This will show the repository, tag, image ID, and size of each image, helping you manage storage.
 
