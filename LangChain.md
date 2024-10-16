@@ -115,131 +115,90 @@ LangChain is a framework designed to make it easier to build applications that l
 
 * After installation, you need to set up your environment for Langchain.
 
-## Environment Variables
-
-* Langchain may require API keys or configuration parameters based on the services you use. Create a .env file in your project directory and add your configurations:
-
+## Import the libraries
 ```bash
-   MISTRAL_API_KEY= = <Mistral AI key>
-   # Add other relevant environment variables here
+import os
+from roman import toRoman
+from langchain.chains.retrieval import create_retrieval_chain
+from langchain.chains.combine_documents import create_stuff_documents_chain
+from langchain_core.prompts import ChatPromptTemplate
+from langchain_mistralai import ChatMistralAI
 ```
+![LC 1](https://github.com/user-attachments/assets/1186b5d8-c202-44fc-a00f-c4b78439d5c8)
 
-* For no API keys:
 
-```bash
-   if prompt := st.chat_input("Ask your question?"):
-    # Append user message
-    st.session_state.messages.append({"role": "user", "content": prompt})
-    st.markdown(f"<div class='user-message'>{prompt}</div>", unsafe_allow_html=True)
+## Loading and setting up the environment
 
-    # Generate a response (for example, from an LLM)
-    response = generate_bot_response(prompt)  # Replace with your logic or model
-    
-    # Append bot response
-    st.session_state.messages.append({"role": "bot", "content": response})
-    st.markdown(f"<div class='bot-message'>{response}</div>", unsafe_allow_html=True)
-```
+* This loads environment variables (like API keys) from a .env file using python-dotenv. The override=True ensures that the loaded variables will replace any existing variables
 
-![image](https://github.com/user-attachments/assets/526f8210-4c9c-409b-9206-d151fa514b33)
+![LC 2](https://github.com/user-attachments/assets/957c9be3-6fa1-419f-a9b8-151e8eafdc0b)
 
-![image](https://github.com/user-attachments/assets/f4128e81-c265-4c64-ae9b-84dafec52c71)
+
+
+##  Loading Documents and Creating the FAISS Vector Store
+
+* Documents are loaded from the data/textbook directory.
+* The FAISS vector store is created (or loaded if it already exists) to store document embeddings, which allow for efficient similarity searches.
+* A hybrid retriever is set up to query these documents. The retriever searches the documents using the FAISS vector store and returns the top 15 documents most relevant to the query.
+
+
+![LC 3](https://github.com/user-attachments/assets/eaebf18a-7a82-471d-9bc5-64cb86d4c0dc)
+
+## Loading the LLM (Mistral AI)
+
+* Retrieves the Mistral API key from the environment and loads the Mistral language model. The model is configured with parameters such as:
+* temperature=0.2 (lower temperatures make the model more deterministic),
+* max_tokens=256 (limit on the number of tokens generated),
+* top_p=0.4 (controls diversity).
+
+![LC 4](https://github.com/user-attachments/assets/da1daddb-0323-452b-8d66-a2e9286e3769)
+
 
 # Implenmentation
 
-### Basic Setup
+## Defining the System Prompt
 
-* Here's a simple example of setting up a chatbot using Langchain:
+* This prompt tells the language model what its role is and how to respond using the retrieved documents. The placeholder {context} will be filled with the context from the retriever.
 
-```bash
-   from langchain import HuggingFacePipeline
-   from transformers import pipeline
-   from langchain.prompts import PromptTemplate
-   from langchain.chains import LLMChain
+![LC 5](https://github.com/user-attachments/assets/ae7164e3-3ecf-4e2c-a8e3-89d6f733508b)
 
-   # Load a local model (GPT-2 in this case)
-   generator = pipeline('text-generation', model='gpt2')
+## Creating the Chat Prompt
 
-   # Wrap Hugging Face pipeline for LangChain compatibility
-   llm = HuggingFacePipeline(pipeline=generator)
+* This combines the system prompt with a human input prompt. The {input} placeholder will be replaced with the actual user query during execution.
 
-   # Create a prompt template
-   template = "You are an academic assistant. Answer the following question: {question}"
-   prompt = PromptTemplate(input_variables=["question"], template=template)
+![LC 6](https://github.com/user-attachments/assets/6e258c9b-9e02-421c-8c71-5b719a8cf2b4)
 
-   # Create a LangChain instance
-   llm_chain = LLMChain(llm=llm, prompt=prompt)
+## Extracting Answers and Formatting Sources
 
-   # Example question
-   question = "What is the difference between artificial intelligence and machine learning?"
-   response = llm_chain.run(question)
+* The get_answer_with_source function processes the response from the model and extracts the source document information. It does the following:
+* Extracts the answer from the model's output.
+* Collects the metadata from the retrieved documents, including file names and page numbers.
+* Adjusts page numbers to be relative to some base (e.g., 33).
+* Formats page numbers as Roman numerals if they are negative.
+* Constructs hyperlinks to the source documents.
 
-   # Print the result
-   print(response)
-```
-
-![image](https://github.com/user-attachments/assets/26a1411c-5e5b-41e5-806d-5b3e8fe1559d)
-
-![image](https://github.com/user-attachments/assets/d0123fbf-0b7b-4047-aac1-957c353825e2)
-
-### Adding Memory
-
-* If you want your chatbot to remember context across conversations, you can implement memory:
-
-```bash
-   from langchain.memory import ConversationBufferMemory
-
-   # Initialize memory
-   memory = ConversationBufferMemory()
-
-   # Integrate memory with your chatbot
-   chatbot_with_memory = LLMChain(llm=llm, memory=memory)
-
-   # Use the chatbot with memory
-   response = chatbot_with_memory.run(prompt)
-   print(response)
-```
-
-### FAISS for Retrieval
-
-```bash
-   If you are using FAISS for retrieval, you can set it up like this:
-   from langchain.vectorstores import FAISS
-   from langchain.embeddings import OpenAIEmbeddings
-
-   # Initialize embeddings and FAISS
-   embeddings = OpenAIEmbeddings(openai_api_key=api_key)
-   faiss_index = FAISS(embedding_function=embeddings)
-
-   # Add documents to FAISS
-   faiss_index.add_documents(["Document 1 content", "Document 2 content"])
-
-   # Query the FAISS index
-   retrieved_docs = faiss_index.similarity_search("What is Document 1 about?")
-   print(retrieved_docs)
-```
+![LC 8](https://github.com/user-attachments/assets/9b291f5b-cbe3-416d-a0f4-7c2f92c9ced2)
 
 # Usage
 
-* Activate the virtual environment:
+## Completing the Question Answering Process
+
+* The chat_completion function runs the RAG chain:
+* It creates a question-answer chain using the create_stuff_documents_chain function.
+* It creates a retrieval chain that retrieves relevant documents and uses them to generate an answer.
+* It invokes the chain with the user’s input question and formats the final response using get_answer_with_source.
 
 ```bash
- .\langchain-env\Scripts\activate
+def chat_completion(question):
+    print(f"Running prompt: {question}")
+    question_answer_chain = create_stuff_documents_chain(llm, prompt)
+    rag_chain = create_retrieval_chain(retriever, question_answer_chain)
+    response = rag_chain.invoke({"input": question})
+    final_answer = get_answer_with_source(response)
+    return final_answer
 ```
-* Run the python script without API key:
 
-```bash
- python chatbot.py
-```
-
-* You can now use your Langchain-powered chatbot in various ways:
-
-Interactive Chatbot: Create a loop to continuously accept user input and provide responses.
-
-Integrations: Integrate with web frameworks (e.g., Flask or FastAPI) for deploying your chatbot as a web app.
-
-Logging: Implement logging to keep track of interactions for future analysis.
-
-![image](https://github.com/user-attachments/assets/9831edc5-74bd-4b85-a5a5-cae7c218fbe5)
+![LC 9](https://github.com/user-attachments/assets/9cf81187-30d9-4fe2-9155-9b9556cb2381)
 
 
 # Troubleshooting
