@@ -96,6 +96,8 @@ ENV PYTHONDONTWRITEBYTECODE=1
 ```
 ![image](https://github.com/user-attachments/assets/0de11157-f18a-40f2-b183-ea5ca6ec6474)
 
+*Figure 4: Dockerfile setting environment variables to optimize Python behavior and reduce overhead during container setup.*
+
 Explanation:
 DEBIAN_FRONTEND=noninteractive: This environment variable ensures that the apt-get package manager runs in a non-interactive mode. In a Docker build context, interactive prompts are not ideal because there is no user to provide input. Setting this variable avoids interruptions during the build process, making it smooth and automated.
 
