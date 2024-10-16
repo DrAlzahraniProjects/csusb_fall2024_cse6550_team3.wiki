@@ -15,27 +15,39 @@
 
 ### Prerequisites:
 
--   *Python*: Ensure you have Python 3.11 installed.
--   *Pip*: Make sure ⁠ pip ⁠ is installed to manage Python packages.
--   *FAISS*: For vector-based similarity search, FAISS needs to be installed.
--   *Mistral AI*: Requires access to Mistral API for text generation.
+Before installing Mistral, ensure that your environment meets the following prerequisites:
+
+-   **Python**: Ensure you have Python 3.11 installed. Mistral is built to take advantage of features and performance improvements available in this version.
+-   **Pip**: Make sure  `pip`  is installed. This is the package manager for Python, and it is essential for installing the necessary libraries and dependencies.
+-   **FAISS**: FAISS (Facebook AI Similarity Search) is required for vector-based similarity searches. It’s a powerful library that allows efficient retrieval of documents based on similarity measures, which is crucial for Mistral's functionality.
+-   **Mistral AI**: You will need access to the Mistral API, which provides the text generation capabilities. Ensure you have the appropriate API key to authenticate your requests.
 
 ### Required Packages:
 
-Install the necessary dependencies:
-
+To set up Mistral, you will need to install the necessary dependencies. Open your terminal and run the following command:
+```
 pip install langchain langchain-mistralai faiss-cpu python-dotenv
+```
+
+This command installs several critical libraries:
+
+-   **Langchain**: A framework for building applications powered by language models.
+-   **Langchain-Mistralai**: A specialized integration for using Mistral AI within the Langchain framework.
+-   **FAISS**: As mentioned earlier, this library allows for fast and efficient similarity searches on high-dimensional vectors.
+-   **Python-dotenv**: This package helps load environment variables from a  `.env`  file, ensuring that your API keys and other sensitive information remain secure and manageable.
 
 ### Setting Up Environment Variables:
 
-Create a ⁠ .env ⁠ file in your project’s root directory with the following:
-
+To securely store your Mistral API key, create a  `.env`  file in your project’s root directory. This file will hold environment variables that can be accessed within your application. Here’s what you need to add:
 ```
 MISTRAL_API_KEY=<your-mistral-api-key>
 ```
-<img width="1154" alt="Screenshot 2024-10-11 at 9 59 16 PM" src="https://github.com/user-attachments/assets/f91060a2-4c54-4040-a11f-ac06d8e9c32f">
 
-This API key is used to authenticate requests to the Mistral API.
+Replace  `<your-mistral-api-key>`  with your actual Mistral API key. Storing sensitive data like API keys in a  `.env`  file helps keep them private and reduces the risk of accidental exposure in your codebase.
+
+![Screenshot of .env file](https://github.com/user-attachments/assets/f91060a2-4c54-4040-a11f-ac06d8e9c32f)
+
+This API key will be used to authenticate requests made to the Mistral API, allowing your application to access its text generation capabilities securely.
 
 ----------
 
@@ -43,11 +55,14 @@ This API key is used to authenticate requests to the Mistral API.
 
 ### Setting Up FAISS for Document Retrieval:
 
-1.  Load documents from the directory (⁠ data/textbook ⁠ in this example).
-2.  Create a FAISS vector store to embed documents for fast retrieval.
+FAISS is integral to Mistral’s ability to efficiently retrieve documents based on their semantic relevance to the user’s queries. Follow these steps to set up FAISS:
 
-Example code to load and configure FAISS:
+1.  **Load Documents**: Start by loading your documents from a specified directory. In this example, we will load documents from the  `data/textbook`  directory. Ensure that your documents are in a supported format (like PDF or text).
+    
+2.  **Create a FAISS Vector Store**: After loading the documents, the next step is to create a FAISS vector store. This involves embedding the documents into high-dimensional vectors that FAISS can use for fast retrieval.
+    
 
+Here’s an example code snippet to illustrate how to load documents and configure FAISS:
 ```
 from document_loading import (
     load_documents_from_directory,
@@ -59,16 +74,24 @@ document_path = "data/textbook"
 documents = load_documents_from_directory(document_path)
 faiss_store = load_or_create_faiss_vector_store(documents, "pdf_collection", "faiss_indexes")
 ```
-![image](https://github.com/user-attachments/assets/76c82160-74c5-4eb3-8587-0a433508b2b8)
 
-<img width="1281" alt="Screenshot 2024-10-11 at 10 01 16 PM" src="https://github.com/user-attachments/assets/9c1206a2-b411-4223-9c7f-8193fd78ca3b">
+In this code:
+
+-   **`load_documents_from_directory`**: This function fetches documents from the specified path, preparing them for processing.
+-   **`load_or_create_faiss_vector_store`**: This function creates a FAISS vector store, storing the document embeddings for quick access during the retrieval process.
+
+![FAISS Configuration Screenshot](https://github.com/user-attachments/assets/76c82160-74c5-4eb3-8587-0a433508b2b8)
+
+![FAISS Document Loading Screenshot](https://github.com/user-attachments/assets/9c1206a2-b411-4223-9c7f-8193fd78ca3b)
 
 ### Mistral API Configuration:
 
-To configure the Mistral AI model, load the API key and set parameters like ⁠ temperature ⁠ and ⁠ max_tokens ⁠:
+Once FAISS is set up, you need to configure the Mistral AI model. This involves loading your API key and setting model parameters that influence how the model generates text.
 
+Here’s how to configure the Mistral AI:
 ```
-⁠ from langchain_mistralai import ChatMistralAI
+import os
+from langchain_mistralai import ChatMistralAI
 
 def load_llm_api():
     api_key = os.getenv("MISTRAL_API_KEY")
@@ -79,32 +102,42 @@ def load_llm_api():
         max_tokens=256,
         top_p=0.4
     )
- ⁠   
-```
-![image](https://github.com/user-attachments/assets/2dc54a91-b284-4d8e-b8eb-8843156663da)
+``` 
+
+In this code:
+
+-   **API Key**: The API key is retrieved from the environment variable, ensuring it’s kept secure.
+-   **Model Parameters**:
+    -   **`temperature`**: Controls the randomness of the output. A lower temperature (e.g., 0.2) makes the output more deterministic, while a higher value allows for more variability.
+    -   **`max_tokens`**: Defines the maximum number of tokens in the generated output. Adjust this based on your needs.
+    -   **`top_p`**: Another parameter to control diversity. It uses nucleus sampling, where the model considers only the top  `p`  proportion of probability mass.
+
+![Mistral API Configuration Screenshot](https://github.com/user-attachments/assets/2dc54a91-b284-4d8e-b8eb-8843156663da)
 
 ## Implementation
 
 ### Document Retrieval Chain:
 
-The system combines document retrieval (using FAISS) with Mistral AI for generating answers. The retriever fetches relevant documents based on the input query.
+The heart of the Mistral system is the combination of document retrieval using FAISS and text generation via Mistral AI. The retriever fetches the most relevant documents based on the user’s input query, which are then used to inform the AI's responses.
 
-Example code to create a hybrid retriever:
+To create a hybrid retriever, you can use the following example code:
 ```
 retriever = get_hybrid_retriever(
     documents=documents,
     vector_store=faiss_store, 
     k=15  # Number of documents to retrieve
 )
-
 ```
-![image](https://github.com/user-attachments/assets/50b3fc87-cff4-44e0-8c41-c8798ba92e2b)
+
+Here,  `k`  specifies the number of relevant documents to retrieve from the vector store, allowing for flexibility in the volume of information provided to the Mistral model. This setup ensures that the AI has access to the most pertinent information, enhancing the quality of its responses.
+
+![Hybrid Retriever Screenshot](https://github.com/user-attachments/assets/50b3fc87-cff4-44e0-8c41-c8798ba92e2b)
 
 ### Mistral Model Chain:
 
-The Mistral model generates answers by processing the retrieved documents along with the user’s query:
+The Mistral model processes the retrieved documents along with the user’s query to generate informative answers. Here’s how to set up the model chain:
 ```
-⁠ from langchain.chains.combine_documents import create_stuff_documents_chain
+from langchain.chains.combine_documents import create_stuff_documents_chain
 from langchain_core.prompts import ChatPromptTemplate
 
 system_prompt = """
@@ -119,9 +152,14 @@ def chat_completion(question):
     rag_chain = create_retrieval_chain(retriever, question_answer_chain)
     response = rag_chain.invoke({"input": question})
     return response['answer']
-    ⁠
 ```
-![image](https://github.com/user-attachments/assets/0a8c0dd4-2eeb-4bca-ae61-12a544c16116)
+
+In this implementation:
+
+-   **`create_stuff_documents_chain`**: This function sets up a chain that combines document retrieval with answer generation.
+-   **System Prompt**: The AI is guided to use the context provided in the retrieved documents to formulate answers. This approach is crucial for providing relevant and contextually accurate responses.
+
+![Mistral Model Chain Screenshot](https://github.com/user-attachments/assets/0a8c0dd4-2eeb-4bca-ae61-12a544c16116)
 
 ----------
 
@@ -129,50 +167,68 @@ def chat_completion(question):
 
 ### Querying the Model:
 
-Once the RAG system is set up, you can easily query the model using the ⁠ chat_completion ⁠ function. Example usage:
+With the RAG (Retrieval-Augmented Generation) system set up, querying the model is straightforward. You can use the  `chat_completion`  function to get responses based on user input. Here’s an example:
 ```
 question = "What are the key principles of quantum mechanics?"
 response = chat_completion(question)
 print(response)
-
 ```
-![image](https://github.com/user-attachments/assets/d24c813c-70f5-46c5-89b7-c34c7aec2cd8)
 
-This will retrieve the most relevant documents and generate a concise answer based on the Mistral AI model.
+This snippet sends a query to the model, which will retrieve relevant documents and generate a concise answer based on the Mistral AI model’s capabilities.
+
+![Querying the Model Screenshot](https://github.com/user-attachments/assets/d24c813c-70f5-46c5-89b7-c34c7aec2cd8)
+
+This process exemplifies how Mistral can be used in real-world applications, providing users with accurate and relevant information derived from a vast document corpus.
 
 ### Adding Additional Configuration:
 
-You can further configure the LLM by adjusting parameters like ⁠ temperature ⁠ and ⁠ top_p ⁠ to control output randomness and diversity.
+To optimize the model’s performance, you can further configure the LLM by adjusting parameters such as  `temperature`and  `top_p`. These adjustments allow you to control the randomness and diversity of the generated outputs, tailoring the responses to your specific needs.
 
+-   **Experiment with Different Values**: Feel free to experiment with different values for  `temperature`  and  `top_p`  to find the best configuration for your use case. Higher values can lead to more creative responses, while lower values will generate more focused and predictable answers.
+    
+-   **Context Length**: If you anticipate longer responses, consider increasing the  `max_tokens`  parameter to ensure the AI has enough capacity to provide comprehensive answers.
+  
 ----------
 
 ## Troubleshooting
 
 ### Common Issues:
 
--   *Missing API Key*: Ensure your ⁠ .env ⁠ file contains a valid ⁠ MISTRAL_API_KEY ⁠. If not found, the system will raise an error:
-    
+While working with Mistral, you may encounter several common issues. Here’s how to address them:
+
+-   **Missing API Key**: If you forget to add your API key to the  `.env`  file, you will encounter an error when trying to run your application.
 ```
+ValueError: "MISTRAL_API_KEY not found in .env"
+```
+
+Ensure that your  `.env`  file is correctly set up and contains the necessary API key for authentication.
+
+-   **Document Retrieval Fails**: If the FAISS index is not created properly or the documents are not loaded as expected, check the following:
     
-⁠     ValueError: "MISTRAL_API_KEY not found in .env"
-     ⁠
-```    
--   *Document Retrieval Fails*: If the FAISS index is not created properly or documents aren't loaded:
-    
-    -   Verify the ⁠ document_path ⁠ is correct.
-![image](https://github.com/user-attachments/assets/6b542abc-3192-4193-8c97-ec6540a75550)
+    -   Verify that the  `document_path`  is correct and points to a valid directory containing your documents.
+        
+    -   Make sure that FAISS and the required Python packages are installed correctly. Use  `pip show`  to verify installations.
+        
 
-    -   Check if FAISS and required Python packages are installed correctly.
-<img width="989" alt="Screenshot 2024-10-11 at 10 19 24 PM" src="https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526">
+![Document Retrieval Fail Screenshot](https://github.com/user-attachments/assets/6b542abc-3192-4193-8c97-ec6540a75550)
 
--   *API Key Authentication Fails*: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage.
+![Package Installation Screenshot](https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526)
 
-![image](https://github.com/user-attachments/assets/1bcc1304-74b7-447d-850f-e0905dfa13a1)
+-   **API Key Authentication Fails**: If your API key is not working, double-check its validity by logging into the Mistral platform. Ensure that the key you’re using matches the one provided in your Mistral account settings.
 
+![API Key Authentication Fail Screenshot](https://github.com/user-attachments/assets/1bcc1304-74b7-447d-850f-e0905dfa13a1)
 
 ### Debugging:
 
--   *Logging Output*: Add print statements or logging within the ⁠ chat_completion ⁠ function to see real-time interactions between retrieval and generation.
--   *Token Limits*: Ensure that ⁠ max_tokens ⁠ is not set too low to avoid cutting off answers. Adjust accordingly based on the query length
+If you encounter issues, consider the following debugging strategies:
 
-![image](https://github.com/user-attachments/assets/daa27660-3488-4e7a-9842-fa35771f4652)
+-   **Logging Output**: Add print statements or logging within the  `chat_completion`  function to see real-time interactions between retrieval and generation. This will help you identify where the process might be failing.
+    
+-   **Token Limits**: Ensure that the  `max_tokens`  parameter is not set too low, as this can lead to incomplete responses. Adjust it based on the expected length of the answer. If you frequently encounter truncated responses, increasing this limit is advisable.
+    
+
+![Token Limit Adjustment Screenshot](https://github.com/user-attachments/assets/daa27660-3488-4e7a-9842-fa35771f4652)
+
+-   **Environment Verification**: Confirm that your Python environment is set up correctly and that all dependencies are installed as expected. Sometimes, conflicts in packages can lead to unexpected behavior.
+
+----------
