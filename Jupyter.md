@@ -131,6 +131,15 @@ COPY requirements.txt /app/requirements.txt
 - ```RUN echo "c.NotebookApp.log_level = 'DEBUG'"```: Appends the configuration to set the logging level to ```DEBUG``` in Jupyter Notebook
 - The file path ```/root/.jupyter/jupyter_notebook_config.py``` refers to the configuration file for Jupyter Notebook located in the ```.jupyter``` directory within the home directory of the root user ```(/root)```
 
+- Enhanced logging: Configuring Jupyter's logging level to ```DEBUG``` mode is useful for development. You can capture detailed logs of the Jupyter server’s activity, which can help in troubleshooting errors.
+
+- Logs are typically written to stdout and stderr in Docker, so you can view them using:
+
+```bash
+docker logs <container_id>
+```
+This is especially useful when debugging startup failures or issues related to the notebook execution
+
 # Implementation
 
 ### Jupyter implementation
