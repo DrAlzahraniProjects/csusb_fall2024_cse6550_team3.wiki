@@ -254,7 +254,7 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 
 
 
-- **Accessing jupyter notebook:** Open your web browser and navigate to http://localhost:6003.
+**Accessing jupyter notebook:** Open your web browser and navigate to http://localhost:6003.
 
 
 ##
