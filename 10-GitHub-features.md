@@ -103,6 +103,7 @@ You can also use the GitHub Codespaces extension in the Visual Studio Code (VS C
 
 
 ## 2. Pages
+
 Role : Host project website
 
 GitHub Pages allows you to host static websites directly from your GitHub repositories. This means you can showcase your projects, create documentation or build personal websites without needing a separate hosting service.
