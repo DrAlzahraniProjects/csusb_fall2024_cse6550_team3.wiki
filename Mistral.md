@@ -47,6 +47,8 @@ Replace  `<your-mistral-api-key>`  with your actual Mistral API key. Storing sen
 
 ![image](https://github.com/user-attachments/assets/6f6ed98f-5aad-43e9-afc2-2abf0582ab83)
 
+*Figure 1: API Key Setup - This figure illustrates the process of adding your Mistral API key to a .env file. This ensures secure access to the Mistral API in your application.*
+
 This API key will be used to authenticate requests made to the Mistral API, allowing your application to access its text generation capabilities securely.
 
 ----------
@@ -82,7 +84,11 @@ In this code:
 
 ![image](https://github.com/user-attachments/assets/ed2c4a12-0e36-4b90-81b5-a1646a58a9f9)
 
+*Figure 2: Document Loading Process - This figure depicts the process of loading documents from a specified directory. The documents are prepared for subsequent processing to create a vector store.*
+
 ![image](https://github.com/user-attachments/assets/5a13ca7f-1a82-4f1d-8c75-7c2602449e58)
+
+*Figure 3: FAISS Vector Store Setup - This figure illustrates the creation of a FAISS vector store from loaded documents. The vector store is essential for fast document retrieval based on semantic similarity.*
 
 ### Mistral API Configuration:
 
@@ -114,6 +120,8 @@ In this code:
 
 ![image](https://github.com/user-attachments/assets/3c2c872e-29a1-4e74-9407-2c7f314f1d0c)
 
+*Figure 4: Mistral API Configuration - This figure shows how to configure the Mistral AI model, including setting the API key and various model parameters that influence the text generation process.*
+
 ## Implementation
 
 ### Document Retrieval Chain:
@@ -132,6 +140,10 @@ retriever = get_hybrid_retriever(
 Here,  `k`  specifies the number of relevant documents to retrieve from the vector store, allowing for flexibility in the volume of information provided to the Mistral model. This setup ensures that the AI has access to the most pertinent information, enhancing the quality of its responses.
 
 ![image](https://github.com/user-attachments/assets/361886fb-9c32-430e-b795-3c8f404fe94f)
+
+*Figure 5: Hybrid Retriever Setup - This figure demonstrates the setup of a hybrid retriever that combines document retrieval from the FAISS vector store and user input for enhanced information retrieval.*
+
+
 
 ### Mistral Model Chain:
 
@@ -160,6 +172,8 @@ In this implementation:
 -   **System Prompt**: The AI is guided to use the context provided in the retrieved documents to formulate answers. This approach is crucial for providing relevant and contextually accurate responses.
 
 ![image](https://github.com/user-attachments/assets/2f2837b3-d30b-4ded-8bf1-10a9a5445376)
+
+*Figure 6: Mistral Model Chain Setup - This figure illustrates the setup of the model chain that integrates document retrieval with the Mistral AI to generate accurate answers based on user queries.*
 
 ----------
 
@@ -211,11 +225,16 @@ Ensure that your  `.env`  file is correctly set up and contains the necessary AP
 
 ![image](https://github.com/user-attachments/assets/6169c1e2-c768-4152-b1b5-9857d15b1d10)
 
+*Figure 7: Document Retrieval Error - This figure illustrates potential errors in the document retrieval process, highlighting common issues and solutions.*
+
 ![Package Installation Screenshot](https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526)
 
+*Figure 8: This image shows the requirements.txt file. *
 -   **API Key Authentication Fails**: If your API key is not working, double-check its validity by logging into the Mistral platform. Ensure that the key you’re using matches the one provided in your Mistral account settings.
 
 ![API Key Authentication Fail Screenshot](https://github.com/user-attachments/assets/1bcc1304-74b7-447d-850f-e0905dfa13a1)
+
+*Figure 9: API Key Authentication Fail - This figure shows an authentication failure due to an invalid API key, stressing the need for accurate credentials.*
 
 ### Debugging:
 
@@ -227,6 +246,8 @@ If you encounter issues, consider the following debugging strategies:
     
 
 ![Token Limit Adjustment Screenshot](https://github.com/user-attachments/assets/daa27660-3488-4e7a-9842-fa35771f4652)
+
+*Figure 10: Token Limit Adjustment - This figure highlights how to adjust the max_tokens parameter to prevent truncated responses, ensuring that the AI generates complete answers.*
 
 -   **Environment Verification**: Confirm that your Python environment is set up correctly and that all dependencies are installed as expected. Sometimes, conflicts in packages can lead to unexpected behavior.
 
