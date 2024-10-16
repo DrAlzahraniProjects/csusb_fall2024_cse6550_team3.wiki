@@ -250,7 +250,8 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 - The command is used to create and start a container from the ```team3-app``` docker image
 
 
-![image](https://github.com/user-attachments/assets/aa7cbae7-7101-40fd-8676-fe0bb79ae433)
+![image](https://github.com/user-attachments/assets/0caa6e40-98de-43ee-aab8-839b0bdbffa9)
+
 
 
 - **Accessing jupyter notebook:** Open your web browser and navigate to http://localhost:6003.
