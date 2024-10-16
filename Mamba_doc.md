@@ -148,6 +148,8 @@ python app.py
 ```
 ![image](https://github.com/user-attachments/assets/36681681-f285-4892-a8fc-b1ba81f885bd)
 
+*Figure 7: Simplified command execution due to PATH modification, making Python accessible globally within the container.*
+
 This small change significantly improves usability and reduces the chance of errors when running commands inside the container.
 
 # Implementation
