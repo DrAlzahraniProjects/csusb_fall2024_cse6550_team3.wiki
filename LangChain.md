@@ -99,7 +99,7 @@ python
 import langchain
 print(langchain.__version__)
 ```
-### 3.Installation on macOS:
+### 3. Installation on macOS:
 
 1. **Install Python (if not installed)**
 
@@ -138,7 +138,7 @@ python3
 import langchain
 print(langchain.__version__)
 ```
-### Installation on Linux (Ubuntu/Debian)
+### 4. Installation on Linux (Ubuntu/Debian)
 
 1. **Update Your Package List**
 
