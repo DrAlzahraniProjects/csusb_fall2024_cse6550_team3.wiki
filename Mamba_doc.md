@@ -14,7 +14,8 @@ The Dockerfile begins by specifying the base image, which acts as the foundation
 FROM python:3.11-slim
 ```
 ![image](https://github.com/user-attachments/assets/189b3dc7-90bb-44b9-9d2e-2c17ce27be68)
-*Image 1: Command to use python:3.11-slim as base image*
+
+*Figure 1: Base image selection using python:3.10-slim in the Dockerfile.*
 
 Why Choose Python 3.11-Slim?
 Using the slim variant of Python as a base image is an excellent choice for production-ready Docker containers. Here's why:
@@ -36,6 +37,8 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 ```
 ![image](https://github.com/user-attachments/assets/cb518795-57e0-4f97-a3f3-068b725dac15)
+
+*Figure 2: Installation of system dependencies using apt-get in the Dockerfile.*
 
 Explanation:
 apt-get update: This command updates the package list for the apt-get package manager, ensuring that the latest versions of packages are available.
@@ -70,7 +73,7 @@ RUN arch=$(uname -m) && \
     rm miniforge.sh
  ```
 ![image](https://github.com/user-attachments/assets/db8207fc-cd87-4795-95d0-8bf34b1bc076)
-
+*Image 3: 
 Explanation:
 Architecture Detection: The script dynamically checks the architecture of the system using the uname -m command. It then uses conditional logic to download the correct version of Mambaforge, depending on whether the system is x86_64 (64-bit architecture for Intel/AMD CPUs) or aarch64 (64-bit ARM architecture, often found in Raspberry Pi or some cloud servers).
 
