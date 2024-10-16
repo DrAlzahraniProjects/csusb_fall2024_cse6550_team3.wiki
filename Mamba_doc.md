@@ -73,7 +73,8 @@ RUN arch=$(uname -m) && \
     rm miniforge.sh
  ```
 ![image](https://github.com/user-attachments/assets/db8207fc-cd87-4795-95d0-8bf34b1bc076)
-*Image 3: 
+*Figure 3: Dynamic installation of Mambaforge based on system architecture (x86_64 or aarch64) in the Dockerfile.*
+
 Explanation:
 Architecture Detection: The script dynamically checks the architecture of the system using the uname -m command. It then uses conditional logic to download the correct version of Mambaforge, depending on whether the system is x86_64 (64-bit architecture for Intel/AMD CPUs) or aarch64 (64-bit ARM architecture, often found in Raspberry Pi or some cloud servers).
 
