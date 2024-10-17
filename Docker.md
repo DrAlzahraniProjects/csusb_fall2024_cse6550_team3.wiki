@@ -457,7 +457,7 @@ docker inspect <container_id>
 
 ![image](https://github.com/user-attachments/assets/9e78e050-ce00-4c47-9fc8-117523eb522b)
 
-* Figure 14: Docker inspections for running container
+* Figure 14: Docker inspections for running container*
 
 This command provides a detailed JSON output of the container’s configuration and status, helping you pinpoint the issue.
 
