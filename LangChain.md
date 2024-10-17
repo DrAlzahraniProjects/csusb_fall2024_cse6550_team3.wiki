@@ -63,8 +63,6 @@
 
 
 
-
-
 ### 2. Installation on Windows:
 
 1. **Install pip (Python’s package installer)**
@@ -180,15 +178,6 @@ import langchain
 print(langchain.__version__)
 ```
 
-
-
-
-
-
-
-
-
-
 # Configuration
 
 * After installation, you need to set up your environment for Langchain.
@@ -205,12 +194,33 @@ from langchain_mistralai import ChatMistralAI
 ![LC 1](https://github.com/user-attachments/assets/1186b5d8-c202-44fc-a00f-c4b78439d5c8)
 
 
+
+* ```import os``` : The ```os``` module in Python provides functions for interacting with the operating system. It allows you to work with directories, files, environment variables, and other OS-level operations.
+
+* ```from roman import toRoman``` : This import is used to convert integers to Roman numerals. The ```roman``` package in Python is typically used for converting between Roman numerals and integers.
+
+* ```from langchain.chains.retrieval import create_retrieval_chain``` :  This import is from the Langchain framework, which is designed for chaining together different components (LLMs, APIs, etc.) for tasks like document retrieval. The ```create_retrieval_chain``` method is used to build chains that retrieve relevant documents based on a query.
+
+* ```from langchain.chains.combine_documents import create_stuff_documents_chain``` : This is another Langchain component that helps in combining documents retrieved in response to a query. The ```create_stuff_documents_chain``` function allows you to aggregate multiple documents (usually from a retrieval chain) into one response.
+
+* ```from langchain_core.prompts import ChatPromptTemplate``` : The ```ChatPromptTemplate``` is a utility from Langchain that simplifies the creation of chat-based prompts for large language models. It allows you to structure and format input for AI-driven chat models.
+
+* ```from langchain_mistralai import ChatMistralAI``` : ```ChatMistralAI``` is likely a module for integrating Mistral AI into Langchain, enabling the use of the Mistral language model for chat or other LLM tasks. Mistral AI is a company that develops advanced language models similar to GPT models from OpenAI.
+
+
 ## Loading and setting up the environment
 
 * This loads environment variables (like API keys) from a .env file using python-dotenv. The override=True ensures that the loaded variables will replace any existing variables
 
 ![LC 2](https://github.com/user-attachments/assets/957c9be3-6fa1-419f-a9b8-151e8eafdc0b)
 
+* ```from dotenv import load_dotenv``` : This line imports the ```load_dotenv``` function from the ```dotenv``` module, which is part of the python-dotenv library. The load_dotenv function reads key-value pairs from a .env file and loads them as environment variables into your application.
+
+* ```dotenv``` : This package allows you to define environment variables in a ```.env``` file, which you can then easily load into your Python code.
+
+* ```load_dotenv(override=True)``` : The ```load_dotenv()``` function loads environment variables from a ```.env``` file into the system environment. These variables can then be accessed in your Python code using os.getenv().
+
+* ```override=True``` : This argument tells ```load_dotenv()``` to override any existing environment variables with values from the .env file, even if those variables are already set in the system environment.
 
 
 ##  Loading Documents and Creating the FAISS Vector Store
@@ -221,6 +231,16 @@ from langchain_mistralai import ChatMistralAI
 
 
 ![LC 3](https://github.com/user-attachments/assets/eaebf18a-7a82-471d-9bc5-64cb86d4c0dc)
+
+* ```document_path = "data/textbook"``` :  The ```document_path`` is a directory (folder) that contains the documents (such as PDFs, text files, or other formats) that you want to process. In this case, it points to a folder called ```textbook``` inside the ```data``` directory.
+
+* ```documents = load_documents_from_directory(document_path)```:  This line loads all documents from the specified directory into memory using the function ```load_documents_from_directory.```
+
+* ```faiss_store = load_or_create_faiss_vector_store(documents, "pdf_collection", "faiss_indexes")``` : This line either creates a new FAISS vector store or loads an existing one, depending on whether it already exists. A vector store is a data structure used to store vector representations (embeddings) of documents or text for similarity-based retrieval.
+
+* ```retriever = get_hybrid_retriever(documents=documents, vector_store=faiss_store, k=15)``` : This line creates a hybrid retriever, which combines different retrieval methods (e.g., keyword-based search and vector similarity search) to find relevant documents. The retriever will return the top k most relevant documents for a given query.
+
+
 
 ## Loading the LLM (Mistral AI)
 
