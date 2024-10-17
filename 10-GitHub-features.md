@@ -94,7 +94,7 @@ You can also use the GitHub Codespaces extension in the Visual Studio Code (VS C
 * It integrates directly into  Visual Studio Code editor.
 * Appears as an extension or plugin.
 * Always reviews and tests the suggested code.
-* used for collaboration between teams.
+* Used for collaboration between teams.
 * Codespaces works smoothly with Visual Studio Code, acting like an extension. This means developers can use the same shortcuts, tools, and setup they’re used to, making it easy to get started.
 * Codespaces can analyze your code and the environment where it's running. This helps keep things consistent and makes it quicker to find and fix issues.
 * It’s easy for developers to work together in Codespaces. You can share your workspace, get feedback on your code in real-time, and test out suggestions, which makes teamwork more straightforward.
