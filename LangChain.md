@@ -82,6 +82,10 @@ python get-pip.py
 ```bash
 pip install langchain
 ```
+
+![CB 1](https://github.com/user-attachments/assets/20d6dbad-7a6c-4b47-8e38-52f319bf6bfe)
+Fig :1 Installation of langchain 
+
 * Alternatively, if you are using conda as a package manager, you can run:
 ```bash
 conda install -c conda-forge langchain
@@ -97,6 +101,34 @@ python
 import langchain
 print(langchain.__version__)
 ```
+4. **Install additional dependencies using pip**
+
+```bash
+faiss-cpu
+huggingface_hub
+langchain
+langchain-community
+langchain-huggingface
+langchain-mistralai
+pypdf
+python-dotenv
+roman
+streamlit
+sentence-transformers
+tiktoken
+```
+![CB 5](https://github.com/user-attachments/assets/6e4eb92d-ec35-4112-8cc4-46f44f988522)
+
+Fig :2 Installation of langchain-community
+
+![CB 6](https://github.com/user-attachments/assets/d4624c0a-f02c-49d8-85c0-db3c0f84b8f9)
+
+Fig :3 Installation of langchain-huggingface
+
+![CB 7](https://github.com/user-attachments/assets/c4c8ac9d-3fb0-4e03-9b7d-31199016d417)
+
+Fig :4 Installation of langchain-mistralai
+
 ### 3. Installation on macOS:
 
 1. **Install Python (if not installed)**
@@ -191,8 +223,9 @@ from langchain.chains.combine_documents import create_stuff_documents_chain
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_mistralai import ChatMistralAI
 ```
-![LC 1](https://github.com/user-attachments/assets/1186b5d8-c202-44fc-a00f-c4b78439d5c8)
+![CB 14](https://github.com/user-attachments/assets/51a37d36-c597-44cb-a04a-e773b0bffa71)
 
+Fig :5 Importing the labraries
 
 
 * ```import os``` : The ```os``` module in Python provides functions for interacting with the operating system. It allows you to work with directories, files, environment variables, and other OS-level operations.
@@ -212,7 +245,9 @@ from langchain_mistralai import ChatMistralAI
 
 * This loads environment variables (like API keys) from a .env file using python-dotenv. The override=True ensures that the loaded variables will replace any existing variables
 
-![LC 2](https://github.com/user-attachments/assets/957c9be3-6fa1-419f-a9b8-151e8eafdc0b)
+![CB 15](https://github.com/user-attachments/assets/cdfb9708-ad4b-4359-9172-5a2db7cb317c)
+
+Fig :6 Import and load environment variables
 
 * ```from dotenv import load_dotenv``` : This line imports the ```load_dotenv``` function from the ```dotenv``` module, which is part of the python-dotenv library. The load_dotenv function reads key-value pairs from a .env file and loads them as environment variables into your application.
 
@@ -229,10 +264,12 @@ from langchain_mistralai import ChatMistralAI
 * The FAISS vector store is created (or loaded if it already exists) to store document embeddings, which allow for efficient similarity searches.
 * A hybrid retriever is set up to query these documents. The retriever searches the documents using the FAISS vector store and returns the top 15 documents most relevant to the query.
 
+![CB 16](https://github.com/user-attachments/assets/62ee8704-06f2-462c-884a-f0d88300c977)
 
-![LC 3](https://github.com/user-attachments/assets/eaebf18a-7a82-471d-9bc5-64cb86d4c0dc)
+Fig :7 Load documents and the embeddings from the FAISS vector store
 
-* ```document_path = "data/textbook"``` :  The ```document_path`` is a directory (folder) that contains the documents (such as PDFs, text files, or other formats) that you want to process. In this case, it points to a folder called ```textbook``` inside the ```data``` directory.
+* ```document_path = "data/textbook"``` :  The ```document_path`` is a directory (folder) that contains the documents (such as PDFs, text files, or other formats) that you want to process. In this case, it points to a folder called ```tex
+tbook``` inside the ```data``` directory.
 
 * ```documents = load_documents_from_directory(document_path)```:  This line loads all documents from the specified directory into memory using the function ```load_documents_from_directory.```
 
@@ -249,7 +286,11 @@ from langchain_mistralai import ChatMistralAI
 * max_tokens=256 (limit on the number of tokens generated),
 * top_p=0.4 (controls diversity).
 
-![LC 4](https://github.com/user-attachments/assets/da1daddb-0323-452b-8d66-a2e9286e3769)
+![CB 17](https://github.com/user-attachments/assets/be244c52-7b1e-4b4d-87fb-e9663cbd4009)
+
+Fig :8 Get Mistral API Key from the environment variables
+
+
 
 * ```api_key = os.getenv("MISTRAL_API_KEY")``` : This line retrieves the value of the environment variable ```MISTRAL_API_KEY``` using the ```os.getenv()``` function from the os module.The environment variable ```MISTRAL_API_KEY``` is expected to store the API key required to authenticate and interact with the Mistral AI service.
 
@@ -277,7 +318,9 @@ A low value like ```0.4``` makes the model focus on the most likely outputs, ens
 
 * This prompt tells the language model what its role is and how to respond using the retrieved documents. The placeholder {context} will be filled with the context from the retriever.
 
-![LC 5](https://github.com/user-attachments/assets/ae7164e3-3ecf-4e2c-a8e3-89d6f733508b)
+![CB 18](https://github.com/user-attachments/assets/120fed4c-b421-4e10-bb17-333b42f2ce24)
+
+Fig :9 System Prompt Template
 
 * ```system_prompt = """``` : This line starts the definition of a multi-line string (in Python, triple quotes ```"""``` allow you to define a string that spans multiple lines).
 This string will serve as the system prompt, i.e., the instruction set provided to the model, outlining how it should behave when answering questions.
@@ -302,7 +345,9 @@ Instead of generating a potentially incorrect or misleading answer, the model is
 
 * This combines the system prompt with a human input prompt. The {input} placeholder will be replaced with the actual user query during execution.
 
-![LC 6](https://github.com/user-attachments/assets/6e258c9b-9e02-421c-8c71-5b719a8cf2b4)
+![CB 19](https://github.com/user-attachments/assets/ec7f1c9c-42fe-425a-87de-89107cb54db8)
+
+Fig :10 Create the Prompt Template
 
 * ```prompt = ChatPromptTemplate.from_messages([...])``` : This line creates a chat prompt template by using the ```from_messages()``` method of the ```ChatPromptTemplate``` class.
 The ```from_messages()``` method takes in a list of messages (both system and human) that will guide the interaction between the model and the user. These messages are then used to create the final prompt structure.
@@ -323,7 +368,9 @@ The second element, ```"{input}"```, is a placeholder that represents the actual
 * Formats page numbers as Roman numerals if they are negative.
 * Constructs hyperlinks to the source documents.
 
-![LC 8](https://github.com/user-attachments/assets/9b291f5b-cbe3-416d-a0f4-7c2f92c9ced2)
+![CB 20](https://github.com/user-attachments/assets/e58b9814-be26-4f58-9e76-787af9fa621a)
+
+Fig :11 Function to Extract Answer and Source Information
 
 * ```def get_answer_with_source(response)``` : This defines a function that takes one argument, ```response```, which is a dictionary containing the answer and context (likely from the output of a Retrieval-Augmented Generation chain).
 
@@ -410,7 +457,9 @@ def chat_completion(question):
     return final_answer
 ```
 
-![LC 9](https://github.com/user-attachments/assets/9cf81187-30d9-4fe2-9155-9b9556cb2381)
+![CB 21](https://github.com/user-attachments/assets/54b8ea20-e7a5-4d25-add1-f12326130a75)
+
+Fig :12 Generation of Response to a Question
 
 * ```def chat_completion(question)``` : Defines a function called ```chat_completion``` that accepts a single argument, ```question```. This argument represents the user's question.
 
