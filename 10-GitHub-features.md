@@ -69,10 +69,10 @@ GitHub Codespaces is a cloud-based development environment that allows you to co
 4. Wait for the codespace to be created.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441866-1a56b296-4d5f-4c12-b0cd-15d98700080d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODY2LTFhNTZiMjk2LTRkNWYtNGMxMi1iMGNkLTE1ZDk4NzAwMDgwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNjM5ZGE2NGFlOTM2NWVlMTViZTUzNGJjNjlmNzBiMjc4MDQ3MjkzNGMwZTQwZWNlYTg2MThmNjMwZjI0OGY4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rQtLEiPJuzCKa6IjfbOKAt9SINL3DkaDbUJch8Dj4q4)
-<p align="center">Image 4: Codespace</p
+<p align="center">Image 4: Codespace</p</br>
 
 
-###  1.2   Codespace usages
+###  1.2 Codespace usages
 
 
 1. Running Applications 
