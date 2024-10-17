@@ -20,7 +20,7 @@ To deploy Milvus using Docker Compose, start by downloading the docker-compose.y
 curl -L -o docker-compose.yml https://github.com/milvus-io/milvus/releases/download/v2.4.12/milvus-standalone-docker-compose.yml
 
 ```
-![image](https://github.com/user-attachments/assets/31bf846b-be99-4c75-bfba-27d1a713d3eb)
+![00000001](https://github.com/user-attachments/assets/a7c0b5ff-83e0-4b9c-8478-6e1032bb0fff)
 
 ### Step 2: Start Milvus Using Docker Compose
 
@@ -32,7 +32,7 @@ Once the docker-compose.yml file is downloaded, use Docker Compose to start Milv
 docker-compose up -d
 
 ```
-![image](https://github.com/user-attachments/assets/b6a5b412-6906-4b5a-adfc-8b8c9a47cb88)
+![000000002](https://github.com/user-attachments/assets/6cada8ee-142d-4182-9194-457de2108855)
 
 ### Step 3: Verify Milvus Services
 Verify that Milvus, etcd, and MinIO containers are running by checking the Docker services with the following command:
@@ -40,7 +40,7 @@ Verify that Milvus, etcd, and MinIO containers are running by checking the Docke
 ```bash
 docker ps
 ```
-![image](https://github.com/user-attachments/assets/7c757999-a8f3-45af-95cd-8e6320de14df)
+![000000003](https://github.com/user-attachments/assets/629fa9ae-c0f5-446f-895e-7fefc08edae9)
 
 ### Step 4: Visual Confirmation via Docker Desktop
 Open Docker Desktop to visually confirm that all Milvus-related containers are running.
@@ -69,7 +69,7 @@ export MILVUS_CACHE_CAPACITY=16GB
 docker-compose down
 docker-compose up -d
 ```
-![image](https://github.com/user-attachments/assets/4f226a1a-d855-4c9b-a797-f47fb3753296)
+![000000004](https://github.com/user-attachments/assets/2524fb3d-9955-447e-8336-209e7a3ac438)
 
 
 ## Implementation
