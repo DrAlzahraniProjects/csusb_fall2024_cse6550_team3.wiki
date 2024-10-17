@@ -452,10 +452,99 @@ Return a formatted string that contains both the answer and the sources.
 
 # Troubleshooting
 
-* API Key Errors: Ensure your API keys are correct and that you have sufficient permissions for the services.
-* Dependency Conflicts: Use a virtual environment (e.g., venv or conda) to avoid package conflicts.
-* Memory Issues: If your chatbot doesn’t remember context, check the memory implementation.
-* FAISS Errors: Ensure the FAISS index path is correctly set and that you’ve indexed your documents.
+### 1. Environment Variables Not Loaded Correctly
+
+* One possible issue could be with loading the Mistral API key from the ```.env``` file.
+
+**Potential Problem:**
+
+ * MISTRAL_API_KEY not loaded:
+
+  If the .env file is not properly loaded, the os.getenv("MISTRAL_API_KEY") call will return None, causing the function to raise a ValueError with the 
+  message: "MISTRAL_API_KEY not found in .env".  
+   
+ * Troubleshooting Steps:
+
+  Ensure .env file exists: Make sure that the .env file exists and contains the correct API key, i.e., MISTRAL_API_KEY=<your-api-key>.
+
+  Path issue: Confirm that the .env file is in the correct directory and that the script is executing in the correct working directory.
+
+  Check permissions: Ensure the script has permission to read the .env file.
+
+  Recheck loading: Try printing the API key for debugging
+ 
+```bash
+print(f"Loaded API key: {os.getenv('MISTRAL_API_KEY')}")
+```
+### 2. Document Loading Issues
+
+* The document loading and embedding step might fail if there are issues with file paths or formats.
+
+**Potential Problem:**
+
+  * Document path is invalid:
+
+  The document_path = "data/textbook" might be incorrect or inaccessible.
+
+  * Troubleshooting Steps:
+
+  Path check: Verify that the directory data/textbook exists and is accessible from the script's location.
+
+  File format: Ensure the files in the data/textbook directory are in a supported format for loading and embedding.
+
+```bash
+import os
+print(os.listdir(document_path))
+```
+
+### 3. FAISS Vector Store Loading Errors
+
+* If there’s an issue with loading or creating the FAISS vector store, it may cause the retrieval process to fail.
+
+**Potential Problem:**
+
+  * FAISS Index loading error:  
+
+  The function load_or_create_faiss_vector_store() could fail if it cannot locate or create the FAISS index.
+ 
+  * Troubleshooting Steps:
+
+  Check FAISS Installation: Ensure FAISS is installed correctly on your system.
+
+  Print debug information: Add print statements to verify that the FAISS index is being loaded or created properly.
+
+### 4. Incorrect Retrieval Configuration
+
+* The get_hybrid_retriever function might be misconfigured, causing poor document retrieval.
+
+**Potential Problem:**
+
+  * Retriever misconfiguration:
+
+  If the number of k results (here 15) is too large or too small, or the retriever is not configured correctly, the retrieval process might fail or 
+  return irrelevant results.
+
+  * Troubleshooting Steps:
+
+  Test different values for k: Start with smaller or larger values for k to see if retrieval improves.
+
+  Check retrieval behavior: Print out the documents retrieved by the retriever:
+
+```bash
+retrieved_docs = retriever.get_relevant_documents(question)
+print(f"Retrieved {len(retrieved_docs)} documents for the question.")
+```
+### 5. Prompt and Model Issues
+
+* There could be issues with how the prompt is structured or how the model is being invoked.
+
+### 6. Error in Response Handling and Source Extraction
+
+* The function ```get_answer_with_source()``` may not handle the response correctly, particularly if the context is missing or misformatted.
+
+### 7. General Error Logging
+
+* To capture any unexpected errors that may occur in the workflow, you can add a try-except block around critical sections.
 
 
 
