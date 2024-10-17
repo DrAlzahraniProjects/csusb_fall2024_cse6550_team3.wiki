@@ -180,7 +180,7 @@ Log inspection and direct interaction with the container can be performed to dia
 ```bash
 docker logs milvus-standalone
 ```
-![image](https://github.com/user-attachments/assets/9dffa7ef-6b53-498d-ae07-e2ad680c7250)
+![000000005](https://github.com/user-attachments/assets/5108307e-2333-4991-916a-12314dab8bff)
 
 ### Step 2: Restarting Milvus Services
 If you encounter issues with the Milvus service, restart the container using the following commands:
@@ -193,6 +193,8 @@ Alternatively, if using Docker Compose:
 ```
 docker-compose restart
 ```
-![image](https://github.com/user-attachments/assets/63b4be27-fac3-48fc-9ff7-08994707a777)
+![000000006](https://github.com/user-attachments/assets/ddb645f7-21db-4763-8143-2e83ccf3c645)
+![000000006 5](https://github.com/user-attachments/assets/5ee85043-2e1f-4544-86d0-8778be7e942e)
+
 
 For further troubleshooting, refer to our project’s development guidelines or the [Milvus official troubleshooting guide](https://milvus.io/docs/troubleshooting.md#Troubleshooting).
