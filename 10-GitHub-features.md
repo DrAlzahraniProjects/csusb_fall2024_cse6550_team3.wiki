@@ -72,7 +72,7 @@ GitHub Codespaces is a cloud-based development environment that allows you to co
 <p align="center">Image 4: Codespace</p
 
 
-###  1.2 Codespace usages
+###  1.2   Codespace usages
 
 
 1. Running Applications 
