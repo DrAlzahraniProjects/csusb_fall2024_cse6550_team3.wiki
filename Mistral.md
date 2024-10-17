@@ -233,11 +233,11 @@ Ensure that your  `.env`  file is correctly set up and contains the necessary AP
 
 ![image](https://github.com/user-attachments/assets/6169c1e2-c768-4152-b1b5-9857d15b1d10)
 
-*Figure 7: Document Retrieval Error - This figure illustrates potential errors in the document retrieval process, highlighting common issues and solutions.*
+*Figure 7: Highlighted line shows the document path.*
 
 ![Package Installation Screenshot](https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526)
 
-*Figure 8: This image shows the requirements.txt file. *
+*Figure 8: This image shows the requirements.txt file.*
 -   **API Key Authentication Fails**: If your API key is not working, double-check its validity by logging into the Mistral platform. Ensure that the key you’re using matches the one provided in your Mistral account settings.
 
 ![API Key Authentication Fail Screenshot](https://github.com/user-attachments/assets/1bcc1304-74b7-447d-850f-e0905dfa13a1)
