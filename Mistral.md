@@ -227,13 +227,13 @@ Ensure that your  `.env`  file is correctly set up and contains the necessary AP
 -   **Document Retrieval Fails**: If the FAISS index is not created properly or the documents are not loaded as expected, check the following:
     
     -   Verify that the  `document_path`  is correct and points to a valid directory containing your documents.
-        
-    -   Make sure that FAISS and the required Python packages are installed correctly. Use  `pip show`  to verify installations.
-        
+                
 
 ![image](https://github.com/user-attachments/assets/6169c1e2-c768-4152-b1b5-9857d15b1d10)
 
 *Figure 7: Highlighted line shows the document path.*
+
+   -   Make sure that FAISS and the required Python packages are installed correctly. Use  `pip show`  to verify installations.
 
 ![Package Installation Screenshot](https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526)
 
