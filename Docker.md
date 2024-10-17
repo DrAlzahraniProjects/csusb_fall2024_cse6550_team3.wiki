@@ -449,7 +449,7 @@ docker logs <container_id>
 ```
 ![image](https://github.com/user-attachments/assets/5f93976d-1dac-4d8d-bff3-6a2b636421ee)
 
-* Figure 13: Output of logs in the Docker app*
+*Figure 13: Output of logs in the Docker app*
 If the logs indicate a misconfiguration or an issue with dependencies, address those errors accordingly. You can also inspect the container for further diagnostics:
 ```
 docker inspect <container_id>
@@ -457,7 +457,7 @@ docker inspect <container_id>
 
 ![image](https://github.com/user-attachments/assets/9e78e050-ce00-4c47-9fc8-117523eb522b)
 
-* Figure 14: Docker inspections for running container*
+*Figure 14: Docker inspections for running container*
 
 This command provides a detailed JSON output of the container’s configuration and status, helping you pinpoint the issue.
 
