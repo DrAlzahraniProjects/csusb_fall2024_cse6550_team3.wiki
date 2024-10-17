@@ -1,4 +1,4 @@
-# **About Scout**
+
 Docker scout is a solution for proactively enhancing your software supply chain security. By analyzing your images, docker scout compiles an inventory of components, also known as a software bill of materials (SBOM). The SBOM is matched against a continuously updated vulnerability database to pinpoint security weaknesses.
 
 # Installation
@@ -39,6 +39,21 @@ Step 4: Check updates using `docker pull docker/scout`
 You can set the `DOCKER_SCOUT_OFFLINE` variable to true to run Docker Scout in offline mode. 
 
 See the [reference documentation](https://docs.docker.com/scout) to learn about Docker Scout including Docker Desktop and Docker Hub integrations.
+
+# Implementation
+1. Set up Docker Scout: 
+Install Docker Desktop: Ensure you have the latest version of Docker Desktop installed on your system. 
+Login to Docker Hub: Log in to your Docker Hub account using docker login command. 
+2. Enroll your organization: 
+Run the enrollment command: In your terminal, execute docker scout `enroll <YOUR_ORG_NAME>` to register your organization with Docker Scout. 
+3. Enable Scout for your repository: 
+Use the repo enable command: Run docker scout repo `enable --org <YOUR_ORG_NAME> <REPOSITORY_NAME>` to enable Docker Scout analysis for your specified repository. 
+4. Build your Docker image with provenance: 
+Add build flags: When building your Docker image, include the `--provenance=true and --sbom=true` flags to generate provenance information and a Software Bill of Materials (SBOM).
+Example: docker build --provenance=true --sbom=true -t <YOUR_ORG_NAME>/your-image:latest . 
+5. Analyze your image with Docker Scout: 
+Run the docker scout command: Once your image is built, use the docker scout cves command to analyze the image for vulnerabilities.
+Example: docker scout cves --only-package <package-name> to focus on vulnerabilities within a specific package.
 
 **Environment Variables**
 
