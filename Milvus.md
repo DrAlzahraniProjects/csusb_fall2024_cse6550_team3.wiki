@@ -44,7 +44,8 @@ docker ps
 
 ### Step 4: Visual Confirmation via Docker Desktop
 Open Docker Desktop to visually confirm that all Milvus-related containers are running.
-![image](https://github.com/user-attachments/assets/466b96b1-8494-464b-b5da-b27b90decae2)
+![NOW](https://github.com/user-attachments/assets/6123afa4-965c-4b3e-b6e4-6b34c46e1524)
+
 
 ## Configuration
 
@@ -60,7 +61,8 @@ Modify the environment variables in the docker-compose.yml file as follows:
 # Example environment variable to set cache capacity
 export MILVUS_CACHE_CAPACITY=16GB
 ```
-![ss on cofig -1 ](https://github.com/user-attachments/assets/d9f93f7a-81cd-4adf-a428-ebead0e7b5f8)
+![MILVUS NOW -](https://github.com/user-attachments/assets/28d778b8-a5c7-4a0c-8653-5f411350bcf7)
+
 
 ### Step 2: Make sure you remove the existing container and try restarting the Milvus container:
 ```
@@ -115,7 +117,8 @@ collection.insert([ids, vectors])
 print("Data inserted successfully into Milvus.")
 
 ```
-![image](https://github.com/user-attachments/assets/6b534aef-27d2-437b-ba99-5a1c4d819fe8)
+![0001](https://github.com/user-attachments/assets/6fd49f58-7b23-4dd6-9bb1-22a23b006b8c)
+
 
 ## Usage
 
@@ -161,7 +164,7 @@ for i, result in enumerate(results):
         print(f"  - ID: {match.id}, Distance: {match.distance}")
 
 ```
-![image](https://github.com/user-attachments/assets/d03ed7bd-2890-48ee-9cde-a0909b69394d)
+![image](https://github.com/user-attachments/assets/67f247f6-0337-4cc9-b319-f259845e1f2a)
 
 ## Troubleshooting
 
