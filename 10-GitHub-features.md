@@ -110,51 +110,8 @@ GitHub Pages allows you to host static websites directly from your GitHub reposi
 
 ### 2.1 Steps to host website in gitHub
 
-Step 1:  Create/ Sign into your GitHub account
 
-Step 2:  Create a new GitHub Repository
-
-* Go into your dashboard and find a “New Repository” button. Click on it to create a new repository and name it whatever you want and in description you can give some information about your repository.<br>
-
-![](https://private-user-images.githubusercontent.com/180589089/376441869-e3ee5757-4d44-433a-834f-0de6a7e3ede8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODY5LWUzZWU1NzU3LTRkNDQtNDMzYS04MzRmLTBkZTZhN2UzZWRlOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNzdiZTE2NWFhMzRhNjYzN2VjNjE3YjYyNzA2NWNiNGI4MmRiOGFhMDE2ZThjMmU0MDczNmZlOWY1ZDQwNDI3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.XVqFzwGTd_g5r3w_f3lKj1qVkROAxn4WNzK0urWfGws)
-<p align="center">Image 6: Hosting a website</p>
-
-Step 3: Now we have to clone this repo on our local system, so for that click on the code and copy the url of this repository.<br>
-
-Step 4: Now open git bash or any terminal in system, make sure that git is already installed and configured properly. Now write the command for cloning the repository this will create a folder on your local system with the same name as of your Github Repository.
-
-```bash
-git clone "url of repo that you have copied"
-```
-* Now go inside this folder, here you have to create your webpage or a whole website, lets make a simple webpage here and host it on Github.
-
-* Make a index.html file and write “Hello World this is my first web page.” like this 
-
-```bash
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GFG</title>
-</head>
-<body>
-    <h1>Hello World this is my first web page.</h1>
-</body>
-</html>
-```
-
-Step 5: Now run some basic commands and push this file to Github.
-
-```bash
-git add -A
-git commit -a -m "first commit"
-git push origin master
-```
-* Now the webpage is pushed to Github you can see this index.html file in your repository, now we are good to go to host our webpage.<br>
-
-Step 6: Now just follow these steps carefully.
+Steps: Now just follow these steps carefully.
 
 * Go to setting and scroll down to Github pages
 * Click on “check it out here”
@@ -180,9 +137,11 @@ Step 6: Now just follow these steps carefully.
 
 Here's the  screenshot for the pages created.
 
-![](https://private-user-images.githubusercontent.com/180589089/376441870-41556b8e-b2ae-4bcf-90bc-bf04215d2f2e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODcwLTQxNTU2YjhlLWIyYWUtNGJjZi05MGJjLWJmMDQyMTVkMmYyZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wMWViNTg4NTRiZjcxN2ViMTg4MmFhYWM4ODIxYjhiNDZiMzZhNDc3NmE4NzNjMTc1MzYwYWZhZjFkYTA5N2M4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.kfhEMUhoMViAmrntVWyHitNkBmH5fjZ4VAZsNRnAFWM)
-<p align="center">Image 8: Pages created</p>
+![](https://private-user-images.githubusercontent.com/180589089/377346217-a7a6af3d-3b8d-4f53-ac2a-efdfc977df46.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkxNDgzNDAsIm5iZiI6MTcyOTE0ODA0MCwicGF0aCI6Ii8xODA1ODkwODkvMzc3MzQ2MjE3LWE3YTZhZjNkLTNiOGQtNGY1My1hYzJhLWVmZGZjOTc3ZGY0Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxN1QwNjU0MDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMDRiYTQyYjQ0Y2JjMDY1N2FkMDFkMjJmZjdjMWE1NmQwY2UxODZhMTEwZTEzOTQ0OGEyOTA3NzQ1MzkyYzQ1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.570dl4nngjC3NJ03CmLA1VT41alOwaTMGcH6NpUYIH0)
+<p align="center">Image 8: Deployment Pages </p>
 
+![](https://private-user-images.githubusercontent.com/180589089/377346226-caed0f8c-8a7e-431c-ba03-eb67e627d331.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkxNDgzNDAsIm5iZiI6MTcyOTE0ODA0MCwicGF0aCI6Ii8xODA1ODkwODkvMzc3MzQ2MjI2LWNhZWQwZjhjLThhN2UtNDMxYy1iYTAzLWViNjdlNjI3ZDMzMS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxN1QwNjU0MDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMTcyNjVkYWZiYTY1N2M5NzMyMzA1M2Y4Yjc1MGEzZWY0ZjBlNTY5ODhiZmI5YWI0ZGNhMmFmODU1YmM1OTkwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.FgTtUOuNtKKDiht6yn7yzVrtQg9LLOS4sigQU4QbpA4)
+<p align="center">Image 9: Textbook chatbot homepage  </p>
 
 ```bash
 
@@ -204,7 +163,7 @@ GitHub wikis play an important role in hosting and managing project documentatio
 4. Click on the "Wiki" tab in your repository's menu.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441872-d76cadd1-070e-4a53-8f0a-0674fd2fa9ee.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODcyLWQ3NmNhZGQxLTA3MGUtNGE1My04ZjBhLTA2NzRmZDJmYTllZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZTM1ZjkxY2ViNjY3MjRhMTg5ZTE0MmNhYTRhZTEwZDlhNTRlODM4NjJiNGVhZTZmYjE4NTQ5NzdiMDJlNmU4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.9ed4DQKLcMfK8Ckdpxy-Vdrhe2EECDba0aM6Ey55gco)
-<p align="center">Image 9: Navigation to wiki</p>
+<p align="center">Image 10: Navigation to wiki</p>
 
 * This will be your wiki's home page.
 
@@ -227,7 +186,7 @@ GitHub wikis play an important role in hosting and managing project documentatio
 * GitHub wikis this way helps create a helpful resource for both project contributors and users, making it easier for everyone to find information and collaborate.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376946850-cde85c5d-64df-47a1-9e95-e9da00edb0dc.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1MDUsIm5iZiI6MTcyOTA2NTIwNSwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ2ODUwLWNkZTg1YzVkLTY0ZGYtNDdhMS05ZTk1LWU5ZGEwMGVkYjBkYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzUzMjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05ZDAxYzZjZDY4MDIwNTk5YTdlNWQwOWMyMDQwNzVkOTc3OGViODZkMGY3NmY5NGJiN2YzN2YxNjRlNjViZjA2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.AI5EECwyDv1GoVPp06mHitA9A9jbk_fqZRsXCT5wtG4)
-<p align="center">Image 10: Wiki homepage</p>
+<p align="center">Image 11: Wiki homepage</p>
 
 * The image above describes the homepage details of the project.
 * Wiki is mainly used for the documentation purpose which tells everything about the work and the project.
@@ -255,7 +214,7 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 * Click “Install” to add GitHub Copilot to your IDE.<br>
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441874-11e53a98-1d3b-473a-8225-e47a2ed0643b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc0LTExZTUzYTk4LTFkM2ItNDczYS04MjI1LWU0N2EyZWQwNjQzYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04YTExNDEzNWFhMjhmZjQxZTIzMzhmNDIyMmE0OWVmNGZiYzcwN2E1MGJkMmUyMWVjMTAyODUyMjVlYzIyNWE1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7uRMpkie67k4BSGDrAyGl1ZXYbdO1Ou9Q4AWilNxf3k)
-<p align="center">Image 11: Copilot in github</p>
+<p align="center">Image 12: Copilot in github</p>
 
 ### 4.2 Enabling gitHub copilot in your IDE
 
@@ -286,7 +245,7 @@ Example:  writing this `1prompt Copilot to suggest a function for that task.
 Screenshot for the github copilot.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376947218-40aa06a0-8d5d-46f5-9b61-5c1a9afc1bc2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1NjIsIm5iZiI6MTcyOTA2NTI2MiwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ3MjE4LTQwYWEwNmEwLThkNWQtNDZmNS05YjYxLTVjMWE5YWZjMWJjMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzU0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MGI0NGVlMmJlMWVlOWJjZTdjMGIxYzc4ZjJjMTRlZGM3MzI2NmY3OWFmNDY5ZTMxNTNmMTEyODZkNzc0ZjFhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.99NnRUY-oKZGCrWJJB2-9E6xSXrKuBqcCviIqYw0_jw)
-<p align="center">Image 12: Copilot in VS code</p>
+<p align="center">Image 13: Copilot in VS code</p>
 
 
 ## 5. Copilot X
@@ -358,17 +317,17 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 2. Under your repository name, click  actions.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441876-4036b88f-91e7-4256-960e-1fcba46eafb2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc2LTQwMzZiODhmLTkxZTctNDI1Ni05NjBlLTFmY2JhNDZlYWZiMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMDMyMjMzMDkwNmEyY2E1MzVlNzkyOWJjOWY1ZDQ3ZTg5YzQxNGU4ZmIzMmJhMThiMWJlNjA5MDFiNTRhOTI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1jHXjLfiYifvcNHhcRYet-_8-z_OkwS9BDBZDFfxtms)
-<p align="center">Image 13: Navigation to actions</p>
+<p align="center">Image 14: Navigation to actions</p>
 
 3. If you already have a workflow in your repository, click new workflow.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441878-fcd81492-4ccd-4dfe-9df3-7f58f8e0c5ba.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc4LWZjZDgxNDkyLTRjY2QtNGRmZS05ZGYzLTdmNThmOGUwYzViYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lOWYzODVjMjU0YzU0ZjkzNzZiMjk1ZDE5Yzc5ZjcwMWM1YjY0MjBlNjUyODVmNDk4YzQ2MzU4OTQ4M2MxMmZkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Xrre10hv1tFlaPeAU0HBYa5TQW-vM_Z8AE4gzGoudeM)
-<p align="center">Image 14: Workflow setup</p>
+<p align="center">Image 15: Workflow setup</p>
 
 4. The "Choose a workflow" page shows a selection of recommended workflow templates. Find the workflow template that you want to use, then click Configure. To help you find the workflow template that you want, you can search for keywords or filter by category.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jMThiYWMwZGNmNDI0ZTcxNjQyOTU4OTRlNWNhNTQ2N2YzM2FmZWU4ZWI4ZTNkZjA5MDMyYzg3NjM4MDY4MGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.c9nxENJJr9tzjv0DysDVEyjhuo7uWn7LFcQYDRZS7m8)
-<p align="center">Image 15: Workflow selection</p>
+<p align="center">Image 16: Workflow selection</p>
 
 
 5. Optionally, make additional changes. For example, you might want to change the value of on to change when the workflow runs.
@@ -376,12 +335,12 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 6. Click Start commit.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441880-890cf8b9-a743-4ef7-b174-c30d36dc2aec.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgwLTg5MGNmOGI5LWE3NDMtNGVmNy1iMTc0LWMzMGQzNmRjMmFlYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01MDNiY2QwYTJkYTAzMmIwMjQ4Y2Q1MGQ3YTAzNGNjNDNhYzdkZjc3ZTVkZWQwM2MyYjM2MDA2MmY0OGY2Y2JmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.itOGHfwzumW2AW0thCwnNJE4RAnbu3O7i14-A_4wkrs)
-<p align="center">Image 16: Commits changes</p>
+<p align="center">Image 17: Commits changes</p>
 
 7. Write a commit message and decide whether to commit directly to the default branch or to open a pull request.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441883-a847a1a4-4d70-46df-84b9-20ea8371b2f7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgzLWE4NDdhMWE0LTRkNzAtNDZkZi04NGI5LTIwZWE4MzcxYjJmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTBmNTRhMGQ5YjczMDYwMWRlMDZkZTA4NjA1Nzk4NjljMDUwOGRhYjVjMDM0Mjc0MTc3ZWVlNzI1MThlMjYxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KYtcUbYs70oXN3hpNnzcDhN9Zore-gy8xCXGawqh7v4)
-<p align="center">Image 17: Proposing changes</p>
+<p align="center">Image 18: Proposing changes</p>
 
 ### 6.2 Running a workflow
 
@@ -419,7 +378,7 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 This is the example file named Docker pubish.yml that we used in the project.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376947225-bd16a364-a18f-4f22-b4e9-c33080ee2113.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1NjIsIm5iZiI6MTcyOTA2NTI2MiwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ3MjI1LWJkMTZhMzY0LWExOGYtNGYyMi1iNGU5LWMzMzA4MGVlMjExMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzU0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYmM0Mzg4MTllYTk5NDNiZDk4YzVhN2YxNDhjMzA4MmI2YWFmZjY4MGVjYzNjOGE2MjkwNGJjZjk5MDVmODk0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.8LHng92KzHnDXXxHxtnFTMCfEFIX8Sly0iFvxyEQgt4)
-<p align="center">Image 18: Docker publish file</p>
+<p align="center">Image 19: Docker publish file</p>
 
 * It creates the image using docker file.
 * This command is used create an image from a docker file.
@@ -431,7 +390,7 @@ Docker build
 Here's the screenshot for the workflows in actions.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjY5ODQsIm5iZiI6MTcyOTA2NjY4NCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE4MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTI5NzFlYTRhMDg5YmJhOWU2ZmUxMjZhNWE2NDdkZDQ1NWUwNzdhYzRiN2I4ZTllMTczODliYTExZWRhYTdkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TTaxknA_QA2R-gAXPhB9KsniQk5Z0mFRJTJAADsix9E)
-<p align="center">Image 19: Workflows in actions</p>
+<p align="center">Image 20: Workflows in actions</p>
 
 ```bash
 
@@ -451,22 +410,22 @@ GitHub Projects offers powerful task organization capabilities for managing work
 2. Click on projects.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441886-4a48ff73-bff5-4566-b700-2b57d80102f4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg2LTRhNDhmZjczLWJmZjUtNDU2Ni1iNzAwLTJiNTdkODAxMDJmNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjgxZmEzNzdjNTEyYTYxYmQ1MjQ2OTU1MDEzZTU1ZjExNzdhN2M1ZGFiZDM0ODQzOGM1ODgwNDY1ZWVlNmRkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.CPILsth9PrijiEB75YtV4dvM8A5A1P3SdS_n5DrLNRI)
-<p align="center">Image 20: Navigation to projects</p>
+<p align="center">Image 21: Navigation to projects</p>
 
 3. Type your project name and click on link the projects of yours.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441888-c42ae1ba-95ad-4a81-85b7-80c38c748af7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg4LWM0MmFlMWJhLTk1YWQtNGE4MS04NWI3LTgwYzM4Yzc0OGFmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTQwOGQwZGYwNmMzODdkMzE0NTkzNjNkZjVhYjczNTJiZDBiNGFmODc4MWE3ZDExN2YwOWEwNjEzMGZlOGRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GlV6E2PRY4lL_EobGTIImHcGj5bGn55fZzVypTpv2mo)
-<p align="center">Image 21: Link to project </p>
+<p align="center">Image 22: Link to project </p>
 
 4. Now, click on your linked project to view the status of project.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441889-eab2ae1b-2385-4b6e-bb26-29350714ac84.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg5LWVhYjJhZTFiLTIzODUtNGI2ZS1iYjI2LTI5MzUwNzE0YWM4NC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mMjk3NzMzZGU5YjJmNmY3ZTdhYWNkN2NiMjFjODNjMWYwYTQ0OWNjYTMzODIzNjAyMmFlNzk1MTI4NWRjZjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.UG1jDLbv30n0dJW48X2q7t7kry3fSJjQB_YNoGqxyjE)
-<p align="center">Image 22: Projects linked </p>
+<p align="center">Image 23: Projects linked </p>
 
 5. Now you can see the status of your project in table view.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956272-68b0d249-3393-49da-8029-7255312fdd5c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjcyLTY4YjBkMjQ5LTMzOTMtNDlkYS04MDI5LTcyNTUzMTJmZGQ1Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNDNkY2JjOWQ0NTU1OTBmOTAyODgxNjlhOTBhNDVmNjM5ZGRmZGU3Y2ZmZWI5ODE0YTE2N2YyZGNhODU5MDA4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1YTV4EyLOrIVE8oixFcONTBE1fa9QTarG-q2_bQ716I)
-<p align="center">Image 23: Status of the project</p>
+<p align="center">Image 24: Status of the project</p>
 
 ### 7.2 Usage for projects
 
@@ -487,7 +446,7 @@ GitHub Projects offers powerful task organization capabilities for managing work
 Here's the example Screenshot for the project status page in board view.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956276-1e98d5f4-045c-407d-896f-b4c9330715b2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjc2LTFlOThkNWY0LTA0NWMtNDA3ZC04OTZmLWI0YzkzMzA3MTViMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05M2M5NDA3NmRkM2RmYjMyMWU3NzgxYWIwNzM5MjNkZDNmMmJiMDZkMmYyYmZmZDMyNjc0NTlkZmRmYTQ4YTJjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.cXyyCs1ayFhWWNXFWcGikSoFqzpYTbnGNznncINaZxA)
-<p align="center">Image 24: Board view of projects status</p>
+<p align="center">Image 25: Board view of projects status</p>
 
 Learn More about projects: [Projects](https://docs.github.com/en/issues/organizing-your-issues/project-boards)
 ```bash
@@ -511,7 +470,7 @@ GitHub Discussions offers various categories like general, Q&A, announcements, i
 ### 8.2 General Discussions
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441892-099b854e-8436-4b00-8fe2-a75845c00c5c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODkyLTA5OWI4NTRlLTg0MzYtNGIwMC04ZmUyLWE3NTg0NWMwMGM1Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jY2JjYTVkMDk1NTkyMWRmYjllNDY5MzUwNjViMTlhY2VhMjBiMDAxNzNhMDYxNTQzOGMzZTg5YWVkNjUzYjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lTWj0GBAJyJPGLq4otMdcSx0sJupFDfBg82PTMXvyiA)
-<p align="center">Image 25: General discussions page</p>
+<p align="center">Image 26: General discussions page</p>
 
 General discussions serve as a flexible category for various topics.
 
@@ -521,7 +480,7 @@ General discussions serve as a flexible category for various topics.
 ### 8.3 Q&A Discussions
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441894-ae2485ee-f295-4cfb-bffc-4641f05ee61c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODk0LWFlMjQ4NWVlLWYyOTUtNGNmYi1iZmZjLTQ2NDFmMDVlZTYxYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNGVlMTVkYTM3MDg4NDNlYmRlMjdlMWVjNzMzYzZlYzUwYjM0ZjVmOTAzNjNkMDNhNGU5OWYxNDNjY2RlZjIxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.OTKFc5ehHYmHQlJSIBpQGcbzNUdSLKRE8TqT3cvHzAU)
-<p align="center">Image 26: Q&A discussions page</p>
+<p align="center">Image 27: Q&A discussions page</p>
 
 The Q&A category is designed for community support and knowledge sharing:
 * Users can ask questions about the project, its usage, or implementation details.
@@ -531,7 +490,7 @@ The Q&A category is designed for community support and knowledge sharing:
 ### 8.4 Announcements
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441897-c07e914e-8438-4b25-b95c-72322d67388a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODk3LWMwN2U5MTRlLTg0MzgtNGIyNS1iOTVjLTcyMzIyZDY3Mzg4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMmFjMGRmZDc0MzFiNmIxYWI5MzI5MjI3MzUyMWE3NDJiMGZiZWNjYzA2NDM1YmY4NjA3N2E1NzA3NDViYmY0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rKtPNa3VaR_CVjz35n1kOR_VSOXUee2RqMm3mhQ_6pU)
-<p align="center">Image 27: Announcements page</p>
+<p align="center">Image 28: Announcements page</p>
 
 The announcements category is used for official project communications:
 * Maintainers can share important updates, release notes, or changes in project direction.
@@ -540,7 +499,7 @@ The announcements category is used for official project communications:
 ### 8.5 Ideas
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441901-dcb2754b-275a-4a4e-a7b0-eaced392be6a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxOTAxLWRjYjI3NTRiLTI3NWEtNGE0ZS1hN2IwLWVhY2VkMzkyYmU2YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05ZjhkZjJkZWRlMDk3YWI3Zjk2NTc1YTYxMGRiNDIwYzMxMzlmNmE1ZWUyNWM0MmI0ZmE5M2JlNzAwYTY5MzdhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.hJZ_H36AitWAjtDhHxMZYFstuFIR3ows4hDgbTqzWEg)
-<p align="center">Image 28: Ideas page</p>
+<p align="center">Image 29: Ideas page</p>
 
 The ideas category encourages community input for project improvement:
 * Users can suggest new features, enhancements, or changes to the project.
@@ -549,7 +508,7 @@ The ideas category encourages community input for project improvement:
 ### 8.6 Polls
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441903-6275e8ca-d4fa-4db5-b888-03cbaced679c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxOTAzLTYyNzVlOGNhLWQ0ZmEtNGRiNS1iODg4LTAzY2JhY2VkNjc5Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05MGNiOGE0ZGM4ZTkwMjdjMmVkMTRiODBmMmMxMTgwMmM1NjgyM2UwNTVhNTYwMTRlZDg0YmM3ZTIyZGU0MzUzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GzxLkrbxHGYLiyQ7bSfKvrL4O2GM_rsarxSzufF4MH0)
-<p align="center">Image 29: Polls page</p>
+<p align="center">Image 30: Polls page</p>
 
 ### 8.7 Discussions usages 
 
@@ -582,7 +541,7 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 5. Submit to create the issue.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956279-cd2e1e19-670f-45e8-9f21-d303a0051e90.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjc5LWNkMmUxZTE5LTY3MGYtNDVlOC05ZjIxLWQzMDNhMDA1MWU5MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYjBlZGQxZmQyY2EwNzlmZjAwZTE1MWZhNmRkMWRlODc2MDczNDAwMjExY2E2MjY1MzFkNjEyN2ViYzczZWYwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.xgETGDTL_ff55yVm20VS8CcGKdoqcH4vXeQctXypfEw)
-<p align="center">Image 30: Issues page</p>
+<p align="center">Image 31: Issues page</p>
  
 ### 9.2 Issues usages
 
@@ -610,7 +569,7 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 Here's the example screenshot for the issues created, modified and solved.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956280-e7b74de1-fc9b-4035-a972-ad478300170d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgwLWU3Yjc0ZGUxLWZjOWItNDAzNS1hOTcyLWFkNDc4MzAwMTcwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OTA2NzY4MGRlZTU2NGVkNmIyNDE1NjBjMzE5M2FiMTlmMzg1YjkyN2RmYjQyMzE4Mzg5NjM0MzAwMGNjZjFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TdjiF5miyHDrd2WefLQcJnliVUziB5uYx2tVRuu7ir4)
-<p align="center">Image 31: Issues created</p>
+<p align="center">Image 32: Issues created</p>
 
 ```bash
 
@@ -630,12 +589,12 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 2. Click on pull requests.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956280-e7b74de1-fc9b-4035-a972-ad478300170d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgwLWU3Yjc0ZGUxLWZjOWItNDAzNS1hOTcyLWFkNDc4MzAwMTcwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OTA2NzY4MGRlZTU2NGVkNmIyNDE1NjBjMzE5M2FiMTlmMzg1YjkyN2RmYjQyMzE4Mzg5NjM0MzAwMGNjZjFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TdjiF5miyHDrd2WefLQcJnliVUziB5uYx2tVRuu7ir4)
-<p align="center">Image 32: Navigation to pull requests</p>
+<p align="center">Image 33: Navigation to pull requests</p>
 
 3. Now click on new to create a pull request.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956282-7674ed03-286c-4654-a5c1-2c323fc35d16.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgyLTc2NzRlZDAzLTI4NmMtNDY1NC1hNWMxLTJjMzIzZmMzNWQxNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NGQ4M2IxODA3YTU1NDAzZDAwZjA5MmQ2NTAyYjZkZDBiMTNjZDc1MTFhNDU0MGU5NjE0ZjY0Nzk3MzJkZjdlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Lj0zlQoGfiQR5BKpXo721XUeNgrDzeM5ZS5Dv7gnmHk)
-<p align="center">Image 33: Pull request creation</p>
+<p align="center">Image 34: Pull request creation</p>
 
 ### 10.2 Reviewing a pull request
 
@@ -669,7 +628,7 @@ Select the merge option that best suits your project’s workflow.
 Here's the example screenshot for the pull requests.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956285-19b37405-2479-450f-9456-55fddee643e9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjg1LTE5YjM3NDA1LTI0NzktNDUwZi05NDU2LTU1ZmRkZWU2NDNlOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00NDUzOTc1MWJjMmFhMmEyMDcwNjc0ZTQwM2Q0MTcyYTFiMWViZGFmYzNhOWY1ODhmNmFkMDlhMzE3ZDYwZGRhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.SUGw9zKK360MUBVDJdAMC4_2x5i8c25Z8clznNFw_jU)
-<p align="center">Image 34: Pull requests created</p>
+<p align="center">Image 35: Pull requests created</p>
 
 
 ```bash
