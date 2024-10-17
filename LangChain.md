@@ -391,9 +391,6 @@ sources_info = "\nSources: " + "".join(sources)
 * ```return final_answer```: Returns the fully formatted answer with source references.
 
 
-
-
-
 # Usage
 
 ## Completing the Question Answering Process
@@ -414,6 +411,43 @@ def chat_completion(question):
 ```
 
 ![LC 9](https://github.com/user-attachments/assets/9cf81187-30d9-4fe2-9155-9b9556cb2381)
+
+* ```def chat_completion(question)``` : Defines a function called ```chat_completion``` that accepts a single argument, ```question```. This argument represents the user's question.
+
+* Docstring Explanation:
+
+```bash
+"""
+Generate a response to a given question using the RAG (Retrieval-Augmented Generation) chain.
+Args:
+	question (str): The user question to be answered.
+Returns:
+	str: The generated answer to the question.
+"""
+```
+1. Input: It takes a ```question``` (which is a string).
+
+2. Output: It returns a formatted string with the generated answer.
+
+3. It also mentions that the function utilizes RAG (Retrieval-Augmented Generation), meaning that it involves retrieving relevant documents before generating an answer using a language model.
+
+* ```print(f"Running prompt: {question}")``` : Prints the question to the console for debugging purposes, letting you see which prompt is being processed.
+
+* ```question_answer_chain = create_stuff_documents_chain(llm, prompt)``` : ```llm``` This is the language model (LLM) that will be used for generating the answer.```prompt``` This is the prompt template that defines the structure of the conversation, containing system instructions and placeholders for the user's question.
+
+* ```rag_chain = create_retrieval_chain(retriever, question_answer_chain)``` : Calls ```create_retrieval_chain()``` to build the Retrieval-Augmented Generation (RAG) chain. ```retriever```This is the retrieval mechanism, which is responsible for finding the relevant documents based on the user's question. ```question_answer_chain``` This is the chain created earlier, which will generate answers using the retrieved documents.
+
+* ```response = rag_chain.invoke({"input": question})``` : Invokes the RAG chain by passing a dictionary with the key ```"input"``` and the value being the user's ```question```.
+The RAG chain uses this input to retrieve relevant documents and then generate an answer based on those documents.
+The result of this invocation is stored in the variable ```response```, which is expected to be a dictionary containing both the answer and the retrieved context documents.
+
+* ```final_answer = get_answer_with_source(response)``` : Calls the function ```get_answer_with_source()``` and passes the response as an argument.
+Extract the answer from the ```response``` dictionary.
+Extract and format the sources (i.e., the documents and pages where the answer was derived from).
+Return a formatted string that contains both the answer and the sources.
+
+* ```return final_answer``` : Returns the ```final_answer``` (a string) as the function’s output. This string contains the generated answer along with references to the sources used to generate that answer.
+
 
 
 # Troubleshooting
