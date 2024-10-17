@@ -251,6 +251,25 @@ from langchain_mistralai import ChatMistralAI
 
 ![LC 4](https://github.com/user-attachments/assets/da1daddb-0323-452b-8d66-a2e9286e3769)
 
+* ```api_key = os.getenv("MISTRAL_API_KEY")``` : This line retrieves the value of the environment variable ```MISTRAL_API_KEY``` using the ```os.getenv()``` function from the os module.The environment variable ```MISTRAL_API_KEY``` is expected to store the API key required to authenticate and interact with the Mistral AI service.
+
+* ```def load_llm_api()``` : This defines a function named ```load_llm_api()``` that is responsible for loading and configuring the Mistral AI large language model (LLM). The function checks if the API key is available and then returns an instance of ```ChatMistralAI``` with the necessary configurations.
+
+* ```if not api_key``` : This line checks if ```api_key``` (the environment variable ```MISTRAL_API_KEY```) is either ```None``` or an empty string. If ```api_key``` is not found, it raises an error.
+
+* ```return ChatMistralAI(...)``` : If the api_key is found, the function returns an instance of the ```ChatMistralAI``` class, configured with specific parameters.
+
+* ```model="open-mistral-7b"``` : This specifies the model version that will be used. In this case, the model is ```"open-mistral-7b"```, which likely refers to the 7-billion-parameter version of the Mistral AI language model. This larger model can provide more nuanced and sophisticated language understanding.
+
+* ```mistral_api_key=api_key``` : The ```api_key``` retrieved from the environment variable ```MISTRAL_API_KEY``` is passed here to authenticate the API requests to Mistral AI. Without this key, requests to the Mistral service would be unauthorized.
+
+* ```temperature=0.2``` : Temperature controls the randomness or creativity of the model’s responses.
+A low value like ```0.2``` makes the model more deterministic, meaning it will generate more predictable and less random responses. The model will tend to choose more common or “safer” words, reducing variability in the output.
+
+* ```top_p=0.4``` : Top-p sampling (also called nucleus sampling) is a method used to control the diversity of the model’s output.
+The model will sample from the smallest set of tokens whose cumulative probability adds up to ```top_p``` (in this case, ```0.4``` or 40%).
+A low value like ```0.4``` makes the model focus on the most likely outputs, ensuring more focused and precise responses. Higher values make the model more creative but may result in less coherent outputs.
+
 
 # Implenmentation
 
@@ -260,11 +279,40 @@ from langchain_mistralai import ChatMistralAI
 
 ![LC 5](https://github.com/user-attachments/assets/ae7164e3-3ecf-4e2c-a8e3-89d6f733508b)
 
+* ```system_prompt = """``` : This line starts the definition of a multi-line string (in Python, triple quotes ```"""``` allow you to define a string that spans multiple lines).
+This string will serve as the system prompt, i.e., the instruction set provided to the model, outlining how it should behave when answering questions.
+
+* ```You are an assistant for question-answering tasks.``` : The first line in the prompt clearly defines the role of the model: "You are an assistant for question-answering tasks."
+This statement serves to frame the model's identity and purpose. The model is instructed to act specifically as a helper that provides answers to user questions.
+
+* ```Use the following pieces of retrieved context to answer the question.``` : This instruction tells the model to use the retrieved context (information passed as part of the system’s setup) to form its responses.
+"Retrieved context" refers to information gathered from external sources or documents (e.g., from a database, a search engine, or other document retrieval systems) that the assistant can use to provide accurate answers.
+
+* ```If you don't know the answer, say that you don't know.``` : This instruction tells the model to admit uncertainty if it cannot find the answer within the provided context.
+Instead of generating a potentially incorrect or misleading answer, the model is instructed to say, "I don't know."
+
+* ```Give detailed well formatted concise answers.``` : The responses should include enough relevant information to fully answer the question.
+
+* ```{context}``` : ```{context}``` is a placeholder within the system prompt. It is used to dynamically insert the retrieved context (the relevant information that was previously fetched) at the time of generating the response.
+
+* ```\n\n``` : The ```\n\n``` in the prompt represents two newlines, which are used to insert a blank line in the output. It separates different parts of the instruction (in this case, separating the instructions from the ```{context}``).
+
+
 ## Creating the Chat Prompt
 
 * This combines the system prompt with a human input prompt. The {input} placeholder will be replaced with the actual user query during execution.
 
 ![LC 6](https://github.com/user-attachments/assets/6e258c9b-9e02-421c-8c71-5b719a8cf2b4)
+
+* ```prompt = ChatPromptTemplate.from_messages([...])``` : This line creates a chat prompt template by using the ```from_messages()``` method of the ```ChatPromptTemplate``` class.
+The ```from_messages()``` method takes in a list of messages (both system and human) that will guide the interaction between the model and the user. These messages are then used to create the final prompt structure.
+
+* ```("system", system_prompt)``` : This tuple specifies a system message. The first element, ```"system"```, tells the model that this message is from the system.
+The second element, ```system_prompt```, refers to the system prompt defined earlier, which contains instructions for how the assistant should behave.
+
+* ```("human", "{input}")``` : This tuple specifies a human message, where ```"human"``` indicates that this message is coming from the user (or human).
+The second element, ```"{input}"```, is a placeholder that represents the actual question or input that the user will provide during the interaction.
+	
 
 ## Extracting Answers and Formatting Sources
 
@@ -276,6 +324,75 @@ from langchain_mistralai import ChatMistralAI
 * Constructs hyperlinks to the source documents.
 
 ![LC 8](https://github.com/user-attachments/assets/9b291f5b-cbe3-416d-a0f4-7c2f92c9ced2)
+
+* ```def get_answer_with_source(response)``` : This defines a function that takes one argument, ```response```, which is a dictionary containing the answer and context (likely from the output of a Retrieval-Augmented Generation chain).
+
+* ```""" ... """``` : This is a docstring that provides a detailed explanation of the function, including its purpose, arguments, and return value.
+
+* ```answer = response.get('answer', 'No answer found.')``` : The function attempts to retrieve the value associated with the ```'answer'``` key from the ```response``` dictionary.If the ```'answer'``` key is not present, the default message 'No answer found.' is returned.
+
+* ```sources = []``` : The function initializes an empty list sources to store the ```source``` information (links to documents and pages).
+
+* Iterating Through Contexts:
+ 
+```bash 
+for doc in response['context'][:4]:
+```
+The function iterates over the first four context documents in ```response['context']```. The ```[:4]``` ensures that no more than four contexts are processed, even if more are available.
+
+* Extracting Source Metadata:
+
+```bash
+source = doc.metadata.get('source', 'Unknown source')
+file_name = os.path.basename(source)
+page = doc.metadata.get('page', 'Unknown page')
+```
+1. ```source```: Extracts the source of the document from the metadata field of the doc. If the 'source' key is missing, it defaults to 'Unknown source'.
+
+2. ```file_name```: Extracts the filename from the full path using os.path.basename(). This will be used in the hyperlink.
+
+3. ```page```: Extracts the page number from the document’s metadata. If the 'page' key is missing, it defaults to 'Unknown page'.
+
+* Adjusting Page Numbers:
+
+```bash
+adjusted_page = page - 33
+if adjusted_page >= 1:
+	link = f'<a href="/team3/?view=pdf&file={file_name}&page={page}" target="_blank">[{adjusted_page}]</a>'
+else:
+	adjusted_page = toRoman(page)
+	link = f'<a href="/team3/?view=pdf&file={file_name}&page={page}" target="_blank">[{adjusted_page}]</a>'
+```
+
+1. The page number is adjusted by subtracting 33. This might be necessary because, in some documents, there is an offset where the numbering starts from a certain point (e.g., skipping the first few introductory pages).
+
+2. If the adjusted page is greater than or equal to 1, a link is created with the adjusted page number.
+
+3. If the adjusted page is less than 1, the page number is converted to Roman numerals using the toRoman() function (likely for front matter pages like introductions or prefaces, which are often numbered in Roman numerals).
+
+4. Each link is an HTML anchor tag that points to a file and page within the system ("/team3/?view=pdf&file={file_name}&page={page}"). This creates a clickable link that opens the PDF document to the specific page.
+
+* Collecting Source Links:
+
+```bash
+sources.append(link)
+```
+1. Each generated source link is appended to the sources list.
+
+*  Formatting Sources Information:
+
+```bash
+sources_info = "\nSources: " + "".join(sources)
+```
+1. Joins the list of source links (sources) into a single string and prepends the string "Sources: " to indicate that these are the references for the answer.
+
+*  ```final_answer = f"{answer}\n\n{sources_info}"``` : Combines the extracted ```answer``` with the ```sources_info``` string into a single formatted string.
+
+* ```return final_answer```: Returns the fully formatted answer with source references.
+
+
+
+
 
 # Usage
 
