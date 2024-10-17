@@ -41,19 +41,26 @@ You can set the `DOCKER_SCOUT_OFFLINE` variable to true to run Docker Scout in o
 See the [reference documentation](https://docs.docker.com/scout) to learn about Docker Scout including Docker Desktop and Docker Hub integrations.
 
 # Implementation
-1. Set up Docker Scout: 
-Install Docker Desktop: Ensure you have the latest version of Docker Desktop installed on your system. 
-Login to Docker Hub: Log in to your Docker Hub account using docker login command. 
-2. Enroll your organization: 
-Run the enrollment command: In your terminal, execute docker scout `enroll <YOUR_ORG_NAME>` to register your organization with Docker Scout. 
-3. Enable Scout for your repository: 
-Use the repo enable command: Run docker scout repo `enable --org <YOUR_ORG_NAME> <REPOSITORY_NAME>` to enable Docker Scout analysis for your specified repository. 
-4. Build your Docker image with provenance: 
-Add build flags: When building your Docker image, include the `--provenance=true and --sbom=true` flags to generate provenance information and a Software Bill of Materials (SBOM).
-Example: docker build --provenance=true --sbom=true -t <YOUR_ORG_NAME>/your-image:latest . 
-5. Analyze your image with Docker Scout: 
-Run the docker scout command: Once your image is built, use the docker scout cves command to analyze the image for vulnerabilities.
-Example: docker scout cves --only-package <package-name> to focus on vulnerabilities within a specific package.
+1. Install Docker Desktop: Begin by ensuring that you have the latest version of Docker Desktop installed on your system. This is crucial as it provides the necessary environment for running Docker applications efficiently. Visit the official Docker website to download and install the latest version, following the installation instructions specific to your operating system.
+
+ Login to Docker Hub: After installing Docker Desktop, the next step is to log in to your Docker Hub account. Open your terminal and use the following c 
+ command:`docker login`
+ Enter your Docker Hub credentials when prompted. This step is essential for accessing your Docker repositories and managing your images.
+
+3. Enroll Your Organization: To begin using Docker Scout, you need to enroll your organization. Execute the following command in your terminal:`docker scout enroll <YOUR_ORG_NAME>`
+
+4. Enable Scout for Your Repository: Next, you need to enable Docker Scout analysis for your specific repository. Run the following command:`docker scout repo enable --org <YOUR_ORG_NAME> <REPOSITORY_NAME>`
+
+5. Build Your Docker Image with Provenance: When you are ready to build your Docker image, it's important to include specific build flags to generate provenance information and a Software Bill of Materials (SBOM). Use the following command: `docker build --provenance=true --sbom=true -t <YOUR_ORG_NAME>/your-image:latest`
+
+6. Analyze Your Image with Docker Scout: After successfully building your image, you can analyze it for vulnerabilities. Use the Docker Scout command as follows:`docker scout cves`
+
+7. If you want to focus specifically on vulnerabilities within a particular package, you can use: `docker scout cves --only-package`
+
+
+
+
+
 
 **Environment Variables**
 
