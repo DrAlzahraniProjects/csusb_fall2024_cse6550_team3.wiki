@@ -191,14 +191,53 @@ docker run -it --rm -p 5003:5003 team3-app
 - **--rm:** This option automatically removes the container when it exits, which is useful for keeping your environment clean, especially during development.
 - **-p 5003:5003:** This option maps port 5003 on the host machine to port 5003 on the container, enabling external access to any services running on that port inside the container.
 # Troubleshooting
-- NeMo Installation Issues If you face issues with NeMo installation, check for package conflicts and permissions:
+- NeMo Installation Issues
+If you encounter issues with the installation of NeMo, it's essential to check for package conflicts and permissions. Use the following command to verify package dependencies:
 ```bash
 pip check
 ```
+**Understanding pip check**
+
+- **pip check:** This command checks the installed packages for dependencies that are not satisfied. It helps identify any package conflicts that may prevent NeMo from functioning correctly.
+
+### Testing Installed Libraries
+
+To verify that NeMo is correctly installed, enter the container and attempt to import the library:
+
 - Examining the Installed Libraries Import the library and access the container to confirm that NeMo is installed correctly:
 ```bash
 docker exec -it <container_name> /bin/bash
 python -c "import nemo"
 ```
+**Why Testing the Installation is Important**
 
+- **Verification:** Verifying that the library imports successfully guarantees that no essential dependencies are missing and that the installation was successful.
+
+- **Immediate Feedback:** You can debug the installation before launching the application since you get quick feedback if the import fails.
+
+### Troubleshooting Steps
+
+If you encounter issues while running your application, consider the following steps:
+
+- **Check Logs:** Check the logs for problems at all times. You may get important information about what went wrong by using the command docker logs <container_name>. Error messages or warnings that might help you identify the precise source of the problem—such as missing files, dependency issues, or runtime exceptions—are frequently seen in the logs.
+
+- **Rebuild the Image:** Remember to use the command docker build -t <image_name> to rebuild the Docker image whenever you make changes to the Dockerfile or your application. This guarantees that the updated picture incorporates your modifications. Using a version tag for the picture is also a smart idea because it makes it simple to go back to an earlier version if necessary.
+
+- **Resource Allocation:** Ensure that the container has sufficient resources (CPU, memory) allocated. You can adjust these settings in your Docker settings or specify them when starting the container. Inadequate resources may lead to performance degradation or application crashes, particularly for resource-intensive applications like those utilizing the NeMo toolkit.
+
+- **Network Configuration:** Verify your network settings to make sure the right ports are open and mapped to your host computer if you're experiencing problems with external access. Additionally, as this is frequently the cause of connectivity problems, confirm that any firewalls or security groups permit traffic on these ports.
+
+- **Version Compatibility:** Ensure that the versions of Python, NeMo, and other libraries are compatible with each other. Checking the official documentation or community forums can provide guidance on compatible versions. Using incompatible versions can lead to unexpected behavior or runtime errors, so it’s important to verify compatibility before deployment.
+
+- **Container Permissions:** Make that the container has the required permissions if the program needs access to host files or directories. It might be necessary to execute the container with elevated rights or modify file permissions. When working with mounted disks or data directories, where the program must read from or write to specified paths, this is very important.
+
+- **Testing with Minimal Setup:** If the problem persists, try doing a rudimentary setup using only the most basic instructions. By doing so, you may determine whether the issue is related to the environment, code, or settings. To ensure that the essential features perform, you might begin with a straightforward script or command and then progressively add more complexity.
+
+- **Consult the Community:** Consider contacting the NeMo community if you are unable to fix the problem. For troubleshooting advice and direction from seasoned users, forums, GitHub bugs, and chat channels can be excellent resources. Interacting with the community can yield information on prevalent problems and helpful practices that might not be well known.
+
+- **Document the Issue:** Keep track of any faults you run across and the actions you take to fix them while you troubleshoot. Documenting problems will help future development attempts go more smoothly and benefit others who might have similar difficulties. Additionally, your team or community may find this material to be a useful resource that facilitates cooperative problem-solving.
+
+#### Documenting:
+
+It's crucial to record any problems you run across during troubleshooting, along with the actions you take to fix them. Maintaining a record of issues and fixes might facilitate future development initiatives and aid anyone who might have comparable difficulties.
 
