@@ -38,74 +38,16 @@
 
 # Installation
 
-### 1. Pre-Installation Setup: Tools and Requirements
+**1.Create the requirements.txt File**
 
-1.1. **Python Installation**
+In your project folder, create a file called ```requirements.txt```. This file lists the dependencies for your project, including langchain.
 
-* Langchain is a Python-based framework, so the primary requirement is to have Python 3.7+ installed. Here’s how to check and install Python:
-
-   * Check if Python is already installed:
-
-   1. Open your terminal (Command Prompt, PowerShell, or Terminal on macOS/Linux).
-   2. Type
-
-      ```bash
-      python --version
-      ```
-   3. If Python is installed, the version number will appear (e.g., Python 3.8.10).
-   4. If not installed, follow the installation steps for your OS below.
-
-      * Download and install Python (if not installed):
-      * Go to the [Python official website](https://www.python.org/downloads/).
-      * Download the latest version of Python and run the installer.
-      * For Windows, make sure to check the box that says “Add Python to PATH” during installation.
-      * For macOS/Linux, you can also install Python via a package manager like brew or apt.
-
-
-
-### 2. Installation on Windows:
-
-1. **Install pip (Python’s package installer)**
-
-* Most Python distributions come with pip already installed. To check if pip is installed, run:
-
-```bash
-pip --version
-```
-* If it’s not installed, you can manually install it by downloading get-pip.py from [here](https://bootstrap.pypa.io/get-pip.py), and then running:
-```bash
-python get-pip.py
-```
-2. **Install Langchain using pip**
-
-* Now, use pip to install Langchain
-```bash
-pip install langchain
-```
-
-![CB 1](https://github.com/user-attachments/assets/20d6dbad-7a6c-4b47-8e38-52f319bf6bfe)
-Fig :1 Installation of langchain 
-
-* Alternatively, if you are using conda as a package manager, you can run:
-```bash
-conda install -c conda-forge langchain
-```
-3. **Verify Installation**
-
-* To verify that Langchain has been installed, open a Python shell
-```bash
-python
-```
-* Try importing Langchain
-```bash
-import langchain
-print(langchain.__version__)
-```
-4. **Install additional dependencies using pip**
-
+* ```requirements.txt```:
 ```bash
 faiss-cpu
 huggingface_hub
+ipykernel
+jupyter
 langchain
 langchain-community
 langchain-huggingface
@@ -115,100 +57,78 @@ python-dotenv
 roman
 streamlit
 sentence-transformers
+sqlalchemy
 tiktoken
 ```
-![CB 5](https://github.com/user-attachments/assets/6e4eb92d-ec35-4112-8cc4-46f44f988522)
+This will ensure that LangChain and any other necessary libraries (like hugging face_hub or FAISS) are installed inside the Docker container.
 
-Fig :2 Installation of langchain-community
+![LC 101](https://github.com/user-attachments/assets/da9d19c7-9a29-4878-a489-d8d25da9a0c6)
 
-![CB 6](https://github.com/user-attachments/assets/d4624c0a-f02c-49d8-85c0-db3c0f84b8f9)
+Fig :1 dependencies
 
-Fig :3 Installation of langchain-huggingface
 
-![CB 7](https://github.com/user-attachments/assets/c4c8ac9d-3fb0-4e03-9b7d-31199016d417)
-
-Fig :4 Installation of langchain-mistralai
-
-### 3. Installation on macOS:
-
-1. **Install Python (if not installed)**
-
-* macOS usually comes with Python pre-installed, but it may be an older version. To install the latest version, use Homebrew (a package manager for macOS):
-
-1. First, install Homebrew by running:
+**2. Copy requirements.txt into the container**
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+COPY requirements.txt /app/requirements.txt
 ```
-2. Once Homebrew is installed, use it to install Python:
+* COPY requirements.txt /app/requirements.txt:
+
+* This line copies the local requirements.txt file from your project directory into the Docker container at /app/requirements.txt.
+
+* requirements.txt contains the list of Python packages that you want to install inside the Docker container.
+
+* Source: requirements.txt on your host machine.
+
+* Destination: /app/requirements.txt inside the container.
+
+**3. Install Python packages from requirements.txt:**
 
 ```bash
-brew install python
+RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
-2. **Install pip**
+* This line uses Mamba (an alternative package manager to conda) to install the Python dependencies listed in the requirements.txt file. Let's break it down:
 
-* After installing Python via Homebrew, pip should come pre-installed. Verify its installation:
-```bash
-pip3 --version
-```
-3. **Install Langchain using pip**
+* a. RUN mamba install --yes --file requirements.txt:
 
-* Once Python and pip are set up, install Langchain using:
-```bash
-pip3 install langchain
-```
-4. **Verify Installation**
+**mamba install:**
 
-* Open the terminal and start a Python shell:
-```bash
-python3
-```
-* Import Langchain to verify installation:
-```bash
-import langchain
-print(langchain.__version__)
-```
-### 4. Installation on Linux (Ubuntu/Debian)
+ * This command installs the packages listed in the requirements.txt file.
+ * Mamba is a fast version of the Conda package manager. It’s faster because it’s written in C++ and is optimized for solving package dependencies more quickly than Conda.
+ * --yes: Automatically answers "yes" to any prompts during the installation process (e.g., accepting the installation of packages).
+ * --file requirements.txt: Tells Mamba to read the list of packages from requirements.txt and install them.
+ * This installs all the Python packages specified in the file into the container.
 
-1. **Update Your Package List**
+* b. && mamba clean --all -f -y:
 
-* Before installing anything, ensure your package list is updated:
-```bash
-sudo apt update && sudo apt upgrade
-```
-2. **Install Python (if not installed)**
+**&&:**
 
-* Most Linux distributions come with Python pre-installed. If not, you can install Python 3 with:
-```bash
-sudo apt install python3
-```
-* Verify the installation:
-```bash
-python3 --version
-```
-3. **Install pip (Package Manager)**
+ * This is a logical operator that runs the next command (mamba clean) only if the previous command (mamba install) succeeds.
 
-* If pip isn’t installed, you can install it with:
-```bash
-sudo apt install python3-pip
-```
-4. **Install Langchain using pip**
+**mamba clean --all -f -y:**
 
-* Now, install Langchain using pip:
-```bash
-pip3 install langchain
-```
-5. **Verify Installation**
+ * This command cleans up unnecessary files to reduce the size of the Docker image after installing the packages.
+ * mamba clean --all: Removes all cached data and package tarballs (unused files) to free up disk space.
+ * -f: Forces the cleaning action, overriding any warnings or errors.
+ * -y: Automatically confirms the cleaning action without prompting the user.
 
-* Launch a Python shell:
-```bash
-python3
-```
-* Import Langchain and check the version:
-```bash
-import langchain
-print(langchain.__version__)
-```
+**Why Use Mamba Instead of Pip?**
+
+Mamba is a drop-in replacement for Conda, which is a package manager often used in data science and machine learning environments. It handles complex package dependencies more efficiently than pip in certain environments, especially when dealing with scientific computing libraries like NumPy, TensorFlow, etc.
+
+**Benefits of Mamba:**
+
+Faster dependency resolution: Mamba can install packages faster than Conda or Pip because it uses a more efficient dependency solver.
+Better for conda environments: Mamba is used for managing conda environments, which are often needed for scientific Python projects.
+
+![LC 103](https://github.com/user-attachments/assets/473a46ce-dfd5-4e09-9464-c1e0b744a83a)
+
+Fig :2 Python packages
+
+![CB 1](https://github.com/user-attachments/assets/783d6dd2-0f93-4de5-a041-f1c080d2361b)
+
+Fig :3 installation
+
 
 # Configuration
 
@@ -225,7 +145,7 @@ from langchain_mistralai import ChatMistralAI
 ```
 ![CB 14](https://github.com/user-attachments/assets/51a37d36-c597-44cb-a04a-e773b0bffa71)
 
-Fig :5 Importing the labraries
+Fig :4 Importing the labraries
 
 
 * ```import os``` : The ```os``` module in Python provides functions for interacting with the operating system. It allows you to work with directories, files, environment variables, and other OS-level operations.
@@ -247,7 +167,7 @@ Fig :5 Importing the labraries
 
 ![CB 15](https://github.com/user-attachments/assets/cdfb9708-ad4b-4359-9172-5a2db7cb317c)
 
-Fig :6 Import and load environment variables
+Fig :5 Import and load environment variables
 
 * ```from dotenv import load_dotenv``` : This line imports the ```load_dotenv``` function from the ```dotenv``` module, which is part of the python-dotenv library. The load_dotenv function reads key-value pairs from a .env file and loads them as environment variables into your application.
 
@@ -266,7 +186,7 @@ Fig :6 Import and load environment variables
 
 ![CB 16](https://github.com/user-attachments/assets/62ee8704-06f2-462c-884a-f0d88300c977)
 
-Fig :7 Load documents and the embeddings from the FAISS vector store
+Fig :6 Load documents and the embeddings from the FAISS vector store
 
 * ```document_path = "data/textbook"``` :  The ```document_path`` is a directory (folder) that contains the documents (such as PDFs, text files, or other formats) that you want to process. In this case, it points to a folder called ```tex
 tbook``` inside the ```data``` directory.
@@ -288,7 +208,7 @@ tbook``` inside the ```data``` directory.
 
 ![CB 17](https://github.com/user-attachments/assets/be244c52-7b1e-4b4d-87fb-e9663cbd4009)
 
-Fig :8 Get Mistral API Key from the environment variables
+Fig :7 Get Mistral API Key from the environment variables
 
 
 
@@ -320,7 +240,7 @@ A low value like ```0.4``` makes the model focus on the most likely outputs, ens
 
 ![CB 18](https://github.com/user-attachments/assets/120fed4c-b421-4e10-bb17-333b42f2ce24)
 
-Fig :9 System Prompt Template
+Fig :8 System Prompt Template
 
 * ```system_prompt = """``` : This line starts the definition of a multi-line string (in Python, triple quotes ```"""``` allow you to define a string that spans multiple lines).
 This string will serve as the system prompt, i.e., the instruction set provided to the model, outlining how it should behave when answering questions.
@@ -347,7 +267,7 @@ Instead of generating a potentially incorrect or misleading answer, the model is
 
 ![CB 19](https://github.com/user-attachments/assets/ec7f1c9c-42fe-425a-87de-89107cb54db8)
 
-Fig :10 Create the Prompt Template
+Fig :9 Create the Prompt Template
 
 * ```prompt = ChatPromptTemplate.from_messages([...])``` : This line creates a chat prompt template by using the ```from_messages()``` method of the ```ChatPromptTemplate``` class.
 The ```from_messages()``` method takes in a list of messages (both system and human) that will guide the interaction between the model and the user. These messages are then used to create the final prompt structure.
@@ -370,7 +290,7 @@ The second element, ```"{input}"```, is a placeholder that represents the actual
 
 ![CB 20](https://github.com/user-attachments/assets/e58b9814-be26-4f58-9e76-787af9fa621a)
 
-Fig :11 Function to Extract Answer and Source Information
+Fig :10 Function to Extract Answer and Source Information
 
 * ```def get_answer_with_source(response)``` : This defines a function that takes one argument, ```response```, which is a dictionary containing the answer and context (likely from the output of a Retrieval-Augmented Generation chain).
 
@@ -459,7 +379,7 @@ def chat_completion(question):
 
 ![CB 21](https://github.com/user-attachments/assets/54b8ea20-e7a5-4d25-add1-f12326130a75)
 
-Fig :12 Generation of Response to a Question
+Fig :11 Generation of Response to a Question
 
 * ```def chat_completion(question)``` : Defines a function called ```chat_completion``` that accepts a single argument, ```question```. This argument represents the user's question.
 
