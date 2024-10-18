@@ -42,10 +42,16 @@
 
 - Open ZAP on your machine <img width="1440" alt="Screenshot 2024-10-02 at 3 58 43 PM" src="https://github.com/user-attachments/assets/66738d56-0f52-4444-9d46-a62eee9a3817">
 
+**Fig 1: Home page of Zed Attack Proxy**
 
 - Click on the Tools menu and choose Options <img width="929" alt="Screenshot 2024-10-02 at 4 00 56 PM" src="https://github.com/user-attachments/assets/6ebb5089-2e9d-41a5-accf-de16725a2cd9">
 
+**Fig 2: Open Tools menu and choose Options**
+
 - Under the Local Proxy settings, ensure that the default proxy port is set (e.g., ```8080```). You can change this if needed <img width="762" alt="Screenshot 2024-10-02 at 4 03 16 PM" src="https://github.com/user-attachments/assets/78a9370f-773a-47d2-ae69-15854072d045">
+
+**Fig 3: Options**
+
 #### Why IP address ```127.0.0.1``` and port ```8080``` are used?
 ##### IP address ```127.0.0.1```
 - ```127.0.0.1``` is the loopback address, also known as localhost. It is a reserved IP address that refers to your own computer, allowing your machine to communicate with itself.
@@ -70,11 +76,17 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 
 - Open Firefox and go to the Settings. <img width="1277" alt="Screenshot 2024-10-02 at 4 11 20 PM" src="https://github.com/user-attachments/assets/03ddf3ee-0198-41bb-ba45-9ca838fdada6">
 
+**Fig 4:** Open FireFox
+
 - Search for Network Settings and click on Settings. <img width="1046" alt="Screenshot 2024-10-02 at 4 12 42 PM" src="https://github.com/user-attachments/assets/16567938-817e-4259-a4ba-5c68fce54ced">
+
+**Fig 5:** Network setings
 
 - Choose the Manual proxy configuration option.
 
 - Set the HTTP Proxy to ```127.0.0.1``` and the Port to ```8080``` (or whatever port you configured in ZAP). <img width="674" alt="Screenshot 2024-10-02 at 4 13 27 PM" src="https://github.com/user-attachments/assets/5b7c4b70-f630-4d0b-a945-ae6c0909e767">
+
+**Fig 6:** Connection Settings
 
 - Check the box that says Use this proxy server for all protocols.
 - Click OK to apply the settings.
@@ -83,7 +95,11 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 
 - In Firefox, visit a simple website (e.g., I have taken http://testphp.vulnweb.com/) to ensure that the traffic is routed through ZAP. <img width="1134" alt="Screenshot 2024-10-02 at 4 20 14 PM" src="https://github.com/user-attachments/assets/0b84efea-3b0e-465a-8673-fd8c0eb02633">
 
+**Fig 7:** Example website (http://testphp.vulnweb.com/) to test the vulnerabilities 
+
 - In ZAP, you should see the traffic captured in the Sites or History tab.  <img width="1437" alt="Screenshot 2024-10-02 at 4 22 17 PM" src="https://github.com/user-attachments/assets/685be166-faed-4945-b63e-4ee9017ad59f">
+
+**Fig 8:** Traffic of the website inside the zap
 
 # Implementation
 ## Automated Scanning
@@ -102,21 +118,33 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 
 - In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. <img width="1355" alt="Screenshot 2024-10-04 at 11 31 07 AM" src="https://github.com/user-attachments/assets/337680e5-eb7b-4cc1-af69-7db4ca55939f">
 
+**Fig 9:** Enterning the URL manually to check the vulnerabilities 
+
 - ZAP will crawl the site and find all the accessible pages. 
  <img width="469" alt="Screenshot 2024-10-04 at 11 48 55 AM" src="https://github.com/user-attachments/assets/b0ccee17-7022-47e4-8f44-a99030cb5c3a">
 
+**Fig 10:** Pages that are accessible to check vulnerabilities 
+
 - On Spider tab we can see the following. <img width="1433" alt="Screenshot 2024-10-04 at 11 52 31 AM" src="https://github.com/user-attachments/assets/2b06bc73-ccf0-4366-8464-5f32b8c79625">
+
+**Fig 11:** Spider window
 
 ### Perform Active Scanning:
 
 - After the spider has completed, click on the "+" symbol and select Active Scan. <img width="1129" alt="Screenshot 2024-10-04 at 12 01 23 PM" src="https://github.com/user-attachments/assets/6759780a-a81f-4d08-bdf9-0733258a7aa6">
 
+**Fig 12:** Performing active scanning
+
 - ZAP will perform vulnerability tests on the website.  <img width="1430" alt="Screenshot 2024-10-04 at 12 02 27 PM" src="https://github.com/user-attachments/assets/8b125afa-3d2e-46a8-9bd1-361fb18cf2af">
+
+**Fig 13:** Zap performing vulnerabilities test
 
 ### Review the Results:
 
 - As ZAP scans, it will log any security issues in the Alerts tab.
 - You can view detailed information about each alert, including the risk level and possible exploitations.  <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/698e9289-2420-4988-9ac1-1f738d922d45">
+
+**Fig 14:** Viewing Alerts of the website
 
 ## Step 2: Saving and Analyzing Reports
 ### Generate a Report:
@@ -124,13 +152,18 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 - Choose the format and location to save the file.
 <img width="694" alt="Screenshot 2024-10-04 at 1 03 48 PM" src="https://github.com/user-attachments/assets/b5bc04e0-1f5c-4a5f-87c8-d801347858cf">
 
+**Fig 15:** Report File formate ```.html```
 
 ### Review Alerts:
 
 - ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes. 
 <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/ee26ff3e-36e9-4c70-97ff-481d9646289e">
 
+**Fig 16:** Description and Solution of the vulnerability
+
 <img width="912" alt="Screenshot 2024-10-04 at 1 07 04 PM" src="https://github.com/user-attachments/assets/a5e44224-0b33-4237-822d-fc0fc6974e5f">
+
+**Fig 17:** Types of alerts inside the report
 
 # Troubleshooting
 #### Check macOS Permissions: 
@@ -138,8 +171,46 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 > > - Open System Preferences > Security & Privacy > Privacy and ensure ZAP has access to any relevant services, such as Full Disk Access if needed for certain scans.
 <img width="707" alt="Screenshot 2024-10-04 at 3 34 18 PM" src="https://github.com/user-attachments/assets/2169798b-3a9b-4b75-8824-62beaf2dfc3a">
 
-#### Permission Issue:
-- Ensure zap has necessary permissions on your computer to intercept traffic when you are testing local websites.
+**Fig 18:** Security settings of MacOS
+
+**General troubleshooting tips for Zed Attack Proxy (ZAP)**
+#### 1. ZAP Not Starting or Crashing
+
+- **Check Java Version:** Java is needed for ZAP to function. Make sure Java is installed in the proper version. Use the terminal to type ```java --version``` to verify.
+- **Reinstall ZAP:** If ZAP still won’t launch, try reinstalling it. Make sure you're downloading the latest stable version from the official [ZAP website](https://www.zaproxy.org/).
+- **Check Logs:** ZAP maintains logs that can be found in the ```~/.ZAP``` directory on macOS and Linux or ```%USER_HOME%\.ZAP``` on Windows. Review the logs for errors.
+
+#### 2. ZAP is Slow or Unresponsive
+
+- **Disable Unused Add-ons:** ZAP has many add-ons that may slow down performance if not necessary. Disable any unused add-ons from the "Manage Add-ons" menu.
+- **Allocate More Memory:** ZAP may need more memory for larger scans. Edit the startup script to increase the allocated memory. For example, you can adjust the ```-Xmx``` parameter in the zap.sh script (Linux/macOS) or zap.bat script (Windows).
+- **Limit Scope:** If your scan covers too many URLs, try limiting the scope by specifying the exact areas you want to test.
+
+#### 3. Unable to Intercept Traffic
+
+- **Install Root CA Certificate:** For ZAP to intercept HTTPS traffic, you need to install its Root CA certificate in your browser. You can do this by going to the "Tools > Options > Dynamic SSL Certificates" section and exporting the certificate, then installing it in your browser.
+- **Proxy Configuration:** Ensure that ZAP's proxy settings match your browser’s proxy configuration. The default proxy for ZAP is localhost:8080. Check that the browser is configured to use this proxy.
+- **Check Firewall/Antivirus:** Some firewalls or antivirus programs might block ZAP from working. Ensure ZAP has the necessary permissions to intercept traffic.
+
+#### 4. ZAP Scanner Not Detecting Vulnerabilities
+
+- **Update Add-ons:** Make sure that ZAP and its add-ons are fully updated. Vulnerability checks and attack vectors improve over time.
+- **Scan Policy:** Review the scan policy to ensure that the appropriate tests are being run. You can configure ZAP’s scan policy in the "Policy Manager" to customize the types of attacks.
+- **Authentication:** If you're testing a website that requires authentication, ensure that ZAP is properly configured for authenticated scanning. You can set up authentication under the "Context" menu.
+
+#### 5. ZAP Fails to Crawl Website
+
+- **JavaScript-heavy Websites:** ZAP's crawler may struggle with JavaScript-heavy or single-page applications (SPAs). Consider enabling the AJAX Spider, which can handle dynamic content better.
+- **Robots.txt or Security Headers:** Some websites have restrictions in place (e.g., ```robots.txt```, CSP headers) that prevent ZAP from crawling or scanning them. Check if any such restrictions are blocking ZAP.
+
+#### 6. ZAP Fails to Install Add-ons
+
+- **Check Network Settings:** Ensure that ZAP can access the internet to download add-ons. If you’re behind a proxy, make sure the proxy settings are configured in ZAP.
+- **Manual Add-on Installation:** If automatic installation fails, try downloading the add-ons manually from the ZAP marketplace and installing them from the “Manage Add-ons” menu.
+
+#### 7. ZAP Fails to Start Proxy
+
+- **Port Conflict:** The default port for ZAP’s proxy is ```8080```. If another service is using this port, ZAP won’t be able to start the proxy. Change the proxy port in "Tools > Options > Local Proxies" to an available port.
 
 # Resources
 #### ZAP User Guide: 
