@@ -321,12 +321,138 @@ Fig :14 intercepted request
 
 ## Troubleshooting
 
+### 1. Installation Issues
 
-1. Proxy Issues: Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
+**a. Java-Related Problems**
 
-2. SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
+ Since Burp Suite is a Java-based application, issues related to Java can arise, especially if the required version is not installed or configured 
+ correctly.
 
-3. Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
+* Error: “Unable to run Burp Suite: Java not found or incompatible version”
+
+* Cause: Burp Suite requires Java 11 or higher to run. If the wrong version of Java is installed or if Java is not on your system's path, Burp Suite won't start.
+
+* Solution:
+
+ Check your Java version using this command in the terminal/command prompt:
+```bash
+java -version
+```
+* If you have the wrong version, download and install the latest version of Java from [Oracle](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) or use OpenJDK.
+* Make sure java is in your system’s PATH environment variable.
+* After installation, set the correct environment variable (if needed):
+   Windows: Go to System Properties -> Advanced -> Environment Variables, and add JAVA_HOME and set the path to your Java installation.
+   macOS/Linux: Update the .bashrc or .bash_profile file with:
+```bash
+export JAVA_HOME=/path/to/java
+export PATH=$JAVA_HOME/bin:$PATH
+```
+**b. Permission Issues on Linux or macOS**
+
+* Error: “Permission Denied”
+
+* Cause: This usually occurs when the burpsuite.jar file or the executable lacks the appropriate execution permissions.
+
+* Solution:
+
+ Make the Burp Suite JAR file executable:
+```bash
+chmod +x burpsuite_community.jar
+```
+Alternatively, run Burp Suite with sudo if necessary (though not recommended for security reasons).
+
+### 2. Proxy Configuration Issues
+
+Burp Suite relies heavily on a properly configured proxy to intercept and manipulate HTTP traffic. Configuration issues often arise during this step.
+
+**a. Browser Proxy Configuration**
+
+* Issue: Burp Suite is not intercepting any traffic
+
+* Cause: The browser may not be configured to use Burp Suite as its proxy.
+
+* Solution:
+
+ Open your browser's network settings and configure the proxy to point to Burp's default listening address.
+
+* Default Burp proxy settings:
+* Address: 127.0.0.1
+* Port: 8080
+* For example, in Firefox:
+* Go to Settings -> General -> Network Settings.
+* Select Manual proxy configuration.
+* Enter 127.0.0.1 for HTTP Proxy and 8080 for Port.
+* Check the box that says Use this proxy server for all protocols.
+
+**b. Burp's Intercept not Working**
+
+* Issue: You’ve set up the proxy, but Burp Suite isn’t intercepting any requests
+
+* Cause: Interception might be turned off.
+
+* Solution:
+
+Check that Intercept is turned on. Go to the "Proxy" tab in Burp Suite, then to "Intercept", and ensure that the "Intercept is on" button is selected.
+
+**c. SSL/TLS Certificate Issues**
+
+* Issue: Burp intercepts HTTPS requests but browsers show security warnings or block access
+
+* Cause: Burp Suite uses a self-signed SSL/TLS certificate to intercept HTTPS traffic, which browsers will not trust by default.
+
+* Solution:
+
+Go to Proxy > Options > Import / export CA certificate.
+Export Burp Suite’s CA certificate in DER format.
+Import the certificate into your browser’s certificate store:
+
+* Firefox:
+
+Go to Settings -> Privacy & Security -> Certificates -> View Certificates.
+Click Import, then select Burp’s CA certificate, and mark it as trusted.
+
+* Chrome (Windows):
+
+Search Manage certificates in the search bar.
+Click on Import, select Burp’s certificate, and add it to the Trusted Root Certificate Authorities.
+
+* Restart the browser.
+
+**d. Burp Not Capturing Traffic from Mobile Devices**
+
+* Issue: You’ve configured a mobile device to use Burp Suite as a proxy, but no traffic is captured
+
+* Cause: The mobile device might not trust Burp’s certificate or the proxy configuration may be incorrect.
+
+* Solution:
+
+Ensure that the mobile device’s proxy settings point to the IP address of the computer running Burp Suite (not 127.0.0.1), with port 8080.
+Install Burp’s certificate on the mobile device:
+Visit http://burp from the mobile browser (while Burp Suite is running and intercepting).
+Download the CA certificate and install it.
+
+* Make sure the device is on the same network as the machine running Burp Suite.
+
+3. Performance Issues**
+
+**a. Burp Suite Runs Slow or Freezes**
+
+Cause: Burp Suite Community Edition has fewer performance optimizations compared to the Professional version. Additionally, the Community Edition can be slow when working with large amounts of traffic.
+Solution:
+Increase Memory Allocation: If Burp is running out of memory, you can allocate more memory by editing the startup command:
+
+bash
+Copy code
+java -Xmx2g -jar burpsuite_community.jar
+This will allocate 2 GB of memory to Burp Suite (adjust 2g based on your system’s available RAM).
+
+Clear Burp Suite's Project Files:
+
+Go to Project Options > Misc > Project files location and either disable or move the project files to a location with more disk space.
+Turn Off Unnecessary Extensions:
+
+Burp’s functionality can be extended with built-in or third-party extensions. These may slow down Burp if too many are enabled. Disable unused extensions in the Extensions tab.
+
 
 ## Resources
 
