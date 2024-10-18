@@ -433,9 +433,9 @@ Download the CA certificate and install it.
 
 * Make sure the device is on the same network as the machine running Burp Suite.
 
-3. Performance Issues**
+3. Performance Issues
 
-**a. Burp Suite Runs Slow or Freezes**
+a. Burp Suite Runs Slow or Freezes**
 
 Cause: Burp Suite Community Edition has fewer performance optimizations compared to the Professional version. Additionally, the Community Edition can be slow when working with large amounts of traffic.
 Solution:
@@ -446,10 +446,11 @@ Copy code
 java -Xmx2g -jar burpsuite_community.jar
 This will allocate 2 GB of memory to Burp Suite (adjust 2g based on your system’s available RAM).
 
-Clear Burp Suite's Project Files:
+* Clear Burp Suite's Project Files:
 
 Go to Project Options > Misc > Project files location and either disable or move the project files to a location with more disk space.
-Turn Off Unnecessary Extensions:
+
+* Turn Off Unnecessary Extensions:
 
 Burp’s functionality can be extended with built-in or third-party extensions. These may slow down Burp if too many are enabled. Disable unused extensions in the Extensions tab.
 
