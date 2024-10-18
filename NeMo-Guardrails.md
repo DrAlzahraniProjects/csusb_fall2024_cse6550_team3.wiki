@@ -167,16 +167,29 @@ Expose 5003
 - **Client Access:** Exposing ports allows external clients to communicate with the application running inside the container. This is especially important for web applications or APIs that need to interact with other services.
 - **Documentation:** The EXPOSE command serves as a form of documentation, indicating which ports are intended to be published when the container is run. This can be helpful for users or developers working with the container.
 
-- Launching the Program To use Python to run your application
+### Launching the Program To use Python to run your application
 
 <img width="523" alt="Screenshot 2024-10-13 at 1 40 23 PM" src="https://github.com/user-attachments/assets/aa3d324e-36b2-4122-842e-bd447662849a">
 
 **Figure 11: Setting the default command for the container to run the ASR model.**
 
 **Explanation of ENTRYPOINT and CMD**
+
 - **ENTRYPOINT:** This command defines the primary executable that will run when the container starts. In this case, we set it to python, ensuring that the Python interpreter is always used to run our application.
 - **CMD:** This command specifies the default parameters for the ENTRYPOINT. Here, we set app.py as the default script to run, which can be overridden at runtime if needed.
 
+### Running the Container
+
+- To run the container based on your Dockerfile, use the following command:
+
+```bash
+docker run -it --rm -p 5003:5003 team3-app
+```
+
+**Explanation of the Run Command**
+- **-it:** This flag runs the container in interactive mode, allowing you to interact with it directly through the terminal.
+- **--rm:** This option automatically removes the container when it exits, which is useful for keeping your environment clean, especially during development.
+- **-p 5003:5003:** This option maps port 5003 on the host machine to port 5003 on the container, enabling external access to any services running on that port inside the container.
 # Troubleshooting
 - NeMo Installation Issues If you face issues with NeMo installation, check for package conflicts and permissions:
 ```bash
