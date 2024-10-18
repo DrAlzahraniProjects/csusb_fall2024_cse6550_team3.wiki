@@ -10,18 +10,22 @@ For your textbook chatbot project, you can explore how to use NeMo Guardrails to
 
 ## Installation
 ### Prerequisites:
-- Install Python 3.12 to avoid compatibility issues
+- Our Docker container's base image is Python 3.12-slim. Specifically designed for reduced sizes and quicker performance, this lightweight image is based on the official Python images.
 ```bash
 FROM python:3.12-slim
 ENV DEBIAN_FRONTEND=noninteractive
 ```
 <img width="492" alt="Screenshot 2024-10-13 at 12 36 36 PM" src="https://github.com/user-attachments/assets/4297fe70-e356-4da7-8596-b7051445f329">
 
+Figure 1: The base image python:3.10-slim used for the Docker container.
+
 - Check the git is installation
 ```bash
 git --version
 ```
 <img width="564" alt="Screenshot 2024-10-11 at 1 37 22 PM" src="https://github.com/user-attachments/assets/1768f3ec-48d5-49a0-9650-393cff8b0052">
+
+Figure 2: Installing system dependencies using apt-get in the Docker container.
 
 ### Steps:
 - Clone the project repository:
@@ -30,6 +34,7 @@ git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.gi
 ```
 <img width="570" alt="Screenshot 2024-10-13 at 12 41 02 PM" src="https://github.com/user-attachments/assets/a9b0d752-9f20-4fe3-af37-f5dcd79317c4">
 
+Figure 3: Cloning the git repository
 - Install the required dependencies: 
 ```bash
 RUN apt-get update && apt-get install -y \
@@ -41,6 +46,8 @@ RUN apt-get update && apt-get install -y \
 	&& rm -rf /var/lib/apt/lists/*
 ```
 <img width="502" alt="Screenshot 2024-10-13 at 12 42 36 PM" src="https://github.com/user-attachments/assets/91f12937-bc91-4284-9a7f-ac53e566b09c">
+
+Figure 4: Installing system dependencies using apt-get in the Docker container.
 
 - Install NeMo and other dependencies:
 ```bash
