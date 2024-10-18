@@ -84,36 +84,102 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
 **1. Launch Burp Suite.**
 
-* You can see that we got several sections for the project files to begin with, either by opting the Temporary project, or starting with the New project on disk, or even by resuming by opening the existing project.
+* When you start Burp Suite, you are presented with several options for managing project files. These project files help you save and organize your work, such as intercepted requests, scan results, and configuration settings. 
 
-However, in the community edition, we’ll only get the option to start with a temporary project only. So let’s begin with a temporary project for this time.
+* However, in Burp Suite Community Edition, only the Temporary project option is available, while the other options—such as starting a new project on disk or resuming from an existing project—are reserved for the Professional Edition.
 
 ![BSCE 1](https://github.com/user-attachments/assets/c60d3f55-f3ca-4e2e-bdab-b1cba66840de)
 
+Fig :1 selection of temporary project.
 
-* As we hit the next button, we’ll be redirected to the next splash screen asking us for the configuration we would like to use. Although as we’re not having any specific, let’s choose the default one and hit the Start Burp button.
+**2. Start burp suite**
+
+1. **Choosing Default for Simplicity**:
+
+* In most cases, especially when using the Community Edition for smaller projects or when you’re just getting started, you won’t have any special configurations to load. Therefore, the default settings are ideal because they:
+
+* Get you up and running with minimal effort.
+
+* Are perfectly sufficient for intercepting traffic and performing basic security testing tasks.
+
+2. **Starting Burp Suite**:
+
+* After selecting your desired configuration (which, in this case, is the default settings):
+
+* Click the Start Burp button.
+
+* Burp Suite will initialize all the necessary tools and settings according to the selected configuration.
+
+* Once Burp Suite finishes starting up, the main interface will open, and you’ll be taken to the Dashboard tab. From here, you can start using Burp’s tools (like Proxy, Repeater, and Intruder) to capture and manipulate web traffic, search for vulnerabilities, and more.
 
 ![BSCE 2](https://github.com/user-attachments/assets/79fcb372-e8a5-4e6d-9a21-8bb785e49ca6)
 
+Fig :2 Using the burp defaults
 
-* As soon as Burp Suite initiates up, we’ll get redirected to its dashboard, where we got to see a number of pre-defined tabs that are developed for a specific purpose
+**3. Dashboard**
+
+* The Burp Suite Dashboard is the main hub for managing various aspects of your security testing activities.
+* It provides a centralized overview of the testing process, including live activity monitoring, scanning progress, task management, and issues identified during testing. 
+* While the Community Edition of Burp Suite provides a more limited version of the Dashboard compared to the Professional Edition, it is still an essential part of the interface for web application security testing.
 
 ![BSCE 3](https://github.com/user-attachments/assets/63630929-bc47-4303-8e3f-9e7896bfc726)
 
-**2. Go to the Proxy tab and select proxy settings.**
+Fig :3 Burp suite dash board
+
+
+**4. Proxy settings**
+
+* In Burp Suite, the Proxy tab is one of the most critical sections as it allows you to intercept, inspect, and modify HTTP/S traffic between your browser (or any HTTP client) and the target web application. Setting up the proxy correctly is essential for ensuring that Burp Suite can capture and manipulate web traffic for security testing purposes.
+
+* Go to the Proxy tab and select proxy settings.
 
 ![BSCE 4](https://github.com/user-attachments/assets/b3925c4c-8174-48ea-b4a2-b19c3f70c44f)
 
+Fig :4 proxy settings
 
-**3. Ensure the proxy listener is enabled on the default port (usually 8080).**
+**5. Updating port**
 
-* Over there, you’ll find the default configuration as – the IP Address bound to 127.0.0.1 and the port with 8080. If you didn’t find such, hit the Add button and configure the same.
+* In the Proxy tab, go to the Options sub-tab, where you can configure the settings for Burp’s intercepting proxy.
+
+* The Options tab contains settings that control how Burp Suite’s proxy server behaves, including the following:
+
+**A. Proxy Listeners**
+
+This section lists all of the network interfaces on which Burp Suite’s proxy server is listening for incoming traffic. By default, Burp Suite sets up a proxy listener on:
+
+* 127.0.0.1:8080 (the loopback address on port 8080).
+    * 127.0.0.1 refers to the local machine (i.e., Burp Suite is only accepting connections from your own machine).
+    * 8080 is the default port Burp uses to listen for HTTP traffic.
+
+The listener is the “bridge” between your browser (or HTTP client) and the target web server. It intercepts all requests coming from your browser before they are sent to the server, and it captures all responses from the server before they are displayed in the browser.
+
+* To view or modify the listener settings:
+   * In the Proxy Listeners section, click on the existing listener (127.0.0.1:8080).
+   * You can modify the Interface (network address) and Port number, but for most testing, the default 127.0.0.1:8080 settings are sufficient.
+
+If you want Burp to listen on a different port or accept traffic from other machines (for instance, if you're testing mobile apps or other devices), you can add or edit a listener:
+
+* Click Add to create a new listener.
+
+* Choose a new IP address (interface) or port.
+
+**B. Interception Rules**
+
+This section allows you to define rules that determine what traffic gets intercepted by Burp Suite. By default, Burp intercepts all HTTP/S traffic, but you can configure interception rules to filter out specific requests or responses.
+
+* Intercept client requests based on URL or method: For example, you can set Burp to only intercept traffic for certain domains or block requests with certain file types like .css, .png, or .js.
+
+* Intercept server responses: You can configure Burp to intercept responses that match specific conditions (e.g., based on content type or status code).
+
+If you're testing a large web application and don’t want to intercept every request, you can configure these rules to reduce noise and focus on specific traffic that is relevant to your testing.
 
 ![BSCE 5](https://github.com/user-attachments/assets/6eb6225b-d1e4-49b8-837b-af82b32a21e1)
 
+Fig :5 Updating the port
 
 
-**4. Configure your browser to use Burp as a proxy:**
+
+**6. Configure your browser to use Burp as a proxy:**
 
    * Boot inside your Firefox browser and go to Options.
 
@@ -126,40 +192,60 @@ However, in the community edition, we’ll only get the option to start with a t
 
 ![BSCE 6](https://github.com/user-attachments/assets/2aeddd9f-189a-4163-bc8f-e9fed334883c)
 
+Fig :6 Changing ports of http and https
+
 * We can thus now capture the HTTP traffic, but wait, what about the HTTPS one? Although we’ve configured the proxy for that too, but still our burp would not intercept the HTTPS Requests.
 
 * Thereby, in order to capture such traffic, we need to establish trust between Burp, the target’s web application and the client’s browser. And for this, we need to install the PortSwigger’s certificate as a trusted authority within the browser
 
 
-### SSL Certificate Installation:
+**7. SSL Certificate Installation:**
 
-   * To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
+* Since most web applications use HTTPS (SSL/TLS encryption), Burp Suite needs to handle encrypted traffic. Burp intercepts this encrypted traffic by acting as a man-in-the-middle (MITM) proxy. To achieve this, Burp uses its own CA (Certificate Authority) certificate to re-encrypt traffic between your browser and the target website.
 
-1. Open your browser and navigate to http://burpsuite/.
+**Installing Burp’s CA certificate:**
 
-2. Follow the prompts to download and install the Burp CA certificate.
+* You’ll need to install Burp’s CA certificate into your browser to avoid SSL/TLS warnings. Once installed, your browser will trust Burp as a valid proxy for secure traffic.
+
+* You can download the certificate by visiting http://burp in your browser while Burp Suite is running, or navigate to the Options tab and click on the Import/export CA certificate button.
+
+**CA certificate management:** 
+
+You can also configure how Burp handles certificates, including generating new CA certificates or using a custom CA certificate (useful in cases where you want to use your own certificate for testing).
+__
 
 ![BSCE 7](https://github.com/user-attachments/assets/cf1de791-c733-4719-a555-80fd1fb8da47)
 
+Fig :7 Downloading CA certificate form browser
+
+**8. View certificates**
 
 * Back into the options section in firefox, click Privacy & Security on the left-hand side, and scroll down to Certificates Click the View Certificates… button in order to add up the downloaded certificate.
 
 
 ![BSCE 9](https://github.com/user-attachments/assets/a91cb1f0-24f3-4324-92a8-c99eadaed0ca)
 
+Fig :8 view certificates
+
+**9. Importing the certificates**
 
 * Move to the Authorities tab, click Import and thus select the downloaded Burp CA certificate file.
 
 ![BSCE 10](https://github.com/user-attachments/assets/daeb053f-48ca-4897-ad34-c49c56fd1b4c)
 
+Fig :9 Importing CA certificate
+
+**10. Trusting the CA certificates**
 
 * As soon as the certificate loads up, a dialogue box will get prompted up, there, check the Trust this CA to identify websites box, and fire up the OK button, in order to finish the configuration.
 
 ![BSCE 11](https://github.com/user-attachments/assets/0e993f06-777c-4b21-b09e-c22b57351143)
 
+Fig :10 Trusting CA to identify websites
 
 
-## Usage
+
+## Implementation
 
 Burp Suite provides various features for web application testing. Here are some essential functionalities:
 
@@ -178,6 +264,8 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 ![BSCE 8](https://github.com/user-attachments/assets/c1fa3f16-fdd4-4ca9-ac82-f1920396fbec)
 
+Fig :11 Intercept on
+
 
 2. Start Browsing:
 
@@ -185,10 +273,14 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 
 ![BSCE 12](https://github.com/user-attachments/assets/a9993fc3-16b3-4912-b3fe-28a38dfc781d)
 
+Fig :12 Open the browser
+
 
 * After that type any webapp on browser.
 
 ![BSCE 13](https://github.com/user-attachments/assets/03b2c8d3-d46c-4b31-b5ef-61f7f5e74653)
+
+Fig :13 entering of website
 
 
 3. View Intercepted Requests:
@@ -196,6 +288,8 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * Burp Suite will intercept all HTTP(s) requests and display them in the Proxy tab. You can see the request method, URL, headers, and body.
 
 ![image](https://github.com/user-attachments/assets/e73cee77-8628-4d5a-b1bd-d754d5b8debf)
+
+Fig :14 intercepted request
 
 
 4. Modify Requests:
@@ -209,49 +303,21 @@ Intercepting requests in Burp Suite allows you to examine, modify, and replay HT
 * To continue intercepting all requests, click the Intercept is On button in the Burp Suite interface.
 * To temporarily stop intercepting, click the Intercept is Off button.
 
-### Spidering a Website:
+## Usage
 
-1. Navigate to the Target tab.
+* Once the proxy is implemented and configured, Burp Suite can be used for capturing and analyzing web traffic.
 
-2. Right-click on the target site and select Spider this host.
+**Intercepting Traffic:**
 
-3. Burp will start crawling the website to discover additional endpoints.
+1. Go to the Proxy tab -> Intercept sub-tab.
 
-### Scanning for Vulnerabilities:
+* By default, intercepting is set to ON, which means Burp will intercept all traffic passing through the proxy.
 
-* Burp Suite provides a powerful scanner tool to automatically identify potential vulnerabilities in web applications. Here's a detailed guide on how to 
-  use it:
+2.Open your configured browser and navigate to any website.
 
-1. Configure Scanner Settings:
+* Burp Suite will capture the HTTP/HTTPS requests. You can review and modify requests before forwarding them to the web application.
 
-* Access Scanner Settings: Go to the Scanner tab and click the Options button.
-* Customize Settings: Adjust the scanner settings to suit your needs. Consider factors like:
-* Scope: Define the scope of the scan (e.g., entire site, specific URLs).
-* Depth: Set the maximum depth to which the scanner will follow links.
-* Threads: Specify the number of threads to use for parallel scanning.
-* Checks: Select the types of vulnerabilities you want to scan for (e.g., SQL injection, XSS, CSRF).
-
-2. Start Scan:
-
-* Select Target: In the Target tab, select the target website or specific URLs.
-* Start Scan: Click the Active Scan button.
-
-3. Monitor Progress:
-
-* The Scanner tab will display the progress of the scan, including discovered issues and their severity.
-* You can pause or stop the scan at any time.
-
-4. Analyze Findings:
-
-* Review the identified vulnerabilities in the Scanner tab.
-* Each issue will have a description, severity level, and potential impact.
-* Use the Request and Response tabs to examine the relevant HTTP traffic.
-
-5. Verify and Remediate:
-
-* Manually verify the identified vulnerabilities by testing them with different inputs and scenarios.
-* Prioritize vulnerabilities based on their severity and potential impact.
-* Remediate the vulnerabilities by applying appropriate security measures.
+* Toggle interception ON/OFF to capture requests as desired.
 
 ## Troubleshooting
 
