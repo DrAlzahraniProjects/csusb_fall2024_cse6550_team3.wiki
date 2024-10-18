@@ -36,8 +36,7 @@
 - Open Finder and navigate to the Applications folder
 
 # Configuration
-## Proxy Interception
-- Fundamentally, ZAP serves as an intercepting proxy. In other words, ZAP intercepts and examines all HTTP/S communication while positioned in between the browser and the web application. If you set up ZAP as your browser's proxy, ZAP will track, examine, and even alter requests and answers in real time.
+**Proxy Interception:** Fundamentally, ZAP serves as an intercepting proxy. In other words, ZAP intercepts and examines all HTTP/S communication while positioned in between the browser and the web application. If you set up ZAP as your browser's proxy, ZAP will track, examine, and even alter requests and answers in real time.
 ## Step 1: Set up ZAP Proxy
 
 - Open ZAP on your machine <img width="1440" alt="Screenshot 2024-10-02 at 3 58 43 PM" src="https://github.com/user-attachments/assets/66738d56-0f52-4444-9d46-a62eee9a3817">
