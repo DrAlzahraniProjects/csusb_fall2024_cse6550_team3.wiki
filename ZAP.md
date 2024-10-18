@@ -49,7 +49,7 @@
 
 - Under the Local Proxy settings, ensure that the default proxy port is set (e.g., ```8080```). You can change this if needed <img width="762" alt="Screenshot 2024-10-02 at 4 03 16 PM" src="https://github.com/user-attachments/assets/78a9370f-773a-47d2-ae69-15854072d045">
 
-**Fig 3: Options**
+**Fig 3: Options of ZAP tool**
 
 #### Why IP address ```127.0.0.1``` and port ```8080``` are used?
 ##### IP address ```127.0.0.1```
@@ -75,17 +75,17 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 
 - Open Firefox and go to the Settings. <img width="1277" alt="Screenshot 2024-10-02 at 4 11 20 PM" src="https://github.com/user-attachments/assets/03ddf3ee-0198-41bb-ba45-9ca838fdada6">
 
-**Fig 4:** Open FireFox
+**Fig 4:** Home page of FireFox
 
 - Search for Network Settings and click on Settings. <img width="1046" alt="Screenshot 2024-10-02 at 4 12 42 PM" src="https://github.com/user-attachments/assets/16567938-817e-4259-a4ba-5c68fce54ced">
 
-**Fig 5:** Network setings
+**Fig 5:** Search Network setings inside Firefox browser
 
 - Choose the Manual proxy configuration option.
 
 - Set the HTTP Proxy to ```127.0.0.1``` and the Port to ```8080``` (or whatever port you configured in ZAP). <img width="674" alt="Screenshot 2024-10-02 at 4 13 27 PM" src="https://github.com/user-attachments/assets/5b7c4b70-f630-4d0b-a945-ae6c0909e767">
 
-**Fig 6:** Connection Settings
+**Fig 6:** Open Connection Settings inside Firefox browser
 
 - Check the box that says Use this proxy server for all protocols.
 - Click OK to apply the settings.
@@ -94,11 +94,11 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 
 - In Firefox, visit a simple website (e.g., I have taken http://testphp.vulnweb.com/) to ensure that the traffic is routed through ZAP. <img width="1134" alt="Screenshot 2024-10-02 at 4 20 14 PM" src="https://github.com/user-attachments/assets/0b84efea-3b0e-465a-8673-fd8c0eb02633">
 
-**Fig 7:** Example website (http://testphp.vulnweb.com/) to test the vulnerabilities 
+**Fig 7:** Opening Example website (http://testphp.vulnweb.com/) to test the vulnerabilities inside the Firefox
 
 - In ZAP, you should see the traffic captured in the Sites or History tab.  <img width="1437" alt="Screenshot 2024-10-02 at 4 22 17 PM" src="https://github.com/user-attachments/assets/685be166-faed-4945-b63e-4ee9017ad59f">
 
-**Fig 8:** Traffic of the website inside the zap
+**Fig 8:** Traffic of the website inside the ZAP tool
 
 # Implementation
 ## Automated Scanning
@@ -117,12 +117,12 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 
 - In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. <img width="1355" alt="Screenshot 2024-10-04 at 11 31 07 AM" src="https://github.com/user-attachments/assets/337680e5-eb7b-4cc1-af69-7db4ca55939f">
 
-**Fig 9:** Enterning the URL manually to check the vulnerabilities 
+**Fig 9:** Entering the URL manually to check the vulnerabilities in ZAP tool
 
 - ZAP will crawl the site and find all the accessible pages. 
  <img width="469" alt="Screenshot 2024-10-04 at 11 48 55 AM" src="https://github.com/user-attachments/assets/b0ccee17-7022-47e4-8f44-a99030cb5c3a">
 
-**Fig 10:** Pages that are accessible to check vulnerabilities 
+**Fig 10:** Pages that are accessible to check vulnerabilities in ZAP tool
 
 - On Spider tab we can see the following. <img width="1433" alt="Screenshot 2024-10-04 at 11 52 31 AM" src="https://github.com/user-attachments/assets/2b06bc73-ccf0-4366-8464-5f32b8c79625">
 
@@ -132,7 +132,7 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 
 - After the spider has completed, click on the "+" symbol and select Active Scan. <img width="1129" alt="Screenshot 2024-10-04 at 12 01 23 PM" src="https://github.com/user-attachments/assets/6759780a-a81f-4d08-bdf9-0733258a7aa6">
 
-**Fig 12:** Performing active scanning
+**Fig 12:** This shows Performing active scanning
 
 - ZAP will perform vulnerability tests on the website.  <img width="1430" alt="Screenshot 2024-10-04 at 12 02 27 PM" src="https://github.com/user-attachments/assets/8b125afa-3d2e-46a8-9bd1-361fb18cf2af">
 
@@ -143,7 +143,7 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 - As ZAP scans, it will log any security issues in the Alerts tab.
 - You can view detailed information about each alert, including the risk level and possible exploitations.  <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/698e9289-2420-4988-9ac1-1f738d922d45">
 
-**Fig 14:** Viewing Alerts of the website
+**Fig 14:** Viewing Alerts of the website inside ZAP tool
 
 ## Step 2: Saving and Analyzing Reports
 ### Generate a Report:
@@ -151,7 +151,7 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 - Choose the format and location to save the file.
 <img width="694" alt="Screenshot 2024-10-04 at 1 03 48 PM" src="https://github.com/user-attachments/assets/b5bc04e0-1f5c-4a5f-87c8-d801347858cf">
 
-**Fig 15:** Report File formate ```.html```
+**Fig 15:** This figure shows the Report File formate i.e; ```.html```
 
 ### Review Alerts:
 
