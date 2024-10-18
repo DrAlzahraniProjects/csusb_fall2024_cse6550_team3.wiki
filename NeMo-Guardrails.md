@@ -15,20 +15,20 @@ For your textbook chatbot project, you can explore how to use NeMo Guardrails to
 FROM python:3.12-slim
 ENV DEBIAN_FRONTEND=noninteractive
 ```
-<img width="492" alt="Screenshot 2024-10-13 at 12 36 36 PM" src="https://github.com/user-attachments/assets/11452c74-70bc-4230-8b87-eb8d57faedbe">
+<img width="492" alt="Screenshot 2024-10-13 at 12 36 36 PM" src="https://github.com/user-attachments/assets/4297fe70-e356-4da7-8596-b7051445f329">
 
 - Check the git is installation
 ```bash
 git --version
 ```
-<img width="561" alt="Screenshot 2024-10-13 at 1 47 32 PM" src="https://github.com/user-attachments/assets/afc95fdc-54e9-4ca7-a43c-59de72b8a0b3">
+<img width="564" alt="Screenshot 2024-10-11 at 1 37 22 PM" src="https://github.com/user-attachments/assets/1768f3ec-48d5-49a0-9650-393cff8b0052">
 
 ### Steps:
 - Clone the project repository:
 ```bash
 git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.git
 ```
-<img width="570" alt="Screenshot 2024-10-13 at 12 41 02 PM" src="https://github.com/user-attachments/assets/f429a2a6-8387-4bcc-b76d-dd998bf010a4">
+<img width="570" alt="Screenshot 2024-10-13 at 12 41 02 PM" src="https://github.com/user-attachments/assets/a9b0d752-9f20-4fe3-af37-f5dcd79317c4">
 
 - Install the required dependencies: 
 ```bash
@@ -40,50 +40,50 @@ RUN apt-get update && apt-get install -y \
 	cmake \
 	&& rm -rf /var/lib/apt/lists/*
 ```
-<img width="502" alt="Screenshot 2024-10-13 at 12 42 36 PM" src="https://github.com/user-attachments/assets/e7523493-9d4f-4c73-88bf-ae7c8c24d343">
+<img width="502" alt="Screenshot 2024-10-13 at 12 42 36 PM" src="https://github.com/user-attachments/assets/91f12937-bc91-4284-9a7f-ac53e566b09c">
 
 - Install NeMo and other dependencies:
 ```bash
 pip3 install 'nemo_toolkit[all]'
 ```
-<img width="570" alt="Screenshot 2024-10-13 at 12 44 52 PM" src="https://github.com/user-attachments/assets/34265ba4-29c7-409d-a979-f07302660bc5">
+<img width="570" alt="Screenshot 2024-10-13 at 12 44 52 PM" src="https://github.com/user-attachments/assets/42617976-5a45-4fac-9e5c-5ef3aad40088">
 
 ## Configuration
 - Set Environment Variables Set environment variables for NeMo Guardrials
 ``` bash
 ENV NEMO_DATA_PATH=/data
 ```
-<img width="391" alt="Screenshot 2024-10-13 at 1 17 15 PM" src="https://github.com/user-attachments/assets/b71a7007-7aa7-4120-80a7-e3c4fcbf983d">
+<img width="391" alt="Screenshot 2024-10-13 at 1 17 15 PM" src="https://github.com/user-attachments/assets/8f50a4f5-1e24-484d-9ed8-f658ed9c12f7">
 
 ## Implementation
 - Create Directory Structure Create directories for data storage and configuration:
 ```bash
 RUN mkdir -p /data /app
 ```
-<img width="508" alt="Screenshot 2024-10-13 at 1 21 48 PM" src="https://github.com/user-attachments/assets/36e1d653-a853-4d6d-a42d-3ac4964f1b7f">
+<img width="508" alt="Screenshot 2024-10-13 at 1 21 48 PM" src="https://github.com/user-attachments/assets/0c904993-af28-4dd8-b91e-faf8bde6a8e3">
 
 - Copy Configuration Files If you have configuration files for NeMo Guardrails, copy them into the container:
 ```bash
 COPY config.yaml /app/config.yaml
 ````
-<img width="581" alt="Screenshot 2024-10-13 at 1 28 34 PM" src="https://github.com/user-attachments/assets/c866509f-e46a-4075-8d29-e9274b2c042a">
+<img width="581" alt="Screenshot 2024-10-13 at 1 28 34 PM" src="https://github.com/user-attachments/assets/0369f0c1-9913-406e-99e2-e11fbcfa2b43">
 
 ## Usage
 - using NeMo Guardrails Depending on the model and job, use a command similar to the one below to launch NeMo Guardrails.
 ```bash
 python -m nemo.collections.asr.models.automatic_speech_recognition --config-path /app/config.yaml
 ```
-<img width="862" alt="Screenshot 2024-10-13 at 1 32 21 PM" src="https://github.com/user-attachments/assets/825b5cc1-a302-41d3-ac3e-0b1be93b749e">
+<img width="862" alt="Screenshot 2024-10-13 at 1 32 21 PM" src="https://github.com/user-attachments/assets/56db7bd9-0378-41a1-a8cf-9c2b286736de">
 
 - Expose necessary ports (eg: 5003)
 ```bash
 Expose 5003
 ```
-<img width="570" alt="Screenshot 2024-10-13 at 1 38 03 PM" src="https://github.com/user-attachments/assets/cd47c7fb-5f08-466f-beb7-d68f3a1f8acf">
+<img width="570" alt="Screenshot 2024-10-13 at 1 38 03 PM" src="https://github.com/user-attachments/assets/bd75b9d3-2d47-4ed6-b3c6-1910eb2f44c8">
 
 - Launching the Program To use Python to run your application
 
-<img width="523" alt="Screenshot 2024-10-13 at 1 40 23 PM" src="https://github.com/user-attachments/assets/82e42b23-939e-4be7-8211-3937182fa044">
+<img width="523" alt="Screenshot 2024-10-13 at 1 40 23 PM" src="https://github.com/user-attachments/assets/aa3d324e-36b2-4122-842e-bd447662849a">
 
 # Troubleshooting
 - NeMo Installation Issues If you face issues with NeMo installation, check for package conflicts and permissions:
