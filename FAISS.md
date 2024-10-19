@@ -1,6 +1,12 @@
 # FAISS
 
-FAISS (Facebook AI Similarity Search) is an efficient library for similarity search and clustering of dense vectors. In this guide, FAISS is used to manage vector data efficiently and perform similarity searches for AI applications.
+FAISS (Facebook AI Similarity Search) is an efficient library developed by Facebook AI Research that enables similarity search and clustering of dense vectors. It is widely used in AI-driven applications such as image recognition, natural language processing (NLP), recommendation systems, and large-scale search engines, where fast similarity searches on high-dimensional vectors are critical.
+
+FAISS is built for speed and scalability, supporting both exact and approximate nearest neighbor searches. The library also provides optimized implementations for multi-core CPUs and GPUs, making it ideal for large-scale data retrieval tasks.
+
+This guide will walk you through the installation, configuration, implementation, usage, and troubleshooting of FAISS in a Dockerized environment. By the end, you'll have a clear understanding of how to leverage FAISS to handle vector-based retrieval tasks in your AI applications.
+
+---
 
 ## Table of Contents
 
@@ -10,25 +16,47 @@ FAISS (Facebook AI Similarity Search) is an efficient library for similarity sea
 4. [Usage](#usage)
 5. [Troubleshooting](#troubleshooting)
 
+---
+
 ## Installation
+
+FAISS can be installed using pip for CPU-based operations or you can opt for the GPU version if your setup supports it. The library is highly optimized for large-scale vector searches and provides different versions for both CPU and GPU execution. In this section, we'll walk through the steps to install FAISS.
+
+---
 
 ### Step 1: Install FAISS
 
-Install FAISS via pip to use it in your Python project. Run the following command in your terminal:
+To install FAISS in your Python environment, use the following command for the CPU version:
 
 ```bash
 pip install faiss-cpu
 ```
-![FAISS Installation](https://github.com/user-attachments/assets/379886ff-3c2e-46de-aa9b-e589f2a41acd)
 
-In our project, we installed FAISS using Docker by listing it in the `requirements.txt` file, and then installing those requirements through Docker.
-![Installation Faiss](https://github.com/user-attachments/assets/aa78f55e-450a-4e7f-8677-5af0e3c967ff)
+![FAISS Installation](https://github.com/user-attachments/assets/379886ff-3c2e-46de-aa9b-e589f2a41acd)  
+**Image 1: Installing FAISS via pip**
+
+Alternatively, if you have GPU support, install the GPU version:
+
+```bash
+pip install faiss-gpu
+```
+
+For our Docker-based project, we included FAISS in the `requirements.txt` file and used Docker to install the necessary libraries. This makes the installation process consistent across different environments and systems.
+
+![FAISS Installation Using Docker](https://github.com/user-attachments/assets/aa78f55e-450a-4e7f-8677-5af0e3c967ff)  
+**Image 2: Installing FAISS via Docker**
+
+---
 
 ## Configuration
 
+Once FAISS is installed, you can configure the environment to store and manage your FAISS indexes. FAISS allows you to save indexes to disk and load them as needed, which is particularly useful for large datasets and when working in a distributed environment.
+
+---
+
 ### Step 1: Directory Setup for FAISS Indexes
 
-Define a directory where FAISS indexes will be saved:
+It is essential to set up a proper directory structure for storing FAISS indexes. This ensures that the indexes can be saved and reloaded efficiently. Here’s how you can define a directory for storing your FAISS indexes:
 
 ```python
 import os
@@ -44,13 +72,25 @@ if not os.path.exists(directory_path):
 index_path = os.path.join(directory_path, "my_faiss_index.index")
 print("Directory setup complete.")
 ```
-![Directory Setup](https://github.com/user-attachments/assets/0390e841-e812-41d1-82f3-b1d850df31f0)
+
+![Directory Setup](https://github.com/user-attachments/assets/0390e841-e812-41d1-82f3-b1d850df31f0)  
+**Image 3: Setting up Directory for FAISS Indexes**
+
+This setup will create a directory called `faiss_indexes`, and your index will be stored in the specified file path. Saving indexes is crucial for large-scale applications, as it avoids the need to rebuild the index every time you run your program.
+
+---
 
 ## Implementation
 
+FAISS offers a variety of index types that cater to different use cases. The most basic type is `IndexFlatL2`, which uses Euclidean distance to find the nearest neighbors. More advanced types, like `IVF` and `HNSW`, are used for approximate searches and are faster for large datasets.
+
+Let’s start with basic FAISS usage and progress to more complex implementations.
+
+---
+
 ### Example 1: Creating and Adding Data to a FAISS Index
 
-To use FAISS, you first need to create an index and add data to it. The example below shows how to create a FAISS index with random data:
+Here’s how to create a basic FAISS index using the L2 (Euclidean) distance metric and add random data to it:
 
 ```python
 import numpy as np
@@ -69,41 +109,38 @@ index.add(vectors)
 
 print("FAISS index created and data added.")
 ```
-![Creating and Adding Data](https://github.com/user-attachments/assets/4c136e57-f218-41a5-aaef-55efcf65fac1)
+
+![Creating and Adding Data](https://github.com/user-attachments/assets/4c136e57-f218-41a5-aaef-55efcf65fac1)  
+**Image 4: Creating and Adding Data to a FAISS Index**
+
+This example demonstrates the creation of a simple FAISS index (`IndexFlatL2`) and the addition of 1000 random vectors to it. The `IndexFlatL2` index type performs an exact search, which means it’s highly accurate but may become slower as the size of the dataset increases.
+
+---
 
 ### Example 2: Saving and Loading the FAISS Index
 
-Save the created FAISS index to a file, and later load it back:
+Once you’ve created an index and added data, it’s useful to save the index to disk so that you don’t need to rebuild it every time you restart your application.
 
 ```python
-import numpy as np
-import faiss
 import os
+import faiss
 
-# Define the dimensionality of the vectors
-dimension = 128  # Example dimensionality
-
-# Create a FAISS index with L2 (Euclidean) distance
+# Create a FAISS index as in Example 1
+dimension = 128
 index = faiss.IndexFlatL2(dimension)
 
-# Generate some random data and add it to the index
+# Generate random data and add it to the index
 num_vectors = 1000
 vectors = np.random.random((num_vectors, dimension)).astype('float32')
 index.add(vectors)
 
-print("FAISS index created and data added.")
-
-# Define the directory path where the index will be saved
+# Define the directory for storing the index
 directory_path = "faiss_indexes"
-
-# Create the directory if it does not exist
 if not os.path.exists(directory_path):
     os.makedirs(directory_path)
 
-# Define the full path for the index file
+# Save the index
 index_path = os.path.join(directory_path, "my_faiss_index.index")
-
-# Save the FAISS index to the file
 faiss.write_index(index, index_path)
 print(f"FAISS index saved to {index_path}.")
 
@@ -111,45 +148,41 @@ print(f"FAISS index saved to {index_path}.")
 loaded_index = faiss.read_index(index_path)
 print(f"FAISS index loaded from {index_path}.")
 ```
-![Saving and Loading](https://github.com/user-attachments/assets/570c2dcd-7e77-4afc-8667-7c98f3084ddb)
 
-In our project, the `load_or_create_faiss_vector_store` function manages the FAISS vector store by:
+![Saving and Loading Index](https://github.com/user-attachments/assets/570c2dcd-7e77-4afc-8667-7c98f3084ddb)  
+**Image 5: Saving and Loading a FAISS Index**
 
-1. **Checking for an Existing Index**: It constructs a file path and checks for a pre-existing FAISS index to load, avoiding redundant computations.
-2. **Creating and Saving a New Index**: If no index exists, it creates one by processing documents into vector embeddings and saves it to the designated directory for future use.
+This allows you to save the FAISS index after it has been built and load it later when needed, reducing the time spent in rebuilding the index for large datasets.
 
-This approach ensures efficient and scalable data storage for our document retrieval system.
-This concise format provides a quick overview of the main steps involved in handling data storage for the FAISS vector store in your project.
-
-![image](https://github.com/user-attachments/assets/824b6415-dd83-4b9f-bd88-ee8f5d7d92d3)
-
+---
 
 ## Usage
 
+FAISS supports both exact and approximate nearest neighbor searches. In this section, we will walk through performing similarity searches using the created FAISS index and adding more data to an existing index.
+
+---
+
 ### Example 1: Performing a Similarity Search
 
-Perform similarity searches using a FAISS index:
+Performing a similarity search in FAISS is straightforward. You pass a query vector to the FAISS index, and it returns the nearest neighbors.
 
 ```python
 import numpy as np
 import faiss
 
-# Define the dimensionality of the vectors
-dimension = 128  # Example dimensionality
-
-# Create a FAISS index with L2 distance
+# Create the FAISS index and add data as before
+dimension = 128
 index = faiss.IndexFlatL2(dimension)
 
-# Generate some random data and add it to the index
+# Generate random data and add it to the index
 num_vectors = 1000
 vectors = np.random.random((num_vectors, dimension)).astype('float32')
 index.add(vectors)
-print("FAISS index created and data added.")
 
-# Define query data for the search
+# Define query data (e.g., one random vector)
 query_vector = np.random.random((1, dimension)).astype('float32')
 
-# Search for the top 5 most similar vectors
+# Perform a search for the top 5 similar vectors
 k = 5
 distances, indices = index.search(query_vector, k)
 
@@ -157,85 +190,106 @@ distances, indices = index.search(query_vector, k)
 print("Top 5 results (indices):", indices)
 print("Top 5 distances:", distances)
 ```
-![Similarity Search](https://github.com/user-attachments/assets/495645fb-b7b7-4dce-81aa-ac872a198109)
+
+![Performing a Similarity Search](https://github.com/user-attachments/assets/495645fb-b7b7-4dce-81aa-ac872a198109)  
+**Image 6: Performing a Similarity Search**
+
+This example shows how to search for the top 5 vectors that are most similar to the query vector using FAISS. The search results return the indices of the nearest neighbors along with the distances (similarity scores).
+
+---
 
 ### Example 2: Adding More Data to the Index
 
-You can add more vectors to the existing FAISS index:
+You can add more vectors to an existing FAISS index to continuously expand the dataset.
 
 ```python
 import numpy as np
 import faiss
 
-# Define the dimensionality of the vectors
-dimension = 128  # Example dimensionality
+# Create the FAISS index as before
+dimension = 128
+index = faiss.IndexFlatL2(dimension)
 
-# Generate random data and add it to the index
+# Generate and add initial data
 num_vectors = 1000
 vectors = np.random.random((num_vectors, dimension)).astype('float32')
-
-# Create a FAISS index
-index = faiss.IndexFlatL2(dimension)  # L2 distance index
-
-# Add vectors to the index
 index.add(vectors)
-print(f"Added {num_vectors} vectors to the index.")
+
+# Add more vectors to the index
+new_vectors = np.random.random((500, dimension)).astype('float32')
+index.add(new_vectors)
+
+print("More data added to the index.")
 ```
-![Adding More Data](https://github.com/user-attachments/assets/71ca9d27-d742-491e-892f-3ea0cdf32867)
 
-In our project, similarity searches are conducted through the get_hybrid_retriever function found in the document_loading.py module. This function creates a hybrid retrieval system that uses both a BM25 retriever for keyword-based searches and a vector retriever from a FAISS vector store for semantic similarity searches. The ensemble approach ensures robust document retrieval by considering both contextual and semantic alignments with the user’s query.
+![Adding More Data](https://github.com/user-attachments/assets/71ca9d27-d742-491e-892f-3ea0cdf32867)  
+**Image 7: Adding More Data to the FAISS Index**
 
-![image](https://github.com/user-attachments/assets/6d8150dc-fcfa-4c4e-aea6-46a082229799)
+In real-world scenarios, you may need to incrementally update the index by adding new vectors as more data becomes available. FAISS makes
 
+ it easy to add more data without rebuilding the entire index.
 
 ---
 
 ## Troubleshooting
 
+FAISS is designed to be highly performant, but like any software, it can run into issues during configuration or usage. Here are some common issues and how to resolve them.
+
+---
+
 ### Common Issues and Solutions
 
 - **Directory Not Found**  
-  If you encounter errors like "No such file or directory," ensure the directory for the index path exists before saving:
+  Ensure that the directory where the FAISS index is being saved exists before attempting to save it. You can use `os.makedirs()` to create the directory if it does not exist:
 
     ```python
     if not os.path.exists(directory_path):
         os.makedirs(directory_path)
     ```
-![image](https://github.com/user-attachments/assets/a81bcdab-7eff-449d-a6c5-134d4d29bd10)
 
+![Directory Not Found](https://github.com/user-attachments/assets/a81bcdab-7eff-449d-a6c5-134d4d29bd10)  
+**Image 8: Handling Directory Not Found Errors**
 
 - **Dimension Mismatch**  
-  Ensure the dimensionality of the vectors matches the index configuration. For example, if you create an index with `dimension = 128`, make sure the vectors being added have 128 dimensions.
+  Make sure that the dimensionality of the vectors you are adding matches the dimensionality of the FAISS index. If you create an index with `dimension = 128`, then the vectors being added should also have 128 dimensions.
 
 - **Import Errors**  
-  Verify all required libraries are installed (`faiss`, `numpy`). If you encounter import errors, you can install the libraries with:
+  If you encounter import errors, ensure that all required libraries are installed. You can install FAISS and NumPy with the following command:
 
     ```bash
     pip install faiss-cpu numpy
     ```
-![image](https://github.com/user-attachments/assets/3442f978-9621-4b66-99f9-aa7446515f78)
+
+![Import Errors](https://github.com/user-attachments/assets/3442f978-9621-4b66-99f9-aa7446515f78)  
+**Image 9: Handling Import Errors**
+
+---
 
 ### Debugging Tips
 
 - **Check the Total Number of Vectors**  
-  You can check the total number of vectors in the index to ensure that data is being added correctly:
+  You can check how many vectors are stored in the index by printing the `ntotal` property:
 
     ```python
     print("Number of vectors in the index:", index.ntotal)
     ```
-![image](https://github.com/user-attachments/assets/5b9cc0ab-c927-44fd-a640-e2ea72a9de36)
 
+![Checking Vectors in Index](https://github.com/user-attachments/assets/5b9cc0ab-c927-44fd-a640-e2ea72a9de36)  
+**Image 10: Checking the Total Number of Vectors in the Index**
 
-- **Use Print Statements for Confirmation**  
-  Add print statements to confirm the directory path, index configuration, and other important variables:
+- **Use Print Statements**  
+  Print key variables, such as directory paths, index configurations, and search results, for troubleshooting purposes:
 
     ```python
     print("Directory path:", directory_path)
     print("Index path:", index_path)
     print("FAISS index configuration:", index)
     ```
-![image](https://github.com/user-attachments/assets/6401cc55-568c-45be-bf3f-35d0dcf180b0)
 
+![Using Print Statements](https://github.com/user-attachments/assets/6401cc55-568c-45be-bf3f-35d0dcf180b0)  
+**Image 11: Using Print Statements for Debugging**
 
-By following these troubleshooting steps, you can diagnose and resolve common issues when working with FAISS in your project.
+---
+
+By following the steps outlined in this guide, you can now efficiently configure, implement, and use FAISS for vector similarity searches. Whether you are working on a recommendation system, search engine, or any other AI-driven project that requires fast retrieval of high-dimensional data, FAISS is a powerful tool that can help you achieve your goals.
 
