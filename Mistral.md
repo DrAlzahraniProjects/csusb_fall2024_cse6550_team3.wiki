@@ -233,7 +233,7 @@ Ensure that your  `.env`  file is correctly set up and contains the necessary AP
 
 *Figure 7: Highlighted line shows the document path.*
 
-   -   Make sure that FAISS and the required Python packages are installed correctly.
+   -   Make sure that all required packages, including FAISS, are listed in your requirements.txt file, as mentioned earlier.
 
 ![Package Installation Screenshot](https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526)
 
