@@ -1,5 +1,7 @@
 # About
-This documentation serves as a complete guide to containerizing a Streamlit application using Docker for deploying a chatbot based on a software engineering textbook. By following this guide, you'll not only learn how to set up your development environment but also understand how to implement, configure, and troubleshoot your containerized application effectively.
+This documentation provides a comprehensive guide for containerizing a Streamlit application using Docker, specifically aimed at deploying a chatbot based on a software engineering textbook. By following this guide, you'll not only learn how to set up your development environment but also understand how to implement, configure, and troubleshoot your containerized application. Additionally, this guide will walk you through best practices in Dockerization and offer insights into maintaining a seamless development experience.
+
+The chatbot you're building is designed to assist users in interacting with a textbook using natural language, driven by a large language model (LLM). The advantage of containerizing this application is that it ensures consistency across different environments, streamlines deployment, and makes the application more portable. As we explore containerization, you’ll learn not only to run the chatbot locally but also prepare it for production deployment.
 
 # Table of Contents
 1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit/#1-installation)
@@ -9,10 +11,12 @@ This documentation serves as a complete guide to containerizing a Streamlit appl
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#5-troubleshooting)
 
 # 1. Installation
-Containerizing a Streamlit application begins with ensuring that your development environment is properly set up. Here, we will walk through the necessary steps to install Python and Streamlit, essential for building a containerized application.
+Containerizing a Streamlit application begins with ensuring that your development environment is properly set up. You must have the right tools installed, such as Python, Docker, and Streamlit itself. These tools form the backbone of your development and deployment environment, enabling you to create a robust and portable chatbot system.
+
+The goal of this section is to guide you through installing the necessary dependencies for both Streamlit and Docker. We’ll cover checking your Python version, installing Streamlit, and verifying Docker installation to ensure a smooth Dockerization process.
 
 ## Step 1. Ensure that Python is installed on your machine
-Streamlit requires Python version 3.7 or later. This step ensures that you have the correct Python version installed.
+Streamlit requires Python version 3.7 or later. Python is the core language you'll be using to build your application, and having the correct version is crucial for compatibility with Streamlit and other dependencies.
 
 
 ### Instructions:
@@ -26,18 +30,24 @@ The output should display the installed version of Python, as shown in the scree
 
 <img width="570" alt="Screenshot 2024-10-13 at 5 13 39 PM" src="https://github.com/user-attachments/assets/64a25448-474e-49bd-a19b-0b81537fc9bd">
 
-2. If Python is not installed, you can download it from the [official Python website](https://www.python.org/downloads/). After downloading, follow the installation instructions specific to your operating system.
+If Python is already installed, ensure that it’s version 3.7 or higher. If not, proceed to install the latest version.
+
+2. If Python is not installed, you can download it from the [official Python website](https://www.python.org/downloads/). After downloading, follow the installation instructions specific to your operating system (Windows, macOS, or Linux). Once installed, you should be able to verify the version again using the previous command.
+
+Having the correct Python version is crucial for Streamlit, as certain features and libraries require a minimum version of Python 3.7.
 
 
 ## Step 2. Install Streamlit
-Once Python is installed, the next step is to install Streamlit. This will allow you to create interactive web applications directly in Python.
+Streamlit is the core framework that will power your interactive web applications. With it, you can build engaging data-driven web applications in Python.
 
 ### Instructions:
-1. Install Streamlit using the following pip command:
+1. Install Streamlit using pip, the Python package manager:
 ```bash
 pip install streamlit
 
 ```
+This command installs Streamlit globally on your system. Alternatively, if you're using a virtual environment (which is recommended for isolated development), you can install Streamlit in your virtual environment.
+
 2. After installation, verify that Streamlit was installed correctly by checking the version:
 
 ```bash
@@ -46,12 +56,27 @@ streamlit --version
 ```
 This command should return the installed version of Streamlit, confirming a successful installation.
 
+## Step 3. Ensure Docker is Installed
+
+Docker is critical for containerizing your application. It allows you to package your application and its dependencies into a single image that can be easily deployed across different environments.
+
+### Instructions:
+
+1. To verify if Docker is installed on your machine, run the following command in your terminal:
+```bash
+docker --version
+
+```
+
+This command should return the installed Docker version. If Docker isn’t installed, download and install it from the official Docker website.
+
+Docker Desktop is the easiest way to get started with Docker, providing a GUI to manage containers, images, and networks.
 
 # 2. Configuration
-Configuration is crucial for setting up your development environment and preparing the Streamlit application for Dockerization. The following steps will help you create the necessary files and configuration settings.
+In this section, you will configure the necessary files and settings to prepare your Streamlit application for Dockerization. Proper configuration is crucial to ensure that your Docker container runs your application smoothly. We’ll cover the creation of a requirements.txt file, configuring a Dockerfile, and building a Docker image for your application.
 
 ## Step 1. Create a requirements.txt File
-The requirements.txt file is used to define the dependencies required for your Streamlit application, ensuring consistent installations across different environments.
+A requirements.txt file lists the dependencies required by your Python application. This ensures that when the Docker container is built, all necessary libraries and packages are installed consistently across different environments.
 
 Example requirements.txt:
 
@@ -63,8 +88,11 @@ pip freeze > requirements.txt
 
 ```
 
+This will generate a requirements.txt file based on the libraries installed in your current environment. It’s important to maintain this file to ensure reproducibility across environments.
+
+
 ## Step 2. Dockerfile Configuration
-The Dockerfile is the blueprint for creating your Docker image. It specifies how to set up the environment where your application will run. Here’s a step-by-step guide to building your Dockerfile:
+The Dockerfile is a blueprint that defines how your Docker image will be created. It includes instructions for setting up the environment, installing dependencies, and running the application. Here’s a step-by-step guide to building your Dockerfile:
 
 * Use Python as the base image
 ```bash
@@ -102,7 +130,11 @@ Explanation:
 
 
 ## Step 3. Building the Docker Image
-Once the Dockerfile is ready, you can create a Docker image using the following command:
+Once your Dockerfile is prepared, you can build the Docker image. This process packages your application and its dependencies into a single image.
+
+### Instructions:
+
+1. Run the following command to build the Docker image:
 ```bash
 docker build -t team3-app .
 
@@ -114,7 +146,7 @@ This command creates a Docker image named team3-app. The terminal will display t
 To view the build details you can access that URL
 
 ## Step 4. Running the Docker Container
-After the image is built, you can run your container using:
+After the Docker image is built, you can run the container using the following command:
 
 ```bash
 docker run --env-file .env -p 5003:5003 -v $(pwd):/app team3-app
@@ -132,7 +164,7 @@ http://0.0.0.0:5003/team3
 ```
 
 # 3. Implementation
-After setting up the environment, the next step is to implement the Streamlit application itself. The goal here is to demonstrate how to integrate various widgets, handle application state, and add custom styling.
+With your Dockerized environment set up, the next step is to implement the Streamlit application. This section will guide you through the basic structure of a Streamlit app, integrating your LLM-based chatbot, and handling user inputs.
 
 ## Step 1. Importing Streamlit
 Begin by importing the necessary libraries into your app.py file.
@@ -141,6 +173,8 @@ import streamlit as st
 
 ```
 <img width="979" alt="Screenshot 2024-10-11 at 4 11 34 PM" src="https://github.com/user-attachments/assets/e843d6a4-95f8-4a39-a732-0561b0e361ad">
+
+This a basic structure of importing required dependencies.
 
 
 ## Step 2. Add widgets
@@ -152,6 +186,8 @@ st.container() is a layout element that allows you to create a section (or conta
 
 <img width="846" alt="Screenshot 2024-10-11 at 4 15 58 PM" src="https://github.com/user-attachments/assets/f85f17ca-bb75-4da5-aee7-422e3b6a8181">
 
+Example for the use of st.container()
+
 
 * Markdown Widget
 
@@ -159,6 +195,8 @@ st.markdown() is a function used to display formatted text using Markdown syntax
 
 
 <img width="810" alt="Screenshot 2024-10-11 at 4 19 36 PM" src="https://github.com/user-attachments/assets/42fed75b-e988-4ff0-a281-e5b6c039e88e">
+
+Example for the use of st.markdown()
 
 * Sidebar Widget
 
@@ -173,6 +211,8 @@ st.sidebar.markdown(f'<h1 class="title-stat">Statistics Reports</h1>', unsafe_al
 
 <img width="1461" alt="Screenshot 2024-10-11 at 4 55 33 PM" src="https://github.com/user-attachments/assets/7437e9b6-4dd8-48a9-aa66-f9d6d8f5d83a">
 
+This is how you can use the st.sidebar()
+
 
 ```bash
 st.sidebar.markdown(f"""
@@ -185,6 +225,8 @@ st.sidebar.markdown(f"""
 
 <img width="1466" alt="Screenshot 2024-10-11 at 4 57 03 PM" src="https://github.com/user-attachments/assets/aca88930-1a96-43c9-8e8f-30a491cb2475">
 
+This is how you can add components to your sidebar
+
 
 
 ## Step 3. Adding Custom CSS for Styling
@@ -194,6 +236,8 @@ To enhance the user interface, you can include custom CSS. Streamlit allows inje
 * This is the file structure we followed for the styling in order to stay organized
 
 <img width="253" alt="Screenshot 2024-10-11 at 4 27 11 PM" src="https://github.com/user-attachments/assets/e1e89314-0017-430d-afcd-aecc3c4ca547">
+
+Example for the file structure.
 
 * Here’s how to load a custom CSS file:
 
@@ -226,6 +270,8 @@ docker run --env-file .env -p 5003:5003 -v $(pwd):/app team3-app
 Access the app through your web browser using the provided URLs. If you see this message then the server is running and streamlet is working.
 
 <img width="1080" alt="Screenshot 2024-10-13 at 5 26 14 PM" src="https://github.com/user-attachments/assets/008f7adb-7196-4221-9e88-979db7bc0900">
+
+This is how your terminal should look like
 
 ## Step 2: Interacting with the Chatbot:
 
@@ -261,6 +307,8 @@ Check both the terminal and browser for error messages. Typically, Streamlit wil
 
 ![3ae2f46a2945b420ad4327c51293288c80be40bb](https://github.com/user-attachments/assets/4904318a-f79a-47fd-b591-8bfb752b48b0)
 
+An example of an Streamlit error
+
 ## 3. Dependency Issues
 Make sure that all dependencies are installed correctly by verifying the requirements.txt file. If a required package is missing or has an incompatible version, you can update it by running:
 
@@ -281,6 +329,6 @@ This will give you detailed information about the application’s runtime behavi
 # Conclusion
 By following this guide, you now have a fully containerized Streamlit application running within Docker, ready to be deployed as an interactive chatbot. You've learned how to install the necessary dependencies, configure Docker, build and run the application, and even troubleshoot common issues.
 
-This approach ensures that your Streamlit application is portable, scalable, and easy to deploy across different environments, making it an excellent choice for developing and deploying LLM-based projects like a software engineering textbook chatbot.
+By following this guide, you’ll have successfully containerized your Streamlit chatbot application, integrated an LLM, and deployed it using Docker. The advantage of Dockerizing the application is that it guarantees consistency across environments and simplifies the deployment process. Whether you're running the chatbot locally for development or deploying it in a production environment, this documentation serves as a comprehensive reference.
 
 
