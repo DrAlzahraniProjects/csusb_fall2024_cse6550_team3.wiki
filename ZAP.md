@@ -43,11 +43,18 @@
 
 **Fig 1: Home page of Zed Attack Proxy**
 
-- Click on the Tools menu and choose Options <img width="929" alt="Screenshot 2024-10-02 at 4 00 56 PM" src="https://github.com/user-attachments/assets/6ebb5089-2e9d-41a5-accf-de16725a2cd9">
+**Sections of the interface**
+
+- **Sites Pane (Top Left):** A tree structure of every website you visit is displayed here. ZAP will add the requested domains and URLs to this list as you navigate.
+- **History Pane (Bottom Left):** Every request and response, including headers and contents, is logged in this window. For more investigation, you can examine each request separately.
+- **Request/Response Tabs (Right Panel):** The headers, body, and parameters of a request are shown here when you choose it from the History window. It enables you to examine or alter the traffic.
+- **Spider and Active Scan:** We'll go into more depth later, but these programs automatically crawl and scan webpages for vulnerabilities.
+
+Click on the Tools menu and choose Options <img width="929" alt="Screenshot 2024-10-02 at 4 00 56 PM" src="https://github.com/user-attachments/assets/6ebb5089-2e9d-41a5-accf-de16725a2cd9">
 
 **Fig 2: Open Tools menu and choose Options**
 
-- Under the Local Proxy settings, ensure that the default proxy port is set (e.g., ```8080```). You can change this if needed <img width="762" alt="Screenshot 2024-10-02 at 4 03 16 PM" src="https://github.com/user-attachments/assets/78a9370f-773a-47d2-ae69-15854072d045">
+Under the Local Proxy settings, ensure that the default proxy port is set (e.g., ```8080```). You can change this if needed <img width="762" alt="Screenshot 2024-10-02 at 4 03 16 PM" src="https://github.com/user-attachments/assets/78a9370f-773a-47d2-ae69-15854072d045">
 
 **Fig 3: Options of ZAP tool**
 
@@ -114,23 +121,33 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 - To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
 ## Step 1: Scanning a Target Website
 ### Spider the Website:
+To find every page and link on a website, ZAP's Spider tool crawls it. When mapping a huge application or making sure you've covered every region for testing, this is really helpful.
 
-- In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. <img width="1355" alt="Screenshot 2024-10-04 at 11 31 07 AM" src="https://github.com/user-attachments/assets/337680e5-eb7b-4cc1-af69-7db4ca55939f">
+In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. <img width="1355" alt="Screenshot 2024-10-04 at 11 31 07 AM" src="https://github.com/user-attachments/assets/337680e5-eb7b-4cc1-af69-7db4ca55939f">
 
 **Fig 9:** Entering the URL manually to check the vulnerabilities in ZAP tool
 
-- ZAP will crawl the site and find all the accessible pages. 
- <img width="469" alt="Screenshot 2024-10-04 at 11 48 55 AM" src="https://github.com/user-attachments/assets/b0ccee17-7022-47e4-8f44-a99030cb5c3a">
+ZAP will crawl the site and find all the accessible pages. 
+
+<img width="469" alt="Screenshot 2024-10-04 at 11 48 55 AM" src="https://github.com/user-attachments/assets/b0ccee17-7022-47e4-8f44-a99030cb5c3a">
 
 **Fig 10:** Pages that are accessible to check vulnerabilities in ZAP tool
 
-- On Spider tab we can see the following. <img width="1433" alt="Screenshot 2024-10-04 at 11 52 31 AM" src="https://github.com/user-attachments/assets/2b06bc73-ccf0-4366-8464-5f32b8c79625">
+**Configure the Spider:**
+- In the Sites pane, right-click on the website you want to spider and choose Attack > Spider Site.
+- In the Spider configuration, choose the scope (domains and subdomains) and hit Start.
+On Spider tab we can see the following. <img width="1433" alt="Screenshot 2024-10-04 at 11 52 31 AM" src="https://github.com/user-attachments/assets/2b06bc73-ccf0-4366-8464-5f32b8c79625">
 
-**Fig 11:** Spider window
+**Fig 11:** Performing Spidering Operation
+- As the Spider runs, you’ll see new URLs appear in the Sites pane, indicating that they’ve been discovered. ZAP can also discover hidden or hard-to-find pages.
 
 ### Perform Active Scanning:
+ZAP's most effective technique for identifying security flaws, such as SQL Injection, XSS, insecure cookies, and more, is Active Scanning.
+**Initiating a Scan:**
+- After manually browsing the website or spidering it, right-click on it in the Sites pane and choose Attack > Active Scan.
+- To check for typical vulnerabilities, ZAP will send the server specially constructed queries. 
 
-- After the spider has completed, click on the "+" symbol and select Active Scan. <img width="1129" alt="Screenshot 2024-10-04 at 12 01 23 PM" src="https://github.com/user-attachments/assets/6759780a-a81f-4d08-bdf9-0733258a7aa6">
+<img width="1129" alt="Screenshot 2024-10-04 at 12 01 23 PM" src="https://github.com/user-attachments/assets/6759780a-a81f-4d08-bdf9-0733258a7aa6">
 
 **Fig 12:** This shows Performing active scanning
 
@@ -138,12 +155,30 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 
 **Fig 13:** Zap performing vulnerabilities test
 
-### Review the Results:
-
-- As ZAP scans, it will log any security issues in the Alerts tab.
+## Step 2: Viewing Results
+- **Results:** As the scan goes on, vulnerabilities with varying severity levels (low, medium, high, and critical) will be shown on the Alerts tab. Each warning may be clicked to provide comprehensive details, such as the issue's discovery method and possible corrective actions.
+- **Customizing the Scan Policy:** By turning on or off particular attack types, you may alter the scan policy. If you're testing particular features of the web application, this is helpful.
 - You can view detailed information about each alert, including the risk level and possible exploitations.  <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/698e9289-2420-4988-9ac1-1f738d922d45">
 
 **Fig 14:** Viewing Alerts of the website inside ZAP tool
+
+## Step 3: Authentication and Session Handling
+
+Authentication is necessary for many online applications. It is possible to set up ZAP to operate with authenticated sessions.
+**Setting Up Authentication:**
+**1. Context Management:**
+- ZAP uses Contexts to manage different aspects of a site, such as login/logout mechanisms.
+- Right-click on a site in the Sites pane, and choose Include in Context.
+<img width="1136" alt="Screenshot 2024-10-18 at 7 34 54 PM" src="https://github.com/user-attachments/assets/2690dd71-70e1-4479-b4c6-5a7d87b1b7a8">
+
+**Fig 15**: Figure shows the context management setup
+
+**2. Configure Authentication:**
+- In the Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session.
+- You can even script custom login mechanisms using ZAP's built-in scripting interface.
+<img width="718" alt="Screenshot 2024-10-18 at 7 38 14 PM" src="https://github.com/user-attachments/assets/9d78eadf-33c7-4f3d-9ec3-cbe7fbe8d215">
+
+**Fig 16**: This figure shows Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session
 
 ## Step 2: Saving and Analyzing Reports
 ### Generate a Report:
@@ -151,18 +186,18 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 - Choose the format and location to save the file.
 <img width="694" alt="Screenshot 2024-10-04 at 1 03 48 PM" src="https://github.com/user-attachments/assets/b5bc04e0-1f5c-4a5f-87c8-d801347858cf">
 
-**Fig 15:** This figure shows the Report File formate i.e; ```.html```
+**Fig 17:** This figure shows the Report File formate i.e; ```.html```
 
 ### Review Alerts:
 
 - ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes. 
 <img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/ee26ff3e-36e9-4c70-97ff-481d9646289e">
 
-**Fig 16:** Description and Solution of the vulnerability
+**Fig 18:** Description and Solution of the vulnerability
 
 <img width="912" alt="Screenshot 2024-10-04 at 1 07 04 PM" src="https://github.com/user-attachments/assets/a5e44224-0b33-4237-822d-fc0fc6974e5f">
 
-**Fig 17:** Types of alerts inside the report
+**Fig 19:** Types of alerts inside the report
 
 # Troubleshooting
 #### Check macOS Permissions: 
@@ -170,7 +205,7 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 > > - Open System Preferences > Security & Privacy > Privacy and ensure ZAP has access to any relevant services, such as Full Disk Access if needed for certain scans.
 <img width="707" alt="Screenshot 2024-10-04 at 3 34 18 PM" src="https://github.com/user-attachments/assets/2169798b-3a9b-4b75-8824-62beaf2dfc3a">
 
-**Fig 18:** Security settings of MacOS
+**Fig 20:** Security settings of MacOS
 
 **General troubleshooting tips for Zed Attack Proxy (ZAP)**
 #### 1. ZAP Not Starting or Crashing
