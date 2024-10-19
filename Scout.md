@@ -1,5 +1,13 @@
+. Docker Scout is a useful tool for working with Docker images, making them safer and more efficient. As more developers use containerization, ensuring these images are secure and optimized is essential.
 
-Docker scout is a solution for proactively enhancing your software supply chain security. By analyzing your images, docker scout compiles an inventory of components, also known as a software bill of materials (SBOM). The SBOM is matched against a continuously updated vulnerability database to pinpoint security weaknesses.
+.With Docker Scout, we can analyze my Docker images for known security vulnerabilities. 
+
+.By running the command `docker scout analyze <image-name>`, we get detailed reports that highlight any issues, layer sizes, and suggestions for improvement.
+
+.One key feature is the ability to break down image layers, which helps understand how much space each layer occupies. This insight is crucial for optimizing my Docker files. By following best practices like minimizing layers and using multi-stage builds, we can create smaller and faster images.
+we can also integrate Docker Scout into my CI/CD pipelines, so images are automatically checked for problems before deployment. This proactive approach helps me catch issues early and maintain security.
+
+Overall, Docker Scout is an essential part of development workflow. It allows to build applications that are both secure and efficient.
 
 # Installation
 Follow these steps to get scout on your pc
@@ -359,8 +367,73 @@ The following environment variables are available to configure the Scout CLI:
 
 # Usage
 
-![image](https://github.com/user-attachments/assets/42be5b39-e62e-4da6-b24c-5312080578ee)
-This is how home page looks like and give a click on the images section on left side
+Docker Scout is designed to help you analyze and manage Docker images, providing insights into vulnerabilities, image sizes, and more.
+
+### 1. **Image Analysis**
+
+#### **Running Analysis**
+You can analyze a Docker image to check for vulnerabilities and performance issues using the following command:
+
+```bash
+docker scout analyze <image-name>
+```
+
+- Replace `<image-name>` with the name of your Docker image (e.g., `ubuntu:latest`).
+- This command will produce a report detailing vulnerabilities, layer sizes, and recommendations.
+
+### 2. **Understanding the Analysis Report**
+
+When you run an analysis, the output typically includes:
+
+- **Vulnerabilities**: A list of known vulnerabilities associated with packages in the image, categorized by severity (critical, high, medium, low).
+- **Layer Sizes**: Breakdown of the size of each layer in the image, helping you identify which layers are consuming the most space.
+- **Recommendations**: Suggestions for addressing vulnerabilities, such as updating specific packages or using a different base image.
+
+### 3. **Inspecting Image Layers**
+
+You can view the individual layers of a Docker image using:
+
+```bash
+docker history <image-name>
+```
+
+This command shows:
+- The size of each layer.
+- Commands used to create each layer.
+- Timestamps for when layers were created.
+
+### 4. **Pulling and Managing Images**
+
+You can pull Docker images from Docker Hub or another registry using:
+
+```bash
+docker pull <image-name>
+```
+
+### 5. **Optimizing Images**
+
+#### **Best Practices**
+To ensure your images are efficient and secure, consider these practices:
+
+- **Use Multi-Stage Builds**: This helps in creating smaller images by separating the build environment from the runtime environment.
+  
+- **Minimize Layers**: Combine commands in your Dockerfile to reduce the number of layers created.
+
+- **Regular Updates**: Frequently analyze your images and update them to patch vulnerabilities.
+
+### 6. **Removing Unused Images**
+
+To free up space, you can remove unused images:
+
+```bash
+docker rmi <image-name>
+```
+
+To remove all unused images:
+
+```bash
+docker image prune -a
+```
 
 ![image](https://github.com/user-attachments/assets/b9887342-f347-4b36-a76c-2e766a320558)
 After selecting the respective project from home page make sure you are on the same way and start analyzing the image
