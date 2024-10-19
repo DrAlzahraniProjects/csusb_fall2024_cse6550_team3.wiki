@@ -4,46 +4,327 @@ Docker scout is a solution for proactively enhancing your software supply chain 
 # Installation
 Follow these steps to get scout on your pc
 
-**For Windows** : Visit the website https://docs.docker.com/desktop/install/windows-install/
+**For Windows** : Source : https://docs.docker.com/desktop/install/windows-install/
 
-Step 1: Double-click ```Docker Desktop Installer.exe``` to run the installer. By default, Docker Desktop is installed at C:\Program Files\Docker\Docker
+Here’s a step-by-step guide:
 
-Step 2: When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
+### Step 1: System Requirements
+Ensure your system meets the following requirements:
+- Windows 10 64-bit: Pro, Enterprise, or Education (Build 15063 or later) or Windows 11
+- Enable WSL 2 (Windows Subsystem for Linux) and Virtual Machine Platform.
 
-Step 3: Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+### Step 2: Install WSL 2
+1. **Open PowerShell as Administrator** and run the following command:
+```powershell
+wsl --install
+```
+This command installs WSL 2 and the default Linux distribution (usually Ubuntu).
+
+2. **Restart your computer** when prompted.
+
+3. **Set WSL 2 as your default version**:
+Open PowerShell again and run:
+```powershell
+wsl --set-default-version 2
+```
+
+### Step 3: Download Docker Desktop
+1. Go to the [Docker Desktop for Windows](https://www.docker.com/products/docker-desktop) page.
+2. Click on "Get Docker" to download the installer.
+
+### Step 4: Install Docker Desktop
+1. Run the downloaded installer (Docker Desktop Installer.exe).
+2. Follow the installation wizard:
+- Make sure to enable the WSL 2 feature if prompted.
+- Choose to install required components.
+
+### Step 5: Start Docker Desktop
+1. Once installed, search for "Docker Desktop" in the Start menu and launch it.
+2. Follow any setup instructions provided by the Docker Desktop application.
+
+### Step 6: Verify Installation
+1. Open PowerShell or Command Prompt.
+2. Run the following command to verify Docker is installed:
+```bash
+docker --version
+```
+You should see the installed version of Docker.
+
+3. To check that Docker is running correctly, run:
+```bash
+docker run hello-world
+```
+This command downloads a test image and runs it, displaying a success message.
+
+### Step 7: Configure Docker Desktop (Optional)
+- You can adjust settings like CPU, memory allocation, and resources in Docker Desktop under Settings.
+
+### Additional Commands
+If you want to manage Docker from the command line, here are some useful commands:
+
+- **List running containers**:
+```bash
+docker ps
+```
+
+- **List all containers**:
+```bash
+docker ps -a
+```
+
+- **Pull an image**:
+```bash
+docker pull <image-name>
+```
+
+- **Run a container**:
+```bash
+docker run -d <image-name>
+```
+
+- **Stop a container**:
+```bash
+docker stop <container-id>
+```
+
+- **Remove a container**:
+```bash
+docker rm <container-id>
+```
+
 
 **For mac** : Visit the website https://docs.docker.com/desktop/install/windows-install/
 
-Step 1: Double-click `Docker.dmg` to open the installer, then drag the Docker icon to the Applications folder. By default, Docker Desktop is installed at /Applications/Docker.app
+### Step 1: System Requirements
+Ensure your macOS version is supported (macOS 10.14 or later is recommended).
 
-Step 2: When prompted, ensure the Use WSL 2 instead of Hyper-V option on the Configuration page is selected or not depending on your choice of backend. If your system only supports one of the two options, you won't be able to select which backend to use.
+### Step 2: Download Docker Desktop
+1. Go to the [Docker Desktop for Mac](https://www.docker.com/products/docker-desktop) page.
+2. Click on "Get Docker" to download the Docker Desktop installer (`.dmg` file).
 
-Step 3: Follow the instructions on the installation wizard to authorize the installer and proceed with the install.
+### Step 3: Install Docker Desktop
+1. Open the downloaded `.dmg` file.
+2. Drag the Docker icon to the Applications folder.
+3. Open Docker from the Applications folder.
 
+### Step 4: Start Docker Desktop
+1. Upon first launch, you may need to authorize Docker with your macOS password.
+2. Once Docker is running, you’ll see the Docker whale icon in the menu bar.
+
+### Step 5: Verify Installation
+1. Open the Terminal.
+2. Run the following command to check the Docker version:
+   ```bash
+   docker --version
+   ```
+   You should see the installed version of Docker.
+
+3. To check if Docker is working properly, run:
+   ```bash
+   docker run hello-world
+   ```
+   This command will download a test image and run it, displaying a success message.
+
+### Step 6: Configure Docker Desktop (Optional)
+- Click on the Docker icon in the menu bar and go to Preferences to adjust settings such as CPU, memory allocation, and resources.
+
+### Additional Commands
+Here are some useful Docker commands you can run in the Terminal:
+
+- **List running containers**:
+  ```bash
+  docker ps
+  ```
+
+- **List all containers**:
+  ```bash
+  docker ps -a
+  ```
+
+- **Pull an image**:
+  ```bash
+  docker pull <image-name>
+  ```
+
+- **Run a container**:
+  ```bash
+  docker run -d <image-name>
+  ```
+
+- **Stop a container**:
+  ```bash
+  docker stop <container-id>
+  ```
+
+- **Remove a container**:
+  ```bash
+  docker rm <container-id>
+  ```
 
 **For Linux** : Visit the website https://docs.docker.com/desktop/install/windows-install/
 
-Prerequisites
-Docker Installed: Ensure that Docker is installed and running on your Linux system. You can check this by running: `docker --version`
+### Step 1: Update Your System
+Open a terminal and update your package index:
+```bash
+sudo apt update
+sudo apt upgrade
+```
 
+### Step 2: Install Required Packages
+Install packages that allow `apt` to use packages over HTTPS:
+```bash
+sudo apt install apt-transport-https ca-certificates curl software-properties-common
+```
 
-Step 1: Install docker scout using the command `docker pull docker/scout`
+### Step 3: Add Docker's Official GPG Key
+Add Docker’s official GPG key to verify the integrity of the downloaded packages:
+```bash
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+```
 
-Step 2: Run docker scout using the command `docker run --rm -v /var/run/docker.sock:/var/run/docker.sock docker/scout`
+### Step 4: Add Docker's APT Repository
+Add the Docker APT repository to your system:
+```bash
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+```
 
-Step 3: Check basic command by using the command `docker run --rm -v /var/run/docker.sock:/var/run/docker.sock docker/scout scan <your-image-name>
-`
-Step 4: Check updates using `docker pull docker/scout`
+### Step 5: Update Your Package Index Again
+After adding the Docker repository, update your package index again:
+```bash
+sudo apt update
+```
+
+### Step 6: Install Docker
+Now install Docker:
+```bash
+sudo apt install docker-ce
+```
+
+### Step 7: Start and Enable Docker
+Start the Docker service and enable it to run at startup:
+```bash
+sudo systemctl start docker
+sudo systemctl enable docker
+```
+
+### Step 8: Verify Docker Installation
+Check if Docker is installed correctly:
+```bash
+sudo docker --version
+```
+
+Run a test container to verify that Docker is working:
+```bash
+sudo docker run hello-world
+```
+This command will download a test image and run it, displaying a success message.
+
+### Step 9: (Optional) Manage Docker as a Non-Root User
+To run Docker commands without `sudo`, add your user to the `docker` group:
+```bash
+sudo usermod -aG docker $USER
+```
+After running this command, log out and back in (or restart your terminal) to apply the changes.
+
+### Additional Commands
+Here are some useful Docker commands to get you started:
+
+- **List running containers**:
+  ```bash
+  docker ps
+  ```
+
+- **List all containers**:
+  ```bash
+  docker ps -a
+  ```
+
+- **Pull an image**:
+  ```bash
+  docker pull <image-name>
+  ```
+
+- **Run a container**:
+  ```bash
+  docker run -d <image-name>
+  ```
+
+- **Stop a container**:
+  ```bash
+  docker stop <container-id>
+  ```
+
+- **Remove a container**:
+  ```bash
+  docker rm <container-id>
+  ```
 
 # Configuration
-You can set the `DOCKER_SCOUT_OFFLINE` variable to true to run Docker Scout in offline mode. 
+Docker Scout is a tool that helps you analyze and manage your Docker images by providing insights into vulnerabilities, image size, and other important metrics. Here's how to configure Docker Scout step by step:
 
-See the [reference documentation](https://docs.docker.com/scout) to learn about Docker Scout including Docker Desktop and Docker Hub integrations.
+### Step 1: Install Docker
+Make sure you have Docker installed on your system. You can verify the installation by running:
+```bash
+docker --version
+```
+
+### Step 2: Enable Docker Scout
+Docker Scout is built into Docker Desktop, but if you are using Docker on the command line, you might need to enable it via the Docker CLI.
+
+1. **Install the Docker CLI extension for Scout**:
+   Run the following command in your terminal:
+   ```bash
+   docker extension install docker/scout
+   ```
+
+### Step 3: Configure Docker Scout
+1. **Start Docker Scout**:
+   You can launch Docker Scout using the command:
+   ```bash
+   docker scout
+   ```
+
+2. **Analyze an Image**:
+   To analyze a specific Docker image, use:
+   ```bash
+   docker scout analyze <image-name>
+   ```
+   Replace `<image-name>` with the name of your Docker image. This command will provide insights about vulnerabilities and image size.
+
+### Step 4: Review the Output
+The output will include various metrics, such as:
+- **Vulnerabilities**: List of known vulnerabilities in the image.
+- **Image Layers**: Breakdown of the image layers and their sizes.
+- **Recommendations**: Suggestions for improving the image's security and efficiency.
+
+### Step 5: Take Action
+Based on the analysis, you can:
+- **Update Images**: Pull updated versions of images to fix vulnerabilities.
+- **Optimize Dockerfiles**: Refactor your Dockerfiles to reduce image size and improve security.
+
+### Additional Commands
+
+- **List Installed Extensions**:
+  ```bash
+  docker extension ls
+  ```
+
+- **Update Docker Scout**:
+  If there are updates available for Docker Scout, you can update it using:
+  ```bash
+  docker extension update docker/scout
+  ```
+
+- **Uninstall Docker Scout**:
+  If you want to remove Docker Scout, use:
+  ```bash
+  docker extension uninstall docker/scout
+  ```
 
 # Implementation
-1. Install Docker Desktop: Begin by ensuring that you have the latest version of Docker Desktop installed on your system. This is crucial as it provides the necessary environment for running Docker applications efficiently. Visit the official Docker website to download and install the latest version, following the installation instructions specific to your operating system.
+1. Install Docker Desktop: Begin by ensuring that you have the latest version of Docker Desktop installed on your system. 
 
- Login to Docker Hub: After installing Docker Desktop, the next step is to log in to your Docker Hub account. Open your terminal and use the following c 
+ Login to Docker Hub: After installing Docker Desktop, the next step is to log in to your Docker Hub account. Open your terminal and use the following 
  command:`docker login`
  Enter your Docker Hub credentials when prompted. This step is essential for accessing your Docker repositories and managing your images.
 
@@ -56,11 +337,6 @@ See the [reference documentation](https://docs.docker.com/scout) to learn about 
 6. Analyze Your Image with Docker Scout: After successfully building your image, you can analyze it for vulnerabilities. Use the Docker Scout command as follows:`docker scout cves`
 
 7. If you want to focus specifically on vulnerabilities within a particular package, you can use: `docker scout cves --only-package`
-
-
-
-
-
 
 **Environment Variables**
 
@@ -114,28 +390,111 @@ Check for the number of packages
 needed fixes are shown in the above pictures 
 
 # Troubleshooting
+
 Make sure certificates are setup correctly
-If the screen UI appears green or distorted or has visual artifacts?
-To work around this issue, disable hardware acceleration by creating a `"disableHardwareAcceleration": true` entry in Docker Desktop's `settings.json file`. You can find this file at:`
 
-Mac: `~/Library/Group Containers/group.com.docker/settings.json`
+### 1. **Issue: Docker Scout Fails to Analyze an Image**
 
-Windows: `C:\Users\[USERNAME]\AppData\Roaming\Docker\settings.json`
+**Q:** Why does Docker Scout fail to analyze my image?
 
-Linux: `~/.docker/desktop/settings.json.`
+**A:** This could happen for a few reasons:
+- The image may not exist locally or may not be accessible.
+- Docker Scout may not be installed correctly.
 
-After updating the settings.json file, close and restart Docker Desktop to apply the changes. 
+**Solution:**
+1. Verify that the image exists:
+   ```bash
+   docker images
+   ```
+2. If the image is missing, pull it again:
+   ```bash
+   docker pull <image-name>
+   ```
+3. Ensure Docker Scout is installed:
+   ```bash
+   docker extension ls
+   ```
 
-                                         
+### 2. **Issue: Vulnerability Report Shows False Positives**
 
+**Q:** Why does Docker Scout show vulnerabilities that I believe are not relevant?
 
+**A:** Sometimes, vulnerabilities may be reported for packages that are not actually in use or applicable.
 
+**Solution:**
+- Review the details in the report. Check if the vulnerable packages are in your image by running:
+  ```bash
+  docker run --rm <image-name> dpkg -l | grep <vulnerable-package>
+  ```
+- Consider using the latest version of the base image, which may have updated packages:
+  ```bash
+  docker pull <base-image>
+  ```
 
+### 3. **Issue: Docker Scout Takes Too Long to Analyze**
 
+**Q:** Why is the analysis taking a long time?
 
+**A:** Analysis time can increase with larger images or slower network connections for vulnerability databases.
 
+**Solution:**
+- Limit the size of your images by optimizing your Dockerfile.
+- Check your network connection; a slow connection can delay fetching vulnerability data.
 
+### 4. **Issue: Unable to Access Docker Scout Commands**
 
+**Q:** I can't run Docker Scout commands; I get a "command not found" error.
 
- 
+**A:** This may indicate that Docker Scout isn't installed or is not in your PATH.
 
+**Solution:**
+1. Check if Docker Scout is installed:
+   ```bash
+   docker extension ls
+   ```
+2. If not installed, install it:
+   ```bash
+   docker extension install docker/scout
+   ```
+
+### 5. **Issue: Permission Denied When Running Commands**
+
+**Q:** Why do I get a "permission denied" error when running Docker Scout commands?
+
+**A:** This is likely due to insufficient permissions to run Docker commands.
+
+**Solution:**
+- Add your user to the Docker group:
+  ```bash
+  sudo usermod -aG docker $USER
+  ```
+- Log out and log back in for the changes to take effect.
+
+### 6. **Issue: Scout Shows No Vulnerabilities When There Are Known Issues**
+
+**Q:** Why doesn’t Docker Scout report any vulnerabilities when I know there are issues?
+
+**A:** Docker Scout relies on a database of known vulnerabilities, which may not be fully up-to-date.
+
+**Solution:**
+- Ensure Docker Scout is updated:
+  ```bash
+  docker extension update docker/scout
+  ```
+- Manually check for vulnerabilities using external tools like Trivy or Snyk as a backup.
+
+### 7. **Issue: Docker Scout Doesn't Display Layer Sizes Correctly**
+
+**Q:** Why does Docker Scout show incorrect layer sizes?
+
+**A:** This can occur due to issues in how the image layers are constructed or reported.
+
+**Solution:**
+- Rebuild your image with an optimized Dockerfile:
+  ```bash
+  docker build -t <your-image-name> .
+  ```
+- Inspect layers using:
+  ```bash
+  docker history <image-name>
+  ```
