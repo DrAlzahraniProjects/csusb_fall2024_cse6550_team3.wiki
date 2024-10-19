@@ -237,7 +237,7 @@ Ensure that your  `.env`  file is correctly set up and contains the necessary AP
 
 ![Package Installation Screenshot](https://github.com/user-attachments/assets/f783cddb-cd1f-4359-8e7a-f3510d621526)
 
-*Figure 8: This image shows the requirements.txt file including FIASS.*
+*Figure 8: This image shows the requirements.txt file including FAISS.*
 -   **API Key Authentication Fails**: If your API key is not working, double-check its validity by logging into the Mistral platform. Ensure that the key you’re using matches the one provided in your Mistral account settings.
 
 ![API Key Authentication Fail Screenshot](https://github.com/user-attachments/assets/1bcc1304-74b7-447d-850f-e0905dfa13a1)
