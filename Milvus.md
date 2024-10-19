@@ -364,4 +364,3 @@ To ensure optimal performance and reliability when using Milvus, consider the fo
 
 By following the steps outlined in this guide, you should now have a fully functional Milvus deployment running in a Docker environment, with the ability to manage and query large-scale vector data efficiently. Whether you're developing AI applications, implementing recommendation systems, or working on semantic search, Milvus provides the tools you need to handle vector data at scale.
 
-Remember to explore the [official Milvus documentation](https://milvus.io/docs) for more in-depth information on advanced features and configurations.
