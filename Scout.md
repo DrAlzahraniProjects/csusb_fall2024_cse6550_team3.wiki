@@ -435,32 +435,32 @@ To remove all unused images:
 docker image prune -a
 ```
 
-![image](https://github.com/user-attachments/assets/b9887342-f347-4b36-a76c-2e766a320558)
+![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
 After selecting the respective project from home page make sure you are on the same way and start analyzing the image
 
-![image](https://github.com/user-attachments/assets/6616d14e-cbd3-40ab-ae44-e3d3e823daa4)
+![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f7-bc885ecb5fac)
 
-![image](https://github.com/user-attachments/assets/6b991528-5cbd-40df-8c57-ce04e3f3ee3b)
-
+![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
 If you are facing errors go through this 
-![image](https://github.com/user-attachments/assets/bd1d044b-8783-4896-b9fe-793c89d92f0c)
-
+![image](https://github.com/user-attachments/assets/dc6d7655-50d9-47a1-8831-7e5f87d42817)
 Check logs 
-![image](https://github.com/user-attachments/assets/1eae8db4-f387-4994-bce9-df43bff16a71)
+![image](https://github.com/user-attachments/assets/9a66ecee-9161-4daa-90b7-a5c6dc67a6f4)
 
 You will get recommended changes here 
-![image](https://github.com/user-attachments/assets/64d3baee-18e0-4215-8115-c5134d29ea03)
+![image](https://github.com/user-attachments/assets/0ae5e3ae-1d90-4b8a-ab54-d7af302e981e)
+![image](https://github.com/user-attachments/assets/36f4eebd-b58a-4477-9baf-ac74ac30d14b)
 
-check for number of images
-![image](https://github.com/user-attachments/assets/6f947fb1-e723-4038-9ed2-63578d02ca3d)
+
+
+check for number of images from image section
+![image](https://github.com/user-attachments/assets/70245a68-5d35-4377-8fe2-0d8b9ef78006)
 
 Check for vulnerabilities
-![image](https://github.com/user-attachments/assets/bee35b71-60af-48c4-91fd-8e3ffd70bca6)
+![image](https://github.com/user-attachments/assets/d88b3a34-99a0-4d73-828c-731d53e8dbe4)
+
 
 Check for the number of packages 
-![image](https://github.com/user-attachments/assets/1072add2-8a21-4866-961d-f1d1f40e2706)
-
-needed fixes are shown in the above pictures 
+![image](https://github.com/user-attachments/assets/3a201507-bfb5-4670-be53-243fb244328d)
 
 # Troubleshooting
 
