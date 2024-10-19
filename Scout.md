@@ -443,21 +443,19 @@ After selecting the respective project from home page make sure you are on the s
 ![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
 If you are facing errors go through this 
 ![image](https://github.com/user-attachments/assets/dc6d7655-50d9-47a1-8831-7e5f87d42817)
+
 Check logs 
 ![image](https://github.com/user-attachments/assets/9a66ecee-9161-4daa-90b7-a5c6dc67a6f4)
 
 You will get recommended changes here 
 ![image](https://github.com/user-attachments/assets/0ae5e3ae-1d90-4b8a-ab54-d7af302e981e)
-![image](https://github.com/user-attachments/assets/36f4eebd-b58a-4477-9baf-ac74ac30d14b)
-
-
+![image](https://github.com/user-attachments/assets/39135c2e-c1af-4bfe-801f-babd98fd4bdc)
 
 check for number of images from image section
 ![image](https://github.com/user-attachments/assets/70245a68-5d35-4377-8fe2-0d8b9ef78006)
 
 Check for vulnerabilities
 ![image](https://github.com/user-attachments/assets/d88b3a34-99a0-4d73-828c-731d53e8dbe4)
-
 
 Check for the number of packages 
 ![image](https://github.com/user-attachments/assets/3a201507-bfb5-4670-be53-243fb244328d)
