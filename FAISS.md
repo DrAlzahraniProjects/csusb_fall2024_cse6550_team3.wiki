@@ -32,7 +32,8 @@ To install FAISS in your Python environment, use the following command for the C
 pip install faiss-cpu
 ```
 
-![FAISS Installation](https://github.com/user-attachments/assets/379886ff-3c2e-46de-aa9b-e589f2a41acd)  
+![image](https://github.com/user-attachments/assets/5bd66747-a3e5-4623-a076-66476622ba76)
+
 **Image 1: Installing FAISS via pip**
 
 Alternatively, if you have GPU support, install the GPU version:
@@ -73,7 +74,8 @@ index_path = os.path.join(directory_path, "my_faiss_index.index")
 print("Directory setup complete.")
 ```
 
-![Directory Setup](https://github.com/user-attachments/assets/0390e841-e812-41d1-82f3-b1d850df31f0)  
+![image](https://github.com/user-attachments/assets/25b4a89b-e6dc-4a0e-99b2-846189ecbd8b)
+  
 **Image 3: Setting up Directory for FAISS Indexes**
 
 This setup will create a directory called `faiss_indexes`, and your index will be stored in the specified file path. Saving indexes is crucial for large-scale applications, as it avoids the need to rebuild the index every time you run your program.
@@ -110,7 +112,8 @@ index.add(vectors)
 print("FAISS index created and data added.")
 ```
 
-![Creating and Adding Data](https://github.com/user-attachments/assets/4c136e57-f218-41a5-aaef-55efcf65fac1)  
+![image](https://github.com/user-attachments/assets/26334d3d-6cf4-47be-bb38-25d180ce3f08)
+
 **Image 4: Creating and Adding Data to a FAISS Index**
 
 This example demonstrates the creation of a simple FAISS index (`IndexFlatL2`) and the addition of 1000 random vectors to it. The `IndexFlatL2` index type performs an exact search, which means it’s highly accurate but may become slower as the size of the dataset increases.
@@ -149,7 +152,8 @@ loaded_index = faiss.read_index(index_path)
 print(f"FAISS index loaded from {index_path}.")
 ```
 
-![Saving and Loading Index](https://github.com/user-attachments/assets/570c2dcd-7e77-4afc-8667-7c98f3084ddb)  
+![image](https://github.com/user-attachments/assets/719af4fb-903e-4cd2-95d0-7b657fa65877)
+ 
 **Image 5: Saving and Loading a FAISS Index**
 
 This allows you to save the FAISS index after it has been built and load it later when needed, reducing the time spent in rebuilding the index for large datasets.
@@ -191,7 +195,8 @@ print("Top 5 results (indices):", indices)
 print("Top 5 distances:", distances)
 ```
 
-![Performing a Similarity Search](https://github.com/user-attachments/assets/495645fb-b7b7-4dce-81aa-ac872a198109)  
+![image](https://github.com/user-attachments/assets/7070c051-b8db-41fa-93ea-c5a85a994294)
+
 **Image 6: Performing a Similarity Search**
 
 This example shows how to search for the top 5 vectors that are most similar to the query vector using FAISS. The search results return the indices of the nearest neighbors along with the distances (similarity scores).
@@ -222,7 +227,8 @@ index.add(new_vectors)
 print("More data added to the index.")
 ```
 
-![Adding More Data](https://github.com/user-attachments/assets/71ca9d27-d742-491e-892f-3ea0cdf32867)  
+![image](https://github.com/user-attachments/assets/4e71cdb2-5014-43ff-a703-0ef2c6dfa0b2)
+
 **Image 7: Adding More Data to the FAISS Index**
 
 In real-world scenarios, you may need to incrementally update the index by adding new vectors as more data becomes available. FAISS makes
@@ -247,7 +253,8 @@ FAISS is designed to be highly performant, but like any software, it can run int
         os.makedirs(directory_path)
     ```
 
-![Directory Not Found](https://github.com/user-attachments/assets/a81bcdab-7eff-449d-a6c5-134d4d29bd10)  
+![image](https://github.com/user-attachments/assets/67994a96-e1d3-44f7-880f-389154fa3cd9)
+
 **Image 8: Handling Directory Not Found Errors**
 
 - **Dimension Mismatch**  
@@ -260,7 +267,7 @@ FAISS is designed to be highly performant, but like any software, it can run int
     pip install faiss-cpu numpy
     ```
 
-![Import Errors](https://github.com/user-attachments/assets/3442f978-9621-4b66-99f9-aa7446515f78)  
+![image](https://github.com/user-attachments/assets/7154cbf5-8b67-485d-a00c-9f730e0ac5b7)
 **Image 9: Handling Import Errors**
 
 ---
@@ -274,7 +281,8 @@ FAISS is designed to be highly performant, but like any software, it can run int
     print("Number of vectors in the index:", index.ntotal)
     ```
 
-![Checking Vectors in Index](https://github.com/user-attachments/assets/5b9cc0ab-c927-44fd-a640-e2ea72a9de36)  
+![image](https://github.com/user-attachments/assets/35b2797c-9ab6-4b59-a23f-ee042ae4f59e)
+ 
 **Image 10: Checking the Total Number of Vectors in the Index**
 
 - **Use Print Statements**  
@@ -286,7 +294,8 @@ FAISS is designed to be highly performant, but like any software, it can run int
     print("FAISS index configuration:", index)
     ```
 
-![Using Print Statements](https://github.com/user-attachments/assets/6401cc55-568c-45be-bf3f-35d0dcf180b0)  
+![image](https://github.com/user-attachments/assets/de8cdb5a-73c8-4e43-8901-a2ddf4d0478b)
+
 **Image 11: Using Print Statements for Debugging**
 
 ---
