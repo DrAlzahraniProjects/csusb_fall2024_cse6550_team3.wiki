@@ -1,10 +1,8 @@
-. Docker Scout is a useful tool for working with Docker images, making them safer and more efficient. As more developers use containerization, ensuring these images are secure and optimized is essential.
+Docker Scout is a useful tool for working with Docker images, making them safer and more efficient. As more developers use containerization, ensuring these images are secure and optimized is essential. With Docker Scout, we can analyze my Docker images for known security vulnerabilities. 
 
-.With Docker Scout, we can analyze my Docker images for known security vulnerabilities. 
+-By running the command `docker scout analyze <image-name>`, we get detailed reports that highlight any issues, layer sizes, and suggestions for improvement.
 
-.By running the command `docker scout analyze <image-name>`, we get detailed reports that highlight any issues, layer sizes, and suggestions for improvement.
-
-.One key feature is the ability to break down image layers, which helps understand how much space each layer occupies. This insight is crucial for optimizing my Docker files. By following best practices like minimizing layers and using multi-stage builds, we can create smaller and faster images.
+-One key feature is the ability to break down image layers, which helps understand how much space each layer occupies. This insight is crucial for optimizing my Docker files. By following best practices like minimizing layers and using multi-stage builds, we can create smaller and faster images.
 we can also integrate Docker Scout into my CI/CD pipelines, so images are automatically checked for problems before deployment. This proactive approach helps me catch issues early and maintain security.
 
 Overall, Docker Scout is an essential part of development workflow. It allows to build applications that are both secure and efficient.
@@ -435,29 +433,30 @@ To remove all unused images:
 docker image prune -a
 ```
 
+1.After selecting the respective project from home page make sure you are on the same way and start analyzing the image
 ![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
-After selecting the respective project from home page make sure you are on the same way and start analyzing the image
 
-![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f7-bc885ecb5fac)
+2.![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f7-bc885ecb5fac)
 
-![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
-If you are facing errors go through this 
+3.![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
+
+4.If you are facing errors go through this 
 ![image](https://github.com/user-attachments/assets/dc6d7655-50d9-47a1-8831-7e5f87d42817)
 
-Check logs 
+5.Check logs 
 ![image](https://github.com/user-attachments/assets/9a66ecee-9161-4daa-90b7-a5c6dc67a6f4)
 
-You will get recommended changes here 
+6,7 You will get recommended changes here 
 ![image](https://github.com/user-attachments/assets/0ae5e3ae-1d90-4b8a-ab54-d7af302e981e)
 ![image](https://github.com/user-attachments/assets/39135c2e-c1af-4bfe-801f-babd98fd4bdc)
 
-check for number of images from image section
+8.check for number of images from image section
 ![image](https://github.com/user-attachments/assets/70245a68-5d35-4377-8fe2-0d8b9ef78006)
 
-Check for vulnerabilities
+9.Check for vulnerabilities
 ![image](https://github.com/user-attachments/assets/d88b3a34-99a0-4d73-828c-731d53e8dbe4)
 
-Check for the number of packages 
+10.Check for the number of packages 
 ![image](https://github.com/user-attachments/assets/3a201507-bfb5-4670-be53-243fb244328d)
 
 # Troubleshooting
