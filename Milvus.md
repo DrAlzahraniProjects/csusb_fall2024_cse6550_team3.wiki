@@ -156,7 +156,7 @@ To start interacting with Milvus, you first need to install the Python SDK. This
 pip install pymilvus
 ```
 
-![Image 7: Installing pymilvus via pip](https://github.com/user-attachments/assets/48d5f3b4-f205-4103-b381-a5ad0ccc6774)  
+![image](https://github.com/user-attachments/assets/6c1ab200-937f-4adc-a7a2-580b31aeb4dd)
 **Image 7: Installing pymilvus via pip**
 
 The `pymilvus` library provides a comprehensive set of functions to interact with Milvus, including connection management, collection operations, data insertion, and search queries. Ensure that you have Python 3.6 or higher installed on your system.
