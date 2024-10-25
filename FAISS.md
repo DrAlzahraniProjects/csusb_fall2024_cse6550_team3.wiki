@@ -32,7 +32,7 @@ To install FAISS in your Python environment, use the following command for the C
 pip install faiss-cpu
 ```
 
-![image](https://github.com/user-attachments/assets/5bd66747-a3e5-4623-a076-66476622ba76)
+![1](https://github.com/user-attachments/assets/76b84ebb-abee-452d-9377-09416b946c4a)
 
 **Image 1: Installing FAISS via pip**
 
@@ -44,8 +44,12 @@ pip install faiss-gpu
 
 For our Docker-based project, we included FAISS in the `requirements.txt` file and used Docker to install the necessary libraries. This makes the installation process consistent across different environments and systems.
 
-![FAISS Installation Using Docker](https://github.com/user-attachments/assets/aa78f55e-450a-4e7f-8677-5af0e3c967ff)  
-**Image 2: Installing FAISS via Docker**
+![2](https://github.com/user-attachments/assets/8f431b5f-2e53-4d6e-87b3-d2bb4cff690e)
+
+**Image 2: Adding Faiss to the Requirements**
+![3](https://github.com/user-attachments/assets/8b9f0147-d1f3-4c42-ad45-f379f1a9e667)
+
+**Image 3: Installing FAISS via Docker**
 
 ---
 
@@ -74,7 +78,8 @@ index_path = os.path.join(directory_path, "my_faiss_index.index")
 print("Directory setup complete.")
 ```
 
-![image](https://github.com/user-attachments/assets/25b4a89b-e6dc-4a0e-99b2-846189ecbd8b)
+
+![4](https://github.com/user-attachments/assets/a0269b94-0cf3-45db-a71c-1e521506f6cf)
   
 **Image 3: Setting up Directory for FAISS Indexes**
 
@@ -112,9 +117,9 @@ index.add(vectors)
 print("FAISS index created and data added.")
 ```
 
-![image](https://github.com/user-attachments/assets/26334d3d-6cf4-47be-bb38-25d180ce3f08)
 
-**Image 4: Creating and Adding Data to a FAISS Index**
+![5](https://github.com/user-attachments/assets/3a68860e-a46d-4b1c-945e-a0f8b169261e)
+**Image 5: Creating and Adding Data to a FAISS Index**
 
 This example demonstrates the creation of a simple FAISS index (`IndexFlatL2`) and the addition of 1000 random vectors to it. The `IndexFlatL2` index type performs an exact search, which means it’s highly accurate but may become slower as the size of the dataset increases.
 
@@ -127,7 +132,7 @@ Once you’ve created an index and added data, it’s useful to save the index t
 ```python
 import os
 import faiss
-
+import numpy as np
 # Create a FAISS index as in Example 1
 dimension = 128
 index = faiss.IndexFlatL2(dimension)
@@ -152,9 +157,10 @@ loaded_index = faiss.read_index(index_path)
 print(f"FAISS index loaded from {index_path}.")
 ```
 
-![image](https://github.com/user-attachments/assets/719af4fb-903e-4cd2-95d0-7b657fa65877)
+![6](https://github.com/user-attachments/assets/9cb69812-7cb8-4921-9fd7-936a889843d0)
+
  
-**Image 5: Saving and Loading a FAISS Index**
+**Image 6: Saving and Loading a FAISS Index**
 
 This allows you to save the FAISS index after it has been built and load it later when needed, reducing the time spent in rebuilding the index for large datasets.
 
@@ -195,9 +201,8 @@ print("Top 5 results (indices):", indices)
 print("Top 5 distances:", distances)
 ```
 
-![image](https://github.com/user-attachments/assets/7070c051-b8db-41fa-93ea-c5a85a994294)
-
-**Image 6: Performing a Similarity Search**
+![7](https://github.com/user-attachments/assets/ad6dcf1a-6dab-48b8-af9e-4f6831e84da2)
+**Image 7: Performing a Similarity Search**
 
 This example shows how to search for the top 5 vectors that are most similar to the query vector using FAISS. The search results return the indices of the nearest neighbors along with the distances (similarity scores).
 
@@ -227,9 +232,9 @@ index.add(new_vectors)
 print("More data added to the index.")
 ```
 
-![image](https://github.com/user-attachments/assets/4e71cdb2-5014-43ff-a703-0ef2c6dfa0b2)
 
-**Image 7: Adding More Data to the FAISS Index**
+![8](https://github.com/user-attachments/assets/7a579115-bf52-4311-9e7d-a01a78f73493)
+**Image 8: Adding More Data to the FAISS Index**
 
 In real-world scenarios, you may need to incrementally update the index by adding new vectors as more data becomes available. FAISS makes
 
@@ -252,10 +257,10 @@ FAISS is designed to be highly performant, but like any software, it can run int
     if not os.path.exists(directory_path):
         os.makedirs(directory_path)
     ```
+![9](https://github.com/user-attachments/assets/209a50bb-df6c-4616-aa1e-49fe876e477c)
 
-![image](https://github.com/user-attachments/assets/67994a96-e1d3-44f7-880f-389154fa3cd9)
 
-**Image 8: Handling Directory Not Found Errors**
+**Image 9: Handling Directory Not Found Errors**
 
 - **Dimension Mismatch**  
   Make sure that the dimensionality of the vectors you are adding matches the dimensionality of the FAISS index. If you create an index with `dimension = 128`, then the vectors being added should also have 128 dimensions.
@@ -267,8 +272,8 @@ FAISS is designed to be highly performant, but like any software, it can run int
     pip install faiss-cpu numpy
     ```
 
-![image](https://github.com/user-attachments/assets/7154cbf5-8b67-485d-a00c-9f730e0ac5b7)
-**Image 9: Handling Import Errors**
+![10](https://github.com/user-attachments/assets/8dc72373-7c44-47d2-bb13-5e8a75a392c8)
+**Image 10: Handling Import Errors**
 
 ---
 
@@ -281,9 +286,8 @@ FAISS is designed to be highly performant, but like any software, it can run int
     print("Number of vectors in the index:", index.ntotal)
     ```
 
-![image](https://github.com/user-attachments/assets/35b2797c-9ab6-4b59-a23f-ee042ae4f59e)
- 
-**Image 10: Checking the Total Number of Vectors in the Index**
+![11](https://github.com/user-attachments/assets/b66ad461-3454-44c1-a88a-43bfc9fb2960) 
+**Image 11: Checking the Total Number of Vectors in the Index**
 
 - **Use Print Statements**  
   Print key variables, such as directory paths, index configurations, and search results, for troubleshooting purposes:
@@ -294,9 +298,8 @@ FAISS is designed to be highly performant, but like any software, it can run int
     print("FAISS index configuration:", index)
     ```
 
-![image](https://github.com/user-attachments/assets/de8cdb5a-73c8-4e43-8901-a2ddf4d0478b)
-
-**Image 11: Using Print Statements for Debugging**
+![image](https://github.com/user-attachments/assets/9f97c3e5-8bec-4292-a023-b6d2c577af9a)
+**Image 12: Using Print Statements for Debugging**
 
 ---
 
