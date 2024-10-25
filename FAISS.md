@@ -106,9 +106,8 @@ print("Directory setup complete.")
 In the image above, we can see the process of creating a dedicated directory for storing FAISS indexes. Having a well-structured directory system is essential when working with FAISS, especially in production environments where multiple indexes might be used. By saving indexes to a specific directory, you can easily retrieve, update, and manage multiple FAISS indexes across various datasets. This also facilitates efficient reloading of pre-built indexes without the need to rebuild them from scratch, saving time and computational resources, particularly for large-scale datasets.
 
 #In our project we have implemented similarly in Github 
-![FAISS](https://github.com/user-attachments/assets/4c721c0a-4d52-4767-b20b-7bf4b118bf5b)
-
-**Image 5: Showing the Usage in Actual Project
+![image](https://github.com/user-attachments/assets/81cacdbe-e4c0-43df-bc6e-5d71b29553ba)
+**Image 5: Showing the Usage in Actual Project**
 
 ---
 
