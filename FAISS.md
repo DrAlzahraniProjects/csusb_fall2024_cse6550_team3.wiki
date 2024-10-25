@@ -24,34 +24,16 @@ By the end of this guide, you will have a thorough understanding of how to use F
 
 ## Installation
 
-FAISS can be installed using pip, with separate versions for CPU and GPU-based systems. GPU installations are particularly beneficial for large datasets, where computational speed becomes critical. In this section, we will cover the installation steps for both CPU and GPU versions of FAISS.
+FAISS can be installed using docker, with separate versions for CPU and GPU-based systems. GPU installations are particularly beneficial for large datasets, where computational speed becomes critical. In this section, we will cover the installation steps for both CPU and GPU versions of FAISS.
 
 ---
 
 ### Step 1: Install FAISS
-
-The simplest way to install FAISS in your Python environment is through pip. If you are working on a CPU-based machine, you can install the CPU version with the following command:
-
-```bash
-pip install faiss-cpu
-```
-
-![1](https://github.com/user-attachments/assets/76b84ebb-abee-452d-9377-09416b946c4a)
-
-**Image 1: Installing FAISS via pip**  
-In the above image, FAISS is installed using pip. This package manager automatically handles the installation process, ensuring that all necessary dependencies for FAISS are installed in your Python environment. The installation process for the CPU version is typically quick and efficient, making FAISS readily available for use on most systems. This installation method is ideal for environments where GPU resources are not available or necessary.
-
-For those with NVIDIA GPU support, FAISS also offers a GPU-optimized version. To install FAISS for GPU, use this command:
-
-```bash
-pip install faiss-gpu
-```
-
 In a Docker-based environment, FAISS can be installed automatically by including it in the `requirements.txt` file. This ensures consistent installations across various environments.
 
-For example, here is how FAISS should be added to the `requirements.txt` file:
+This is how FAISS should be added to the `requirements.txt` file:
 
-```text
+```
 faiss-cpu==1.7.1
 # or
 faiss-gpu==1.7.1
@@ -59,7 +41,7 @@ faiss-gpu==1.7.1
 
 ![2](https://github.com/user-attachments/assets/8f431b5f-2e53-4d6e-87b3-d2bb4cff690e)
 
-**Image 2: Adding FAISS to the Requirements**  
+**Image 1: Adding FAISS to the Requirements**  
 The image above illustrates the addition of FAISS to a `requirements.txt` file. This file is commonly used in Python projects to manage dependencies. Including FAISS in this file ensures that every time the project is deployed in a new environment (for example, in Docker or on another developer's machine), FAISS will be automatically installed along with the other required libraries. This is an essential step for maintaining consistency across development, testing, and production environments, ensuring that the application behaves the same way in all scenarios.
 
 You can then build your Docker image as usual:
@@ -70,7 +52,7 @@ docker build -t faiss_app .
 
 ![3](https://github.com/user-attachments/assets/8b9f0147-d1f3-4c42-ad45-f379f1a9e667)
 
-**Image 3: Installing FAISS via Docker**  
+**Image 2: Installing FAISS via Docker**  
 The image above shows the FAISS installation process within a Docker environment. Docker is a tool that allows developers to package applications and their dependencies into lightweight containers. By including FAISS in a Dockerfile or requirements file, it ensures that the FAISS library, along with all of its dependencies, will be installed in the Docker container. This allows for a consistent setup across different machines, which is especially useful in collaborative projects or when deploying the application to cloud platforms like AWS, Google Cloud, or Azure.
 
 ---
@@ -102,12 +84,12 @@ print("Directory setup complete.")
 
 ![4](https://github.com/user-attachments/assets/a0269b94-0cf3-45db-a71c-1e521506f6cf)
 
-**Image 4: Setting up Directory for FAISS Indexes**  
+**Image 3: Setting up Directory for FAISS Indexes**  
 In the image above, we can see the process of creating a dedicated directory for storing FAISS indexes. Having a well-structured directory system is essential when working with FAISS, especially in production environments where multiple indexes might be used. By saving indexes to a specific directory, you can easily retrieve, update, and manage multiple FAISS indexes across various datasets. This also facilitates efficient reloading of pre-built indexes without the need to rebuild them from scratch, saving time and computational resources, particularly for large-scale datasets.
 
 #In our project we have implemented similarly in Github 
 ![image](https://github.com/user-attachments/assets/81cacdbe-e4c0-43df-bc6e-5d71b29553ba)
-**Image 5: Showing the Usage in Actual Project**
+**Image 4: Showing the Usage in Actual Project**
 
 ---
 
@@ -143,7 +125,7 @@ print("FAISS index created and data added.")
 
 ![5](https://github.com/user-attachments/assets/3a68860e-a46d-4b1c-945e-a0f8b169261e)
 
-**Image 6: Creating and Adding Data to a FAISS Index**  
+**Image 5: Creating and Adding Data to a FAISS Index**  
 In the above example, we create a FAISS index that uses the Euclidean distance metric to measure the similarity between vectors. The process involves first specifying the dimensionality of the vectors (in this case, 128) and then adding 1000 randomly generated vectors to the index. This is one of the most basic ways to use FAISS, but it highlights the simplicity and power of the library for high-dimensional vector storage and search. The FAISS library ensures efficient vector indexing and retrieval, even when the dataset grows in size.
 
 ---
@@ -177,7 +159,7 @@ print(f"FAISS index loaded from {index_path}.")
 
 ![6](https://github.com/user-attachments/assets/9cb69812-7cb8-4921-9fd7-936a889843d0)
 
-**Image 7: Saving and Loading a FAISS Index**  
+**Image 6: Saving and Loading a FAISS Index**  
 This image demonstrates the process of saving and loading a FAISS index. When working with large datasets, rebuilding indexes each time the program is restarted can be computationally expensive. By saving an index to disk after it has been built, you can reload it in subsequent sessions, significantly reducing the time and computational resources needed for large-scale data operations. This is particularly beneficial in production environments where multiple indexing processes might be running concurrently, and speed is critical.
 
 ---
@@ -219,7 +201,7 @@ print("Top 5 distances:", distances)
 
 ![7](https://github.com/user-attachments/assets/ad6dcf1a-6dab-48b8-af9e-4f6831e84da2)
 
-**Image 8: Performing a Similarity Search**  
+**Image 7: Performing a Similarity Search**  
 The above image shows how to perform a similarity search using FAISS. In this example, the index is queried with a single vector, and FAISS returns the top 5 nearest neighbors from the index based on Euclidean distance. FAISS is designed to handle such queries efficiently, even when dealing with very large datasets. In real-world applications, this type of search is often used in recommendation systems or search engines, where you need to find the most similar items (e.g., products, documents, or images) to a given query.
 
 ---
@@ -250,7 +232,7 @@ print("More data added to the index.")
 
 ![8](https://github.com/user-attachments/assets/7a579115-bf52-4311-9e7d-a01a78f73493)
 
-**Image 9: Adding More Data to the FAISS Index**  
+**Image 8: Adding More Data to the FAISS Index**  
 This image illustrates the process of adding more vectors to an existing FAISS index. FAISS makes it easy to incrementally update an index as new data becomes available. This capability is particularly useful in dynamic applications where new data is constantly being generated, such as in real-time recommendation systems or dynamic search engines. The ability to add data without needing to rebuild the index from scratch ensures that FAISS remains performant, even as datasets grow over time.
 
 ---
@@ -273,7 +255,7 @@ Even though FAISS is highly optimized, you may encounter issues during installat
 
 ![9](https://github.com/user-attachments/assets/209a50bb-df6c-4616-aa1e-49fe876e477c)
 
-**Image 10: Handling Directory Not Found Errors**  
+**Image 9: Handling Directory Not Found Errors**  
 In this image, we see a solution to the common error where the directory for saving the FAISS index does not exist. By using the `os.makedirs()` function, we ensure that the directory is created if it doesn’t already exist, preventing errors during the index saving process. This simple check can save significant time when working with large-scale applications where multiple directories and indexes are being handled simultaneously.
 
 - **Dimension Mismatch**  
@@ -290,7 +272,7 @@ In this image, we see a solution to the common error where the directory for sav
 
 ![10](https://github.com/user-attachments/assets/8dc72373-7c44-47d2-bb13-5e8a75a392c8)
 
-**Image 11: Handling Import Errors**  
+**Image 10: Handling Import Errors**  
 The image above depicts the solution to import errors that may occur when FAISS is not installed properly. Ensuring that both FAISS and its dependencies, like NumPy, are correctly installed will help you avoid these errors. Using pip to install the required packages ensures that all dependencies are met, and the environment is properly set up for using FAISS without interruptions.
 
 ---
@@ -308,7 +290,7 @@ If you encounter issues while working with FAISS, print key variables to the con
 
 ![11](https://github.com/user-attachments/assets/b66ad461-3454-44c1-a88a-43bfc9fb2960)
 
-**Image 12: Checking the Total Number of Vectors in the Index**  
+**Image 11: Checking the Total Number of Vectors in the Index**  
 In this image, we see an example of how to check the total number of vectors stored in the FAISS index. This is an important debugging tool when working with large datasets, as it allows you to verify that the correct number of vectors have been added to the index. Printing the `ntotal` property of the index can help you confirm that the index is properly populated and ready for similarity searches.
 
 - **Use Print Statements**  
@@ -322,7 +304,7 @@ In this image, we see an example of how to check the total number of vectors sto
 
 ![12](https://github.com/user-attachments/assets/fef4aa08-ec7a-4c8d-8c49-e9da4190386b)
 
-**Image 13: Using Print Statements for Debugging**  
+**Image 12: Using Print Statements for Debugging**  
 The above image illustrates the use of print statements for debugging purposes. Printing key variables such as directory paths and index configurations can help identify the root cause of issues that may arise during FAISS usage. By examining the output of these print statements, you can quickly determine if there are problems with file paths, index loading, or search results, and take appropriate steps to resolve them.
 
 ---
