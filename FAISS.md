@@ -320,7 +320,7 @@ In this image, we see an example of how to check the total number of vectors sto
     print("FAISS index configuration:", index)
     ```
 
-![12](https://github.com/user-attachments/assets/9f97c3e5-8bec-4292-a023-b6d2c577af9a)
+![12](https://github.com/user-attachments/assets/fef4aa08-ec7a-4c8d-8c49-e9da4190386b)
 
 **Image 13: Using Print Statements for Debugging**  
 The above image illustrates the use of print statements for debugging purposes. Printing key variables such as directory paths and index configurations can help identify the root cause of issues that may arise during FAISS usage. By examining the output of these print statements, you can quickly determine if there are problems with file paths, index loading, or search results, and take appropriate steps to resolve them.
