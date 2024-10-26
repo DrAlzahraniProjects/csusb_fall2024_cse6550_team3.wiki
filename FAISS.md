@@ -92,6 +92,8 @@ In the image above, we can see the process of creating a dedicated directory for
 ## Implementation
 
 ### Actual Project Implementation
+
+In backend file, document_loading.py the detailed usage of Faiss is described below.  
 ```
 def load_or_create_faiss_vector_store(
     documents,
