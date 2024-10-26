@@ -124,7 +124,7 @@ def load_or_create_faiss_vector_store(
 ```
 
 ![n1](https://github.com/user-attachments/assets/40e4a2e0-a327-4552-b5a7-c1dd45cdea69)
-**Image 4: Showing the Usage in Actual Project**
+**Image 4: Showing how we implemented in our Project**
 
 This image shows the `load_or_create_faiss_vector_store` function, which manages FAISS indexes by either loading an existing index from disk or creating a new one if it doesn't exist. This function saves time by reusing previously saved indexes, enhancing efficiency in projects requiring repeated similarity searches. It takes a list of documents, a directory path, and a collection name to handle the FAISS index storage and retrieval process seamlessly.
 
@@ -218,7 +218,7 @@ retriever = get_hybrid_retriever(documents, faiss_store, top_k)
 
 ```
 ![n2](https://github.com/user-attachments/assets/838ddf80-f907-453e-8596-9ba97325f36d)
-**Image 7: Actual Usage ** 
+**Image 7: Actual Usage in our Project** 
 
 Here loading of documents and embeddings from a FAISS vector store takes place. It sets up the `document_path` and `persist_directory` for indexing, then calls `load_or_create_faiss_vector_store` to load an existing FAISS index or create a new one if needed. The `top_k` parameter defines the number of relevant documents to retrieve. Finally, `get_hybrid_retriever` is used to enable hybrid retrieval with FAISS, returning the top `k` similar documents. 
 
