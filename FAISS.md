@@ -124,6 +124,8 @@ def load_or_create_faiss_vector_store(
 ```
 
 ![n1](https://github.com/user-attachments/assets/40e4a2e0-a327-4552-b5a7-c1dd45cdea69)
+![111](https://github.com/user-attachments/assets/f03650ef-eb8d-4354-9947-98098cb74bce)
+
 **Image 4: Showing how we implemented in our Project**
 
 This image shows the `load_or_create_faiss_vector_store` function, which manages FAISS indexes by either loading an existing index from disk or creating a new one if it doesn't exist. This function saves time by reusing previously saved indexes, enhancing efficiency in projects requiring repeated similarity searches. It takes a list of documents, a directory path, and a collection name to handle the FAISS index storage and retrieval process seamlessly.
