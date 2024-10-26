@@ -201,7 +201,7 @@ This image demonstrates the process of saving and loading a FAISS index. When wo
 
 ## Usage
 
-Actual Usage in Our Project:
+### Actual Usage in Our Project:
 ```
 ########################
 # LOAD EMBEDDINGS #
