@@ -92,12 +92,42 @@ In the image above, we can see the process of creating a dedicated directory for
 ## Implementation
 
 ### Actual Project Implementation
+```
+def load_or_create_faiss_vector_store(
+    documents,
+    persist_directory,
+    collection_name="collection"
+):
+    """
+    Load an existing FAISS vector store or create a new one if it doesn't exist.
+    Args:
+        documents: List of documents to be indexed.
+        persist_directory (str): Directory to save/load the FAISS index.
+        collection_name (str): Name of the collection.
 
-In our project we have implemented similarly in Github 
-![image](https://github.com/user-attachments/assets/81cacdbe-e4c0-43df-bc6e-5d71b29553ba)
+    Returns:
+        FAISS vector store object.
+    """
+    index_path = os.path.join(persist_directory, f'{collection_name}')
+    if os.path.exists(index_path):
+        # Load existing FAISS index
+        print(f"Loading existing FAISS vector store from {index_path}...\n")
+        faiss_store = FAISS.load_local(index_path, embeddings=EMBEDDING_FUNCTION, allow_dangerous_deserialization=True)
+    else:
+        # Create new FAISS index
+        print(f"Creating new FAISS vector store in {index_path}...\n")
+        faiss_store = FAISS.from_documents(documents, embedding=EMBEDDING_FUNCTION)
+        faiss_store.save_local(index_path)
+    return faiss_store
+```
+
+![n1](https://github.com/user-attachments/assets/40e4a2e0-a327-4552-b5a7-c1dd45cdea69)
 **Image 4: Showing the Usage in Actual Project**
 
+This image shows the `load_or_create_faiss_vector_store` function, which manages FAISS indexes by either loading an existing index from disk or creating a new one if it doesn't exist. This function saves time by reusing previously saved indexes, enhancing efficiency in projects requiring repeated similarity searches. It takes a list of documents, a directory path, and a collection name to handle the FAISS index storage and retrieval process seamlessly.
 
+## Generalized version for implementing Faiss
+ 
 FAISS provides a variety of index types suited for different use cases. The most basic index type is `IndexFlatL2`, which uses Euclidean distance (L2) for similarity search. FAISS also offers more advanced index types, such as Inverted File (IVF) indexes and Hierarchical Navigable Small World (HNSW) indexes, which provide approximate nearest neighbor searches and are more suitable for very large datasets that prioritize speed over absolute accuracy.
 
 Let’s start by looking at some simple implementations of FAISS, followed by more complex use cases.
