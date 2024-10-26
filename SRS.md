@@ -164,6 +164,10 @@ The core feature of the SE Textbook Chatbot is its ability to answer user querie
 ### 4.2 System Feature 2: Feedback Mechanism
 The chatbot includes a feedback mechanism that allows users to rate responses as either “right” or “wrong.” This feedback is recorded and stored for future analysis, contributing to the ongoing improvement of the chatbot’s accuracy. Moreover, users can view aggregated feedback statistics through the user interface. These statistics provide insights into the chatbot’s performance, including accuracy rates, user satisfaction levels, and common topics that were marked as correct or incorrect. By making this feedback visible to users, the chatbot fosters a transparent relationship between the system and its users, encouraging participation and trust in the system’s capabilities.
 
+# Fig. 1: Architecture Diagram
+![image](https://github.com/user-attachments/assets/6b9119cc-84c9-486e-abb2-9143bdabcb14)
+
+
 
 # 5. Other Nonfunctional Requirements
 
