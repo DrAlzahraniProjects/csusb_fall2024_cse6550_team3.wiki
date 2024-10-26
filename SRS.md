@@ -141,6 +141,10 @@ The Wiki serves as a central repository for detailed project documentation, incl
 ### 3.1 User Interfaces
 The SE Textbook Chatbot’s user interface is designed to be intuitive and user-friendly, making it accessible to users with varying levels of technical expertise. The interface, built using StreamLit, allows users to submit text-based queries, receive immediate answers, and interact with various chatbot features, such as providing feedback on response accuracy.
 
+## Fig. 1: Low-Fidelity Diagram for SE Textbook Chatbot Interface
+![image](https://github.com/user-attachments/assets/61dcab01-814b-4154-9250-1bcdf4e662bb)
+
+
 In addition to query handling, the user interface also displays feedback statistics. These statistics include the number of questions asked, the accuracy rate of the chatbot’s responses, and common keywords or topics frequently queried by users. A performance dashboard provides an overview of the chatbot’s overall efficiency, showing metrics like response times and user satisfaction levels. The dashboard is updated daily, ensuring that administrators have access to up-to-date information about the system’s performance.
 
 ### 3.2 Hardware Interfaces
@@ -164,7 +168,7 @@ The core feature of the SE Textbook Chatbot is its ability to answer user querie
 ### 4.2 System Feature 2: Feedback Mechanism
 The chatbot includes a feedback mechanism that allows users to rate responses as either “right” or “wrong.” This feedback is recorded and stored for future analysis, contributing to the ongoing improvement of the chatbot’s accuracy. Moreover, users can view aggregated feedback statistics through the user interface. These statistics provide insights into the chatbot’s performance, including accuracy rates, user satisfaction levels, and common topics that were marked as correct or incorrect. By making this feedback visible to users, the chatbot fosters a transparent relationship between the system and its users, encouraging participation and trust in the system’s capabilities.
 
-# Fig. 1: Architecture Diagram
+# Fig. 2: Architecture Diagram
 ![image](https://github.com/user-attachments/assets/6b9119cc-84c9-486e-abb2-9143bdabcb14)
 
 
