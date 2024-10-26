@@ -87,13 +87,16 @@ print("Directory setup complete.")
 **Image 3: Setting up Directory for FAISS Indexes**  
 In the image above, we can see the process of creating a dedicated directory for storing FAISS indexes. Having a well-structured directory system is essential when working with FAISS, especially in production environments where multiple indexes might be used. By saving indexes to a specific directory, you can easily retrieve, update, and manage multiple FAISS indexes across various datasets. This also facilitates efficient reloading of pre-built indexes without the need to rebuild them from scratch, saving time and computational resources, particularly for large-scale datasets.
 
-#In our project we have implemented similarly in Github 
-![image](https://github.com/user-attachments/assets/81cacdbe-e4c0-43df-bc6e-5d71b29553ba)
-**Image 4: Showing the Usage in Actual Project**
-
 ---
 
 ## Implementation
+
+### Actual Project Implementation
+
+In our project we have implemented similarly in Github 
+![image](https://github.com/user-attachments/assets/81cacdbe-e4c0-43df-bc6e-5d71b29553ba)
+**Image 4: Showing the Usage in Actual Project**
+
 
 FAISS provides a variety of index types suited for different use cases. The most basic index type is `IndexFlatL2`, which uses Euclidean distance (L2) for similarity search. FAISS also offers more advanced index types, such as Inverted File (IVF) indexes and Hierarchical Navigable Small World (HNSW) indexes, which provide approximate nearest neighbor searches and are more suitable for very large datasets that prioritize speed over absolute accuracy.
 
