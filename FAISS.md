@@ -201,6 +201,30 @@ This image demonstrates the process of saving and loading a FAISS index. When wo
 
 ## Usage
 
+Actual Usage in Our Project:
+```
+########################
+# LOAD EMBEDDINGS #
+########################
+
+# Load documents and the embeddings from the FAISS vector store
+document_path = os.getenv("CORPUS_SOURCE")
+persist_directory = os.path.join(document_path, "faiss_indexes")
+
+top_k = 15  # Number of relevant documents to be returned
+documents = load_documents_from_directory(document_path)
+faiss_store = load_or_create_faiss_vector_store(documents, persist_directory)
+retriever = get_hybrid_retriever(documents, faiss_store, top_k)
+
+```
+![n2](https://github.com/user-attachments/assets/838ddf80-f907-453e-8596-9ba97325f36d)
+**Image 7: Actual Usage ** 
+
+Here loading of documents and embeddings from a FAISS vector store takes place. It sets up the `document_path` and `persist_directory` for indexing, then calls `load_or_create_faiss_vector_store` to load an existing FAISS index or create a new one if needed. The `top_k` parameter defines the number of relevant documents to retrieve. Finally, `get_hybrid_retriever` is used to enable hybrid retrieval with FAISS, returning the top `k` similar documents. 
+
+This setup is essential for efficiently querying and retrieving relevant documents in our projects utilizing FAISS for vector similarity search. 
+
+### General Usage
 FAISS supports both exact and approximate nearest neighbor searches. In this section, we’ll explore how to use FAISS to perform similarity searches and how to add more data to an existing index.
 
 ---
@@ -236,7 +260,7 @@ print("Top 5 distances:", distances)
 
 ![7](https://github.com/user-attachments/assets/ad6dcf1a-6dab-48b8-af9e-4f6831e84da2)
 
-**Image 7: Performing a Similarity Search**  
+**Image 8: Performing a Similarity Search**  
 The above image shows how to perform a similarity search using FAISS. In this example, the index is queried with a single vector, and FAISS returns the top 5 nearest neighbors from the index based on Euclidean distance. FAISS is designed to handle such queries efficiently, even when dealing with very large datasets. In real-world applications, this type of search is often used in recommendation systems or search engines, where you need to find the most similar items (e.g., products, documents, or images) to a given query.
 
 ---
@@ -267,7 +291,7 @@ print("More data added to the index.")
 
 ![8](https://github.com/user-attachments/assets/7a579115-bf52-4311-9e7d-a01a78f73493)
 
-**Image 8: Adding More Data to the FAISS Index**  
+**Image 9: Adding More Data to the FAISS Index**  
 This image illustrates the process of adding more vectors to an existing FAISS index. FAISS makes it easy to incrementally update an index as new data becomes available. This capability is particularly useful in dynamic applications where new data is constantly being generated, such as in real-time recommendation systems or dynamic search engines. The ability to add data without needing to rebuild the index from scratch ensures that FAISS remains performant, even as datasets grow over time.
 
 ---
@@ -290,7 +314,7 @@ Even though FAISS is highly optimized, you may encounter issues during installat
 
 ![9](https://github.com/user-attachments/assets/209a50bb-df6c-4616-aa1e-49fe876e477c)
 
-**Image 9: Handling Directory Not Found Errors**  
+**Image 10: Handling Directory Not Found Errors**  
 In this image, we see a solution to the common error where the directory for saving the FAISS index does not exist. By using the `os.makedirs()` function, we ensure that the directory is created if it doesn’t already exist, preventing errors during the index saving process. This simple check can save significant time when working with large-scale applications where multiple directories and indexes are being handled simultaneously.
 
 - **Dimension Mismatch**  
@@ -307,7 +331,7 @@ In this image, we see a solution to the common error where the directory for sav
 
 ![10](https://github.com/user-attachments/assets/8dc72373-7c44-47d2-bb13-5e8a75a392c8)
 
-**Image 10: Handling Import Errors**  
+**Image 11: Handling Import Errors**  
 The image above depicts the solution to import errors that may occur when FAISS is not installed properly. Ensuring that both FAISS and its dependencies, like NumPy, are correctly installed will help you avoid these errors. Using pip to install the required packages ensures that all dependencies are met, and the environment is properly set up for using FAISS without interruptions.
 
 ---
@@ -325,7 +349,7 @@ If you encounter issues while working with FAISS, print key variables to the con
 
 ![11](https://github.com/user-attachments/assets/b66ad461-3454-44c1-a88a-43bfc9fb2960)
 
-**Image 11: Checking the Total Number of Vectors in the Index**  
+**Image 12: Checking the Total Number of Vectors in the Index**  
 In this image, we see an example of how to check the total number of vectors stored in the FAISS index. This is an important debugging tool when working with large datasets, as it allows you to verify that the correct number of vectors have been added to the index. Printing the `ntotal` property of the index can help you confirm that the index is properly populated and ready for similarity searches.
 
 - **Use Print Statements**  
@@ -339,7 +363,7 @@ In this image, we see an example of how to check the total number of vectors sto
 
 ![12](https://github.com/user-attachments/assets/fef4aa08-ec7a-4c8d-8c49-e9da4190386b)
 
-**Image 12: Using Print Statements for Debugging**  
+**Image 13: Using Print Statements for Debugging**  
 The above image illustrates the use of print statements for debugging purposes. Printing key variables such as directory paths and index configurations can help identify the root cause of issues that may arise during FAISS usage. By examining the output of these print statements, you can quickly determine if there are problems with file paths, index loading, or search results, and take appropriate steps to resolve them.
 
 ---
