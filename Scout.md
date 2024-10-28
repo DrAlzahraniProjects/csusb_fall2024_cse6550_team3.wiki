@@ -445,9 +445,10 @@ docker image prune -a
 ```
 
 Img 1.![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
-After selecting the respective project file from home page make sure you are on the same way and start analyzing the image.Using images section in Docker Scout helps us to find view and manage docker images, check for vulnerabilities, optimize them, and ensure applications run smoothly and securely in our project.
+After selecting the respective project file from home page make sure you are on the same way and start analyzing the image. Using images section in docker scout helps us to find view and manage docker images, check for vulnerabilities, optimize them, and ensure applications run smoothly and securely in our project. After running the tool, we gained valuable insights into the structure of our images, including detailed information about each layer and its contents. 
 
 Img 2.![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f7-bc885ecb5fac)
+After analyzing our docker images with docker scout, we received several recommended fixes that significantly enhanced our project. It shows us what are the unused dependencies that we could remove, helps us to reduce our image size and improve performance. It also suggest updating outdated packages, which not only improved functionality but also mitigated security vulnerabilities. 
 
 Img 3.![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
 
