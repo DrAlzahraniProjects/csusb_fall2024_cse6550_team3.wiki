@@ -451,25 +451,106 @@ Img 2.![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f
 After analyzing our docker images with docker scout, we received several recommended fixes that significantly enhanced our project. It shows us what are the unused dependencies that we could remove, helps us to reduce our image size and improve performance. It also suggest updating outdated packages, which not only improved functionality but also mitigated security vulnerabilities. 
 
 Img 3.![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
+After clicking on the recommended fixes, Initially, we were using a larger, general-purpose image that included unnecessary components for our application. Docker scout suggested switching to a smaller, more focused base image that better suited our specific needs. This change not only reduced the overall size of our docker images but also improved the build times and enhanced security by minimizing the attack surface.
 
-Img 4.If you are facing errors go through this 
-![image](https://github.com/user-attachments/assets/dc6d7655-50d9-47a1-8831-7e5f87d42817)
+Current Base Image: The current image tag is 11-slim, which is 6 months old and has several identified vulnerabilities. The vulnerabilities are categorized by severity:
+5 Critical (C)
+16 High (H)
+9 Medium (M)
+5 Low (L)
 
-Img 5.Check logs 
+Recommended Base Image Options:
+
+stable-slim: This is marked as the "preferred tag," likely due to its recent updates and improved security profile. It is only 14 days old and has zero critical, high, or medium vulnerabilities, though it has 26 low-severity (L) vulnerabilities. This image is an improved option over 11-slim, as shown by reduced counts in critical and high categories.
+11: This is also 14 days old with a similar security profile to stable-slim, showing zero critical, high, or medium vulnerabilities but 26 low-severity ones.
+
+Img 4.
+
+![image](https://github.com/user-attachments/assets/dc6d7655-50d9-47a1-8831-7e5f87d42817) 
+
+Apart from running the docker images what we have created, logs plays a crucial role in finding what's the exact error occurs in our project while building our projects image. 
+
+Img 5.
 ![image](https://github.com/user-attachments/assets/9a66ecee-9161-4daa-90b7-a5c6dc67a6f4)
+This is a place where you can get valuable insights into the build process, allowing us to identify and resolve issues quickly. By examining the logs generated during analysis, we could track vulnerabilities and optimization recommendations. Logs helped us maintain a clear record of changes made to our images over time. In this way we can find out what is the exact error causing factor.
 
-Img 6,7 You will get recommended changes here 
+load build definition from Dockerfile: The system is reading the Dockerfile, which defines the instructions for building the image.
+
+load metadata for docker.io/library/python:3.11-slim: This pulls metadata for a specific Python image (version 3.11-slim) from Docker Hub, a lightweight version suited for smaller, minimal environments.
+
+load .dockerignore: The build process reads the .dockerignore file, which specifies files and directories to exclude from the build context, reducing the build size.
+
+load build context: The build context, including necessary files, is transferred to the Docker engine to initiate the build.
+
+Build Steps:
+
+FROM docker.io/library/python:3.11-slim: Specifies the base image for the build.
+RUN commands: Execute various setup and installation commands.
+RUN /bin/bash -c "source ~/.bashrc && mamba install ...": This installs Python dependencies listed in a requirements.txt file using mamba, a fast package manager for Conda.
+COPY requirements.txt: Copies the requirements.txt file, typically containing Python dependencies, into the container.
+RUN apt-get update && apt-get install -y wget: Updates package lists and installs wget.
+CACHED: This indicates that the step was cached, so it didn't need to be re-run, which speeds up the build.
+
+Img 6,7
 ![image](https://github.com/user-attachments/assets/0ae5e3ae-1d90-4b8a-ab54-d7af302e981e)
+
+"Recommended fixes" for your current image. This indicates Docker Scout has detected potential vulnerabilities or optimizations and suggests alternative base images.
+
 ![image](https://github.com/user-attachments/assets/39135c2e-c1af-4bfe-801f-babd98fd4bdc)
 
-Img 8.check for number of images from image section
+`debian:12-slim`: This image has 0 critical vulnerabilities and 23 issues of lower severity.
+
+`python:3.11-slim`: This image has 1 critical vulnerability and 28 other vulnerabilities. Docker Scout notes that a newer version of this image is available, which might have fewer vulnerabilities.
+
+The tool suggests using a base image with fewer vulnerabilities, such as `debian:12-slim`, or updating to a newer version of python:3.11-slim to improve the security of your project.
+
+
+Img 8.
+
 ![image](https://github.com/user-attachments/assets/70245a68-5d35-4377-8fe2-0d8b9ef78006)
 
-Img 9.Check for vulnerabilities
+Images (3): There are three Docker images in this project, and Docker Scout has analyzed them for vulnerabilities.
+
+Vulnerabilities (40): Across these images, 40 vulnerabilities have been identified in various packages. The different colors indicate severity:
+
+Red (Critical): Indicates a critical vulnerability.
+Orange (Medium): Indicates a medium-severity vulnerability.
+Yellow (Low): Indicates a low-severity vulnerability.
+Package Vulnerabilities: The table lists specific packages and the number of vulnerabilities in each. For example:
+
+debian/expat 2.5.0-1 has 3 critical and 2 medium vulnerabilities.
+numexpr 2.8.7 has 1 critical vulnerability.
+Other packages, like setuptools and jupyter-lsp, also show various vulnerabilities.
+
+Img 9.
+
 ![image](https://github.com/user-attachments/assets/d88b3a34-99a0-4d73-828c-731d53e8dbe4)
 
-10.Check for the number of packages 
+Vulnerabilities (40): This section highlights the total count of vulnerabilities (40) found across all packages within the images in this project.
+
+Package List and Vulnerability Severity:
+
+Each package displays its respective vulnerabilities, classified by severity:
+debian/expat 2.5.0-1: Has 3 critical and 2 medium vulnerabilities.
+numexpr 2.8.7: Has 1 critical vulnerability.
+setuptools 65.5.1 and jupyter-lsp 2.2.0: Each has 1 high-severity vulnerability.
+Fixable Packages Option: The "Fixable packages" checkbox allows you to filter for packages with available updates or patches.
+
+Img 10.
+
 ![image](https://github.com/user-attachments/assets/3a201507-bfb5-4670-be53-243fb244328d)
+
+debian/acl 2.3.1-3: This package provides Access Control Lists (ACLs) for managing file permissions. ACLs allow more fine-grained permission control than the standard UNIX permissions.
+
+debian/adduser 3.134: This package includes tools for adding and managing user accounts, like adduser and addgroup.
+
+debian/apt 2.6.1: apt is the package manager used to install, update, and manage software on Debian and Ubuntu systems. This package provides the core apt commands.
+
+debian/attr 1:2.5.1-4: This package enables extended file attributes, allowing metadata to be associated with files beyond the standard permissions.
+
+debian/audit 1:3.0.9-1: This package includes tools for the Linux Auditing System, which tracks security-relevant information on a system, such as file access, user actions, and system changes.
+
+Since there are 377 packages, this list likely covers a wide range of software essential for system functionality, security, networking, and more. The packages might also include utilities, libraries, and dependencies used by applications within this environment.
 
 # Troubleshooting
 
