@@ -7,6 +7,17 @@ we can also integrate Docker Scout into my CI/CD pipelines, so images are automa
 
 Overall, Docker Scout is an essential part of development workflow. It allows to build applications that are both secure and efficient.
 
+# Table of Contents
+[Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/Scout#installation)
+
+[Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/Scoutconfiguration)
+
+[Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/Scout#Implementation)
+
+[Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/Scout#usage)
+
+[Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/Scout#troubleshooting)
+
 # Installation
 Follow these steps to get scout on your pc
 
@@ -433,8 +444,8 @@ To remove all unused images:
 docker image prune -a
 ```
 
-1.After selecting the respective project from home page make sure you are on the same way and start analyzing the image
-![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
+1.![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
+After selecting the respective project file from home page make sure you are on the same way and start analyzing the image.Using images section in Docker Scout helps us to find view and manage docker images, check for vulnerabilities, optimize them, and ensure applications run smoothly and securely in our project
 
 2.![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f7-bc885ecb5fac)
 
