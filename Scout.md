@@ -444,27 +444,27 @@ To remove all unused images:
 docker image prune -a
 ```
 
-1.![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
-After selecting the respective project file from home page make sure you are on the same way and start analyzing the image.Using images section in Docker Scout helps us to find view and manage docker images, check for vulnerabilities, optimize them, and ensure applications run smoothly and securely in our project
+Img 1.![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
+After selecting the respective project file from home page make sure you are on the same way and start analyzing the image.Using images section in Docker Scout helps us to find view and manage docker images, check for vulnerabilities, optimize them, and ensure applications run smoothly and securely in our project.
 
-2.![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f7-bc885ecb5fac)
+Img 2.![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f7-bc885ecb5fac)
 
-3.![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
+Img 3.![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
 
-4.If you are facing errors go through this 
+Img 4.If you are facing errors go through this 
 ![image](https://github.com/user-attachments/assets/dc6d7655-50d9-47a1-8831-7e5f87d42817)
 
-5.Check logs 
+Img 5.Check logs 
 ![image](https://github.com/user-attachments/assets/9a66ecee-9161-4daa-90b7-a5c6dc67a6f4)
 
-6,7 You will get recommended changes here 
+Img 6,7 You will get recommended changes here 
 ![image](https://github.com/user-attachments/assets/0ae5e3ae-1d90-4b8a-ab54-d7af302e981e)
 ![image](https://github.com/user-attachments/assets/39135c2e-c1af-4bfe-801f-babd98fd4bdc)
 
-8.check for number of images from image section
+Img 8.check for number of images from image section
 ![image](https://github.com/user-attachments/assets/70245a68-5d35-4377-8fe2-0d8b9ef78006)
 
-9.Check for vulnerabilities
+Img 9.Check for vulnerabilities
 ![image](https://github.com/user-attachments/assets/d88b3a34-99a0-4d73-828c-731d53e8dbe4)
 
 10.Check for the number of packages 
