@@ -191,13 +191,18 @@ Authentication is necessary for many online applications. It is possible to set 
 ### Review Alerts:
 
 - ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes. 
-<img width="1434" alt="Screenshot 2024-10-04 at 12 04 14 PM" src="https://github.com/user-attachments/assets/ee26ff3e-36e9-4c70-97ff-481d9646289e">
 
-**Fig 18:** Description and Solution of the vulnerability
+<img width="820" alt="Screenshot 2024-10-30 at 9 09 47 AM" src="https://github.com/user-attachments/assets/c91792ec-d31e-4a61-925e-3691c02eb7b7">
 
-<img width="912" alt="Screenshot 2024-10-04 at 1 07 04 PM" src="https://github.com/user-attachments/assets/a5e44224-0b33-4237-822d-fc0fc6974e5f">
+**Fig 18:** The summery of the alerts in side the report
 
-**Fig 19:** Types of alerts inside the report
+<img width="756" alt="Screenshot 2024-10-30 at 9 10 03 AM" src="https://github.com/user-attachments/assets/b6e049ac-8ad9-4027-908f-c9523991529c">
+
+**Fig 19:** The fig represents the types of alerts, Risk level and no of instances.
+
+<img width="840" alt="Screenshot 2024-10-30 at 9 10 43 AM" src="https://github.com/user-attachments/assets/f86a2184-b9b0-4fda-92b2-f6984e7ed667">
+
+**Fig 20:** The fig represents the alert Missing click-jacking header.
 
 # Troubleshooting
 #### Check macOS Permissions: 
