@@ -444,7 +444,7 @@ To remove all unused images:
 docker image prune -a
 ```
 
-Img 1.Starting with images section
+Img 1. Starting with images section
 
 ![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
 After selecting the respective project file from home page make sure you are on the same way and start analyzing the image. Using images section in docker scout helps us to find view and manage docker images, check for vulnerabilities, optimize them, and ensure applications run smoothly and securely in our project. After running the tool, we gained valuable insights into the structure of our images, including detailed information about each layer and its contents. 
