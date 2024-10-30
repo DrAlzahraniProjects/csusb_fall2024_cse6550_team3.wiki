@@ -43,8 +43,17 @@ ipykernel
 
 - It’s crucial to test whether the base image provides all the dependencies needed for your application to function smoothly, and additional system dependencies (like compilers or dev tools) might be necessary for certain packages.
 
+3. ### Jupyter Installation in Docker
 
-3. ### Modify the Dockerfile
+Verify Docker Installation: Before setting up Jupyter in Docker, make sure Docker is installed by running:
+
+``` bash
+docker --version
+```
+
+If Docker is not installed, refer to the https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/Docker
+
+4. ### Modify the Dockerfile
 
 - To install Jupyter, you need to ensure that it's included in the environment setup
 
@@ -59,7 +68,7 @@ COPY requirements.txt /app/requirements.txt
 - ```requirements.txt```: This is the source file located on your host machine. It typically lists all the Python packages and dependencies that need to be installed in the container
 - ```/app/requirements.txt```: This is the destination path inside the Docker container where the ```requirements.txt``` file will be placed
 
-4. ### Jupyter installation
+5. ### Jupyter installation
 - Install Jupyter to docker by using following commands
 
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
@@ -133,12 +142,27 @@ COPY requirements.txt /app/requirements.txt
 
 - Enhanced logging: Configuring Jupyter's logging level to ```DEBUG``` mode is useful for development. You can capture detailed logs of the Jupyter server’s activity, which can help in troubleshooting errors.
 
-- Logs are typically written to stdout and stderr in Docker, so you can view them using:
+- Logs are typically written to ```stdout``` and ```stderr``` in Docker, so you can view them using:
 
 ```bash
 docker logs <container_id>
 ```
 This is especially useful when debugging startup failures or issues related to the notebook execution
+
+- Setting Up a Password: Configure Jupyter to require a password or token, which is essential for security outside of development.
+
+```bash
+jupyter notebook password
+```
+ This command prompts you to set a password and creates a ```jupyter_notebook_config.json``` file under ```~/.jupyter``` with your hashed password.
+
+- Customizing Jupyter Port: To specify a custom port, add the following to your Dockerfile’s CMD command:
+
+```bash
+# Launch Jupyter on a custom port, e.g., 6003
+CMD ["jupyter", "notebook", "--port=6003", "--no-browser", "--ip=0.0.0.0"]
+```
+Note: The ```--ip=0.0.0.0``` flag allows Jupyter to be accessed from outside the container, while ```--no-browser``` prevents Jupyter from attempting to open a browser window inside the container.
 
 # Implementation
 
@@ -208,6 +232,36 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter" \
 ```
 
 - This line repeats the installation of Jupyter Notebook using Mamba and updates and installs Nginx again
+
+5. Here’s a snippet to add Jupyter with security and port configuration:
+
+```bash
+# Install Jupyter
+RUN pip install jupyter
+
+#Set up Jupyter notebook with password and port
+COPY jupyter_notebook_config.json /root/.jupyter/jupyter_notebook_config.json
+EXPOSE 6003
+
+# Default command to run Jupyter Notebook
+CMD ["jupyter", "notebook", "--port=6003", "--no-browser", "--ip=0.0.0.0"]
+```
+
+6. Port mapping: To make Jupyter accessible on a different port outside the container, use Docker’s `-p` flag
+
+```bash
+docker run -d -p 5003:5003 -p 6003:6003 pavankunchala/team3-app
+```
+
+7. Using Jupyter in Docker: 
+
+Launching the Jupyter Container: Run the Docker container with Jupyter using:
+
+```bash
+docker run -d -p 5003:5003 -p 6003:6003 pavankunchala/team3-app
+```
+
+- Accessing Jupyter: After running the container, access Jupyter by navigating to http://localhost:6003 on your host machine. 
 
 
 ##
@@ -324,6 +378,31 @@ mamba install ipykernel
 RUN apt-get clean && rm -rf /var/lib/apt/lists/*
 ```
 8. Layer caching: Docker caches image layers, so ordering commands logically (e.g., placing ```COPY requirements.txt``` before ```RUN pip install```) ensures that layers don't need to be rebuilt unless something changes.
+
+9. Container rebuild: If Jupyter changes aren’t reflected after modifying the Dockerfile, rebuild the image:
+
+```bash
+docker build -t team3-app .
+```
+
+10.Port conflicts: If the port is already in use on your host, change the host port:
+
+```bash
+docker run -d -p 5003:5003 -p 6003:6003 pavankunchala/team3-app
+```
+
+11.Error logs: For troubleshooting specific issues, check Docker container logs:
+
+```bash 
+docker logs <container_id>
+```
+
+12. File persistence: If files within Jupyter are not saving or accessible, use Docker volumes to map directories:
+
+```bash
+docker run -v $(pwd):/app -p 6003:6003 <image_name>
+```
+
 ##
 ###
 
