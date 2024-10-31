@@ -1,5 +1,8 @@
 # Software Quality Assurance for the textbook chatbot
 
+1. [Answerable Questions](#Answerable Questions)
+2. [UnAnswerable Questions](#Answerable Questions)
+
 # Answerable Questions
 
 1. Who is  Hironori Washizaki?
