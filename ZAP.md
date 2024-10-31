@@ -1,3 +1,5 @@
+### For accessing your application through Docker: http://host.docker.internal:5003
+### For a secure connection (if HTTPS is enabled): https://host.docker.internal:5003
 # What is ZAP?
 - A free and open-source web application security scanner is called ZAP (Zed Attack Proxy). By simulating different attacks, it aids in the detection of vulnerabilities in online applications.
 - ZAP serves as a "man-in-the-middle" proxy, monitoring and examining all online traffic that passes between a web server and a web client (such as a browser). ZAP may identify and reveal a variety of security flaws, including those included in the OWASP Top 10 vulnerabilities, by examining this traffic.
