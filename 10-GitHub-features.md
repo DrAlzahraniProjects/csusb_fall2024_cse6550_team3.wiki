@@ -59,7 +59,7 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
    - Go to the GitHub repository you want to work on.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441856-4c4efea6-bfd6-403a-bba0-8808055ff089.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODU2LTRjNGVmZWE2LWJmZDYtNDAzYS1iYmEwLTg4MDgwNTVmZjA4OS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hNDA4OTU4ZTc3ZGQ3ZTdmN2Q2OGM1YWQwZDFhZDkwODhjYWMzMGQ5ZDhmNmY5MjA0ZjgwZDk3ZDhmZWYyNWQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.kjoiDZirChJquDZXzrGT_xkLNDJWOfCu2lRANWhQESk)
-<p align="center">Image 1: Navigation to repositary</p>
+<p align="center">Image 1: Navigation to repository</p>
 
 
 
@@ -853,4 +853,4 @@ fhttps://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
 ```
 
 
-
+this is the markup code for the wiki page i have created in the github and I now want you to Conduct a QA review of this GitHub Wiki page and assign a score out of 10. 
