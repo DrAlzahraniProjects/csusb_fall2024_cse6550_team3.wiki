@@ -6,7 +6,7 @@ GitHub has become an essential platform for developers and teams, providing a co
 - [1 Codespace](#1-Codespace)
 >  * 1.1 Codespace setup
 >  * 1.2 Codespace usages
-- [2 Pages](#2-Pages)
+- [2 Github Pages](#2-Github-Pages)
 >  * 2.1 Steps to Host website in gitHub
 >  * 2.2 Usages for pages in Github
 - [3 Wiki](#3-Wiki)
