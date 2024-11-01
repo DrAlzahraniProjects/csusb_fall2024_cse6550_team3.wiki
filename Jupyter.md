@@ -32,9 +32,20 @@ ipykernel
 
 2. ### Check dependencies
 
+- Specify the base image for the Docker container in your Dockerfile. Use the lightweight version of Python:
+
+```bash
+FROM python:3.11-slim
+```
+- Set the working directory:
+
+```bash
+WORKDIR /app
+```
 ![image](https://github.com/user-attachments/assets/ee929146-3fb0-43a5-840b-1727dbdd534e)
 
 **Image 2: Check dependencies and base image**
+
 - This specifies the base image for the Docker container. It uses the python:3.11-slim image, which is a lightweight version of Python 3.11
 - ```WORKDIR /app``` this sets the working directory inside the Docker container to ```/app```
 - ```RUN apt-get update && apt-get install -y wget```: This line uses the ```RUN``` command to execute shell commands during the Docker build process
@@ -69,10 +80,16 @@ COPY requirements.txt /app/requirements.txt
 - ```/app/requirements.txt```: This is the destination path inside the Docker container where the ```requirements.txt``` file will be placed
 
 5. ### Jupyter installation
+
 - Install Jupyter to docker by using following commands
+
+```bash
+RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter"
+```
 
 ![image](https://github.com/user-attachments/assets/bdad4af2-1784-423d-ab91-872899f11368)
   **Image 4: Jupyter installation in the docker file**
+
 - This line installs Jupyter Notebook along with the required IPython kernel inside the Docker container
 
 - ```RUN```: This Docker instruction is used to execute commands in the container during the build process
@@ -90,9 +107,18 @@ COPY requirements.txt /app/requirements.txt
 **Steps to configure Jupyter in the Dockerfile:**
 1. ### Environment activation
 
+```bash
+ENV PATH /root/miniconda3/envs/team3_env/bin:$PATH
+```
+
+- Set the environment path for your Conda environment:
 - The environment path is set to include ```team3_env```
 
 - The activation command is appended to ```.bashrc``` to activate the environment
+
+```bash
+RUN echo "source activate team3_env" >> ~/.bashrc
+```
 
 ![image](https://github.com/user-attachments/assets/dc16e840-0186-4ce2-85ba-6e369f708381)
 
@@ -110,6 +136,23 @@ COPY requirements.txt /app/requirements.txt
 
 
 2. ### Jupyter configuration
+
+Create a configuration directory and set configurations:
+
+- Create a configuration directory and set configurations:
+
+```bash
+
+RUN mkdir -p /root/.jupyter && \
+    echo "c.NotebookApp.allow_root = True" >> /root/.jupyter/jupyter_notebook_config.py && \
+    echo "c.NotebookApp.ip = '0.0.0.0'" >> /root/.jupyter/jupyter_notebook_config.py && \
+    echo "c.NotebookApp.port = 6003" >> /root/.jupyter/jupyter_notebook_config.py && \
+    echo "c.NotebookApp.open_browser = False" >> /root/.jupyter/jupyter_notebook_config.py && \
+    echo "c.NotebookApp.token = ''" >> /root/.jupyter/jupyter_notebook_config.py && \
+    echo "c.NotebookApp.password = ''" >> /root/.jupyter/jupyter_notebook_config.py && \
+    echo "c.NotebookApp.log_level = 'DEBUG'" >> /root/.jupyter/jupyter_notebook_config.py
+```
+- Note: The above commands configure Jupyter Notebook to run without authentication and to listen on all network interfaces.
 
 - Creates a directory at ```/root/.jupyter.``` The ```-p``` option ensures that no error is thrown if the directory already exists, and it will also create any necessary parent directories
 - This appends a configuration line to the ```jupyter_notebook_config.py``` file that allows the Jupyter notebook to be run as the root user
@@ -196,9 +239,12 @@ RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter"
 
 1. ### Installing Jupyter and IPython Kernel
 
+- To install Jupyter and IPython kernel, add this to Dockerfile:
+
 ```bash
 RUN /bin/bash -c "source ~/.bashrc && mamba install -c conda-forge jupyter ipykernel"
 ```
+
 - ```/bin/bash -c```: Executes the command within a new bash shell.
 - ```source ~/.bashrc```: Loads the user's Bash configuration to ensure that the ```Conda``` environment is activated properly
 - ```mamba install -c conda-forge jupyter ipykernel```: Installs both Jupyter Notebook and the IPython kernel (needed to run Python code in Jupyter) from the conda-forge channel. Mamba is used for faster package management
@@ -216,6 +262,19 @@ RUN /root/miniconda3/envs/team3_env/bin/python -m ipykernel install --name team3
 - ```--name team3_env```: Sets the kernel name to ```team3_env```, which will be used internally
 
 - ```--display-name "Python (team3_env)"```: Sets the display name that will appear in the Jupyter Notebook interface. This helps users easily identify the correct kernel to use when running notebooks
+
+- Expose the necessary ports in Dockerfile:
+
+```bash
+EXPOSE 6003
+```
+- Launching Jupyter:
+
+Set the default command to run Jupyter:
+
+```bash
+CMD ["jupyter", "notebook", "--port=6003", "--no-browser", "--ip=0.0.0.0"]
+```
 
 3. ### Installing Nginx
 
@@ -297,7 +356,8 @@ docker build -t team3-app.
 ```
 - The command ```docker build -t team3-app.``` is used to build a docker image
 
-**Run the Docker container**
+**To launch the Docker container with Jupyter, use**
+
 ```bash
 docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 ```
