@@ -405,93 +405,106 @@ Before you can use GitHub Copilot X, ensure that you have:
 
 ---
 
-## 6. Actions
+# 6 Actions
 
-Role: Workflow automation
+**Role:** Workflow automation
 
-GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity. 
+GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity.
 
-### 6.1 Actions setup
+---
 
-1. On GitHub, navigate to the main page of the repository.
+## 6.1 Actions Setup
 
-2. Under your repository name, click  actions.
+1. **Navigate to the Repository Actions**
+   - On GitHub, go to the main page of your repository.
+   - Under the repository name, click **Actions**.
 
-![](https://private-user-images.githubusercontent.com/180589089/376441876-4036b88f-91e7-4256-960e-1fcba46eafb2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc2LTQwMzZiODhmLTkxZTctNDI1Ni05NjBlLTFmY2JhNDZlYWZiMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMDMyMjMzMDkwNmEyY2E1MzVlNzkyOWJjOWY1ZDQ3ZTg5YzQxNGU4ZmIzMmJhMThiMWJlNjA5MDFiNTRhOTI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1jHXjLfiYifvcNHhcRYet-_8-z_OkwS9BDBZDFfxtms)
+   ![](https://private-user-images.githubusercontent.com/180589089/376441876-4036b88f-91e7-4256-960e-1fcba46eafb2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc2LTQwMzZiODhmLTkxZTctNDI1Ni05NjBlLTFmY2JhNDZlYWZiMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMDMyMjMzMDkwNmEyY2E1MzVlNzkyOWJjOWY1ZDQ3ZTg5YzQxNGU4ZmIzMmJhMThiMWJlNjA5MDFiNTRhOTI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1jHXjLfiYifvcNHhcRYet-_8-z_OkwS9BDBZDFfxtms)
 <p align="center">Image 12: Navigation to actions</p>
 
-3. If you already have a workflow in your repository, click new workflow.
+2. **Create a New Workflow**
+   - If a workflow already exists, click **New Workflow**.
 
-![](https://private-user-images.githubusercontent.com/180589089/376441878-fcd81492-4ccd-4dfe-9df3-7f58f8e0c5ba.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc4LWZjZDgxNDkyLTRjY2QtNGRmZS05ZGYzLTdmNThmOGUwYzViYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lOWYzODVjMjU0YzU0ZjkzNzZiMjk1ZDE5Yzc5ZjcwMWM1YjY0MjBlNjUyODVmNDk4YzQ2MzU4OTQ4M2MxMmZkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Xrre10hv1tFlaPeAU0HBYa5TQW-vM_Z8AE4gzGoudeM)
+   ![](https://private-user-images.githubusercontent.com/180589089/376441878-fcd81492-4ccd-4dfe-9df3-7f58f8e0c5ba.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc4LWZjZDgxNDkyLTRjY2QtNGRmZS05ZGYzLTdmNThmOGUwYzViYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lOWYzODVjMjU0YzU0ZjkzNzZiMjk1ZDE5Yzc5ZjcwMWM1YjY0MjBlNjUyODVmNDk4YzQ2MzU4OTQ4M2MxMmZkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Xrre10hv1tFlaPeAU0HBYa5TQW-vM_Z8AE4gzGoudeM)
 <p align="center">Image 13: Workflow setup</p>
 
-4. The "Choose a workflow" page shows a selection of recommended workflow templates. Find the workflow template that you want to use, then click Configure. To help you find the workflow template that you want, you can search for keywords or filter by category.
+3. **Choose a Workflow Template**
+   - The "Choose a workflow" page displays recommended workflow templates.
+   - Find the template you want to use, then click **Configure**. You can use the search bar or filter by category to locate specific workflow templates.
 
-![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jMThiYWMwZGNmNDI0ZTcxNjQyOTU4OTRlNWNhNTQ2N2YzM2FmZWU4ZWI4ZTNkZjA5MDMyYzg3NjM4MDY4MGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.c9nxENJJr9tzjv0DysDVEyjhuo7uWn7LFcQYDRZS7m8)
+   ![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jMThiYWMwZGNmNDI0ZTcxNjQyOTU4OTRlNWNhNTQ2N2YzM2FmZWU4ZWI4ZTNkZjA5MDMyYzg3NjM4MDY4MGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.c9nxENJJr9tzjv0DysDVEyjhuo7uWn7LFcQYDRZS7m8)
 <p align="center">Image 14: Workflow selection</p>
 
+4. **Modify Workflow Settings (Optional)**
+   - Optionally, make additional changes, such as adjusting the `on` field to change when the workflow runs.
 
-5. Optionally, make additional changes. For example, you might want to change the value of on to change when the workflow runs.
+5. **Start Commit**
+   - Click **Start commit**.
 
-6. Click Start commit.
-
-![](https://private-user-images.githubusercontent.com/180589089/376441880-890cf8b9-a743-4ef7-b174-c30d36dc2aec.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgwLTg5MGNmOGI5LWE3NDMtNGVmNy1iMTc0LWMzMGQzNmRjMmFlYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01MDNiY2QwYTJkYTAzMmIwMjQ4Y2Q1MGQ3YTAzNGNjNDNhYzdkZjc3ZTVkZWQwM2MyYjM2MDA2MmY0OGY2Y2JmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.itOGHfwzumW2AW0thCwnNJE4RAnbu3O7i14-A_4wkrs)
+   ![](https://private-user-images.githubusercontent.com/180589089/376441880-890cf8b9-a743-4ef7-b174-c30d36dc2aec.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgwLTg5MGNmOGI5LWE3NDMtNGVmNy1iMTc0LWMzMGQzNmRjMmFlYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01MDNiY2QwYTJkYTAzMmIwMjQ4Y2Q1MGQ3YTAzNGNjNDNhYzdkZjc3ZTVkZWQwM2MyYjM2MDA2MmY0OGY2Y2JmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.itOGHfwzumW2AW0thCwnNJE4RAnbu3O7i14-A_4wkrs)
 <p align="center">Image 15: Commits changes</p>
 
-7. Write a commit message and decide whether to commit directly to the default branch or to open a pull request.
+6. **Write a Commit Message**
+   - Enter a commit message and decide whether to commit directly to the default branch or open a pull request.
 
-![](https://private-user-images.githubusercontent.com/180589089/376441883-a847a1a4-4d70-46df-84b9-20ea8371b2f7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgzLWE4NDdhMWE0LTRkNzAtNDZkZi04NGI5LTIwZWE4MzcxYjJmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTBmNTRhMGQ5YjczMDYwMWRlMDZkZTA4NjA1Nzk4NjljMDUwOGRhYjVjMDM0Mjc0MTc3ZWVlNzI1MThlMjYxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KYtcUbYs70oXN3hpNnzcDhN9Zore-gy8xCXGawqh7v4)
+   ![](https://private-user-images.githubusercontent.com/180589089/376441883-a847a1a4-4d70-46df-84b9-20ea8371b2f7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgzLWE4NDdhMWE0LTRkNzAtNDZkZi04NGI5LTIwZWE4MzcxYjJmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTBmNTRhMGQ5YjczMDYwMWRlMDZkZTA4NjA1Nzk4NjljMDUwOGRhYjVjMDM0Mjc0MTc3ZWVlNzI1MThlMjYxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KYtcUbYs70oXN3hpNnzcDhN9Zore-gy8xCXGawqh7v4)
 <p align="center">Image 16: Proposing changes</p>
 
-### 6.2 Running a workflow
+---
 
-1. On GitHub, navigate to the main page of the repository.
+## 6.2 Running a Workflow
 
-2. Under your repository name, click Actions.
+1. **Open the Actions Page**
+   - On GitHub, navigate to the main page of the repository.
+   - Under the repository name, click **Actions**.
 
-3. In the left sidebar, click the name of the workflow you want to run.
+2. **Select a Workflow**
+   - In the left sidebar, click the name of the workflow you want to run.
 
-4. Above the list of workflow runs, click the Run workflow button.
+3. **Run the Workflow**
+   - Above the list of workflow runs, click the **Run workflow** button.
+   - Select the **Branch** dropdown menu and choose a branch to run the workflow on.
+   - If the workflow requires input, fill in the necessary fields.
+   - Click **Run workflow**.
 
-5. Select the Branch dropdown menu and click a branch to run the workflow on.
+---
 
-6. If the workflow requires input, fill in the fields.
+## 6.3 Actions Usages in GitHub
 
-7. Click Run workflow.
+- **Automated Testing**: Set up tests to run automatically when you push code or create a pull request to catch issues early.
+- **Compiling Code**: Automate the build process to keep the project up to date whenever changes are made.
+- **Static Analysis**: Run tools to check code quality and style before merging changes, ensuring everything meets project standards.
+- **Alerts and Notifications**: Configure actions to send alerts via email or messaging apps like Slack for key events, such as successful deployments or failed builds.
+- **Event-Based Triggers**: Create workflows triggered by specific events, like when an issue is created or a pull request is merged.
+- **Integrate with External Services**: Use actions to interact with external services, automating tasks like sending data to other platforms.
+- **Scheduled Tasks**: Schedule actions to run at specific times, such as nightly builds or regular backups.
+- **Issue Management**: Automate the labeling, assignment, or closure of issues based on certain triggers.
+- **Environment Setup**: Automate the setup of development or testing environments to ensure consistency across the team.
+- **Workflow Automation**: Automates workflows and triggers events like pushes, pull requests, and commits.
+- **Execution Logs**: Provides detailed execution logs for troubleshooting.
+- **Workflow Files**: Stores workflow files in `.yml` or `.yaml` format under `github/workflows`.
 
-### 6.3 Actions usages in github
+GitHub Actions help streamline development, improve teamwork, and ensure high-quality code through automation.
 
-1. Automated Testing: Set up tests to run automatically whenever you push code or create a pull request. This helps catch any issues early.
-2. Compiling Code: Automate the building process so that your project is always up to date whenever changes are made.
-3. Static Analysis: Run tools that check your code for quality and style issues before merging changes to ensure everything looks good.
-* Configure actions to send alerts to your team via email or messaging apps like Slack for important events like successful deployments or failed builds.
-* Create workflows that trigger when specific events happen, such as when an issue is created or a pull request is merged.
-* Use actions to work with outside services, allowing for automated tasks like sending data to different platforms.
-* Schedule actions to run at specific times, like nightly builds or regular backups.
-* Automatically label, assign, or close issues based on certain triggers.
-* Automate the setup of development or testing environments to keep everything consistent for the team.
-* Automates the workflows.
-* Details execution logs for troubleshooting
-* Triggers events like push, pull request and commits.
-* Workflow files with YAML and YML format stored in github/workflows.
-* GitHub Actions, you can make your development process smoother, improve teamwork, and ensure better quality in your projects through automation.
+**Example File**: `Docker publish.yml` used in the project.
 
-This is the example file named Docker pubish.yml that we used in the project.
-
-![](https://private-user-images.githubusercontent.com/180589089/376947225-bd16a364-a18f-4f22-b4e9-c33080ee2113.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1NjIsIm5iZiI6MTcyOTA2NTI2MiwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ3MjI1LWJkMTZhMzY0LWExOGYtNGYyMi1iNGU5LWMzMzA4MGVlMjExMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzU0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYmM0Mzg4MTllYTk5NDNiZDk4YzVhN2YxNDhjMzA4MmI2YWFmZjY4MGVjYzNjOGE2MjkwNGJjZjk5MDVmODk0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.8LHng92KzHnDXXxHxtnFTMCfEFIX8Sly0iFvxyEQgt4)
+ ![](https://private-user-images.githubusercontent.com/180589089/376947225-bd16a364-a18f-4f22-b4e9-c33080ee2113.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1NjIsIm5iZiI6MTcyOTA2NTI2MiwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ3MjI1LWJkMTZhMzY0LWExOGYtNGYyMi1iNGU5LWMzMzA4MGVlMjExMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzU0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYmM0Mzg4MTllYTk5NDNiZDk4YzVhN2YxNDhjMzA4MmI2YWFmZjY4MGVjYzNjOGE2MjkwNGJjZjk5MDVmODk0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.8LHng92KzHnDXXxHxtnFTMCfEFIX8Sly0iFvxyEQgt4)
 <p align="center">Image 17: Docker publish file</p>
 
-* It creates the image using docker file.
-* This command is used create an image from a docker file.
-```bash
-Docker build
-```
-* Docker images serve as the foundation for containers. They contain all the necessary files, libraries, and dependencies to run an application.
+- **Docker Image Creation**
+  - This command is used to create an image from a Docker file: `docker build`
+  - Docker images serve as the foundation for containers, containing all necessary files, libraries, and dependencies to run an application.
 
-Here's the screenshot for the workflows in actions.
-
-![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjY5ODQsIm5iZiI6MTcyOTA2NjY4NCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE4MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTI5NzFlYTRhMDg5YmJhOWU2ZmUxMjZhNWE2NDdkZDQ1NWUwNzdhYzRiN2I4ZTllMTczODliYTExZWRhYTdkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TTaxknA_QA2R-gAXPhB9KsniQk5Z0mFRJTJAADsix9E)
+ ![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjY5ODQsIm5iZiI6MTcyOTA2NjY4NCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE4MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTI5NzFlYTRhMDg5YmJhOWU2ZmUxMjZhNWE2NDdkZDQ1NWUwNzdhYzRiN2I4ZTllMTczODliYTExZWRhYTdkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TTaxknA_QA2R-gAXPhB9KsniQk5Z0mFRJTJAADsix9E)
 <p align="center">Image 18: Workflows in actions</p>
+
+
+
+
+
+---
+
+Replace `#` with the actual URLs or paths to **Image 12** through **Image 18** to display them correctly on the Wiki page. This Markdown format is structured to provide a clear, navigable guide for users.
 
 ```bash
 
