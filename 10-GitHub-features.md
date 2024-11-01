@@ -685,50 +685,88 @@ GitHub Discussions offers various categories—such as General, Q&A, Announcemen
 
 ---
 
-## 9. Issues
+# Issues
 
-Role: Assign tasks, track progress, and communicate
+**Role:** Assign tasks, track progress, and communicate
 
 GitHub Issues provides powerful capabilities for assigning tasks, tracking progress, and facilitating communication within software development projects.
 
-### 9.1 Creating an issue
+---
 
-1. Go to the "Issues" tab in your repository.
-2. Click on "New Issue."
-3. Fill in the title and provide a detailed description of the issue.
-4. Optionally, add labels, assign team members, or set a milestone.
-5. Submit to create the issue.
+## 9.1 Creating an Issue
 
-![](https://private-user-images.githubusercontent.com/180589089/376956279-cd2e1e19-670f-45e8-9f21-d303a0051e90.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjc5LWNkMmUxZTE5LTY3MGYtNDVlOC05ZjIxLWQzMDNhMDA1MWU5MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYjBlZGQxZmQyY2EwNzlmZjAwZTE1MWZhNmRkMWRlODc2MDczNDAwMjExY2E2MjY1MzFkNjEyN2ViYzczZWYwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.xgETGDTL_ff55yVm20VS8CcGKdoqcH4vXeQctXypfEw)
+1. **Navigate to the Issues Tab**
+   - Go to the **Issues** tab in your repository.
+
+2. **Start a New Issue**
+   - Click on **New Issue**.
+
+3. **Fill in Issue Details**
+   - Enter a title and provide a detailed description of the issue.
+   - Optionally, add labels, assign team members, or set a milestone.
+
+4. **Submit the Issue**
+   - Click **Submit** to create the issue.
+
+   ![](https://private-user-images.githubusercontent.com/180589089/376956279-cd2e1e19-670f-45e8-9f21-d303a0051e90.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjc5LWNkMmUxZTE5LTY3MGYtNDVlOC05ZjIxLWQzMDNhMDA1MWU5MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYjBlZGQxZmQyY2EwNzlmZjAwZTE1MWZhNmRkMWRlODc2MDczNDAwMjExY2E2MjY1MzFkNjEyN2ViYzczZWYwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.xgETGDTL_ff55yVm20VS8CcGKdoqcH4vXeQctXypfEw)
 <p align="center">Image 29: Issues page</p>
- 
-### 9.2 Issues usages
 
-* Issues can report any bugs they find while using the project, allowing developers to fix them.
-* Contributors can suggest new features or improvements, creating a space for discussion and feedback.
-* Each issue can represent a specific task that needs to be done, helping teams organize their work.
-* Issues can suggest updates or additions to the project documentation to keep it clear and helpful.
-* Issues to set milestones or project goals, helping the team track their progress.
-* Issues can serve as a space for team members to discuss topics and collaborate on solutions.
-* Developers can create issues to ask for reviews on specific code changes before they are merged.
-* Issues with GitHub Actions to automate tasks, like changing their status or assigning them to team members.
-* Easy categorization and prioritization.
-* Enhances communication among team members.
-* Issues can be assigned to specific team members or collaborators.
-* Multiple assignees can be added to an issue for shared responsibility.
-* Labels can be used to categorize and prioritize issues.
-* Milestones allow grouping related issues and tracking progress towards specific goals.
-* Project boards provide a visual representation of issue status and workflow.
-* Checklists within issues enable breaking down tasks into smaller, trackable steps.
-* Comments on issues allow for discussions and updates.
-* @mentions can be used to notify specific team members.
-* Markdown support enables rich formatting of issue descriptions and comments.
-* File attachments and images can be added to provide additional context.
+---
 
-Here's the example screenshot for the issues created, modified and solved.
+## 9.2 Issues Usage
+
+- **Bug Reporting**  
+  - Users can report any bugs they encounter in the project, allowing developers to address and resolve them.
+
+- **Feature Suggestions**  
+  - Contributors can suggest new features or improvements, creating space for discussion and feedback.
+
+- **Task Management**  
+  - Each issue can represent a specific task that needs to be completed, helping teams organize their workload.
+
+- **Documentation Updates**  
+  - Issues can suggest updates or additions to project documentation to keep it clear and useful.
+
+- **Milestones and Goals**  
+  - Use issues to set milestones or project goals, helping the team track overall progress.
+
+- **Collaboration Space**  
+  - Issues serve as a space for team members to discuss topics and collaborate on solutions.
+
+- **Code Review Requests**  
+  - Developers can create issues to request reviews on specific code changes before merging.
+
+- **Automation with GitHub Actions**  
+  - Automate tasks within issues using GitHub Actions, such as changing statuses or assigning issues to team members.
+
+- **Categorization and Prioritization**  
+  - Labels help categorize and prioritize issues, making them easy to organize.
+
+- **Enhanced Team Communication**  
+  - Issues facilitate communication among team members through comments and updates.
+
+- **Assignee Options**  
+  - Issues can be assigned to specific team members, with the option to add multiple assignees for shared responsibility.
+
+- **Milestones and Progress Tracking**  
+  - Milestones allow grouping related issues and tracking progress towards specific goals.
+
+- **Project Boards**  
+  - Project boards provide a visual representation of issue status and workflow.
+
+- **Checklists for Task Breakdown**  
+  - Checklists within issues allow tasks to be broken down into smaller, trackable steps.
+
+- **Comments and Notifications**  
+  - Use comments for discussions and updates, with `@mentions` to notify specific team members.
+
+- **Markdown and File Attachments**  
+  - Markdown support enables rich formatting of issue descriptions and comments. File attachments and images provide additional context.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956280-e7b74de1-fc9b-4035-a972-ad478300170d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgwLWU3Yjc0ZGUxLWZjOWItNDAzNS1hOTcyLWFkNDc4MzAwMTcwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OTA2NzY4MGRlZTU2NGVkNmIyNDE1NjBjMzE5M2FiMTlmMzg1YjkyN2RmYjQyMzE4Mzg5NjM0MzAwMGNjZjFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TdjiF5miyHDrd2WefLQcJnliVUziB5uYx2tVRuu7ir4)
 <p align="center">Image 30: Issues created</p>
+
+---
 
 ```bash
 
