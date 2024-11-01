@@ -208,7 +208,31 @@ Transcription Results:
 Using this output, you can measure model accuracy and performance on your specific dataset.
 
 
+#### Running a sample for Text-to-Speech (TTS) Model
 
+Running a NeMo model for text-to-speech synthesis can be useful for applications that require generating spoken audio from text input. Below is a step-by-step guide:
+
+Prepare the Configuration File: Update config.yaml with parameters relevant to the TTS model. An example configuration might look like this:
+
+```
+model:
+  type: "TTSModel"
+  params:
+    sample_rate: 22050
+    pretrained_model: "nemo:tts_en_ljspeech"
+dataset:
+  text: "/data/input_text.txt"
+  output_audio: "/data/output_audio"
+```
+
+### Run the TTS Model:
+
+Execute the following command to run the TTS model with the updated configuration file:
+
+```
+python -m nemo.collections.tts.models.text_to_speech --config-path /app/config.yaml
+```
+Expected Output: This command generates audio files in the specified output directory based on the text provided in input_text.txt. Check the output directory for generated audio files.
 
 ### Expose Ports
 
@@ -286,6 +310,44 @@ python -c "import nemo"
 
 -   **Verification**: Testing that the library imports correctly ensures that the installation was successful and that no critical dependencies are missing.
 -   **Immediate Feedback**: If the import fails, you receive immediate feedback, enabling you to troubleshoot the installation before running the application.
+
+#### Common Issues and Solutions
+
+Error: “ModuleNotFoundError: No module named 'nemo'”
+Solution: This error indicates that NeMo is not installed in your environment. Ensure that you run the installation command within the correct Docker container or virtual environment.
+
+Error: “Permission denied” when accessing files
+Solution: Ensure the Docker container has permission to access the directories or files. You may need to change the ownership of the files or adjust the permissions using chmod.
+
+Error: “CUDA error: invalid device function”
+Solution: This error may occur if your environment does not have a compatible GPU. Ensure that your CUDA version matches the requirements of the NeMo toolkit and that the correct GPU is visible. You can check your CUDA version with:
+```
+nvcc --version
+```
+
+Performance Issues or Crashes
+Solution: If the application runs slowly or crashes, ensure that the container has enough allocated resources (CPU, memory). You can specify resource limits in the docker run command or check your Docker settings to adjust them.
+Network Connectivity Issues
+
+Solution: If you cannot connect to external services, verify that the required ports are exposed correctly. Double-check your Docker networking settings and firewall rules to ensure they allow traffic on the necessary ports.
+
+#### Logs and Debugging
+
+Always check the logs for any errors. Use the following command to retrieve logs from your container:
+```
+docker logs <container_name>
+```
+
+Look for error messages or warnings that can provide insight into what went wrong.
+
+#### Rebuilding the Image
+
+If you make changes to the Dockerfile or your application, remember to rebuild the Docker image using:
+```
+docker build -t <image_name> .
+```
+
+
 
 ### Common Troubleshooting Steps
 
