@@ -17,8 +17,8 @@ GitHub has become an essential platform for developers and teams, providing a co
 >  * 4.2 Enabling gitHub copilot in your IDE
 >  * 4.3 Using gitHub copilot
 - [5 Copilot X](#5-Copilot-X)
->  * 5.1 Copilot x setup
->  * 5.2 Copilot x usage
+>  * 5.1 Copilot X setup
+>  * 5.2 Copilot X usage
 - [6 Actions](#6-Actions)
 >  * 6.1 Actions setup
 >  * 6.2 Running a workflow
