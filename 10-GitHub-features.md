@@ -87,7 +87,7 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
 
 ## 1.2 Codespace Usage
 
-### Running Applications
+### - Running Applications
 Once your application starts in Codespaces, it is accessible through specific ports that Codespaces automatically sets up for you, making testing and previewing your application simple and straightforward.
 
 ### Accessing Codespaces
