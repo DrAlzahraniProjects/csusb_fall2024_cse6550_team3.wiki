@@ -685,7 +685,7 @@ GitHub Discussions offers various categories—such as General, Q&A, Announcemen
 
 ---
 
-# Issues
+# 9 Issues
 
 **Role:** Assign tasks, track progress, and communicate
 
@@ -773,59 +773,79 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 ```
 
-## 10. Pull requests
+# 10 Pull Requests
 
-Role: Review and merge changes
+**Role:** Review and merge changes
 
 GitHub pull requests play a crucial role in reviewing and merging code changes.
 
-### 10.1 Creating a pull request
+---
 
-1. Navigate to your repository.
+## 10.1 Creating a Pull Request
 
-2. Click on pull requests.
+1. **Navigate to Your Repository**
+   - Go to your repository on GitHub.
 
-![](https://private-user-images.githubusercontent.com/180589089/376956280-e7b74de1-fc9b-4035-a972-ad478300170d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgwLWU3Yjc0ZGUxLWZjOWItNDAzNS1hOTcyLWFkNDc4MzAwMTcwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OTA2NzY4MGRlZTU2NGVkNmIyNDE1NjBjMzE5M2FiMTlmMzg1YjkyN2RmYjQyMzE4Mzg5NjM0MzAwMGNjZjFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TdjiF5miyHDrd2WefLQcJnliVUziB5uYx2tVRuu7ir4)
+2. **Open Pull Requests**
+   - Click on **Pull Requests**.
+
+   ![](https://private-user-images.githubusercontent.com/180589089/376956280-e7b74de1-fc9b-4035-a972-ad478300170d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgwLWU3Yjc0ZGUxLWZjOWItNDAzNS1hOTcyLWFkNDc4MzAwMTcwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OTA2NzY4MGRlZTU2NGVkNmIyNDE1NjBjMzE5M2FiMTlmMzg1YjkyN2RmYjQyMzE4Mzg5NjM0MzAwMGNjZjFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TdjiF5miyHDrd2WefLQcJnliVUziB5uYx2tVRuu7ir4)
 <p align="center">Image 31: Navigation to pull requests</p>
 
-3. Now click on new to create a pull request.
+3. **Create a New Pull Request**
+   - Click on **New** to create a pull request.
 
-![](https://private-user-images.githubusercontent.com/180589089/376956282-7674ed03-286c-4654-a5c1-2c323fc35d16.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgyLTc2NzRlZDAzLTI4NmMtNDY1NC1hNWMxLTJjMzIzZmMzNWQxNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NGQ4M2IxODA3YTU1NDAzZDAwZjA5MmQ2NTAyYjZkZDBiMTNjZDc1MTFhNDU0MGU5NjE0ZjY0Nzk3MzJkZjdlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Lj0zlQoGfiQR5BKpXo721XUeNgrDzeM5ZS5Dv7gnmHk)
+   ![](https://private-user-images.githubusercontent.com/180589089/376956282-7674ed03-286c-4654-a5c1-2c323fc35d16.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgyLTc2NzRlZDAzLTI4NmMtNDY1NC1hNWMxLTJjMzIzZmMzNWQxNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NGQ4M2IxODA3YTU1NDAzZDAwZjA5MmQ2NTAyYjZkZDBiMTNjZDc1MTFhNDU0MGU5NjE0ZjY0Nzk3MzJkZjdlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Lj0zlQoGfiQR5BKpXo721XUeNgrDzeM5ZS5Dv7gnmHk)
 <p align="center">Image 32: Pull request creation</p>
 
-### 10.2 Reviewing a pull request
+---
 
-* Team members can review the code by adding comments, approving the changes, or requesting modifications.
-* You can highlight specific lines of code and add comments or questions about them.
+## 10.2 Reviewing a Pull Request
 
-### 10.3 Merging a pull request
+- **Review Process**  
+  - Team members can review the code by adding comments, approving changes, or requesting modifications.
+  - You can highlight specific lines of code and add comments or questions about them.
 
-* Once the changes are reviewed and approved, the pull request can be merged into the main branch.
-* Choose a merging method (such as a merge commit, squash merge, or rebase) to integrate the changes.
+---
 
-### 10.4 Resolving Merge Conflicts
+## 10.3 Merging a Pull Request
 
-* If there are conflicts between your branch and the base branch, GitHub will prompt you to resolve them before merging.
-* You can resolve conflicts directly in GitHub or locally on your machine.
+- **Merging Changes**  
+  - Once the changes are reviewed and approved, the pull request can be merged into the main branch.
+  - Choose a merging method (such as a merge commit, squash merge, or rebase) to integrate the changes.
 
-### 10.5 Pull request usages
+---
 
-* Pull requests facilitate thorough code review.
-* Reviewers can examine proposed changes line by line.
-* Contributors can leave comments, suggest specific code modifications, and engage in discussions about the changes.
-* Multiple reviewers can collaborate on the review process like commenting, approval and request.
-* Pull requests are more than just code merges—they involve collaboration and code quality checks.
-* Reviewers Leave Comments, team members review the code and leave comments on specific lines, suggest changes, or ask questions.
-* Discussions: Developers discuss the code and decide on improvements or design changes.
-* Approvals: Once the code is satisfactory, reviewers approve the pull request.
-* Once the pull request is reviewed, approved, and conflicts are resolved, it’s time to merge it.
+## 10.4 Resolving Merge Conflicts
 
-Select the merge option that best suits your project’s workflow.
+- **Conflict Resolution**  
+  - If there are conflicts between your branch and the base branch, GitHub will prompt you to resolve them before merging.
+  - Conflicts can be resolved directly in GitHub or locally on your machine.
 
-Here's the example screenshot for the pull requests.
+---
+
+## 10.5 Pull Request Usages
+
+- **Thorough Code Review**  
+  - Pull requests facilitate a thorough code review by allowing reviewers to examine proposed changes line by line.
+
+- **Collaboration and Feedback**  
+  - Contributors can leave comments, suggest specific code modifications, and engage in discussions about the changes.
+  - Multiple reviewers can collaborate on the review process, including commenting, approval, and requests for modifications.
+
+- **Quality Control**  
+  - Pull requests go beyond code merges—they foster collaboration and enforce code quality checks.
+  - Reviewers leave comments on specific lines, suggest changes, or ask questions as part of the review.
+
+- **Approval and Merging**  
+  - Once the code is satisfactory, reviewers approve the pull request.
+  - After review, approval, and conflict resolution, the pull request is ready for merging.
+  - Select the merge option that best suits your project’s workflow.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956285-19b37405-2479-450f-9456-55fddee643e9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjg1LTE5YjM3NDA1LTI0NzktNDUwZi05NDU2LTU1ZmRkZWU2NDNlOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00NDUzOTc1MWJjMmFhMmEyMDcwNjc0ZTQwM2Q0MTcyYTFiMWViZGFmYzNhOWY1ODhmNmFkMDlhMzE3ZDYwZGRhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.SUGw9zKK360MUBVDJdAMC4_2x5i8c25Z8clznNFw_jU)
 <p align="center">Image 33: Pull requests created</p>
+
+---
 
 
 ```bash
