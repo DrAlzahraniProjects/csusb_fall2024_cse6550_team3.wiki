@@ -850,7 +850,4 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 
 ```bash
 fhttps://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
-```
-
-
-this is the markup code for the wiki page i have created in the github and I now want you to Conduct a QA review of this GitHub Wiki page and assign a score out of 10. 
+``` 
