@@ -511,58 +511,87 @@ Replace `#` with the actual URLs or paths to **Image 12** through **Image 18** t
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
 ```
 
-## 7. Projects
+# 7 Projects
 
-Role: Task organization
+**Role:** Task organization
 
-GitHub Projects offers powerful task organization capabilities for managing work across repositories. 
+GitHub Projects offers powerful task organization capabilities for managing work across repositories.
 
-### 7.1 Setup for projects
+---
 
-1. Navigate to your repository.
+## 7.1 Setup for Projects
 
-2. Click on projects.
+1. **Navigate to Your Repository**
+   - Go to your repository on GitHub.
 
-![](https://private-user-images.githubusercontent.com/180589089/376441886-4a48ff73-bff5-4566-b700-2b57d80102f4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg2LTRhNDhmZjczLWJmZjUtNDU2Ni1iNzAwLTJiNTdkODAxMDJmNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjgxZmEzNzdjNTEyYTYxYmQ1MjQ2OTU1MDEzZTU1ZjExNzdhN2M1ZGFiZDM0ODQzOGM1ODgwNDY1ZWVlNmRkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.CPILsth9PrijiEB75YtV4dvM8A5A1P3SdS_n5DrLNRI)
+2. **Open Projects**
+   - Click on **Projects**.
+
+   ![](https://private-user-images.githubusercontent.com/180589089/376441886-4a48ff73-bff5-4566-b700-2b57d80102f4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg2LTRhNDhmZjczLWJmZjUtNDU2Ni1iNzAwLTJiNTdkODAxMDJmNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjgxZmEzNzdjNTEyYTYxYmQ1MjQ2OTU1MDEzZTU1ZjExNzdhN2M1ZGFiZDM0ODQzOGM1ODgwNDY1ZWVlNmRkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.CPILsth9PrijiEB75YtV4dvM8A5A1P3SdS_n5DrLNRI)
 <p align="center">Image 19: Navigation to projects</p>
 
-3. Type your project name and click on link the projects of yours.
+3. **Create or Link a Project**
+   - Type your project name and click to link your project.
 
-![](https://private-user-images.githubusercontent.com/180589089/376441888-c42ae1ba-95ad-4a81-85b7-80c38c748af7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg4LWM0MmFlMWJhLTk1YWQtNGE4MS04NWI3LTgwYzM4Yzc0OGFmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTQwOGQwZGYwNmMzODdkMzE0NTkzNjNkZjVhYjczNTJiZDBiNGFmODc4MWE3ZDExN2YwOWEwNjEzMGZlOGRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GlV6E2PRY4lL_EobGTIImHcGj5bGn55fZzVypTpv2mo)
+   ![](https://private-user-images.githubusercontent.com/180589089/376441888-c42ae1ba-95ad-4a81-85b7-80c38c748af7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg4LWM0MmFlMWJhLTk1YWQtNGE4MS04NWI3LTgwYzM4Yzc0OGFmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTQwOGQwZGYwNmMzODdkMzE0NTkzNjNkZjVhYjczNTJiZDBiNGFmODc4MWE3ZDExN2YwOWEwNjEzMGZlOGRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GlV6E2PRY4lL_EobGTIImHcGj5bGn55fZzVypTpv2mo)
 <p align="center">Image 20: Link to project </p>
 
-4. Now, click on your linked project to view the status of project.
+4. **View Linked Project**
+   - Click on your linked project to view its current status.
 
-![](https://private-user-images.githubusercontent.com/180589089/376441889-eab2ae1b-2385-4b6e-bb26-29350714ac84.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg5LWVhYjJhZTFiLTIzODUtNGI2ZS1iYjI2LTI5MzUwNzE0YWM4NC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mMjk3NzMzZGU5YjJmNmY3ZTdhYWNkN2NiMjFjODNjMWYwYTQ0OWNjYTMzODIzNjAyMmFlNzk1MTI4NWRjZjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.UG1jDLbv30n0dJW48X2q7t7kry3fSJjQB_YNoGqxyjE)
+   ![](https://private-user-images.githubusercontent.com/180589089/376441889-eab2ae1b-2385-4b6e-bb26-29350714ac84.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg5LWVhYjJhZTFiLTIzODUtNGI2ZS1iYjI2LTI5MzUwNzE0YWM4NC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mMjk3NzMzZGU5YjJmNmY3ZTdhYWNkN2NiMjFjODNjMWYwYTQ0OWNjYTMzODIzNjAyMmFlNzk1MTI4NWRjZjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.UG1jDLbv30n0dJW48X2q7t7kry3fSJjQB_YNoGqxyjE)
 <p align="center">Image 21: Projects linked </p>
 
-5. Now you can see the status of your project in table view.
 
-![](https://private-user-images.githubusercontent.com/180589089/376956272-68b0d249-3393-49da-8029-7255312fdd5c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjcyLTY4YjBkMjQ5LTMzOTMtNDlkYS04MDI5LTcyNTUzMTJmZGQ1Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNDNkY2JjOWQ0NTU1OTBmOTAyODgxNjlhOTBhNDVmNjM5ZGRmZGU3Y2ZmZWI5ODE0YTE2N2YyZGNhODU5MDA4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1YTV4EyLOrIVE8oixFcONTBE1fa9QTarG-q2_bQ716I)
+5. **Table View of Project Status**
+   - The project status will be displayed in a table view.
+
+   ![](https://private-user-images.githubusercontent.com/180589089/376956272-68b0d249-3393-49da-8029-7255312fdd5c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjcyLTY4YjBkMjQ5LTMzOTMtNDlkYS04MDI5LTcyNTUzMTJmZGQ1Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNDNkY2JjOWQ0NTU1OTBmOTAyODgxNjlhOTBhNDVmNjM5ZGRmZGU3Y2ZmZWI5ODE0YTE2N2YyZGNhODU5MDA4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1YTV4EyLOrIVE8oixFcONTBE1fa9QTarG-q2_bQ716I)
 <p align="center">Image 22: Status of the project</p>
 
-### 7.2 Usage for projects
+---
 
-* GitHub Projects allow teams to create boards to visualize their work. Each project board can contain cards representing issues or pull requests, which can be moved between columns to indicate their status (e.g., To Do, In Progress, Done).
-* Use boards that show tasks visually, letting you move items from one column to another based on their status. This makes tracking progress easy.
-* Outline your project’s goals and milestones. This keeps everyone focused on what needs to be achieved over time.
-* Projects help teams work together by allowing you to assign tasks to different people and track progress collectively.
-* Connect issues and pull requests to your projects. This makes it easier to see what needs to be done and follow changes related to each task.
-* Rank tasks by importance or urgency so your team can focus on the most critical ones first.
-* Set deadlines for tasks and milestones to keep your project on track.
-* Includes notes, links, or important documents in your project to provide context for team members.
-* Manage code reviews within projects, ensuring all tasks go through necessary checks before completion.
-* Customize how you view your projects by filtering and sorting tasks based on labels or assignees to fit your workflow.
-* Visual representation of project status.
-* Customizable to fit team workflows.
-* Enhances team coordination and transparency.
+## 7.2 Usage for Projects
 
-Here's the example Screenshot for the project status page in board view.
+- **Visual Task Management**  
+  - GitHub Projects allows teams to create boards to visualize their work. Each project board can contain cards representing issues or pull requests, which can be moved between columns (e.g., To Do, In Progress, Done) to indicate status.
+
+- **Workflow Organization**
+  - Use boards to manage tasks visually by moving items across columns as their status changes, making tracking progress easy.
+
+- **Goals and Milestones**
+  - Outline project goals and milestones to keep everyone focused on what needs to be achieved over time.
+
+- **Team Collaboration**
+  - Projects help teams work together by allowing task assignments and collective progress tracking.
+
+- **Link Issues and Pull Requests**
+  - Connect issues and pull requests to projects, making it easier to track work and view changes related to each task.
+
+- **Task Prioritization**
+  - Rank tasks by importance or urgency, helping the team focus on critical tasks first.
+
+- **Deadlines and Milestones**
+  - Set deadlines for tasks and milestones to maintain project progress.
+
+- **Additional Resources**
+  - Include notes, links, or documents in projects to provide context for team members.
+
+- **Code Review Management**
+  - Manage code reviews within projects to ensure all tasks go through necessary checks before completion.
+
+- **Customizable Views**
+  - Customize project views by filtering and sorting tasks based on labels or assignees to fit your workflow.
+
+- **Enhanced Coordination and Transparency**
+  - Provides a visual representation of project status, customizable to fit team workflows, enhancing coordination and transparency.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376956276-1e98d5f4-045c-407d-896f-b4c9330715b2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjc2LTFlOThkNWY0LTA0NWMtNDA3ZC04OTZmLWI0YzkzMzA3MTViMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05M2M5NDA3NmRkM2RmYjMyMWU3NzgxYWIwNzM5MjNkZDNmMmJiMDZkMmYyYmZmZDMyNjc0NTlkZmRmYTQ4YTJjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.cXyyCs1ayFhWWNXFWcGikSoFqzpYTbnGNznncINaZxA)
 <p align="center">Image 23: Board view of projects status</p>
 
-Learn More about projects: [Projects](https://docs.github.com/en/issues/organizing-your-issues/project-boards)
+
+---
+Learn More about projects: [Projects](https://docs.github.com/en/issues/organizing-your-issues/project-boards).
 ```bash
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
