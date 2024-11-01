@@ -81,6 +81,15 @@ COPY requirements.txt /app/requirements.txt
 
 5. ### Jupyter installation
 
+- To install Jupyter, ensure you have Python `3.x` installed on machine. You can install Jupyter using `pip.` Run the following command in your terminal:
+
+```bash
+pip install jupyter
+```
+- Prerequisites:
+
+- Ensure you have Python 3.6 or later installed: If you don't have pip installed, you can refer to the [official pip installation guide](https://pip.pypa.io/en/stable/installation/).
+
 - Install Jupyter to docker by using following commands
 
 ```bash
@@ -207,6 +216,20 @@ CMD ["jupyter", "notebook", "--port=6003", "--no-browser", "--ip=0.0.0.0"]
 ```
 Note: The ```--ip=0.0.0.0``` flag allows Jupyter to be accessed from outside the container, while ```--no-browser``` prevents Jupyter from attempting to open a browser window inside the container.
 
+- After installation, you can configure Jupyter by modifying the jupyter_notebook_config.py file. This file can typically be found in the ```.jupyter``` directory in home folder.
+
+- Configuration Options:
+
+Notebook Directory: Set the default directory for notebooks.
+Password Protection: Enable password protection for enhanced security.
+
+Example configuration:
+
+```bash
+c.NotebookApp.notebook_dir = '/path/to/your/notebooks'
+c.NotebookApp.password = 'your_password_hash'
+```
+
 # Implementation
 
 ### Jupyter implementation
@@ -270,6 +293,9 @@ EXPOSE 6003
 ```
 - Launching Jupyter:
 
+```bash
+jupyter notebook
+```
 Set the default command to run Jupyter:
 
 ```bash
@@ -368,13 +394,22 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 
 **Image 11: Accessing jupyter notebook:** Open your web browser and navigate to http://localhost:6003.
 
+- To use Jupyter effectively, familiarize yourself with the interface:
 
+- Notebook Interface: Contains menus for file operations, editing, and running code cells.
+- Cell Types: You can create Markdown cells for documentation and Code cells for executing Python code.
+
+Common Commands:
+- Run a cell: ```Shift + Enter```
+- Insert a new cell: `B` (below) or `A` (above)
 ##
 ###
 
 # Troubleshooting
 
 ## Common Issues and Troubleshooting Steps
+
+- If you encounter issues while using Jupyter, consider the following troubleshooting tips:
 
 1. ### Jupyter notebook not starting
   If Jupyter Notebook fails to start, there are several possible causes. Here are some troubleshooting steps:
@@ -394,6 +429,7 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 
 - The options used for Jupyter Notebook ```--ip=0.0.0.0, --port=6003, --no-browser, --allow-root``` are appropriate for your container setup
 
+
 2. ### Unable to access Jupyter in browser
    If you cannot access Jupyter Notebook from your browser, try the following steps:
 
@@ -410,9 +446,13 @@ mamba install ipykernel
 
 ![image](https://github.com/user-attachments/assets/cedc90dd-e428-401e-a084-6c993ee1e662)
 **Image 13: Check kernel**
+
+```bash
+pip install ipykernel
+python -m ipykernel install --user --name=your_env_name
+```
 - This line creates and installs a new Jupyter kernel for the ```team3_env``` Conda environment, allowing users to select it in Jupyter Notebook as ```Python (team3_env)``` 
 - This ensures that the correct environment and dependencies are used when running Python code in Jupyter
-
 
 4. ### Package installation errors
 - Requirements file: Ensure the ```requirements.txt``` file is present and correctly specified. Any missing packages might lead to runtime errors.
@@ -462,6 +502,13 @@ docker logs <container_id>
 ```bash
 docker run -v $(pwd):/app -p 6003:6003 <image_name>
 ```
+13. Notebook Not Found: Double-check the directory from which you launched Jupyter Notebook.
+
+14. FAQs:
+
+- How do I reset my Jupyter Notebook? Restart the kernel from the menu: ```Kernel -> Restart```.
+
+- Can I share my notebooks? Yes, you can share your notebooks by exporting them as ```HTML``` or ```PDF``` from the File menu.
 
 ##
 ###
