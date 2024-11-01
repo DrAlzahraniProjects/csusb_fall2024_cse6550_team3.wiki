@@ -111,37 +111,65 @@ You can access Codespaces directly from the GitHub repository page or by using t
 ![](https://private-user-images.githubusercontent.com/180589089/376930325-938fb4d0-6876-45b4-8bc9-bbbdf270d2ac.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjI3NjUsIm5iZiI6MTcyOTA2MjQ2NSwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTMwMzI1LTkzOGZiNGQwLTY4NzYtNDViNC04YmM5LWJiYmRmMjcwZDJhYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzA3NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kMmI1NDFiZWEzOWJmMDY0ZmZiZmFiMzFiMGI0MGU2NDBiNzNhZWM3ODMyNDg0ZDQyMTcxNjVjNzI2NGNlYzY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.2IRceIniDq1JOD7MVqbNEWvBhds2Ed0abNtiWXJhmbU)
 <p align="center">Image 5: Codespace in VS code</p</br>
 
-##  2. Pages
+# GitHub Pages
 
-Role : Host project website
+**Role:** Host project website
 
-GitHub Pages allows you to host static websites directly from your GitHub repositories. This means you can showcase your projects, create documentation or build personal websites without needing a separate hosting service.
+GitHub Pages allows you to host static websites directly from your GitHub repositories. This feature enables you to showcase your projects, create documentation, or build personal websites without needing a separate hosting service.
 
-###  2.1 Steps to host website in gitHub
+---
 
+## 2.1 Steps to Host a Website on GitHub
 
-Steps: Now just follow these steps carefully.
+Follow these steps carefully to set up GitHub Pages:
 
-* Go to setting and scroll down to Github pages
-* Click on “check it out here”
-* Click on the dropdown currently showing none and select your branch in our case it is master.
-* Click on save, you can see a url on the top of it in the format of https://<username>.github.io/<repo name>. This is url of your hosted webpage.
+1. **Go to Settings**  
+   - Navigate to the **Settings** tab of your GitHub repository and scroll down to **GitHub Pages**.
 
-* Congratulations you have hosted your first web page successfully for free.
+2. **Access GitHub Pages Configuration**  
+   - Click on the **"check it out here"** link to access the GitHub Pages settings.
 
-### 2.2 Usages for pages in github
+3. **Select a Branch**  
+   - In the dropdown menu (currently showing “None”), select your branch (e.g., `master` or `main`).
 
-* Describe what the project is about, its purpose, and its main features.
-* Give clear, step-by-step directions for setting up the project on a local machine.
-* It explains how to use the project, including command-line options, API details, and examples.
-* Shares the practices and coding standards that team members should follow while working together.
-* Keep a record of what was discussed and decided in team meetings.
-* Create helpful guides on specific topics related to the project or technologies used.
-* Keep a list of suggested features and improvements where users can add their ideas.
-* It explains how new contributors can get involved, including how to report issues or suggest features.
-* Provide details on how to reach project maintainers or support channels.
+4. **Save and Retrieve URL**  
+   - Click **Save**. A URL will appear at the top in the format `https://<username>.github.io/<repository-name>`. This is the URL for your hosted webpage.
 
-Here's the  screenshot for the pages created.
+5. **Completion**  
+   - Congratulations! You have successfully hosted your first web page for free on GitHub Pages.
+
+---
+
+## 2.2 Uses for GitHub Pages
+
+GitHub Pages provides a versatile platform for hosting various project resources. Here are some recommended uses:
+
+- **Project Overview**  
+  - Describe the project, its purpose, and main features.
+
+- **Setup Instructions**  
+  - Provide clear, step-by-step directions for setting up the project on a local machine.
+
+- **Usage Documentation**  
+  - Explain how to use the project, including command-line options, API details, and examples.
+
+- **Coding Standards**  
+  - Share practices and coding standards that team members should follow.
+
+- **Meeting Records**  
+  - Keep a record of discussions and decisions made during team meetings.
+
+- **Topic-Specific Guides**  
+  - Create helpful guides on topics related to the project or technologies used.
+
+- **Feature Suggestions**  
+  - Maintain a list of suggested features and improvements where users can add their ideas.
+
+- **Contributor Guidelines**  
+  - Provide information for new contributors on how to get involved, report issues, and suggest features.
+
+- **Contact Information**  
+  - Include details on how to reach project maintainers or support channels.
 
 ![](https://private-user-images.githubusercontent.com/180589089/377346217-a7a6af3d-3b8d-4f53-ac2a-efdfc977df46.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkxNDgzNDAsIm5iZiI6MTcyOTE0ODA0MCwicGF0aCI6Ii8xODA1ODkwODkvMzc3MzQ2MjE3LWE3YTZhZjNkLTNiOGQtNGY1My1hYzJhLWVmZGZjOTc3ZGY0Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxN1QwNjU0MDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMDRiYTQyYjQ0Y2JjMDY1N2FkMDFkMjJmZjdjMWE1NmQwY2UxODZhMTEwZTEzOTQ0OGEyOTA3NzQ1MzkyYzQ1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.570dl4nngjC3NJ03CmLA1VT41alOwaTMGcH6NpUYIH0)
 <p align="center">Image 6: Deployment Pages </p>
