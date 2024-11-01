@@ -597,77 +597,93 @@ Learn More about projects: [Projects](https://docs.github.com/en/issues/organizi
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
 
-## 8. Discussions
+# 8 Discussions
 
-Role: General, Q&A, announcements, Ideas, and polls
+**Role:** General, Q&A, Announcements, Ideas, and Polls
 
-GitHub Discussions offers various categories like general, Q&A, announcements, ideas, and polls to facilitate different types of community interactions.
+GitHub Discussions offers various categories—such as General, Q&A, Announcements, Ideas, and Polls—to facilitate different types of community interactions.
 
-### 8.1 Creating a Discussion
+---
 
-1. Navigate to the "Discussions" tab in your repository.
-2. Click on "New Discussion."
-3. Choose a category and provide a clear title and description for your discussion.
-4. Submit to start the conversation. 
+## 8.1 Creating a Discussion
 
-### 8.2 General Discussions
+1. **Navigate to the Discussions Tab**
+   - Go to the **Discussions** tab in your repository.
+
+2. **Start a New Discussion**
+   - Click on **New Discussion**.
+
+3. **Choose a Category**
+   - Select a category and provide a clear title and description for your discussion.
+
+4. **Submit the Discussion**
+   - Click **Submit** to start the conversation.
+
+---
+
+## 8.2 General Discussions
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441892-099b854e-8436-4b00-8fe2-a75845c00c5c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODkyLTA5OWI4NTRlLTg0MzYtNGIwMC04ZmUyLWE3NTg0NWMwMGM1Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jY2JjYTVkMDk1NTkyMWRmYjllNDY5MzUwNjViMTlhY2VhMjBiMDAxNzNhMDYxNTQzOGMzZTg5YWVkNjUzYjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lTWj0GBAJyJPGLq4otMdcSx0sJupFDfBg82PTMXvyiA)
 <p align="center">Image 24: General discussions page</p>
 
-General discussions serve as a flexible category for various topics.
 
-* They provide a space for open-ended conversations not fitting into other specific categories.
-* Community members can use this for introductions, casual conversations, or miscellaneous topics related to the project.
+- **Purpose**: General Discussions serve as a flexible category for various topics.
+- **Usage**: This space is used for open-ended conversations that do not fit into other specific categories. Community members can use it for introductions, casual conversations, or miscellaneous topics related to the project.
 
-### 8.3 Q&A Discussions
+---
+
+## 8.3 Q&A Discussions
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441894-ae2485ee-f295-4cfb-bffc-4641f05ee61c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODk0LWFlMjQ4NWVlLWYyOTUtNGNmYi1iZmZjLTQ2NDFmMDVlZTYxYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNGVlMTVkYTM3MDg4NDNlYmRlMjdlMWVjNzMzYzZlYzUwYjM0ZjVmOTAzNjNkMDNhNGU5OWYxNDNjY2RlZjIxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.OTKFc5ehHYmHQlJSIBpQGcbzNUdSLKRE8TqT3cvHzAU)
 <p align="center">Image 25: Q&A discussions page</p>
 
-The Q&A category is designed for community support and knowledge sharing:
-* Users can ask questions about the project, its usage, or implementation details.
-* Community members and maintainers can provide answers, which can be marked as the official solution.
-* This helps build a searchable knowledge base for common queries.
+- **Purpose**: The Q&A category is designed for community support and knowledge sharing.
+- **Usage**: Users can ask questions about the project, its usage, or implementation details. Community members and maintainers can provide answers, which can be marked as the official solution, helping to build a searchable knowledge base for common queries.
 
-### 8.4 Announcements
+---
+
+## 8.4 Announcements
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441897-c07e914e-8438-4b25-b95c-72322d67388a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODk3LWMwN2U5MTRlLTg0MzgtNGIyNS1iOTVjLTcyMzIyZDY3Mzg4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMmFjMGRmZDc0MzFiNmIxYWI5MzI5MjI3MzUyMWE3NDJiMGZiZWNjYzA2NDM1YmY4NjA3N2E1NzA3NDViYmY0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rKtPNa3VaR_CVjz35n1kOR_VSOXUee2RqMm3mhQ_6pU)
 <p align="center">Image 26: Announcements page</p>
 
-The announcements category is used for official project communications:
-* Maintainers can share important updates, release notes, or changes in project direction.
-* It provides a centralized place for users to stay informed about significant project developments.
+- **Purpose**: The Announcements category is used for official project communications.
+- **Usage**: Maintainers can share important updates, release notes, or changes in project direction. It provides a centralized place for users to stay informed about significant project developments.
 
-### 8.5 Ideas
+---
+
+## 8.5 Ideas
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441901-dcb2754b-275a-4a4e-a7b0-eaced392be6a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxOTAxLWRjYjI3NTRiLTI3NWEtNGE0ZS1hN2IwLWVhY2VkMzkyYmU2YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05ZjhkZjJkZWRlMDk3YWI3Zjk2NTc1YTYxMGRiNDIwYzMxMzlmNmE1ZWUyNWM0MmI0ZmE5M2JlNzAwYTY5MzdhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.hJZ_H36AitWAjtDhHxMZYFstuFIR3ows4hDgbTqzWEg)
 <p align="center">Image 27: Ideas page</p>
 
-The ideas category encourages community input for project improvement:
-* Users can suggest new features, enhancements, or changes to the project.
-* It allows for community voting and discussion on proposed ideas before they become formal feature requests.
+- **Purpose**: The Ideas category encourages community input for project improvement.
+- **Usage**: Users can suggest new features, enhancements, or changes to the project. It allows for community voting and discussion on proposed ideas before they become formal feature requests.
 
-### 8.6 Polls
+---
+
+## 8.6 Polls
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441903-6275e8ca-d4fa-4db5-b888-03cbaced679c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxOTAzLTYyNzVlOGNhLWQ0ZmEtNGRiNS1iODg4LTAzY2JhY2VkNjc5Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05MGNiOGE0ZGM4ZTkwMjdjMmVkMTRiODBmMmMxMTgwMmM1NjgyM2UwNTVhNTYwMTRlZDg0YmM3ZTIyZGU0MzUzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GzxLkrbxHGYLiyQ7bSfKvrL4O2GM_rsarxSzufF4MH0)
 <p align="center">Image 28: Polls page</p>
 
-### 8.7 Discussions usages 
+---
 
-* It provides a structured way to gauge community sentiment on particular issues.
-* Reduce noise in the Issues section by redirecting general queries and ideas to appropriate discussion channels.
-* Create a more organized and searchable knowledge base for the project.
-* Facilitate better decision-making by involving the community in ideation and feedback processes.
-* Implementing these discussion categories effectively can lead to improved project management, better community engagement, and a more robust ecosystem around the GitHub repository.
-*  Users can post questions about the project, whether they’re facing technical issues, want to know about features, or have general inquiries. This lets the community help each other out.
-* Contributors can propose new features or improvements, allowing others to discuss their ideas and how they might benefit the project.
-* Users can share their thoughts on existing features or suggest changes, which helps keep the project improving over time.
-* Talk about issues related to project documentation, like clarity and structure. This helps keep everything up to date and user-friendly.
-* Users can discuss bugs and issues they encounter, helping to identify and fix problems together.
-* Discussions are used to outline project goals and future plans, keeping everyone aligned on what needs to be done.
-* Discussions are used to connect with others interested in working together on specific features or projects.
+## 8.7 Discussions Usage
 
+- **Structured Community Sentiment**: Discussions provide a structured way to gauge community sentiment on particular issues.
+- **Reduce Noise in Issues**: Redirect general queries and ideas to appropriate discussion channels to keep the Issues section focused.
+- **Organized Knowledge Base**: Discussions create a more organized and searchable knowledge base for the project.
+- **Enhanced Decision-Making**: Facilitate better decision-making by involving the community in ideation and feedback processes.
+- **Community Support**: Users can post questions about the project, whether they’re facing technical issues, want to know about features, or have general inquiries, allowing the community to help each other.
+- **Feature Proposals**: Contributors can propose new features or improvements, allowing others to discuss ideas and benefits for the project.
+- **Feedback on Existing Features**: Users can share thoughts on existing features or suggest changes, promoting continuous project improvement.
+- **Documentation Discussions**: Talk about issues related to project documentation, like clarity and structure, to keep everything up to date and user-friendly.
+- **Bug Reporting**: Users can discuss bugs and issues they encounter, helping to identify and resolve problems together.
+- **Project Goals and Future Plans**: Discussions outline project goals and future plans, keeping everyone aligned on what needs to be done.
+- **Collaboration Opportunities**: Discussions connect users interested in working together on specific features or projects.
+
+---
 
 ## 9. Issues
 
