@@ -325,61 +325,85 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 <p align="center">Image 11: Copilot in VS code</p></br>
 
 
-## 5. Copilot X
+# 5 Copilot X
 
-Role: Code completion
+**Role:** Code completion
 
 GitHub Copilot X enhances the code completion capabilities of the original Copilot, offering more advanced and context-aware suggestions to developers.
 
-### 5.1 Copilot x setup
+---
 
-1. Prerequisites
-Before you can use GitHub Copilot X, ensure that you have
+## 5.1 Copilot X Setup
 
-* GitHub Account.
-* Copilot Subscription: Ensure you have access to GitHub Copilot X.
-* VS Code or Codespaces Setup: Copilot X is available within Visual Studio Code or GitHub Codespaces.
+### Prerequisites
+Before you can use GitHub Copilot X, ensure that you have:
+- A **GitHub Account**
+- **Copilot Subscription**: Ensure you have access to GitHub Copilot X.
+- **VS Code or Codespaces Setup**: Copilot X is available within Visual Studio Code or GitHub Codespaces.
 
-2. Installing GitHub Copilot X in Visual Studio Code
- 1. Install VS Code.
+### Installing GitHub Copilot X in Visual Studio Code
 
- 2. Enable GitHub Copilot X Extension.
+1. **Install VS Code.**
+2. **Enable GitHub Copilot X Extension**
+   - In VS Code, open the **Extensions** panel (**Ctrl + Shift + X**).
+   - Search for **GitHub Copilot** and install it. The latest version should include Copilot X features if you have access.
 
- * In VS Code, open the Extensions panel (Ctrl + Shift + X).
- * Search for GitHub Copilot and install it. The latest version should include Copilot X features if you have access.
+3. **Sign In to GitHub**
+   - After installing the extension, click the **GitHub icon** in the bottom-left corner of VS Code.
+   - Log in to your GitHub account to authenticate Copilot X.
 
-3. Sign In to GitHub
+4. **Enable Copilot X**
+   - Once logged in, you may need to enable Copilot X from the **GitHub Copilot settings** or join the beta program if it’s still in limited release.
 
- * After installing the extension, click on the GitHub icon in the bottom-left corner of VS Code.
- * Log in to your GitHub account to authenticate Copilot X.
+![Image 10: Copilot X setup in Visual Studio Code](/path/to/generated_image.png)
 
-4. Enable Copilot X
+### Using GitHub Copilot X in Codespaces
 
- * Once logged in, you may need to enable Copilot X from the GitHub Copilot settings or join the beta program if it’s still in a limited release.
+1. **Navigate to Your Repository**  
+   - Open your repository in GitHub.
 
-5. Using GitHub Copilot X in codespaces
+2. **Create a Codespace**  
+   - Click the **Code** button and choose **Create codespace on main**.  
+   - This will open your repository in GitHub Codespaces with VS Code-like functionality.
 
- * Navigate to your repository in GitHub.
- * Click the Code button and choose Create codespace on main.
- * This will open your repository in GitHub codespaces with VS Code-like functionality.
- *  Enable Copilot X.
- * Log in to GitHub within the codespace to start using Copilot X.
+3. **Enable Copilot X**
+   - Log in to GitHub within the Codespace to start using Copilot X.
 
-### 5.2 Copilot x usage
+---
 
-* Copilot X offers more accurate code suggestions, helping you with not just single lines but also entire functions based on your coding style and what you’re working on.
-* You can ask Copilot X questions or give it commands in plain language. For example, saying “Create a function to sort an array” will prompt it to generate that code for you.
-* If you have a tricky piece of code, you can ask Copilot X to explain it. Just type “Explain this code” followed by the code, and it will give you a breakdown.
-* Copilot X can help you write tests for your code. You can ask it to “Write tests for this function,” and it will create relevant test cases for you.
-* It works with several programming languages, adjusting its suggestions based on the language you’re using, whether it’s Python, JavaScript, or others.
-* Copilot X integrates well with common IDEs, providing a smooth experience. You can use it in editors like Visual Studio Code.
-* You can give feedback on its suggestions, which helps Copilot X learn and improve over time to better suit your style.
-* When you’re reviewing code changes, Copilot X can suggest improvements or point out potential problems, making the review process quicker.
-* GitHub Copilot X can make coding faster and easier, helping you produce better code and work more efficiently.
-* Copilot X offers real-time code suggestions as developers type.
-* It provides context-aware completions and suggestions for numerous programming languages, with particularly strong support for Python, JavaScript, TypeScript, Ruby, Go, C#, and C++.
-* Developers can receive suggestions by writing natural language comments describing the desired functionality.
+## 5.2 Copilot X Usage
 
+- **Enhanced Code Suggestions**
+  - Copilot X offers more accurate code suggestions, assisting with not just single lines but also entire functions based on your coding style and current tasks.
+
+- **Natural Language Commands**
+  - You can ask Copilot X questions or give commands in plain language. For example, typing “Create a function to sort an array” will prompt it to generate that code.
+
+- **Code Explanation**
+  - If you have a tricky piece of code, you can ask Copilot X to explain it. Just type “Explain this code” followed by the code, and it will provide a breakdown.
+
+- **Automated Test Writing**
+  - Copilot X can help you write tests for your code. You can ask it to “Write tests for this function,” and it will generate relevant test cases.
+
+- **Multi-Language Support**
+  - Copilot X works with several programming languages, adapting its suggestions based on the language, such as Python, JavaScript, or others.
+
+- **IDE Integration**
+  - Copilot X integrates smoothly with common IDEs, including Visual Studio Code, providing a seamless experience.
+
+- **Feedback on Suggestions**
+  - You can give feedback on Copilot X’s suggestions, helping it learn and improve to better fit your coding style.
+
+- **Code Review Assistance**
+  - During code reviews, Copilot X can suggest improvements or highlight potential issues, making the review process faster.
+
+- **Real-Time Code Suggestions**
+  - Copilot X offers real-time, context-aware code suggestions across multiple programming languages, with particularly strong support for Python, JavaScript, TypeScript, Ruby, Go, C#, and C++.
+
+- **Natural Language Descriptions**
+  - Developers can receive suggestions by writing natural language comments that describe the desired functionality.
+
+---
 
 ## 6. Actions
 
