@@ -256,60 +256,73 @@ GitHub wikis create a helpful resource for both project contributors and users, 
 * Wiki is mainly used for the documentation purpose which tells everything about the work and the project.
 * It also creates and organizes the content for pages.
 
-## 4. GitHub Copilot
+# 4 GitHub Copilot
 
-Role: Real-time coding assistance
+**Role:** Real-time coding assistance
 
-GitHub Copilot provides real-time coding assistance to developers directly within their development environment. 
+GitHub Copilot provides real-time coding assistance to developers directly within their development environment.
 
-### 4.1 Setup for github copilot
+---
 
-1. Prerequisites
+## 4.1 Setup for GitHub Copilot
 
-* A GitHub account.
-* One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
-* Basic familiarity with using plugins/extensions in your preferred IDE.
+### Prerequisites
+- A GitHub account.
+- One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
+- Basic familiarity with using plugins/extensions in your preferred IDE.
 
-2. Installing gitHub copilot
+### Installing GitHub Copilot
+1. **Open Visual Studio Code.**
+2. **Open the Extensions View**  
+   - Use the shortcut **Ctrl+Shift+X**.
+3. **Search for “GitHub Copilot.”**
+4. **Install GitHub Copilot**  
+   - Click **"Install"** to add GitHub Copilot to your IDE.
 
-* Open visual Studio Code.
-* Open the Extensions view (Ctrl+Shift+X).
-* Search for “GitHub Copilot”.
-* Click “Install” to add GitHub Copilot to your IDE.<br>
+   ![](https://private-user-images.githubusercontent.com/180589089/376441874-11e53a98-1d3b-473a-8225-e47a2ed0643b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc0LTExZTUzYTk4LTFkM2ItNDczYS04MjI1LWU0N2EyZWQwNjQzYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04YTExNDEzNWFhMjhmZjQxZTIzMzhmNDIyMmE0OWVmNGZiYzcwN2E1MGJkMmUyMWVjMTAyODUyMjVlYzIyNWE1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7uRMpkie67k4BSGDrAyGl1ZXYbdO1Ou9Q4AWilNxf3k)
+<p align="center">Image 10: Copilot in github</p></br>
 
-![](https://private-user-images.githubusercontent.com/180589089/376441874-11e53a98-1d3b-473a-8225-e47a2ed0643b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc0LTExZTUzYTk4LTFkM2ItNDczYS04MjI1LWU0N2EyZWQwNjQzYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04YTExNDEzNWFhMjhmZjQxZTIzMzhmNDIyMmE0OWVmNGZiYzcwN2E1MGJkMmUyMWVjMTAyODUyMjVlYzIyNWE1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7uRMpkie67k4BSGDrAyGl1ZXYbdO1Ou9Q4AWilNxf3k)
-<p align="center">Image 10: Copilot in github</p>
+---
 
-### 4.2 Enabling gitHub copilot in your IDE
+## 4.2 Enabling GitHub Copilot in Your IDE
 
-After installing, sign in to your GitHub account through the IDE when prompted.
+1. **Sign In**  
+   - After installation, sign in to your GitHub account through the IDE when prompted.
+   
+2. **Authorize Access**  
+   - Authorize GitHub Copilot to access your GitHub account and repositories.
+   
+3. **Enable Copilot**  
+   - Follow the setup prompts within the IDE to enable GitHub Copilot.
 
-* Authorize GitHub Copilot to access your GitHub account and repositories.
-* Enable Copilot by following the setup prompts within the IDE.
+---
 
-### 4.3 Using gitHub copilot
+## 4.3 Using GitHub Copilot
 
-* GitHub Copilot will provide real-time code suggestions. You can accept these suggestions by pressing the Tab key or customize them to fit your needs.
-* You can type comments or function names, and Copilot will suggest code that matches your description.
+- **Real-Time Code Suggestions**  
+  - GitHub Copilot will provide real-time code suggestions as you type. Accept suggestions by pressing the **Tab** key or customize them as needed.
 
-Example:  writing this `1prompt Copilot to suggest a function for that task.
-```bash 
-// function to calculate sum 
-```
+- **Context-Based Suggestions**  
+  - You can type comments or function names, and Copilot will suggest code that matches your description.
+  - **Example**: Writing a comment like `// function to calculate sum` can prompt Copilot to suggest a function for that task.
 
-* Copilot uses the context of your code to offer relevant suggestions. It understands variables, libraries, and frameworks you are using, making its recommendations more accurate.
-* If you’re working on complex functions, Copilot can provide multi-line code suggestions. Just start typing, and it may complete larger blocks of code based on your input.
-* You can give feedback on Copilot’s suggestions by accepting, rejecting, or modifying them. This helps improve its future suggestions.
-* GitHub Copilot operates within your IDE as a coding assistant.
-* As you type, Copilot will suggest code snippets inline.
-* You can cycle through suggestions using arrow keys and accept a suggestion by pressing Tab.
-* Copilot provides inline code suggestions.
-* Generate code documentation comments automatically.
+- **Intelligent Code Assistance**  
+  - Copilot uses the context of your code to offer relevant suggestions. It recognizes variables, libraries, and frameworks in use, making its recommendations more accurate.
+  
+- **Multi-Line Suggestions**  
+  - When working on complex functions, Copilot can provide multi-line code suggestions. Start typing, and it may complete larger blocks of code based on your input.
 
-Screenshot for the github copilot.
+- **Feedback on Suggestions**  
+  - You can give feedback on Copilot’s suggestions by accepting, rejecting, or modifying them. This helps improve its future suggestions.
+
+- **Integrated IDE Assistance**  
+  - GitHub Copilot operates within your IDE as a coding assistant. As you type, Copilot will suggest code snippets inline. Cycle through suggestions using the arrow keys and accept a suggestion by pressing **Tab**.
+
+- **Automatic Documentation**  
+  - Copilot can generate code documentation comments automatically based on the code context.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376947218-40aa06a0-8d5d-46f5-9b61-5c1a9afc1bc2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1NjIsIm5iZiI6MTcyOTA2NTI2MiwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ3MjE4LTQwYWEwNmEwLThkNWQtNDZmNS05YjYxLTVjMWE5YWZjMWJjMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzU0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MGI0NGVlMmJlMWVlOWJjZTdjMGIxYzc4ZjJjMTRlZGM3MzI2NmY3OWFmNDY5ZTMxNTNmMTEyODZkNzc0ZjFhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.99NnRUY-oKZGCrWJJB2-9E6xSXrKuBqcCviIqYw0_jw)
-<p align="center">Image 11: Copilot in VS code</p>
+<p align="center">Image 11: Copilot in VS code</p></br>
 
 
 ## 5. Copilot X
