@@ -266,12 +266,12 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 
 ## 4.1 Setup for GitHub Copilot
 
-### Prerequisites
+### * Prerequisites
 - A GitHub account.
 - One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
 - Basic familiarity with using plugins/extensions in your preferred IDE.
 
-### Installing GitHub Copilot
+### * Installing GitHub Copilot
 1. **Open Visual Studio Code.**
 2. **Open the Extensions View**  
    - Use the shortcut **Ctrl+Shift+X**.
@@ -335,13 +335,13 @@ GitHub Copilot X enhances the code completion capabilities of the original Copil
 
 ## 5.1 Copilot X Setup
 
-### Prerequisites
+### * Prerequisites
 Before you can use GitHub Copilot X, ensure that you have:
 - A **GitHub Account**
 - **Copilot Subscription**: Ensure you have access to GitHub Copilot X.
 - **VS Code or Codespaces Setup**: Copilot X is available within Visual Studio Code or GitHub Codespaces.
 
-### Installing GitHub Copilot X in Visual Studio Code
+### * Installing GitHub Copilot X in Visual Studio Code
 
 1. **Install VS Code.**
 2. **Enable GitHub Copilot X Extension**
@@ -357,7 +357,7 @@ Before you can use GitHub Copilot X, ensure that you have:
 
 ![Image 10: Copilot X setup in Visual Studio Code](/path/to/generated_image.png)
 
-### Using GitHub Copilot X in Codespaces
+### * Using GitHub Copilot X in Codespaces
 
 1. **Navigate to Your Repository**  
    - Open your repository in GitHub.
