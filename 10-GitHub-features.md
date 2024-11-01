@@ -183,41 +183,71 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
 
 ```
 
-## 3. Wiki
+# 3 Wiki
 
-Role: Project documentation (SRS, overall architecture design, low-fidelity prototype)
+**Role:** Project documentation (SRS, overall architecture design, low-fidelity prototype)
 
-GitHub wikis play an important role in hosting and managing project documentation, including Software Requirements Specifications (SRS), overall architecture designs, and low-fidelity prototypes.
+GitHub wikis play an important role in hosting and managing project documentation, including **Software Requirements Specifications (SRS)**, overall **architecture designs**, and **low-fidelity prototypes**.
 
-### 3.1 Wiki setup
+---
 
-1. Go to your repository's settings page.
-2. Scroll down to the "Features" section.
-3. Check the "Wikis" box to enable it.
-4. Click on the "Wiki" tab in your repository's menu.
+## 3.1 Wiki Setup
+
+1. **Access Repository Settings**
+   - Go to your repository's **Settings** page.
+
+2. **Enable Wiki Feature**
+   - Scroll down to the **Features** section.
+   - Check the box labeled **"Wikis"** to enable it.
+
+3. **Navigate to the Wiki Tab**
+   - Click on the **Wiki** tab in your repository's menu.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441872-d76cadd1-070e-4a53-8f0a-0674fd2fa9ee.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODcyLWQ3NmNhZGQxLTA3MGUtNGE1My04ZjBhLTA2NzRmZDJmYTllZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZTM1ZjkxY2ViNjY3MjRhMTg5ZTE0MmNhYTRhZTEwZDlhNTRlODM4NjJiNGVhZTZmYjE4NTQ5NzdiMDJlNmU4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.9ed4DQKLcMfK8Ckdpxy-Vdrhe2EECDba0aM6Ey55gco)
 <p align="center">Image 8: Navigation to wiki</p>
 
-* This will be your wiki's home page.
+4. **Home Page Setup**
+   - This will be the home page for your wiki.
 
-### 3.2 Wiki usages
+---
 
-### Project Documentation
-* Give a brief description of the project, including what it does and its main features.
-* Provide easy-to-follow steps for setting up the project on local machines or in production.
-* Explain how to use the project, with examples and any necessary settings.
-* Wiki in github used in creation texts, headings, lists, links, and images.
-* It is used for reviewing and updation of wiki content regularly.
-* Share best practices and coding standards to help team members work together smoothly.
-* Keep track of discussions, decisions, and action items from team meetings.
-* Write helpful tutorials on specific topics or tools related to the project.
-* Offer tips and suggestions for coding, testing, and deployment.
-* It shows upcoming features and project timelines to keep everyone informed about what’s next.
-* Keep a list of suggested features and improvements to encourage input from users.
-* Explain how new contributors can get involved, including how to report issues or submit changes.
-* List changes, updates, and fixes for each version of the project, so users know what’s new or improved.
-* GitHub wikis this way helps create a helpful resource for both project contributors and users, making it easier for everyone to find information and collaborate.
+## 3.2 Wiki Usages
+
+The GitHub Wiki serves as a central hub for various aspects of project documentation:
+
+- **Project Documentation**
+  - Provide a brief description of the project, including its purpose and main features.
+  - Include clear, step-by-step instructions for setting up the project on local machines or in production.
+  - Explain how to use the project with examples and any necessary configurations.
+
+- **Content Creation and Formatting**
+  - The GitHub Wiki supports creating text, headings, lists, links, and images for organized documentation.
+
+- **Regular Updates**
+  - Use the Wiki for reviewing and updating content regularly to keep information current.
+
+- **Best Practices and Standards**
+  - Share best practices and coding standards to help team members collaborate effectively.
+
+- **Meeting Records**
+  - Track discussions, decisions, and action items from team meetings.
+
+- **Tutorials and Tips**
+  - Write tutorials on specific topics or tools related to the project, and provide tips for coding, testing, and deployment.
+
+- **Feature Tracking and Roadmaps**
+  - Display upcoming features and project timelines to keep the team informed about future goals.
+
+- **Feature Suggestions**
+  - Maintain a list of suggested features and improvements to encourage user and team input.
+
+- **Contributor Guidelines**
+  - Explain how new contributors can get involved, including instructions on reporting issues and submitting changes.
+
+- **Changelog**
+  - List changes, updates, and fixes for each project version to inform users of new or improved features.
+
+GitHub wikis create a helpful resource for both project contributors and users, making it easier for everyone to find information and collaborate.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376946850-cde85c5d-64df-47a1-9e95-e9da00edb0dc.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1MDUsIm5iZiI6MTcyOTA2NTIwNSwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ2ODUwLWNkZTg1YzVkLTY0ZGYtNDdhMS05ZTk1LWU5ZGEwMGVkYjBkYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzUzMjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05ZDAxYzZjZDY4MDIwNTk5YTdlNWQwOWMyMDQwNzVkOTc3OGViODZkMGY3NmY5NGJiN2YzN2YxNjRlNjViZjA2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.AI5EECwyDv1GoVPp06mHitA9A9jbk_fqZRsXCT5wtG4)
 <p align="center">Image 9: Wiki homepage</p>
