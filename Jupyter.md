@@ -533,6 +533,13 @@ docker run -v $(pwd):/app -p 6003:6003 <image_name>
 
 - Can I share my notebooks? Yes, you can share your notebooks by exporting them as ```HTML``` or ```PDF``` from the File menu.
 
+- Quick fixes 
+
+```bash
+- **Container Not Starting**: Ensure your Docker daemon is running and accessible.
+- **Port in Use**: If port 8888 is in use, specify another port with `-p 8889:8888`.
+```
+
 ##
 ###
 
