@@ -8,23 +8,45 @@ Burp Suite is essentially an integrated platform for performing security testing
 
 ### Main Features of Burp Suite Community Edition
 
-1. **Intercepting Proxy**: The core feature of Burp Suite is its ability to act as an intercepting proxy between the user's browser and the web application. It intercepts requests sent by the browser to the server and the responses sent by the server back to the browser. This allows testers to:
+1. **Intercepting Proxy**: 
+
+   The core feature of Burp Suite is its ability to act as an intercepting proxy between the user's browser and the web application. It intercepts 
+   requests sent by the browser to the server and the responses sent by the server back to the browser. This allows testers to:
 
 * View and modify HTTP/S requests and responses.
 * Manipulate input parameters and cookies to see how the application handles modified data.
 * Understand the flow of data and identify potential vulnerabilities.
 
-2. **Repeater**: This is a tool used to manually craft and replay HTTP requests with different parameters to see how the web application responds to different inputs. It’s helpful for testing specific injection attacks, authentication bypasses, or other potential vulnerabilities.
+2. **Repeater**: 
 
-3. **Intruder (Limited in Community Edition)**: The Intruder tool allows testers to automate attacks by sending multiple payloads to a specific request, helping to test for vulnerabilities such as brute-force attacks, parameter tampering, and injection attacks. In the Community Edition, this feature has limitations in terms of speed and automation.
+   This is a tool used to manually craft and replay HTTP requests with different parameters to see how the web application responds to different inputs. 
+   It’s helpful for testing specific injection attacks, authentication bypasses, or other potential vulnerabilities.
 
-4. **Decoder**: Burp Suite includes a decoder that helps with the manual decoding and encoding of data. Testers can use this tool to analyze and manipulate encoded data such as URL encoding, Base64 encoding, and hexadecimal.
+3. **Intruder (Limited in Community Edition)**: 
 
-5. **Comparer**: The Comparer tool allows users to visually compare two pieces of data, which is useful for detecting subtle differences between requests or responses that might point to security issues.
+   The Intruder tool allows testers to automate attacks by sending multiple payloads to a specific request, helping to test for vulnerabilities such as 
+   brute-force attacks, parameter tampering, and injection attacks. In the Community Edition, this feature has limitations in terms of speed and 
+   automation.
 
-6. **Sequencer**: This tool analyzes the randomness of tokens, such as those used in session management, to detect vulnerabilities in session handling mechanisms.
+4. **Decoder**: 
 
-7. **Extensibility**: Burp Suite Community Edition supports the use of plugins and extensions. Although some advanced features are restricted to the Professional version, users can install third-party extensions from the BApp Store, Burp Suite’s official extension repository. These extensions can extend the functionality of the Community Edition by adding extra tools or features that aren’t natively available.
+   Burp Suite includes a decoder that helps with the manual decoding and encoding of data. Testers can use this tool to analyze and manipulate encoded 
+   data such as URL encoding, Base64 encoding, and hexadecimal.
+
+5. **Comparer**: 
+
+   The Comparer tool allows users to visually compare two pieces of data, which is useful for detecting subtle differences between requests or responses 
+   that might point to security issues.
+
+6. **Sequencer**: 
+
+   This tool analyzes the randomness of tokens, such as those used in session management, to detect vulnerabilities in session handling mechanisms.
+
+7. **Extensibility**: 
+
+   Burp Suite Community Edition supports the use of plugins and extensions. Although some advanced features are restricted to the Professional version, 
+   users can install third-party extensions from the BApp Store, Burp Suite’s official extension repository. These extensions can extend the 
+   functionality of the Community Edition by adding extra tools or features that aren’t natively available.
 
 
 
