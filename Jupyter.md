@@ -425,6 +425,44 @@ Add this to the **Configuration** section:
 - `NB_UID` and `NB_GID`: Configure user permissions within the container.
 
 ```
+- Jupyter usage example
+- ```default_textbook``` Function
+The default_textbook function generates a formatted citation link for a specified page in a PDF textbook, adjusting for zero-indexing and the starting page of Chapter 1.
+
+```bash
+def default_textbook(page, pdf_path):
+    # The documents are zero indexed. So page 1 of the pdf is page 0 in docs
+    # Chapter 1 starts at doc 33 (page 34 of the PDF)
+    adjusted_page = page - 33  # Adjust the page number for zero-indexing and Chapter 1
+    if adjusted_page >= 0:  # For pages starting from Chapter 1
+        link = f'<a href="/team3/?view=pdf&file={pdf_path}&page={page + 1}" target="_blank">[{adjusted_page + 1}]</a>'
+    else:  # For pages before Chapter 1
+        adjusted_page = "Cover" if page == 0 else toRoman(page)  # Convert to Roman numerals for pages before Chapter 1
+        link = f'<a href="/team3/?view=pdf&file={pdf_path}&page={page + 1}" target="_blank">[{adjusted_page}]</a>'
+    
+    # Output message indicating action taken
+    print("Citation link created.")
+    return link
+
+# Function call example
+citation_link = default_textbook(35, "sample.pdf")  # Print statement indicating the link has been created
+print(citation_link)  # Print the formatted citation link
+```
+Explanation of above code:
+Parameters:
+- `page`: The page number in the textbook (1-indexed).
+- `pdf_path`: The path to the PDF file.
+
+Output: The function returns a formatted HTML link to the specified page in the PDF. For pages before Chapter 1, the page number is represented as "Cover" or in Roman numerals.
+
+- Example Output
+When calling `default_textbook(35, "sample.pdf")`, the output will be:
+
+```bash
+<a href="/team3/?view=pdf&file=sample.pdf&page=36" target="_blank">[3]</a>
+```
+- This indicates a link to the third page of Chapter 1 in the PDF.
+
 ##
 ###
 
