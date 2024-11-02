@@ -402,6 +402,29 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 Common Commands:
 - Run a cell: ```Shift + Enter```
 - Insert a new cell: `B` (below) or `A` (above)
+
+- Using Volumes for Data Persistence
+To retain data between Docker sessions, use Docker volumes. For example:
+
+```bash
+docker run -v /path/to/local/folder:/home/jovyan/work my-jupyter-image
+``` 
+
+- This command mounts a local directory, making it accessible within the Jupyter container.
+
+```bash
+
+---
+
+### Configuration Section Addition: Environment Variables
+Add this to the **Configuration** section:
+
+```markdown
+### Common Environment Variables
+- `JUPYTER_TOKEN`: Token required to access Jupyter.
+- `NB_UID` and `NB_GID`: Configure user permissions within the container.
+
+```
 ##
 ###
 
