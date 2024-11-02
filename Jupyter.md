@@ -466,6 +466,34 @@ Corpus source: /path/to/data/swebok
 
 - The Jupyter Notebook will load, allowing you to create or edit notebooks under the specified base URL.
 
+- After successfully installing and configuring the Jupyter Notebook environment and Streamlit, you can utilize the chatbot functionalities as follows:
+
+- Initialize the Chatbot: Start by importing the necessary libraries and initializing the chatbot. Below is a sample code snippet to get you started:
+
+```bash 
+from chatbot import Chatbot  # Assuming chatbot is defined in a file named chatbot.py
+
+# Initialize the chatbot with a specific model
+my_chatbot = Chatbot(model="gpt-4", training_data="path/to/training_data.csv")
+
+```
+- Handle User Inputs: Create a function that captures user inputs and interacts with the chatbot. Here’s an example:
+```bash
+def get_response(user_input):
+    response = my_chatbot.generate_response(user_input)
+    return response
+
+# Example of capturing user input
+user_input = input("Ask a question about software engineering: ")
+print(get_response(user_input))
+```
+- Generate Outputs: Use the chatbot to provide responses based on user inquiries. The following code snippet demonstrates how to display the output:
+
+```bash
+# Display the chatbot's response
+output = get_response(user_input)
+print(f"Chatbot: {output}")
+```
 
 ##
 ###
