@@ -90,7 +90,7 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
 ![BSCE 1](https://github.com/user-attachments/assets/c60d3f55-f3ca-4e2e-bdab-b1cba66840de)
 
-Fig :1 selection of temporary project.
+Fig :1 When you launch Burp Suite, select the 'Temporary Project' option in the initial setup window
 
 **2. Start burp suite**
 
@@ -201,7 +201,7 @@ Fig :6 Changing ports of http and https
 
 **7. SSL Certificate Installation:**
 
-* Since most web applications use HTTPS (SSL/TLS encryption), Burp Suite needs to handle encrypted traffic. Burp intercepts this encrypted traffic by acting as a man-in-the-middle (MITM) proxy. To achieve this, Burp uses its own CA (Certificate Authority) certificate to re-encrypt traffic between your browser and the target website.
+* Since Burp Suite intercepts HTTPS traffic, it uses a Certificate Authority (CA) certificate. Installing Burp’s CA certificate into your browser establishes trust between Burp and the browser for encrypted traffic.
 
 **Installing Burp’s CA certificate:**
 
