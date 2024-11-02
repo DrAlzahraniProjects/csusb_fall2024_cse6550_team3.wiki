@@ -54,7 +54,32 @@ docker build -t faiss_app .
 
 **Image 2: Installing FAISS via Docker**  
 The image above shows the FAISS installation process within a Docker environment. Docker is a tool that allows developers to package applications and their dependencies into lightweight containers. By including FAISS in a Dockerfile or requirements file, it ensures that the FAISS library, along with all of its dependencies, will be installed in the Docker container. This allows for a consistent setup across different machines, which is especially useful in collaborative projects or when deploying the application to cloud platforms like AWS, Google Cloud, or Azure.
+## Docker Installation
+To ensure consistent installations across various environments, include FAISS in your requirements.txt file. This enables Docker to automatically install FAISS along with other dependencies.
 
+* Add FAISS to requirements.txt:
+```bash
+faiss-cpu==1.7.1
+# or
+faiss-gpu==1.7.1
+
+```
+* Build Docker Image:
+```bash
+docker build -t faiss_app .
+
+```
+## Local Installation
+For users installing locally without Docker, use the following command based on your setup:
+```
+* Build Docker Image:
+```bash
+pip install faiss-cpu
+# or
+pip install faiss-gpu
+
+
+```
 ---
 
 ## Configuration
@@ -65,22 +90,22 @@ Once FAISS is installed, it is essential to configure your environment for optim
 
 ### Step 1: Directory Setup for FAISS Indexes
 
-A well-organized directory structure ensures that you can store and retrieve FAISS indexes efficiently. Here’s how to set up a directory for storing FAISS indexes:
+To manage FAISS indexes effectively, create a dedicated directory for storing them. This approach prevents re-indexing for each restart, saving both time and computational resources.
+
+* Create Directory Structure:
 
 ```python
 import os
 
-# Define the directory path where the index will be saved
 directory_path = "faiss_indexes"
-
-# Create the directory if it does not exist
 if not os.path.exists(directory_path):
     os.makedirs(directory_path)
 
-# Define the full path for the index file
 index_path = os.path.join(directory_path, "my_faiss_index.index")
 print("Directory setup complete.")
+
 ```
+This setup ensures easy retrieval, update, and management of FAISS indexes, particularly beneficial when multiple indexes are required across various datasets.
 
 ![4](https://github.com/user-attachments/assets/a0269b94-0cf3-45db-a71c-1e521506f6cf)
 
@@ -93,35 +118,26 @@ In the image above, we can see the process of creating a dedicated directory for
 
 ### Actual Project Implementation
 
-In backend file, document_loading.py the detailed usage of Faiss is described below.  
+Here’s a function that efficiently manages FAISS indexes by loading an existing index or creating a new one if it doesn’t exist:  
 ```
 def load_or_create_faiss_vector_store(
     documents,
     persist_directory,
     collection_name="collection"
 ):
-    """
-    Load an existing FAISS vector store or create a new one if it doesn't exist.
-    Args:
-        documents: List of documents to be indexed.
-        persist_directory (str): Directory to save/load the FAISS index.
-        collection_name (str): Name of the collection.
-
-    Returns:
-        FAISS vector store object.
-    """
     index_path = os.path.join(persist_directory, f'{collection_name}')
     if os.path.exists(index_path):
-        # Load existing FAISS index
         print(f"Loading existing FAISS vector store from {index_path}...\n")
         faiss_store = FAISS.load_local(index_path, embeddings=EMBEDDING_FUNCTION, allow_dangerous_deserialization=True)
     else:
-        # Create new FAISS index
         print(f"Creating new FAISS vector store in {index_path}...\n")
         faiss_store = FAISS.from_documents(documents, embedding=EMBEDDING_FUNCTION)
         faiss_store.save_local(index_path)
     return faiss_store
+
 ```
+* **Explanation:** This function saves time and resources by reusing existing indexes. It accepts document lists, a directory path, and a collection name for seamless FAISS index management.
+
 
 ![n1](https://github.com/user-attachments/assets/40e4a2e0-a327-4552-b5a7-c1dd45cdea69)
 ![111](https://github.com/user-attachments/assets/f03650ef-eb8d-4354-9947-98098cb74bce)
@@ -307,7 +323,7 @@ Even though FAISS is highly optimized, you may encounter issues during installat
 ### Common Issues and Solutions
 
 - **Directory Not Found**  
-  If you try to save an index and the directory doesn’t exist, FAISS will throw an error. Make sure to create the directory using the `os.makedirs()` function before attempting to save the index.
+If you encounter a Directory Not Found error when saving an index, ensure the directory exists:
 
     ```python
     if not os.path.exists(directory_path):
@@ -320,10 +336,14 @@ Even though FAISS is highly optimized, you may encounter issues during installat
 In this image, we see a solution to the common error where the directory for saving the FAISS index does not exist. By using the `os.makedirs()` function, we ensure that the directory is created if it doesn’t already exist, preventing errors during the index saving process. This simple check can save significant time when working with large-scale applications where multiple directories and indexes are being handled simultaneously.
 
 - **Dimension Mismatch**  
-  If you try to add vectors to the index that have a different dimensionality than the index itself, FAISS will raise an error. Make sure that the vectors you are adding have the same dimensionality as the index.
+  All vectors added to the FAISS index must match its dimensionality. For instance, if the index was created with dimension=128, only vectors with 128 dimensions can be added.
 
-    For example, if the index was created with `dimension = 128`, all vectors added to the index must also have 128 dimensions.
+**Import Errors**
+If you experience import errors, ensure FAISS and dependencies like NumPy are installed:
+    ```bash
+    pip install faiss-cpu numpy
 
+    ```
 - **Import Errors**  
   If you run into import errors while using FAISS, ensure that all required dependencies are installed. For example, you may need to install FAISS and NumPy:
 
@@ -340,8 +360,9 @@ The image above depicts the solution to import errors that may occur when FAISS 
 
 ### Debugging Tips
 
-If you encounter issues while working with FAISS, print key variables to the console to help identify where the problem lies. For example, print the directory paths, index configurations, and the number of vectors in the index:
+Use print statements to output key variables, such as directory paths and search results, to help locate issues:
 
+Additional Tip: Implementing try-except blocks around critical FAISS operations can provide further debugging information without interrupting your workflow.
 - **Check the Total Number of Vectors**  
   You can check how many vectors are stored in the index by printing the `ntotal` property:
 
