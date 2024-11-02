@@ -426,42 +426,46 @@ Add this to the **Configuration** section:
 
 ```
 - Jupyter usage example
-- ```default_textbook``` Function
-The default_textbook function generates a formatted citation link for a specified page in a PDF textbook, adjusting for zero-indexing and the starting page of Chapter 1.
+
+1. Running the `Streamlit` and Jupyter Notebook Application
+- Set the Corpus Source: Modify the `corpus_source` variable in your Python script to select the appropriate data source.
 
 ```bash
-def default_textbook(page, pdf_path):
-    # The documents are zero indexed. So page 1 of the pdf is page 0 in docs
-    # Chapter 1 starts at doc 33 (page 34 of the PDF)
-    adjusted_page = page - 33  # Adjust the page number for zero-indexing and Chapter 1
-    if adjusted_page >= 0:  # For pages starting from Chapter 1
-        link = f'<a href="/team3/?view=pdf&file={pdf_path}&page={page + 1}" target="_blank">[{adjusted_page + 1}]</a>'
-    else:  # For pages before Chapter 1
-        adjusted_page = "Cover" if page == 0 else toRoman(page)  # Convert to Roman numerals for pages before Chapter 1
-        link = f'<a href="/team3/?view=pdf&file={pdf_path}&page={page + 1}" target="_blank">[{adjusted_page}]</a>'
-    
-    # Output message indicating action taken
-    print("Citation link created.")
-    return link
-
-# Function call example
-citation_link = default_textbook(35, "sample.pdf")  # Print statement indicating the link has been created
-print(citation_link)  # Print the formatted citation link
+corpus_source = "swebok"  # Use the Software Engineering Body of Knowledge
+# corpus_source = "default"  # Uncomment to use "Software Engineering: A PRACTITIONER’S APPROACH"
 ```
-Explanation of above code:
-Parameters:
-- `page`: The page number in the textbook (1-indexed).
-- `pdf_path`: The path to the PDF file.
-
-Output: The function returns a formatted HTML link to the specified page in the PDF. For pages before Chapter 1, the page number is represented as "Cover" or in Roman numerals.
-
-- Example Output
-When calling `default_textbook(35, "sample.pdf")`, the output will be:
+2. Run the Application: Execute the Python script from your command line to start both the Streamlit frontend and the Jupyter Notebook server.
 
 ```bash
-<a href="/team3/?view=pdf&file=sample.pdf&page=36" target="_blank">[3]</a>
+python your_script_name.py
 ```
-- This indicates a link to the third page of Chapter 1 in the PDF.
+Note: Replace `your_script_name.py` with the actual name of your Python script.
+
+3. Accessing the Applications:
+
+Streamlit Application: Open your web browser and navigate to:
+
+```bash
+http://localhost:5003/team3
+```
+
+4. Jupyter Notebook: Open another tab in your browser and navigate to:
+
+```bash
+http://localhost:6003/team3/jupyter
+```
+
+5. Expected Output:
+
+Upon successful execution, the console will display the following message, indicating the data source path being used:
+
+``` bash
+Corpus source: /path/to/data/swebok
+```
+- In the Streamlit interface, you will see the user interface where you can interact with features based on the Software Engineering Body of Knowledge.
+
+- The Jupyter Notebook will load, allowing you to create or edit notebooks under the specified base URL.
+
 
 ##
 ###
