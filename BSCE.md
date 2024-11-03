@@ -110,8 +110,7 @@ After completion of installation, you need to configure Burp Suite to use its fe
 * When you start Burp Suite, you are presented with several options for managing project files. These project files help you save and organize your work, 
   such as intercepted requests, scan results, and configuration settings. 
 
-* However, in Burp Suite Community Edition, only the Temporary project option is available, while the other options—such as starting a new project on 
-  disk or resuming from an existing project—are reserved for the Professional Edition.
+* Select 'Temporary Project' since this is the only option in the Community Edition
 
 ![BSCE 1](https://github.com/user-attachments/assets/c60d3f55-f3ca-4e2e-bdab-b1cba66840de)
 
