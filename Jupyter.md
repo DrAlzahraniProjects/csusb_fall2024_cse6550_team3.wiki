@@ -425,7 +425,7 @@ Add this to the **Configuration** section:
 - `NB_UID` and `NB_GID`: Configure user permissions within the container.
 
 ```
-- Jupyter usage example
+### Jupyter usage example
 
 1. Running the `Streamlit` and Jupyter Notebook Application
 - Set the Corpus Source: Modify the `corpus_source` variable in your Python script to select the appropriate data source.
