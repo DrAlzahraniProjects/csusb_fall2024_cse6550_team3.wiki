@@ -36,7 +36,6 @@ _Figure 1:_ If Python is already installed, ensure that it’s version 3.7 or hi
 
 Having the correct Python version is crucial for Streamlit, as certain features and libraries require a minimum version of Python 3.7.
 
-
 ## Step 2. Install Streamlit
 Streamlit is the core framework that will power your interactive web applications. With it, you can build engaging data-driven web applications in Python.
 
