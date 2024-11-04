@@ -283,6 +283,29 @@ Examples of Interaction:
 2. The chatbot processes the query using the underlying LLM model.
 3. The application returns a response and may suggest follow-up actions.
 
+**User Input:** "What are the key concepts in Agile software development?"
+
+**Chatbot Response:** "The key concepts in Agile software development include:
+Values and principles: These include always delivering value to the customer, commitment to technical excellence, and the importance of communication.
+Practices: These are the specific methods and techniques used in Agile development, such as peer programming, sprint planning, and retrospective.
+Lightweight methods: Agile methods are considered lightweight because of their short, iterative development cycles, self-organizing teams, simpler designs, code refactoring, test-driven development, frequent customer involvement, and emphasis on creating a demonstrable working product with each development cycle.
+Agile methods: There are several popular Agile methods, including Extreme Programming (XP), Scrum, Feature-Driven Development (FDD), and Lean software development.
+DevOps: DevOps is a set of principles and practices that enable better communication and collaboration between relevant stakeholders for the purpose of specifying, developing, and operating software and systems products and services, and continuous improvements in all aspects of the life cycle.
+Continuous delivery: Agile development emphasizes the need for frequent releases to address changing user needs and technological life cycles
+"
+
+**User Input:** "Can you explain the difference between functional and non-functional requirements?"
+
+**Chatbot Response:** "Functional requirements and non-functional requirements are two categories of software requirements that serve different purposes.
+Functional requirements specify the observable behaviors that the software is expected to provide. They define what the software should do and how it should perform its intended functions. Examples of functional requirements include policies to be enforced, such as "an account shall always have at least one customer as its owner," and processes to be carried out, such as the meanings of depositing and withdrawing money from an account.
+
+On the other hand, non-functional requirements constrain the technologies to be used in the implementation of the software. They specify qualities that the software must possess, such as performance, reliability, usability, and security. Examples of non-functional requirements include response time, throughput, accuracy, and scalability.
+
+In summary, functional requirements focus on what the software should do, while non-functional requirements focus on how well the software should do it."
+
+These examples help illustrate how users can interact with the chatbot and what kind of information they can expect in return.
+
+
 # 5. Troubleshooting
 
 Despite careful configuration, errors may occur during the development or deployment of your Streamlit application. Here are some common issues and their solutions.
@@ -291,9 +314,11 @@ Despite careful configuration, errors may occur during the development or deploy
 ## 1. Access Issues
 If you cannot access the application in your browser, verify the following:
 
-* Ports: Ensure that the port specified in the Dockerfile matches the port in your URL. For example, if your Dockerfile exposes port 5003, make sure the URL is http://0.0.0.0:5003.
+   - **Ports**: Ensure that the port specified in the Dockerfile matches the port in your URL. For example, if your Dockerfile exposes port 5003, make sure the URL is `http://0.0.0.0:5003`.
 
-Ex. Match the port exposed with the port of URL
+   *Example*: If the Dockerfile exposes port 5003, your URL should be:
+  
+   http://0.0.0.0:5003
 
 <img width="691" alt="Screenshot 2024-10-11 at 5 16 44 PM" src="https://github.com/user-attachments/assets/a908aa5d-e232-4aa1-98bd-5034a82df321">
 
@@ -314,6 +339,8 @@ Check both the terminal and browser for error messages. Typically, Streamlit wil
 
 _Figure 14:_ An example of an Streamlit error
 
+Common Log Entry Example: If you see an error like ModuleNotFoundError: No module named 'streamlit', it indicates that the streamlit library was not installed correctly. You can resolve this by checking your requirements.txt file and ensuring all packages are installed.
+
 ## 3. Dependency Issues
 Make sure that all dependencies are installed correctly by verifying the requirements.txt file. If a required package is missing or has an incompatible version, you can update it by running:
 
@@ -330,6 +357,10 @@ docker logs <container-id>
 ```
 
 This will give you detailed information about the application’s runtime behavior.
+
+Common Log Entry Example: If you see an error like ModuleNotFoundError: No module named 'streamlit', it indicates that the streamlit library was not installed correctly. You can resolve this by checking your requirements.txt file and ensuring all packages are installed.
+
+Tip: Look for error messages or stack traces in the logs to identify the root cause of any issues.
 
 # Conclusion
 By following this guide, you now have a fully containerized Streamlit application running within Docker, ready to be deployed as an interactive chatbot. You've learned how to install the necessary dependencies, configure Docker, build and run the application, and even troubleshoot common issues.
