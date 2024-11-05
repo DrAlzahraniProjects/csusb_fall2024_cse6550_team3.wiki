@@ -125,6 +125,8 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 ### Spider the Website:
 To find every page and link on a website, ZAP's Spider tool crawls it. When mapping a huge application or making sure you've covered every region for testing, this is really helpful.
 
+### Usage
+
 In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. <img width="1355" alt="Screenshot 2024-10-04 at 11 31 07 AM" src="https://github.com/user-attachments/assets/337680e5-eb7b-4cc1-af69-7db4ca55939f">
 
 **Fig 9:** Entering the URL manually to check the vulnerabilities in ZAP tool
