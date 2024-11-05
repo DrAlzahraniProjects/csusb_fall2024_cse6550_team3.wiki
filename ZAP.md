@@ -1,4 +1,4 @@
-# This wiki provides a guide to setting up and Testing Vulnerabilities using ZAP.
+This wiki provides a guide to setting up and Testing Vulnerabilities using ZAP.
 [Zap Report](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/blob/main/docs/ZAP_Scanning_Report.pdf)
 # What is ZAP?
 - Zed Attack Proxy (ZAP) is a powerful, open-source tool used by developers and security analysts to identify vulnerabilities in web applications. With user-friendly interfaces and automation capabilities, ZAP helps improve application security throughout development. This guide provides a step-by-step process to install, configure, and implement ZAP effectively.
