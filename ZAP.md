@@ -1,6 +1,6 @@
 [Zap Report](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/blob/main/docs/ZAP_Scanning_Report.pdf)
 # What is ZAP?
-- A free and open-source web application security scanner is called ZAP (Zed Attack Proxy). By simulating different attacks, it aids in the detection of vulnerabilities in online applications.
+- Zed Attack Proxy (ZAP) is a powerful, open-source tool used by developers and security analysts to identify vulnerabilities in web applications. With user-friendly interfaces and automation capabilities, ZAP helps improve application security throughout development. This guide provides a step-by-step process to install, configure, and implement ZAP effectively.
 - ZAP serves as a "man-in-the-middle" proxy, monitoring and examining all online traffic that passes between a web server and a web client (such as a browser). ZAP may identify and reveal a variety of security flaws, including those included in the OWASP Top 10 vulnerabilities, by examining this traffic.
 - ZAP’s primary goal is to help security testers find vulnerabilities in web applications during both development and production.
 
@@ -20,11 +20,12 @@
 1. [Installation](#Installation)
 2. [Configuration](#Configuration)
 3. [Implementation](#Implementation)
-4. [Troubleshooting](#Troubleshooting)
-5. [Resources](#Resources)
+4. [Usage](#Usage)
+5. [Troubleshooting](#Troubleshooting)
 
 # Installation 
-## On MacOS
+## macOS: 
+- Terminal command example for Homebrew, e.g., brew install zaproxy
 - Visit the official [ZAP Download Page](https://www.zaproxy.org/download/)
 - Scroll down to the macOS section and download the .dmg file
 > - There will be 2 options on macOS individual can download as their system 
@@ -38,6 +39,9 @@
 
 # Configuration
 **Proxy Interception:** Fundamentally, ZAP serves as an intercepting proxy. In other words, ZAP intercepts and examines all HTTP/S communication while positioned in between the browser and the web application. If you set up ZAP as your browser's proxy, ZAP will track, examine, and even alter requests and answers in real time.
+**Proxy Setup:** “Configure ZAP to act as a proxy between your browser and the web application. In ZAP’s settings, assign 127.0.0.1 as the address and 8080 as the port. This intercepts web traffic for analysis.”
+SSL Configuration: Briefly cover SSL setup to enable secure traffic interception, especially useful for testing HTTPS sites.
+
 ## Step 1: Set up ZAP Proxy
 
 - Open ZAP on your machine <img width="1440" alt="Screenshot 2024-10-02 at 3 58 43 PM" src="https://github.com/user-attachments/assets/66738d56-0f52-4444-9d46-a62eee9a3817">
@@ -109,6 +113,9 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 **Fig 8:** Traffic of the website inside the ZAP tool
 
 # Implementation
+- Active vs. Passive Scanning: Briefly explain when and why to use each type of scan, e.g., passive for initial analysis and active for deeper testing.
+- Automated Scanning Workflow: "1) Run a passive scan. 2) Review findings. 3) Set rules and triggers. 4) Initiate an active scan. 5) Generate and analyze reports.”
+- Example Workflow: Provide a sample scan command and expected output snippet: zap-cli --active-scan <target_url> and explain each output.
 ## Automated Scanning
 - ZAP provides a variety of automated scanning capabilities, including as spidering, active scanning, and passive scanning. These enable users to swiftly conduct security evaluations.
 #### Passive Scan:
@@ -124,7 +131,12 @@ When you configure ZAP to listen on ```127.0.0.1:8080```, it means:
 ### Spider the Website:
 To find every page and link on a website, ZAP's Spider tool crawls it. When mapping a huge application or making sure you've covered every region for testing, this is really helpful.
 
-### Usage
+# Usage
+- This section walks you through sample tests with ZAP, from simple proxy setups to complete security assessments.”
+
+- **Login Session Handling:** "To test a login-protected page, use ZAP's session handling features to ensure all pages, even those requiring login, are covered. Go to Options > Session Management and enter session cookies manually or through browser plugins.”
+- **SQL Injection Detection:** "Enable ZAP's SQL injection test rules, then run an active scan to see if the application is vulnerable. Look for entries under ‘Injection Flaws’ in the report."
+Example Code: Provide code snippets or JSON configurations for automated workflows with zap-cli.
 
 #### [Zap Report](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/blob/main/docs/ZAP_Scanning_Report.pdf )
 In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. <img width="1355" alt="Screenshot 2024-10-04 at 11 31 07 AM" src="https://github.com/user-attachments/assets/337680e5-eb7b-4cc1-af69-7db4ca55939f">
@@ -271,11 +283,3 @@ Authentication is necessary for many online applications. It is possible to set 
 > > - Advanced SQL Injection Scanner: Provides more in-depth testing for SQL injection vulnerabilities.
 > > - Port Scanner: A built-in port scanner to find open ports on a target.
 > > - HUD (Heads Up Display): A new UI that provides contextual security information as you browse.
-
-
-
-
-
-
-
-
