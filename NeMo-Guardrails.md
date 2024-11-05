@@ -1,3 +1,5 @@
+This wiki provides guide to setting up and running nemo guardrails inside the docker contatiner
+
 For your textbook chatbot project, you can explore how to use NeMo Guardrails to enhance the chatbot's capabilities. Here's a summary of how to integrate it into your GitHub project
 
 # Table of Contents
