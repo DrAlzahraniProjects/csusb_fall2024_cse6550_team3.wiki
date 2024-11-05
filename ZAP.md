@@ -1,4 +1,4 @@
- Zap Report ( https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/blob/main/docs/ZAP_Scanning_Report.pdf )
+[Zap Report](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/blob/main/docs/ZAP_Scanning_Report.pdf)
 # What is ZAP?
 - A free and open-source web application security scanner is called ZAP (Zed Attack Proxy). By simulating different attacks, it aids in the detection of vulnerabilities in online applications.
 - ZAP serves as a "man-in-the-middle" proxy, monitoring and examining all online traffic that passes between a web server and a web client (such as a browser). ZAP may identify and reveal a variety of security flaws, including those included in the OWASP Top 10 vulnerabilities, by examining this traffic.
@@ -126,6 +126,7 @@ To find every page and link on a website, ZAP's Spider tool crawls it. When mapp
 
 ### Usage
 
+#### [Zap Report](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/blob/main/docs/ZAP_Scanning_Report.pdf )
 In ZAP, enter the URL of the website you want to scan in the URL to Attack field in the top bar. <img width="1355" alt="Screenshot 2024-10-04 at 11 31 07 AM" src="https://github.com/user-attachments/assets/337680e5-eb7b-4cc1-af69-7db4ca55939f">
 
 **Fig 9:** Entering the URL manually to check the vulnerabilities in ZAP tool
