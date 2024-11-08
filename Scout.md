@@ -236,11 +236,13 @@ COPY requirements.txt: Copies the requirements.txt file, typically containing Py
 RUN apt-get update && apt-get install -y wget: Updates package lists and installs wget.
 CACHED: This indicates that the step was cached, so it didn't need to be re-run, which speeds up the build.
 
-Img 6,7. Recommendations for base image, low and high critical vulnerabilities
+Img 6. Recommendations for base image
 
 ![image](https://github.com/user-attachments/assets/0ae5e3ae-1d90-4b8a-ab54-d7af302e981e)
 
 "Recommended fixes" for your current image. This indicates Docker Scout has detected potential vulnerabilities or optimizations and suggests alternative base images.
+
+Image 7. Low and high critical vulnerabilities
 
 ![image](https://github.com/user-attachments/assets/39135c2e-c1af-4bfe-801f-babd98fd4bdc)
 
