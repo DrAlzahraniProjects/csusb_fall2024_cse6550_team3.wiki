@@ -327,14 +327,13 @@ Fig :7 Downloading CA certificate form browser
 
 * Open your web browser and navigate to the target website.
 
-![BSCE 12](https://github.com/user-attachments/assets/a9993fc3-16b3-4912-b3fe-28a38dfc781d)
+![BSCE 11](https://github.com/user-attachments/assets/5f8ca9e1-327a-4339-b5bf-1e2e1050f161)
 
-  Fig :12 Open the browser
-
+  Fig:12 Open browser
 
 * After that type any webapp on browser.
 
-![BSCE 13](https://github.com/user-attachments/assets/03b2c8d3-d46c-4b31-b5ef-61f7f5e74653)
+![BS 1](https://github.com/user-attachments/assets/e15af65d-d9ad-4878-8b31-3e9d4b225187)
 
   Fig :13 entering of website
 
@@ -343,37 +342,70 @@ Fig :7 Downloading CA certificate form browser
 
 * Burp Suite will intercept all HTTP(s) requests and display them in the Proxy tab. You can see the request method, URL, headers, and body.
 
-![image](https://github.com/user-attachments/assets/e73cee77-8628-4d5a-b1bd-d754d5b8debf)
+![BS 2](https://github.com/user-attachments/assets/41d2742a-bba0-4880-95d7-df6725cb3f85)
 
   Fig :14 intercepted request
 
+4. Forward Requests:
 
-4. Modify Requests:
+* Click Forward to allow the requests to pass through while monitoring the traffic and select http history option
 
-* Right-click on a request and select Send to Repeater to modify it in a separate tab.
-* You can edit the request method, URL, headers, and body to test different scenarios.
-* Click Send to send the modified request.
-
-5. Continue or Stop Intercepting:
-
-* To continue intercepting all requests, click the Intercept is On button in the Burp Suite interface.
-* To temporarily stop intercepting, click the Intercept is Off button.
+![BS 3](https://github.com/user-attachments/assets/917861e6-cdce-4c4c-8fc2-d2c6258fd2d9)
+  
+ Fig :15 Forwarding the intercepted request
 
 ## Usage
 
-* Once the proxy is implemented and configured, Burp Suite can be used for capturing and analyzing web traffic.
+### Using Repeater for Testing WebSocket Vulnerabilities
 
-**Intercepting Traffic:**
+ Step 1: Select a WebSocket request to test for vulnerabilities by sending it to the Repeater tab.
 
-1. Go to the Proxy tab -> Intercept sub-tab.
+![BS,4](https://github.com/user-attachments/assets/9ac992e8-9390-4ab3-a135-6cd2fce31720)
 
-  * By default, intercepting is set to ON, which means Burp will intercept all traffic passing through the proxy.
+ Fig :16 selecting webstock request
 
-2.Open your configured browser and navigate to any website.
+ * The request is attempting to upgrade the connection to a WebSocket.
+ * We focus on testing how the server responds to unexpected modifications in Host, Connection, Sec-WebSocket-Key, Sec-WebSocket-Version and Origin.
 
-  * Burp Suite will capture the HTTP/HTTPS requests. You can review and modify requests before forwarding them to the web application.
+ Step 2: In Repeater, modify headers.
 
-  * Toggle interception ON/OFF to capture requests as desired.
+ * Origin Header: Changing this header helps test if the server restricts connections based on the origin, enhancing security against CSWSH.
+
+ * Host:changing the host from 5003 to 5002.
+
+ * Referer: The http link changes from 5003 to 5002
+
+![BS 5](https://github.com/user-attachments/assets/b3ab5388-55bf-4439-bac2-f6604609ba46)
+
+ Fig :17 Selected request
+
+
+Step 3: Click "Send" to observe server response and verify if connections from unauthorized origins are blocked.
+
+![BS 6](https://github.com/user-attachments/assets/172bb534-4919-4ef4-a0bc-cd1f011ce8d0)
+
+ Fig :18 Modified request
+
+
+Step 4: Response from the server will be displayed at the right side
+
+![BS 7](https://github.com/user-attachments/assets/9071821c-26e0-41cf-b779-c8b733993ebb)
+
+ Fig :19 Response from server
+
+
+ * The response we received is http requests is not correct, It prevents WebSocket connections from unauthorized origins
+
+ * The server is blocking WebSocket requests from any origins that aren't the anticipated one.
+
+ * This is a form of protection against Cross-Site WebSocket Hijacking (CSWSH), ensuring that only WebSocket requests from allowed origins can establish 
+   a connection
+
+Step 5: Original request response
+
+![BS 8](https://github.com/user-attachments/assets/ab1486e2-01ee-4912-8579-09a3bcabd720)
+
+ Fig :20 response for original request
 
 ## Troubleshooting
 
