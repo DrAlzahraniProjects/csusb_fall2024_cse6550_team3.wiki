@@ -63,7 +63,7 @@ Burp Suite Community Edition is a powerful, free tool for web application securi
 
 ## Installation
 
-Follow the steps to install Burp Suite Community Edition in your PC.
+   Follow the steps to install Burp Suite Community Edition in your PC.
 
 ### For macOS:
 
@@ -101,7 +101,7 @@ java -jar burpsuite_community.jar
 
 ## Configuration
 
-After completion of installation, you need to configure Burp Suite to use its features.
+  After completion of installation, you need to configure Burp Suite to use its features.
 
 ### Proxy Configuration:
 
@@ -158,7 +158,6 @@ After completion of installation, you need to configure Burp Suite to use its fe
   Fig :3 Burp suite dash board
 
 
-
 **4. Proxy settings**
 
 1. Selecting a Project Type: Outline that only the “Temporary Project” option is available in the Community Edition.
@@ -167,7 +166,7 @@ After completion of installation, you need to configure Burp Suite to use its fe
 
 3. Starting the Proxy: Step-by-step guide on using the Proxy tab and listener configurations.
 
-* Go to the Proxy tab and select proxy settings.
+  * Go to the Proxy tab and select proxy settings.
 
 
 ![BSCE 4](https://github.com/user-attachments/assets/b3925c4c-8174-48ea-b4a2-b19c3f70c44f)
