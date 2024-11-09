@@ -99,6 +99,8 @@ chmod +x burpsuite_community.jar
 java -jar burpsuite_community.jar
 ```
 
+**NOTE:** Once installed, ensure your browser is configured to work with Burp Suite by setting the proxy to 127.0.0.1:8080, then navigate to http://localhost:5003/team3 for local web application testing.
+
 ## Configuration
 
   After completion of installation, you need to configure Burp Suite to use its features.
@@ -185,6 +187,9 @@ java -jar burpsuite_community.jar
 
   This section lists all of the network interfaces on which Burp Suite’s proxy server is listening for incoming traffic. By default, Burp Suite sets up a 
   proxy listener on:
+
+* To start intercepting requests for http://localhost:5003/team3, ensure Burp Suite is set up as a proxy for 127.0.0.1:8080. Once configured, visit 
+  http://localhost:5003/team3 in your browser.
 
 * 127.0.0.1:8080 (the loopback address on port 8080).
     * 127.0.0.1 refers to the local machine (i.e., Burp Suite is only accepting connections from your own machine).
@@ -305,6 +310,9 @@ Fig :7 Downloading CA certificate form browser
 
 ### Intercepting Requests:
 
+* As you proceed with the configuration, focus specifically on the requests from http://localhost:5003/team3 that Burp Suite will intercept. This ensures 
+  you're testing a real local web application environment
+
 * Intercepting Requests in Burp Suite
 
   Intercepting requests in Burp Suite allows you to examine, modify, and replay HTTP(s) traffic between your computer and the target web application. 
@@ -330,7 +338,9 @@ Fig :7 Downloading CA certificate form browser
 
   Fig:12 Open browser
 
-* After that type any webapp on browser.
+* In this we’ll focus on testing vulnerabilities on http://localhost:5003/team3, a local test environment. This will help you familiarize 
+   yourself with Burp Suite's Community Edition features while targeting a local application.
+
 
 ![BS 1](https://github.com/user-attachments/assets/e15af65d-d9ad-4878-8b31-3e9d4b225187)
 
@@ -356,6 +366,15 @@ Fig :7 Downloading CA certificate form browser
 ## Usage
 
 ### Using Repeater for Testing WebSocket Vulnerabilities
+
+* For WebSocket testing, use the specific URL http://localhost:5003/team3. Modify headers like Origin, Host, and Referer to see how the application 
+  responds to unauthorized WebSocket connections.
+
+* By sending requests to http://localhost:5003/team3, Burp Suite will capture the traffic and allow you to analyze WebSocket vulnerabilities specific to 
+  this local application.
+
+* When using Burp Suite's Repeater, focus on modifying HTTP requests targeting http://localhost:5003/team3. This includes testing for SQL injection, 
+  Cross-Site Scripting (XSS), and other vulnerabilities common in web applications.
 
  Step 1: Select a WebSocket request to test for vulnerabilities by sending it to the Repeater tab.
 
@@ -418,9 +437,13 @@ Step 5: Original request response
 
 **SSL/TLS Certificate Error**
 
- * If you encounter SSL/TLS certificate errors, ensure Burp Suite's certificate is installed in your browser.
+ * SSL/TLS Issues: "If you encounter SSL/TLS certificate issues when intercepting traffic for http://localhost:5003/team3, ensure that you’ve correctly 
+   installed Burp Suite’s CA certificate in your browser, as this can prevent SSL errors.
 
- * Go to Proxy > Options > Import / export CA Certificate, and follow the instructions for your browser.
+**Localhost Connectivity Issues** 
+
+ * If Burp Suite isn't intercepting traffic from http://localhost:5003/team3, verify that your browser is configured to use Burp Suite as a proxy 
+   (127.0.0.1:8080). Ensure that there are no firewall or network configurations blocking the connection."
 
 **High CPU Usage**
 
