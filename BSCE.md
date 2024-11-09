@@ -408,165 +408,24 @@ Step 5: Original request response
 
 ## Troubleshooting
 
-**Common Issues with Proxy Configuration**
+**Unable to Launch Burp Suite**
 
-1. Burp Suite not intercepting traffic? Double-check the proxy settings in your browser. For Firefox, go to Settings > General > Network Settings and 
-   ensure that the IP address is 127.0.0.1 and port is 8080.
-
-2. showing certificate warnings for HTTPS? Confirm that you’ve correctly installed Burp’s CA certificate.
-
-### 1. Installation Issues
-
-**a. Java-Related Problems**
-
- Since Burp Suite is a Java-based application, issues related to Java can arise, especially if the required version is not installed or configured 
- correctly.
-
-* Error: 
- “Unable to run Burp Suite: Java not found or incompatible version”
-
-* Cause: 
-  Burp Suite requires Java 11 or higher to run. If the wrong version of Java is installed or if Java is not on your system's path, Burp Suite 
-  won't start.
-
-* Solution:
-
- Check your Java version using this command in the terminal/command prompt:
-```bash
-java -version
-```
-  1. If you have the wrong version, download and install the latest version of Java from [Oracle](https://www.oracle.com/java/technologies/javase-jdk11- 
-     downloads.html) or use OpenJDK.
-  2. Make sure java is in your system’s PATH environment variable.
-  3. After installation, set the correct environment variable (if needed):
-     Windows: Go to System Properties -> Advanced -> Environment Variables, and add JAVA_HOME and set the path to your Java installation.
-     macOS/Linux: Update the .bashrc or .bash_profile file with:
+ * Verify Java is installed.
 
 ```bash
-export JAVA_HOME=/path/to/java
-export PATH=$JAVA_HOME/bin:$PATH
+ java -version
 ```
 
-**b. Permission Issues on Linux or macOS**
+**SSL/TLS Certificate Error**
 
-* Error: “Permission Denied”
+ * If you encounter SSL/TLS certificate errors, ensure Burp Suite's certificate is installed in your browser.
 
-* Cause: 
-  This usually occurs when the burpsuite.jar file or the executable lacks the appropriate execution permissions.
+ * Go to Proxy > Options > Import / export CA Certificate, and follow the instructions for your browser.
 
-* Solution:
+**High CPU Usage**
 
- Make the Burp Suite JAR file executable:
-```bash
-chmod +x burpsuite_community.jar
-```
-  Alternatively, run Burp Suite with sudo if necessary (though not recommended for security reasons).
-
-### 2. Proxy Configuration Issues
-
-  Burp Suite relies heavily on a properly configured proxy to intercept and manipulate HTTP traffic. Configuration issues often arise during this step.
-
-**a. Browser Proxy Configuration**
-
-* Issue: 
-  Burp Suite is not intercepting any traffic
-
-* Cause: 
-  The browser may not be configured to use Burp Suite as its proxy.
-
-* Solution:
-
-  Open your browser's network settings and configure the proxy to point to Burp's default listening address.
-
-  1. Default Burp proxy settings:
-  2. Address: 127.0.0.1
-  3. Port: 8080
-  4. For example, in Firefox:
-  5. Go to Settings -> General -> Network Settings.
-  6. Select Manual proxy configuration.
-  7. Enter 127.0.0.1 for HTTP Proxy and 8080 for Port.
-  8. Check the box that says Use this proxy server for all protocols.
-
-**b. Burp's Intercept not Working**
-
-* Issue: 
-  You’ve set up the proxy, but Burp Suite isn’t intercepting any requests
-
-* Cause: 
-  Interception might be turned off.
-
-* Solution:
-
-  Check that Intercept is turned on. Go to the "Proxy" tab in Burp Suite, then to "Intercept", and ensure that the "Intercept is on" button is selected.
-
-**c. SSL/TLS Certificate Issues**
-
-* Issue: 
-  Burp intercepts HTTPS requests but browsers show security warnings or block access
-
-* Cause: 
-  Burp Suite uses a self-signed SSL/TLS certificate to intercept HTTPS traffic, which browsers will not trust by default.
-
-* Solution:
-
-  1. Go to Proxy > Options > Import / export CA certificate.
-  2. Export Burp Suite’s CA certificate in DER format.
-  3. Import the certificate into your browser’s certificate store:
-
-* Firefox:
-
-  1. Go to Settings -> Privacy & Security -> Certificates -> View Certificates.
-  2. Click Import, then select Burp’s CA certificate, and mark it as trusted.
-
-* Chrome (Windows):
-
-  1. Search Manage certificates in the search bar.
-  2. Click on Import, select Burp’s certificate, and add it to the Trusted Root Certificate Authorities.
-
-* Restart the browser.
-
-**d. Burp Not Capturing Traffic from Mobile Devices**
-
-* Issue: 
-  You’ve configured a mobile device to use Burp Suite as a proxy, but no traffic is captured
-
-* Cause: 
-  The mobile device might not trust Burp’s certificate or the proxy configuration may be incorrect.
-
-* Solution:
-
-  1. Ensure that the mobile device’s proxy settings point to the IP address of the computer running Burp Suite (not 127.0.0.1), with port 8080.
-  2. Install Burp’s certificate on the mobile device:
-  3. Visit http://burp from the mobile browser (while Burp Suite is running and intercepting).
-  4. Download the CA certificate and install it.
-
-* Make sure the device is on the same network as the machine running Burp Suite.
-
-3. Performance Issues
-
-**a. Burp Suite Runs Slow or Freezes**
-
-   Cause: 
-   Burp Suite Community Edition has fewer performance optimizations compared to the Professional version. Additionally, the Community Edition can be slow 
-   when working with large amounts of traffic.
-
-   Solution:
-   Increase Memory Allocation: If Burp is running out of memory, you can allocate more memory by editing the startup command:
-
-```bash
-java -Xmx2g -jar burpsuite_community.jar
-```
-  This will allocate 2 GB of memory to Burp Suite (adjust 2g based on your system’s available RAM).
-
-* Clear Burp Suite's Project Files:
-
-  Go to Project Options > Misc > Project files location and either disable or move the project files to a location with more disk space.
-
-* Turn Off Unnecessary Extensions:
- 
-  Burp’s functionality can be extended with built-in or third-party extensions. These may slow down Burp if too many are enabled. Disable unused 
-  extensions in the Extensions tab.
-
+ * Reduce threads in Burp Suite settings
+     *Go to Settings > Project Options > Connections > Reduce threads.
 
 ## Resources
 
