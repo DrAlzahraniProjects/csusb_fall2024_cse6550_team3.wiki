@@ -450,13 +450,6 @@ Step 5: Original request response
  * Reduce threads in Burp Suite settings
      *Go to Settings > Project Options > Connections > Reduce threads.
 
-## Resources
-
-1. Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
-
-2. Burp Suite Community Forum: bash (https://community.portswigger.net/)
-
-3. Burp Suite Tutorials: bash (https://portswigger.net/web-security)
 
 
 
