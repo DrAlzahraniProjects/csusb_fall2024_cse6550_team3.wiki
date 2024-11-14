@@ -111,7 +111,8 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
 - Ports are automatically set up for previewing and testing applications.
 
 ## 1.3 Implementation
-**Codespaces is ideal for instant development setup, team collaboration, and compatibility across team members' environments.**<br>
+
+Codespaces is ideal for instant development setup, team collaboration, and compatibility across team members' environments.<br>
 For example<br>
 - Instant Setup: Developers can start coding without setting up local environments.
 - Uniform Setup: Ensures compatibility across team members, enhancing onboarding.
@@ -153,9 +154,9 @@ GitHub Pages allows you to host static websites directly from your GitHub reposi
 
 ---
 
-## 2.1 Steps to Host a Website on GitHub
+## 2.1 Installation
 
-Follow these steps carefully to set up GitHub Pages:
+Follow these steps carefully to set up GitHub Pages
 
 1. **Go to Settings**  
    - Navigate to the **Settings** tab of your GitHub repository and scroll down to **GitHub Pages**.
@@ -174,9 +175,18 @@ Follow these steps carefully to set up GitHub Pages:
 
 ---
 
-## 2.2 Uses for GitHub Pages
+## 2.2 Configuration
 
-GitHub Pages provides a versatile platform for hosting various project resources. Here are some recommended uses:
+- Customize settings such as themes, branch, and source files.
+
+## 2.3 Implementation
+
+GitHub Pages is useful for showcasing projects, documentation, or personal websites.  
+**Example**: Host a documentation site for your project using GitHub Pages.
+
+## 2.4 Usages
+
+GitHub Pages provides a versatile platform for hosting various project resources. Here are some recommended uses
 
 - **Project Overview**  
   - Describe the project, its purpose, and main features.
@@ -211,6 +221,12 @@ GitHub Pages provides a versatile platform for hosting various project resources
 ![](https://private-user-images.githubusercontent.com/180589089/377347917-91007d25-c578-45b1-b6f1-ba4f7944db46.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkxNDg2NzAsIm5iZiI6MTcyOTE0ODM3MCwicGF0aCI6Ii8xODA1ODkwODkvMzc3MzQ3OTE3LTkxMDA3ZDI1LWM1NzgtNDViMS1iNmYxLWJhNGY3OTQ0ZGI0Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxN1QwNjU5MzBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03ZTllODk0NzUwNzllMzdlOTk4Mjc1ZjlkZTBkMGVjNzZkODZmNmM1NThmMjg5NDIzNTU5OGQwOWE3YjgzNWE4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7mBsB33wn6wMEuwMuAxaCwR7_VGK0wnQLXbb1cVnSZ8)
 <p align="center">Image 7: Textbook chatbot homepage  </p>
 
+## 2.5 Troubleshooting
+
+- **Page Not Displaying?** Ensure the selected branch has a valid `index.html` file.
+- **URL Errors**: Confirm the repository name matches the one in the URL.
+
+---
 ```bash
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
