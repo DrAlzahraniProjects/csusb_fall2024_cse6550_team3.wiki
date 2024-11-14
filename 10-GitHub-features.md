@@ -111,15 +111,16 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
 - Ports are automatically set up for previewing and testing applications.
 
 ## 1.3 Implementation
-**Codespaces is ideal for instant development setup, team collaboration, and compatibility across team members' environments.For example**
+**Codespaces is ideal for instant development setup, team collaboration, and compatibility across team members' environments.**</br>
+For example</br>
 - Instant Setup: Developers can start coding without setting up local environments.
 - Uniform Setup: Ensures compatibility across team members, enhancing onboarding.
 
 ## 1.4 Usage
-**Running Applications**
+**Running Applications**</br>
 Once your application starts in Codespaces, it is accessible through specific ports that Codespaces automatically sets up for you, making testing and previewing your application simple and straightforward.
 
-**Accessing Codespaces**
+**Accessing Codespaces**</br>
 You can access Codespaces directly from the GitHub repository page or by using the **GitHub Codespaces extension** in the **Visual Studio Code (VS Code) desktop app**. This enables you to switch seamlessly between working in your browser or within the VS Code desktop environment.
 
 **Key Features and Benefits**
