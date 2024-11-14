@@ -495,55 +495,60 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 ---
 
-## 6.1 Actions Setup
+## 6.1 Installation
 
-1. **Navigate to the Repository Actions**
+1. Navigate to the Repository Actions
    - On GitHub, go to the main page of your repository.
    - Under the repository name, click **Actions**.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441876-4036b88f-91e7-4256-960e-1fcba46eafb2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc2LTQwMzZiODhmLTkxZTctNDI1Ni05NjBlLTFmY2JhNDZlYWZiMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMDMyMjMzMDkwNmEyY2E1MzVlNzkyOWJjOWY1ZDQ3ZTg5YzQxNGU4ZmIzMmJhMThiMWJlNjA5MDFiNTRhOTI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1jHXjLfiYifvcNHhcRYet-_8-z_OkwS9BDBZDFfxtms)
 <p align="center">Image 12: Navigation to actions</p>
 
-2. **Create a New Workflow**
+2. Create a New Workflow
    - If a workflow already exists, click **New Workflow**.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441878-fcd81492-4ccd-4dfe-9df3-7f58f8e0c5ba.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc4LWZjZDgxNDkyLTRjY2QtNGRmZS05ZGYzLTdmNThmOGUwYzViYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lOWYzODVjMjU0YzU0ZjkzNzZiMjk1ZDE5Yzc5ZjcwMWM1YjY0MjBlNjUyODVmNDk4YzQ2MzU4OTQ4M2MxMmZkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Xrre10hv1tFlaPeAU0HBYa5TQW-vM_Z8AE4gzGoudeM)
 <p align="center">Image 13: Workflow setup</p>
 
-3. **Choose a Workflow Template**
+3. Choose a Workflow Template
    - The "Choose a workflow" page displays recommended workflow templates.
    - Find the template you want to use, then click **Configure**. You can use the search bar or filter by category to locate specific workflow templates.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jMThiYWMwZGNmNDI0ZTcxNjQyOTU4OTRlNWNhNTQ2N2YzM2FmZWU4ZWI4ZTNkZjA5MDMyYzg3NjM4MDY4MGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.c9nxENJJr9tzjv0DysDVEyjhuo7uWn7LFcQYDRZS7m8)
 <p align="center">Image 14: Workflow selection</p>
 
-4. **Modify Workflow Settings (Optional)**
+4. Modify Workflow Settings (Optional)
    - Optionally, make additional changes, such as adjusting the `on` field to change when the workflow runs.
 
-5. **Start Commit**
+5. Start Commit
    - Click **Start commit**.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441880-890cf8b9-a743-4ef7-b174-c30d36dc2aec.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgwLTg5MGNmOGI5LWE3NDMtNGVmNy1iMTc0LWMzMGQzNmRjMmFlYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01MDNiY2QwYTJkYTAzMmIwMjQ4Y2Q1MGQ3YTAzNGNjNDNhYzdkZjc3ZTVkZWQwM2MyYjM2MDA2MmY0OGY2Y2JmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.itOGHfwzumW2AW0thCwnNJE4RAnbu3O7i14-A_4wkrs)
 <p align="center">Image 15: Commits changes</p>
 
-6. **Write a Commit Message**
+6. Write a Commit Message
    - Enter a commit message and decide whether to commit directly to the default branch or open a pull request.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441883-a847a1a4-4d70-46df-84b9-20ea8371b2f7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgzLWE4NDdhMWE0LTRkNzAtNDZkZi04NGI5LTIwZWE4MzcxYjJmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTBmNTRhMGQ5YjczMDYwMWRlMDZkZTA4NjA1Nzk4NjljMDUwOGRhYjVjMDM0Mjc0MTc3ZWVlNzI1MThlMjYxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KYtcUbYs70oXN3hpNnzcDhN9Zore-gy8xCXGawqh7v4)
 <p align="center">Image 16: Proposing changes</p>
 
 ---
+## 6.2 Configuaration
 
-## 6.2 Running a Workflow
+- **Choose a Workflow Template**: The "Choose a workflow" page displays recommended workflow templates. Use the search bar or filter by category to locate specific templates.
+- **Modify Workflow Settings (Optional)**: Adjust settings, such as the `on` field to change when the workflow runs.
+- **Commit Changes**: Click **Start commit**, write a commit message, and choose to commit directly or create a pull request.
 
-1. **Open the Actions Page**
+## 6.3 Implementation
+
+1. Open the Actions Page
    - On GitHub, navigate to the main page of the repository.
    - Under the repository name, click **Actions**.
 
-2. **Select a Workflow**
+2. Select a Workflow
    - In the left sidebar, click the name of the workflow you want to run.
 
-3. **Run the Workflow**
+3. Run the Workflow
    - Above the list of workflow runs, click the **Run workflow** button.
    - Select the **Branch** dropdown menu and choose a branch to run the workflow on.
    - If the workflow requires input, fill in the necessary fields.
@@ -551,7 +556,7 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
 
 ---
 
-## 6.3 Actions Usages in GitHub
+## 6.4 Usages
 
 - **Automated Testing**: Set up tests to run automatically when you push code or create a pull request to catch issues early.
 - **Compiling Code**: Automate the build process to keep the project up to date whenever changes are made.
@@ -580,13 +585,11 @@ GitHub Actions help streamline development, improve teamwork, and ensure high-qu
  ![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjY5ODQsIm5iZiI6MTcyOTA2NjY4NCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE4MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTI5NzFlYTRhMDg5YmJhOWU2ZmUxMjZhNWE2NDdkZDQ1NWUwNzdhYzRiN2I4ZTllMTczODliYTExZWRhYTdkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TTaxknA_QA2R-gAXPhB9KsniQk5Z0mFRJTJAADsix9E)
 <p align="center">Image 18: Workflows in actions</p>
 
+## 6.5 Troubleshooting
 
-
-
-
----
-
-Replace `#` with the actual URLs or paths to **Image 12** through **Image 18** to display them correctly on the Wiki page. This Markdown format is structured to provide a clear, navigable guide for users.
+- **Workflow Not Running?** Check `.yml` file formatting and ensure triggers are set correctly.
+- **Errors in Actions?** Use detailed logs under **Actions** for troubleshooting errors.
+- **Execution Logs**: View logs to debug issues with specific workflows.
 
 ```bash
 
@@ -601,7 +604,7 @@ GitHub Projects offers powerful task organization capabilities for managing work
 
 ---
 
-## 7.1 Setup for Projects
+## 7.1 Installation
 
 1. **Navigate to Your Repository**
    - Go to your repository on GitHub.
@@ -633,7 +636,17 @@ GitHub Projects offers powerful task organization capabilities for managing work
 
 ---
 
-## 7.2 Usage for Projects
+## 7.2 Configuration
+
+- **Table View of Project Status**: Organize tasks in a board or table format for clarity.
+- **Customize Columns**: Set up columns (e.g., To Do, In Progress, Done) to visualize task status.
+
+## 7.3 Implementation
+
+Projects can organize tasks, milestones, and goals to improve project tracking.  
+**Example**: Use project boards to manage feature development from planning through to completion.
+
+## 7.4 Usage
 
 - **Visual Task Management**  
   - GitHub Projects allows teams to create boards to visualize their work. Each project board can contain cards representing issues or pull requests, which can be moved between columns (e.g., To Do, In Progress, Done) to indicate status.
@@ -671,8 +684,11 @@ GitHub Projects offers powerful task organization capabilities for managing work
 ![](https://private-user-images.githubusercontent.com/180589089/376956276-1e98d5f4-045c-407d-896f-b4c9330715b2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjc2LTFlOThkNWY0LTA0NWMtNDA3ZC04OTZmLWI0YzkzMzA3MTViMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05M2M5NDA3NmRkM2RmYjMyMWU3NzgxYWIwNzM5MjNkZDNmMmJiMDZkMmYyYmZmZDMyNjc0NTlkZmRmYTQ4YTJjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.cXyyCs1ayFhWWNXFWcGikSoFqzpYTbnGNznncINaZxA)
 <p align="center">Image 23: Board view of projects status</p>
 
+## 7.5 Troubleshooting
 
----
+- **Project Not Visible?** Confirm the project is linked correctly to the repository.
+- **Task Not Updating?** Refresh the board or check for updates in linked issues or pull requests.
+
 Learn More about projects: [Projects](https://docs.github.com/en/issues/organizing-your-issues/project-boards).
 ```bash
 
@@ -687,85 +703,91 @@ GitHub Discussions offers various categories—such as General, Q&A, Announcemen
 
 ---
 
-## 8.1 Creating a Discussion
+## 8.1 Installation
 
-1. **Navigate to the Discussions Tab**
+1. Navigate to the discussions tab
    - Go to the **Discussions** tab in your repository.
 
-2. **Start a New Discussion**
+2. Start a new discussion
    - Click on **New Discussion**.
 
-3. **Choose a Category**
+3. Choose a category
    - Select a category and provide a clear title and description for your discussion.
 
-4. **Submit the Discussion**
+4. Submit the discussion
    - Click **Submit** to start the conversation.
 
 ---
 
-## 8.2 General Discussions
+## 8.2 Configuration
+
+- **Set Up Categories**: Define categories like General, Q&A, Ideas, and Announcements.
+- **Manage Moderation Settings**: Configure permissions for creating, responding to, and moderating discussions.
+
+## 8.3 Implementation
+
+- **General Discussions**
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441892-099b854e-8436-4b00-8fe2-a75845c00c5c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODkyLTA5OWI4NTRlLTg0MzYtNGIwMC04ZmUyLWE3NTg0NWMwMGM1Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jY2JjYTVkMDk1NTkyMWRmYjllNDY5MzUwNjViMTlhY2VhMjBiMDAxNzNhMDYxNTQzOGMzZTg5YWVkNjUzYjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lTWj0GBAJyJPGLq4otMdcSx0sJupFDfBg82PTMXvyiA)
 <p align="center">Image 24: General discussions page</p>
 
 
-- **Purpose**: General Discussions serve as a flexible category for various topics.
-- **Usage**: This space is used for open-ended conversations that do not fit into other specific categories. Community members can use it for introductions, casual conversations, or miscellaneous topics related to the project.
+- Purpose: General Discussions serve as a flexible category for various topics.
+- Usage: This space is used for open-ended conversations that do not fit into other specific categories. Community members can use it for introductions, casual conversations, or miscellaneous topics related to the project.
 
----
-
-## 8.3 Q&A Discussions
+- **Q&A Discussions**
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441894-ae2485ee-f295-4cfb-bffc-4641f05ee61c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODk0LWFlMjQ4NWVlLWYyOTUtNGNmYi1iZmZjLTQ2NDFmMDVlZTYxYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wNGVlMTVkYTM3MDg4NDNlYmRlMjdlMWVjNzMzYzZlYzUwYjM0ZjVmOTAzNjNkMDNhNGU5OWYxNDNjY2RlZjIxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.OTKFc5ehHYmHQlJSIBpQGcbzNUdSLKRE8TqT3cvHzAU)
 <p align="center">Image 25: Q&A discussions page</p>
 
-- **Purpose**: The Q&A category is designed for community support and knowledge sharing.
-- **Usage**: Users can ask questions about the project, its usage, or implementation details. Community members and maintainers can provide answers, which can be marked as the official solution, helping to build a searchable knowledge base for common queries.
+- Purpose: The Q&A category is designed for community support and knowledge sharing.
+- Usage: Users can ask questions about the project, its usage, or implementation details. Community members and maintainers can provide answers, which can be marked as the official solution, helping to build a searchable knowledge base for common queries.
 
----
-
-## 8.4 Announcements
+- **Announcements**
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441897-c07e914e-8438-4b25-b95c-72322d67388a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODk3LWMwN2U5MTRlLTg0MzgtNGIyNS1iOTVjLTcyMzIyZDY3Mzg4YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMmFjMGRmZDc0MzFiNmIxYWI5MzI5MjI3MzUyMWE3NDJiMGZiZWNjYzA2NDM1YmY4NjA3N2E1NzA3NDViYmY0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rKtPNa3VaR_CVjz35n1kOR_VSOXUee2RqMm3mhQ_6pU)
 <p align="center">Image 26: Announcements page</p>
 
-- **Purpose**: The Announcements category is used for official project communications.
-- **Usage**: Maintainers can share important updates, release notes, or changes in project direction. It provides a centralized place for users to stay informed about significant project developments.
+- Purpose: The Announcements category is used for official project communications.
+- Usage: Maintainers can share important updates, release notes, or changes in project direction. It provides a centralized place for users to stay informed about significant project developments.
 
----
-
-## 8.5 Ideas
+- **Ideas**
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441901-dcb2754b-275a-4a4e-a7b0-eaced392be6a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxOTAxLWRjYjI3NTRiLTI3NWEtNGE0ZS1hN2IwLWVhY2VkMzkyYmU2YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05ZjhkZjJkZWRlMDk3YWI3Zjk2NTc1YTYxMGRiNDIwYzMxMzlmNmE1ZWUyNWM0MmI0ZmE5M2JlNzAwYTY5MzdhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.hJZ_H36AitWAjtDhHxMZYFstuFIR3ows4hDgbTqzWEg)
 <p align="center">Image 27: Ideas page</p>
 
-- **Purpose**: The Ideas category encourages community input for project improvement.
-- **Usage**: Users can suggest new features, enhancements, or changes to the project. It allows for community voting and discussion on proposed ideas before they become formal feature requests.
+- Purpose: The Ideas category encourages community input for project improvement.
+- Usage: Users can suggest new features, enhancements, or changes to the project. It allows for community voting and discussion on proposed ideas before they become formal feature requests.
 
----
-
-## 8.6 Polls
+- **8.6 Polls**
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441903-6275e8ca-d4fa-4db5-b888-03cbaced679c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxOTAzLTYyNzVlOGNhLWQ0ZmEtNGRiNS1iODg4LTAzY2JhY2VkNjc5Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05MGNiOGE0ZGM4ZTkwMjdjMmVkMTRiODBmMmMxMTgwMmM1NjgyM2UwNTVhNTYwMTRlZDg0YmM3ZTIyZGU0MzUzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GzxLkrbxHGYLiyQ7bSfKvrL4O2GM_rsarxSzufF4MH0)
 <p align="center">Image 28: Polls page</p>
 
----
+- **Discussions Usage**
 
-## 8.7 Discussions Usage
+- Structured Community Sentiment: Discussions provide a structured way to gauge community sentiment on particular issues.
+- Reduce Noise in Issues: Redirect general queries and ideas to appropriate discussion channels to keep the Issues section focused.
+- Organized Knowledge Base: Discussions create a more organized and searchable knowledge base for the project.
+- **Enhanced Decision-Making: Facilitate better decision-making by involving the community in ideation and feedback processes.
+- Community Support: Users can post questions about the project, whether they’re facing technical issues, want to know about features, or have general inquiries, allowing the community to help each other.
+- Feature Proposals: Contributors can propose new features or improvements, allowing others to discuss ideas and benefits for the project.
+- Feedback on Existing Features: Users can share thoughts on existing features or suggest changes, promoting continuous project improvement.
+- Documentation Discussions: Talk about issues related to project documentation, like clarity and structure, to keep everything up to date and user-friendly.
+- Bug Reporting: Users can discuss bugs and issues they encounter, helping to identify and resolve problems together.
+- Project Goals and Future Plans: Discussions outline project goals and future plans, keeping everyone aligned on what needs to be done.
+- Collaboration Opportunities: Discussions connect users interested in working together on specific features or projects.
 
-- **Structured Community Sentiment**: Discussions provide a structured way to gauge community sentiment on particular issues.
-- **Reduce Noise in Issues**: Redirect general queries and ideas to appropriate discussion channels to keep the Issues section focused.
-- **Organized Knowledge Base**: Discussions create a more organized and searchable knowledge base for the project.
-- **Enhanced Decision-Making**: Facilitate better decision-making by involving the community in ideation and feedback processes.
-- **Community Support**: Users can post questions about the project, whether they’re facing technical issues, want to know about features, or have general inquiries, allowing the community to help each other.
-- **Feature Proposals**: Contributors can propose new features or improvements, allowing others to discuss ideas and benefits for the project.
-- **Feedback on Existing Features**: Users can share thoughts on existing features or suggest changes, promoting continuous project improvement.
-- **Documentation Discussions**: Talk about issues related to project documentation, like clarity and structure, to keep everything up to date and user-friendly.
-- **Bug Reporting**: Users can discuss bugs and issues they encounter, helping to identify and resolve problems together.
-- **Project Goals and Future Plans**: Discussions outline project goals and future plans, keeping everyone aligned on what needs to be done.
-- **Collaboration Opportunities**: Discussions connect users interested in working together on specific features or projects.
+## 8.4 Usage
 
----
+- **Structured Community Sentiment**: Discussions provide a way to gauge feedback on specific issues.
+- **Reduce Noise in Issues**: Use Discussions to redirect general queries from the Issues section.
+- **Feature Proposals and Feedback**: Encourage community ideas and input on project improvements.
+
+## 8.5 Troubleshooting
+
+- **Discussion Categories Not Available?** Check repository settings for Discussions permissions.
+- **Missing Responses?** Refresh the page or check notifications.
 
 # 9 Issues
 
@@ -775,19 +797,19 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 
 ---
 
-## 9.1 Creating an Issue
+## 9.1 Installation
 
-1. **Navigate to the Issues Tab**
+1. Navigate to the issues Tab
    - Go to the **Issues** tab in your repository.
 
-2. **Start a New Issue**
+2. Start a new issue
    - Click on **New Issue**.
 
-3. **Fill in Issue Details**
+3. Fill in Issue details
    - Enter a title and provide a detailed description of the issue.
    - Optionally, add labels, assign team members, or set a milestone.
 
-4. **Submit the Issue**
+4. Submit the Issue
    - Click **Submit** to create the issue.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376956279-cd2e1e19-670f-45e8-9f21-d303a0051e90.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjc5LWNkMmUxZTE5LTY3MGYtNDVlOC05ZjIxLWQzMDNhMDA1MWU5MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYjBlZGQxZmQyY2EwNzlmZjAwZTE1MWZhNmRkMWRlODc2MDczNDAwMjExY2E2MjY1MzFkNjEyN2ViYzczZWYwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.xgETGDTL_ff55yVm20VS8CcGKdoqcH4vXeQctXypfEw)
@@ -795,7 +817,17 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 
 ---
 
-## 9.2 Issues Usage
+## 9.2 Configuration
+
+- **Labels**: Use labels to categorize and prioritize issues.
+- **Assignees**: Assign issues to specific team members for ownership.
+
+## 9.3 Implementation
+
+Issues help track bugs, feature requests, and documentation updates.  
+**Example**: Use issues to list and manage tasks required for a new feature rollout.
+
+## 9.4 Usage
 
 - **Bug Reporting**  
   - Users can report any bugs they encounter in the project, allowing developers to address and resolve them.
@@ -848,7 +880,10 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 ![](https://private-user-images.githubusercontent.com/180589089/376956280-e7b74de1-fc9b-4035-a972-ad478300170d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgwLWU3Yjc0ZGUxLWZjOWItNDAzNS1hOTcyLWFkNDc4MzAwMTcwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OTA2NzY4MGRlZTU2NGVkNmIyNDE1NjBjMzE5M2FiMTlmMzg1YjkyN2RmYjQyMzE4Mzg5NjM0MzAwMGNjZjFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TdjiF5miyHDrd2WefLQcJnliVUziB5uYx2tVRuu7ir4)
 <p align="center">Image 30: Issues created</p>
 
----
+## 9.5 Troubleshooting
+
+- **Issue Not Visible?** Check repository permissions and visibility settings.
+- **Notifications Not Received?** Ensure notifications for assigned or watched issues are enabled.
 
 ```bash
 
@@ -863,7 +898,7 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 
 ---
 
-## 10.1 Creating a Pull Request
+## 10.1 Installation
 
 1. **Navigate to Your Repository**
    - Go to your repository on GitHub.
@@ -882,31 +917,39 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 
 ---
 
-## 10.2 Reviewing a Pull Request
 
-- **Review Process**  
+## 10.2 Congiguration
+
+- **Set Up Reviewers**: Assign reviewers for pull requests to manage feedback.
+- **Customize Merge Options**: Configure merge settings (merge commit, squash, rebase) to control merging behavior.
+
+## 10.3 Implementation
+
+- **Reviewing a Pull Request**
+
+- Review Process 
   - Team members can review the code by adding comments, approving changes, or requesting modifications.
   - You can highlight specific lines of code and add comments or questions about them.
 
 ---
 
-## 10.3 Merging a Pull Request
+- **Merging a Pull Request**
 
-- **Merging Changes**  
+- Merging Changes  
   - Once the changes are reviewed and approved, the pull request can be merged into the main branch.
   - Choose a merging method (such as a merge commit, squash merge, or rebase) to integrate the changes.
 
 ---
 
-## 10.4 Resolving Merge Conflicts
+- **Resolving Merge Conflicts**
 
-- **Conflict Resolution**  
+- Conflict Resolution
   - If there are conflicts between your branch and the base branch, GitHub will prompt you to resolve them before merging.
   - Conflicts can be resolved directly in GitHub or locally on your machine.
 
 ---
 
-## 10.5 Pull Request Usages
+## 10.5 Usage
 
 - **Thorough Code Review**  
   - Pull requests facilitate a thorough code review by allowing reviewers to examine proposed changes line by line.
@@ -927,9 +970,13 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 ![](https://private-user-images.githubusercontent.com/180589089/376956285-19b37405-2479-450f-9456-55fddee643e9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjg1LTE5YjM3NDA1LTI0NzktNDUwZi05NDU2LTU1ZmRkZWU2NDNlOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00NDUzOTc1MWJjMmFhMmEyMDcwNjc0ZTQwM2Q0MTcyYTFiMWViZGFmYzNhOWY1ODhmNmFkMDlhMzE3ZDYwZGRhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.SUGw9zKK360MUBVDJdAMC4_2x5i8c25Z8clznNFw_jU)
 <p align="center">Image 33: Pull requests created</p>
 
----
+## 10.5 Troubleshooting
 
+- **Conflicts When Merging?** Resolve conflicts in GitHub or locally before completing the merge.
+- **Reviewer Notifications Missing?** Ensure reviewers are assigned and have notifications enabled.
 
 ```bash
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/pulls
 ```
+
+---
