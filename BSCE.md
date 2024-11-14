@@ -114,7 +114,7 @@ java -jar burpsuite_community.jar
 
 * Select 'Temporary Project' since this is the only option in the Community Edition
 
-![BSCE 1](https://github.com/user-attachments/assets/c60d3f55-f3ca-4e2e-bdab-b1cba66840de)
+![BSC 1](https://github.com/user-attachments/assets/d2ff757a-88d1-4259-9ed4-79d004abfbe3)
 
   Fig :1 When you launch Burp Suite, select the 'Temporary Project' option in the initial setup window
 
@@ -140,7 +140,7 @@ java -jar burpsuite_community.jar
 * Once Burp Suite finishes starting up, the main interface will open, and you’ll be taken to the Dashboard tab. From here, you can start using Burp’s 
   tools (like Proxy, Repeater, and Intruder) to capture and manipulate web traffic, search for vulnerabilities, and more.
 
-![BSCE 2](https://github.com/user-attachments/assets/79fcb372-e8a5-4e6d-9a21-8bb785e49ca6)
+![BSC 2](https://github.com/user-attachments/assets/b41aa3fe-6e4c-46e7-ae9e-7e8870c6f4d6)
 
   Fig :2 Using the burp defaults
 
@@ -155,7 +155,7 @@ java -jar burpsuite_community.jar
   essential part of the interface for web application security testing.
 
 
-![BSCE 3](https://github.com/user-attachments/assets/63630929-bc47-4303-8e3f-9e7896bfc726)
+![BSC 3](https://github.com/user-attachments/assets/c2a03c49-9cbe-4a6b-97c2-0fb3deabb0c4)
 
   Fig :3 Burp suite dash board
 
@@ -171,7 +171,7 @@ java -jar burpsuite_community.jar
   * Go to the Proxy tab and select proxy settings.
 
 
-![BSCE 4](https://github.com/user-attachments/assets/b3925c4c-8174-48ea-b4a2-b19c3f70c44f)
+![BSC 4](https://github.com/user-attachments/assets/a1fcb041-3762-4046-ad29-5ef49431d9b5)
 
   Fig :4 proxy settings
 
@@ -222,7 +222,7 @@ java -jar burpsuite_community.jar
   If you're testing a large web application and don’t want to intercept every request, you can configure these rules to reduce noise and focus on 
   specific traffic that is relevant to your testing.
 
-![BSCE 5](https://github.com/user-attachments/assets/6eb6225b-d1e4-49b8-837b-af82b32a21e1)
+![BSC 5](https://github.com/user-attachments/assets/17eb0b83-b331-4312-a005-f9547f22d3e6)
 
   Fig :5 Updating the port
 
@@ -239,7 +239,7 @@ java -jar burpsuite_community.jar
    * Select “Also use this proxy for FTP and HTTPS” checkbox:
 
 
-![BSCE 6](https://github.com/user-attachments/assets/2aeddd9f-189a-4163-bc8f-e9fed334883c)
+![BSC 6](https://github.com/user-attachments/assets/d7c8374a-5611-4b2d-85d1-f06ca889ecbe)
 
   Fig :6 Changing ports of http and https
 
@@ -270,7 +270,7 @@ java -jar burpsuite_community.jar
   you want to use your own certificate for testing).
 __
 
-![BSCE 7](https://github.com/user-attachments/assets/cf1de791-c733-4719-a555-80fd1fb8da47)
+![BSC 7](https://github.com/user-attachments/assets/fbc17e64-e9ea-4c69-a3d1-79c10e4bdde6)
 
 Fig :7 Downloading CA certificate form browser
 
@@ -280,8 +280,7 @@ Fig :7 Downloading CA certificate form browser
 * Back into the options section in firefox, click Privacy & Security on the left-hand side, and scroll down to Certificates Click the View Certificates… 
   button in order to add up the downloaded certificate.
 
-
-![BSCE 9](https://github.com/user-attachments/assets/a91cb1f0-24f3-4324-92a8-c99eadaed0ca)
+![BSC 8](https://github.com/user-attachments/assets/09888747-a9ac-4888-a2f3-a0800f4046ec)
 
   Fig :8 view certificates
 
@@ -289,7 +288,7 @@ Fig :7 Downloading CA certificate form browser
 
 * Move to the Authorities tab, click Import and thus select the downloaded Burp CA certificate file.
 
-![BSCE 10](https://github.com/user-attachments/assets/daeb053f-48ca-4897-ad34-c49c56fd1b4c)
+![BSC 9](https://github.com/user-attachments/assets/8cc1bca9-e0c1-4b8b-9563-1b1d052ddfd1)
 
   Fig :9 Importing CA certificate
 
@@ -298,7 +297,7 @@ Fig :7 Downloading CA certificate form browser
 * As soon as the certificate loads up, a dialogue box will get prompted up, there, check the Trust this CA to identify websites box, and fire up the OK 
   button, in order to finish the configuration.
 
-![BSCE 11](https://github.com/user-attachments/assets/0e993f06-777c-4b21-b09e-c22b57351143)
+![BSC 10](https://github.com/user-attachments/assets/82f5a653-e422-4442-82ed-4ccfd26953d2)
 
   Fig :10 Trusting CA to identify websites
 
@@ -325,7 +324,7 @@ Fig :7 Downloading CA certificate form browser
 * In the Burp Suite interface, go to the Proxy tab.
 * Make sure the "Intercept HTTP requests" option is checked.
 
-![BSCE 8](https://github.com/user-attachments/assets/c1fa3f16-fdd4-4ca9-ac82-f1920396fbec)
+![BSC 11](https://github.com/user-attachments/assets/1745b175-5941-4b4a-8375-b16866204684)
 
   Fig :11 Intercept on
 
@@ -334,7 +333,7 @@ Fig :7 Downloading CA certificate form browser
 
 * Open your web browser and navigate to the target website.
 
-![BSCE 11](https://github.com/user-attachments/assets/5f8ca9e1-327a-4339-b5bf-1e2e1050f161)
+![BSC 12](https://github.com/user-attachments/assets/dc779386-4c4c-4789-a172-1f2a79aa164e)
 
   Fig:12 Open browser
 
@@ -342,7 +341,7 @@ Fig :7 Downloading CA certificate form browser
    yourself with Burp Suite's Community Edition features while targeting a local application.
 
 
-![BS 1](https://github.com/user-attachments/assets/e15af65d-d9ad-4878-8b31-3e9d4b225187)
+![BSC 13](https://github.com/user-attachments/assets/dc480102-3cc3-4c09-8ac9-059f99d0242d)
 
   Fig :13 entering of website
 
@@ -351,7 +350,7 @@ Fig :7 Downloading CA certificate form browser
 
 * Burp Suite will intercept all HTTP(s) requests and display them in the Proxy tab. You can see the request method, URL, headers, and body.
 
-![BS 2](https://github.com/user-attachments/assets/41d2742a-bba0-4880-95d7-df6725cb3f85)
+![BSC 14](https://github.com/user-attachments/assets/28e8db4a-711b-476e-83c4-9bbe2f9cd913)
 
   Fig :14 intercepted request
 
@@ -359,7 +358,7 @@ Fig :7 Downloading CA certificate form browser
 
 * Click Forward to allow the requests to pass through while monitoring the traffic and select http history option
 
-![BS 3](https://github.com/user-attachments/assets/917861e6-cdce-4c4c-8fc2-d2c6258fd2d9)
+![BSC 15](https://github.com/user-attachments/assets/954557f0-75f6-4050-93f9-39efb0c4c33d)
   
  Fig :15 Forwarding the intercepted request
 
@@ -378,7 +377,7 @@ Fig :7 Downloading CA certificate form browser
 
  Step 1: Select a WebSocket request to test for vulnerabilities by sending it to the Repeater tab.
 
-![BS,4](https://github.com/user-attachments/assets/9ac992e8-9390-4ab3-a135-6cd2fce31720)
+![BSC 16](https://github.com/user-attachments/assets/816f9b2b-f279-4f8a-bf81-0a50b2d2fb8e)
 
  Fig :16 selecting webstock request
 
@@ -393,21 +392,21 @@ Fig :7 Downloading CA certificate form browser
 
  * Referer: The http link changes from 5003 to 5002
 
-![BS 5](https://github.com/user-attachments/assets/b3ab5388-55bf-4439-bac2-f6604609ba46)
+![BSC 17](https://github.com/user-attachments/assets/f9ee4f3d-7772-4acd-93c3-fa450a8090db)
 
  Fig :17 Selected request
 
 
 Step 3: Click "Send" to observe server response and verify if connections from unauthorized origins are blocked.
 
-![BS 6](https://github.com/user-attachments/assets/172bb534-4919-4ef4-a0bc-cd1f011ce8d0)
+![BSC 18](https://github.com/user-attachments/assets/34981c6f-246b-452e-b1b9-a73adbd93f87)
 
  Fig :18 Modified request
 
 
 Step 4: Response from the server will be displayed at the right side
 
-![BS 7](https://github.com/user-attachments/assets/9071821c-26e0-41cf-b779-c8b733993ebb)
+![BSC 19](https://github.com/user-attachments/assets/0da025f9-e252-4333-8cec-c86d044716d7)
 
  Fig :19 Response from server
 
@@ -421,7 +420,7 @@ Step 4: Response from the server will be displayed at the right side
 
 Step 5: Original request response
 
-![BS 8](https://github.com/user-attachments/assets/ab1486e2-01ee-4912-8579-09a3bcabd720)
+![BSC 20](https://github.com/user-attachments/assets/42723b13-5ad2-4b6f-8661-a56af1c328c7)
 
  Fig :20 response for original request
 
