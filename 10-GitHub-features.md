@@ -73,10 +73,10 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
 
 ---
 
-## 1.1 Codespace Setup
+## 1.1 Installation
 
 1. **Navigate to the GitHub Repository**
-   - Go to the GitHub repository you want to work on.
+   - Go to the GitHub repository where you wish to use Codespaces.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441856-4c4efea6-bfd6-403a-bba0-8808055ff089.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODU2LTRjNGVmZWE2LWJmZDYtNDAzYS1iYmEwLTg4MDgwNTVmZjA4OS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hNDA4OTU4ZTc3ZGQ3ZTdmN2Q2OGM1YWQwZDFhZDkwODhjYWMzMGQ5ZDhmNmY5MjA0ZjgwZDk3ZDhmZWYyNWQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.kjoiDZirChJquDZXzrGT_xkLNDJWOfCu2lRANWhQESk)
 <p align="center">Image 1: Navigation to repository</p>
@@ -105,8 +105,17 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
 
 ---
 
-## 1.2 Codespace Usage
+## 1.2 Configuration
 
+- Access Codespaces from the GitHub repository page or using the Codespaces extension in VS Code.
+- Ports are automatically set up for previewing and testing applications.
+
+## 1.3 Implementation
+**Codespaces is ideal for instant development setup, team collaboration, and compatibility across team members' environments.For example**
+- Instant Setup: Developers can start coding without setting up local environments.
+- Uniform Setup: Ensures compatibility across team members, enhancing onboarding.
+
+## 1.4 Usage
 ### * Running Applications
 Once your application starts in Codespaces, it is accessible through specific ports that Codespaces automatically sets up for you, making testing and previewing your application simple and straightforward.
 
@@ -130,6 +139,10 @@ You can access Codespaces directly from the GitHub repository page or by using t
 
 ![](https://private-user-images.githubusercontent.com/180589089/376930325-938fb4d0-6876-45b4-8bc9-bbbdf270d2ac.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjI3NjUsIm5iZiI6MTcyOTA2MjQ2NSwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTMwMzI1LTkzOGZiNGQwLTY4NzYtNDViNC04YmM5LWJiYmRmMjcwZDJhYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzA3NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kMmI1NDFiZWEzOWJmMDY0ZmZiZmFiMzFiMGI0MGU2NDBiNzNhZWM3ODMyNDg0ZDQyMTcxNjVjNzI2NGNlYzY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.2IRceIniDq1JOD7MVqbNEWvBhds2Ed0abNtiWXJhmbU)
 <p align="center">Image 5: Codespace in VS code</p</br>
+
+## 1.5 troubleshooting
+- Common Issue: Codespace not launching? Check if you've reached the limit of active Codespaces in your plan.
+- VS Code Extension Issues: Reinstall the Codespaces extension if you encounter integration issues
 
 # 2 GitHub Pages
 
