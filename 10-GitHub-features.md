@@ -103,8 +103,6 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
    ![](https://private-user-images.githubusercontent.com/180589089/376441866-1a56b296-4d5f-4c12-b0cd-15d98700080d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODY2LTFhNTZiMjk2LTRkNWYtNGMxMi1iMGNkLTE1ZDk4NzAwMDgwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNjM5ZGE2NGFlOTM2NWVlMTViZTUzNGJjNjlmNzBiMjc4MDQ3MjkzNGMwZTQwZWNlYTg2MThmNjMwZjI0OGY4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rQtLEiPJuzCKa6IjfbOKAt9SINL3DkaDbUJch8Dj4q4)
 <p align="center">Image 4: Codespace</p</br>
 
----
-
 ## 1.2 Configuration
 
 - Access Codespaces from the GitHub repository page or using the Codespaces extension in VS Code.
@@ -146,13 +144,13 @@ For example<br>
 - Common Issue: Codespace not launching? Check if you've reached the limit of active Codespaces in your plan.
 - VS Code Extension Issues: Reinstall the Codespaces extension if you encounter integration issues
 
+---
+
 # 2 GitHub Pages
 
 **Role:** Host project website
 
 GitHub Pages allows you to host static websites directly from your GitHub repositories. This feature enables you to showcase your projects, create documentation, or build personal websites without needing a separate hosting service.
-
----
 
 ## 2.1 Installation
 
@@ -173,8 +171,6 @@ Follow these steps carefully to set up GitHub Pages
 5. **Completion**  
    - Congratulations! You have successfully hosted your first web page for free on GitHub Pages.
 
----
-
 ## 2.2 Configuration
 
 - Customize settings such as themes, branch, and source files.
@@ -182,7 +178,7 @@ Follow these steps carefully to set up GitHub Pages
 ## 2.3 Implementation
 
 GitHub Pages is useful for showcasing projects, documentation, or personal websites.  
-**Example**: Host a documentation site for your project using GitHub Pages.
+- **Example**: Host a documentation site for your project using GitHub Pages.
 
 ## 2.4 Usages
 
@@ -217,12 +213,13 @@ GitHub Pages provides a versatile platform for hosting various project resources
 - **Page Not Displaying?** Ensure the selected branch has a valid `index.html` file.
 - **URL Errors**: Confirm the repository name matches the one in the URL.
 
----
 ```bash
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.wiki.git
 
 ```
+
+---
 
 # 3 Wiki
 
@@ -234,23 +231,21 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 ## 3.1 Installation
 
-1. **Access Repository Settings**
+1. Access repository settings
    - Go to your repository's **Settings** page.
 
-2. **Enable Wiki Feature**
+2. Enable Wiki Feature
    - Scroll down to the **Features** section.
    - Check the box labeled **"Wikis"** to enable it.
 
-3. **Navigate to the Wiki Tab**
+3. Navigate to the Wiki Tab
    - Click on the **Wiki** tab in your repository's menu.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441872-d76cadd1-070e-4a53-8f0a-0674fd2fa9ee.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODcyLWQ3NmNhZGQxLTA3MGUtNGE1My04ZjBhLTA2NzRmZDJmYTllZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZTM1ZjkxY2ViNjY3MjRhMTg5ZTE0MmNhYTRhZTEwZDlhNTRlODM4NjJiNGVhZTZmYjE4NTQ5NzdiMDJlNmU4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.9ed4DQKLcMfK8Ckdpxy-Vdrhe2EECDba0aM6Ey55gco)
 <p align="center">Image 8: Navigation to wiki</p>
 
-4. **Home Page Setup**
+4. Home Page Setup
    - This will be the home page for your wiki.
-
----
 
 ## 3.2 Congiguration
 
@@ -269,32 +264,23 @@ The GitHub Wiki serves as a central hub for various aspects of project documenta
   - Include clear, step-by-step instructions for setting up the project on local machines or in production.
   - Explain how to use the project with examples and any necessary configurations.
 
-- **Content Creation and Formatting**
-  - The GitHub Wiki supports creating text, headings, lists, links, and images for organized documentation.
+- **Content Creation and Formatting**: The GitHub Wiki supports creating text, headings, lists, links, and images for organized documentation.
 
-- **Regular Updates**
-  - Use the Wiki for reviewing and updating content regularly to keep information current.
+- **Regular Updates**: Use the Wiki for reviewing and updating content regularly to keep information current.
 
-- **Best Practices and Standards**
-  - Share best practices and coding standards to help team members collaborate effectively.
+- **Best Practices and Standards**: Share best practices and coding standards to help team members collaborate effectively.
 
-- **Meeting Records**
-  - Track discussions, decisions, and action items from team meetings.
+- **Meeting Records**: Track discussions, decisions, and action items from team meetings.
 
-- **Tutorials and Tips**
-  - Write tutorials on specific topics or tools related to the project, and provide tips for coding, testing, and deployment.
+- **Tutorials and Tips**: Write tutorials on specific topics or tools related to the project, and provide tips for coding, testing, and deployment.
 
-- **Feature Tracking and Roadmaps**
-  - Display upcoming features and project timelines to keep the team informed about future goals.
+- **Feature Tracking and Roadmaps**: Display upcoming features and project timelines to keep the team informed about future goals.
 
-- **Feature Suggestions**
-  - Maintain a list of suggested features and improvements to encourage user and team input.
+- **Feature Suggestions**: Maintain a list of suggested features and improvements to encourage user and team input.
 
-- **Contributor Guidelines**
-  - Explain how new contributors can get involved, including instructions on reporting issues and submitting changes.
+- **Contributor Guidelines**: Explain how new contributors can get involved, including instructions on reporting issues and submitting changes.
 
-- **Changelog**
-  - List changes, updates, and fixes for each project version to inform users of new or improved features.
+- **Changelog**: List changes, updates, and fixes for each project version to inform users of new or improved features.
 
 GitHub wikis create a helpful resource for both project contributors and users, making it easier for everyone to find information and collaborate.
 
@@ -338,8 +324,6 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
    ![](https://private-user-images.githubusercontent.com/180589089/376441874-11e53a98-1d3b-473a-8225-e47a2ed0643b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc0LTExZTUzYTk4LTFkM2ItNDczYS04MjI1LWU0N2EyZWQwNjQzYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04YTExNDEzNWFhMjhmZjQxZTIzMzhmNDIyMmE0OWVmNGZiYzcwN2E1MGJkMmUyMWVjMTAyODUyMjVlYzIyNWE1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7uRMpkie67k4BSGDrAyGl1ZXYbdO1Ou9Q4AWilNxf3k)
 <p align="center">Image 10: Copilot in github</p></br>
 
----
-
 - **Enabling GitHub Copilot in Your IDE**
 
 1. Sign In  
@@ -350,8 +334,6 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
    
 3. Enable Copilot  
    - Follow the setup prompts within the IDE to enable GitHub Copilot.
-
----
 
 ## 4.2 Configuration
 
@@ -400,43 +382,39 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 
 GitHub Copilot X enhances the code completion capabilities of the original Copilot, offering more advanced and context-aware suggestions to developers.
 
----
-
 ## 5.1 Installation
 
-- **Prerequisites**
-Before you can use GitHub Copilot X, ensure that you have:
+- **Prerequisites**<br>
+Before you can use GitHub Copilot X, ensure that you have
     - A GitHub Account
     - Copilot Subscription: Ensure you have access to GitHub Copilot X.
     - VS Code or Codespaces Setup: Copilot X is available within Visual Studio Code or GitHub Codespaces.
 
 - **Installing GitHub Copilot X in Visual Studio Code**
 
-1. Install VS Code.
-2. Enable GitHub Copilot X Extension
-   - In VS Code, open the **Extensions** panel (**Ctrl + Shift + X**).
-   - Search for **GitHub Copilot** and install it. The latest version should include Copilot X features if you have access.
+    1. Install VS Code.
+    2. Enable GitHub Copilot X Extension
+       - In VS Code, open the **Extensions** panel (**Ctrl + Shift + X**).
+       - Search for **GitHub Copilot** and install it. The latest version should include Copilot X features if you have access.
 
-3. Sign In to GitHub
-   - After installing the extension, click the **GitHub icon** in the bottom-left corner of VS Code.
-   - Log in to your GitHub account to authenticate Copilot X.
+    3. Sign In to GitHub
+       - After installing the extension, click the **GitHub icon** in the bottom-left corner of VS Code.
+       - Log in to your GitHub account to authenticate Copilot X.
 
-4. Enable Copilot X
-   - Once logged in, you may need to enable Copilot X from the **GitHub Copilot settings** or join the beta program if it’s still in limited release.
+    4. Enable Copilot X
+       - Once logged in, you may need to enable Copilot X from the **GitHub Copilot settings** or join the beta program if it’s still in limited release.
 
 - **Using GitHub Copilot X in Codespaces**
 
-1. Navigate to Your Repository  
-   - Open your repository in GitHub.
+    1. Navigate to Your Repository  
+       - Open your repository in GitHub.
 
-2. Create a Codespace  
-   - Click the **Code** button and choose **Create codespace on main**.  
-   - This will open your repository in GitHub Codespaces with VS Code-like functionality.
+    2. Create a Codespace  
+       - Click the **Code** button and choose **Create codespace on main**.  
+       - This will open your repository in GitHub Codespaces with VS Code-like functionality.
 
-3. **Enable Copilot X
-   - Log in to GitHub within the Codespace to start using Copilot X.
-
----
+    3. **Enable Copilot X
+       - Log in to GitHub within the Codespace to start using Copilot X.
 
 ## 5.2 Configuartion
 
@@ -448,37 +426,25 @@ Before you can use GitHub Copilot X, ensure that you have:
 
 ## 5.4 Usages
 
-- **Enhanced Code Suggestions**
-  - Copilot X offers more accurate code suggestions, assisting with not just single lines but also entire functions based on your coding style and current tasks.
+- **Enhanced Code Suggestions**: Copilot X offers more accurate code suggestions, assisting with not just single lines but also entire functions based on your coding style and current tasks.
 
-- **Natural Language Commands**
-  - You can ask Copilot X questions or give commands in plain language. For example, typing “Create a function to sort an array” will prompt it to generate that code.
+- **Natural Language Commands**: You can ask Copilot X questions or give commands in plain language. For example, typing “Create a function to sort an array” will prompt it to generate that code.
 
-- **Code Explanation**
-  - If you have a tricky piece of code, you can ask Copilot X to explain it. Just type “Explain this code” followed by the code, and it will provide a breakdown.
+- **Code Explanation**: If you have a tricky piece of code, you can ask Copilot X to explain it. Just type “Explain this code” followed by the code, and it will provide a breakdown.
 
-- **Automated Test Writing**
-  - Copilot X can help you write tests for your code. You can ask it to “Write tests for this function,” and it will generate relevant test cases.
+- **Automated Test Writing**: Copilot X can help you write tests for your code. You can ask it to “Write tests for this function,” and it will generate relevant test cases.
 
-- **Multi-Language Support**
-  - Copilot X works with several programming languages, adapting its suggestions based on the language, such as Python, JavaScript, or others.
+- **Multi-Language Support**: Copilot X works with several programming languages, adapting its suggestions based on the language, such as Python, JavaScript, or others.
 
-- **IDE Integration**
-  - Copilot X integrates smoothly with common IDEs, including Visual Studio Code, providing a seamless experience.
+- **IDE Integration**: Copilot X integrates smoothly with common IDEs, including Visual Studio Code, providing a seamless experience.
 
-- **Feedback on Suggestions**
-  - You can give feedback on Copilot X’s suggestions, helping it learn and improve to better fit your coding style.
+- **Feedback on Suggestions**: You can give feedback on Copilot X’s suggestions, helping it learn and improve to better fit your coding style.
 
-- **Code Review Assistance**
-  - During code reviews, Copilot X can suggest improvements or highlight potential issues, making the review process faster.
+- **Code Review Assistance**: During code reviews, Copilot X can suggest improvements or highlight potential issues, making the review process faster.
 
-- **Real-Time Code Suggestions**
-  - Copilot X offers real-time, context-aware code suggestions across multiple programming languages, with particularly strong support for Python, JavaScript, TypeScript, Ruby, Go, C#, and C++.
+- **Real-Time Code Suggestions**: Copilot X offers real-time, context-aware code suggestions across multiple programming languages, with particularly strong support for Python, JavaScript, TypeScript, Ruby, Go, C#, and C++.
 
-- **Natural Language Descriptions**
-  - Developers can receive suggestions by writing natural language comments that describe the desired functionality.
-
----
+- **Natural Language Descriptions**: Developers can receive suggestions by writing natural language comments that describe the desired functionality.
 
 ## 5.5 Troubleshooting
 
