@@ -136,7 +136,7 @@ For example<br>
 
 ## 1.5 Troubleshooting
 - Common Issue: Codespace not launching? Check if you've reached the limit of active Codespaces in your plan.
-- VS Code Extension Issues: Reinstall the Codespaces extension if you encounter integration issues
+- VS Code Extension Issues? If you experience integration problems with Codespaces, try reinstalling the Codespaces extension in VS Code
 
 ---
 
