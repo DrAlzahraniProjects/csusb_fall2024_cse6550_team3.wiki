@@ -298,8 +298,6 @@ GitHub wikis create a helpful resource for both project contributors and users, 
 
 GitHub Copilot provides real-time coding assistance to developers directly within their development environment.
 
----
-
 ## 4.1 Installation
 
 - **Prerequisites**
@@ -453,46 +451,43 @@ Before you can use GitHub Copilot X, ensure that you have
 
 GitHub Actions plays a crucial role in workflow automation, offering powerful capabilities to streamline development processes and enhance productivity.
 
----
-
 ## 6.1 Installation
 
-1. Navigate to the Repository Actions
+1. Navigate to the repository actions
    - On GitHub, go to the main page of your repository.
    - Under the repository name, click **Actions**.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441876-4036b88f-91e7-4256-960e-1fcba46eafb2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc2LTQwMzZiODhmLTkxZTctNDI1Ni05NjBlLTFmY2JhNDZlYWZiMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMDMyMjMzMDkwNmEyY2E1MzVlNzkyOWJjOWY1ZDQ3ZTg5YzQxNGU4ZmIzMmJhMThiMWJlNjA5MDFiNTRhOTI4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1jHXjLfiYifvcNHhcRYet-_8-z_OkwS9BDBZDFfxtms)
 <p align="center">Image 12: Navigation to actions</p>
 
-2. Create a New Workflow
+2. Create a new workflow
    - If a workflow already exists, click **New Workflow**.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441878-fcd81492-4ccd-4dfe-9df3-7f58f8e0c5ba.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc4LWZjZDgxNDkyLTRjY2QtNGRmZS05ZGYzLTdmNThmOGUwYzViYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lOWYzODVjMjU0YzU0ZjkzNzZiMjk1ZDE5Yzc5ZjcwMWM1YjY0MjBlNjUyODVmNDk4YzQ2MzU4OTQ4M2MxMmZkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Xrre10hv1tFlaPeAU0HBYa5TQW-vM_Z8AE4gzGoudeM)
 <p align="center">Image 13: Workflow setup</p>
 
-3. Choose a Workflow Template
+3. Choose a workflow template
    - The "Choose a workflow" page displays recommended workflow templates.
    - Find the template you want to use, then click **Configure**. You can use the search bar or filter by category to locate specific workflow templates.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376955839-7683389c-3710-4e8c-a794-cfa33dd52642.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU1ODM5LTc2ODMzODljLTM3MTAtNGU4Yy1hNzk0LWNmYTMzZGQ1MjY0Mi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jMThiYWMwZGNmNDI0ZTcxNjQyOTU4OTRlNWNhNTQ2N2YzM2FmZWU4ZWI4ZTNkZjA5MDMyYzg3NjM4MDY4MGRjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.c9nxENJJr9tzjv0DysDVEyjhuo7uWn7LFcQYDRZS7m8)
 <p align="center">Image 14: Workflow selection</p>
 
-4. Modify Workflow Settings (Optional)
+4. Modify workflow settings (Optional)
    - Optionally, make additional changes, such as adjusting the `on` field to change when the workflow runs.
 
-5. Start Commit
+5. Start commit
    - Click **Start commit**.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441880-890cf8b9-a743-4ef7-b174-c30d36dc2aec.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgwLTg5MGNmOGI5LWE3NDMtNGVmNy1iMTc0LWMzMGQzNmRjMmFlYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01MDNiY2QwYTJkYTAzMmIwMjQ4Y2Q1MGQ3YTAzNGNjNDNhYzdkZjc3ZTVkZWQwM2MyYjM2MDA2MmY0OGY2Y2JmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.itOGHfwzumW2AW0thCwnNJE4RAnbu3O7i14-A_4wkrs)
 <p align="center">Image 15: Commits changes</p>
 
-6. Write a Commit Message
+6. Write a commit message
    - Enter a commit message and decide whether to commit directly to the default branch or open a pull request.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441883-a847a1a4-4d70-46df-84b9-20ea8371b2f7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgzLWE4NDdhMWE0LTRkNzAtNDZkZi04NGI5LTIwZWE4MzcxYjJmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTBmNTRhMGQ5YjczMDYwMWRlMDZkZTA4NjA1Nzk4NjljMDUwOGRhYjVjMDM0Mjc0MTc3ZWVlNzI1MThlMjYxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KYtcUbYs70oXN3hpNnzcDhN9Zore-gy8xCXGawqh7v4)
 <p align="center">Image 16: Proposing changes</p>
 
----
 ## 6.2 Configuaration
 
 - **Choose a Workflow Template**: The "Choose a workflow" page displays recommended workflow templates. Use the search bar or filter by category to locate specific templates.
@@ -513,8 +508,6 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
    - Select the **Branch** dropdown menu and choose a branch to run the workflow on.
    - If the workflow requires input, fill in the necessary fields.
    - Click **Run workflow**.
-
----
 
 ## 6.4 Usages
 
@@ -555,6 +548,7 @@ GitHub Actions help streamline development, improve teamwork, and ensure high-qu
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
 ```
+---
 
 # 7 Projects
 
@@ -562,39 +556,34 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/actions
 
 GitHub Projects offers powerful task organization capabilities for managing work across repositories.
 
----
-
 ## 7.1 Installation
 
-1. **Navigate to Your Repository**
+1. Navigate to your repository
    - Go to your repository on GitHub.
 
-2. **Open Projects**
+2. Open projects
    - Click on **Projects**.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441886-4a48ff73-bff5-4566-b700-2b57d80102f4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg2LTRhNDhmZjczLWJmZjUtNDU2Ni1iNzAwLTJiNTdkODAxMDJmNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjgxZmEzNzdjNTEyYTYxYmQ1MjQ2OTU1MDEzZTU1ZjExNzdhN2M1ZGFiZDM0ODQzOGM1ODgwNDY1ZWVlNmRkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.CPILsth9PrijiEB75YtV4dvM8A5A1P3SdS_n5DrLNRI)
 <p align="center">Image 19: Navigation to projects</p>
 
-3. **Create or Link a Project**
+3. Create or link a project
    - Type your project name and click to link your project.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441888-c42ae1ba-95ad-4a81-85b7-80c38c748af7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg4LWM0MmFlMWJhLTk1YWQtNGE4MS04NWI3LTgwYzM4Yzc0OGFmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTQwOGQwZGYwNmMzODdkMzE0NTkzNjNkZjVhYjczNTJiZDBiNGFmODc4MWE3ZDExN2YwOWEwNjEzMGZlOGRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GlV6E2PRY4lL_EobGTIImHcGj5bGn55fZzVypTpv2mo)
 <p align="center">Image 20: Link to project </p>
 
-4. **View Linked Project**
+4. View Linked Project
    - Click on your linked project to view its current status.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441889-eab2ae1b-2385-4b6e-bb26-29350714ac84.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODg5LWVhYjJhZTFiLTIzODUtNGI2ZS1iYjI2LTI5MzUwNzE0YWM4NC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mMjk3NzMzZGU5YjJmNmY3ZTdhYWNkN2NiMjFjODNjMWYwYTQ0OWNjYTMzODIzNjAyMmFlNzk1MTI4NWRjZjBmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.UG1jDLbv30n0dJW48X2q7t7kry3fSJjQB_YNoGqxyjE)
 <p align="center">Image 21: Projects linked </p>
 
-
-5. **Table View of Project Status**
+5. Table View of Project Status
    - The project status will be displayed in a table view.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376956272-68b0d249-3393-49da-8029-7255312fdd5c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjcyLTY4YjBkMjQ5LTMzOTMtNDlkYS04MDI5LTcyNTUzMTJmZGQ1Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNDNkY2JjOWQ0NTU1OTBmOTAyODgxNjlhOTBhNDVmNjM5ZGRmZGU3Y2ZmZWI5ODE0YTE2N2YyZGNhODU5MDA4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1YTV4EyLOrIVE8oixFcONTBE1fa9QTarG-q2_bQ716I)
 <p align="center">Image 22: Status of the project</p>
-
----
 
 ## 7.2 Configuration
 
@@ -654,14 +643,13 @@ Learn More about projects: [Projects](https://docs.github.com/en/issues/organizi
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/projects
 ```
+---
 
 # 8 Discussions
 
 **Role:** General, Q&A, Announcements, Ideas, and Polls
 
 GitHub Discussions offers various categories—such as General, Q&A, Announcements, Ideas, and Polls—to facilitate different types of community interactions.
-
----
 
 ## 8.1 Installation
 
@@ -749,13 +737,13 @@ GitHub Discussions offers various categories—such as General, Q&A, Announcemen
 - **Discussion Categories Not Available?** Check repository settings for Discussions permissions.
 - **Missing Responses?** Refresh the page or check notifications.
 
+---
+
 # 9 Issues
 
 **Role:** Assign tasks, track progress, and communicate
 
 GitHub Issues provides powerful capabilities for assigning tasks, tracking progress, and facilitating communication within software development projects.
-
----
 
 ## 9.1 Installation
 
@@ -774,8 +762,6 @@ GitHub Issues provides powerful capabilities for assigning tasks, tracking progr
 
    ![](https://private-user-images.githubusercontent.com/180589089/376956279-cd2e1e19-670f-45e8-9f21-d303a0051e90.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2Mjc5LWNkMmUxZTE5LTY3MGYtNDVlOC05ZjIxLWQzMDNhMDA1MWU5MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYjBlZGQxZmQyY2EwNzlmZjAwZTE1MWZhNmRkMWRlODc2MDczNDAwMjExY2E2MjY1MzFkNjEyN2ViYzczZWYwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.xgETGDTL_ff55yVm20VS8CcGKdoqcH4vXeQctXypfEw)
 <p align="center">Image 29: Issues page</p>
-
----
 
 ## 9.2 Configuration
 
@@ -849,6 +835,7 @@ Issues help track bugs, feature requests, and documentation updates.
 
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 ```
+---
 
 # 10 Pull Requests
 
@@ -856,27 +843,22 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/issues
 
 GitHub pull requests play a crucial role in reviewing and merging code changes.
 
----
-
 ## 10.1 Installation
 
-1. **Navigate to Your Repository**
+1. Navigate to your repository
    - Go to your repository on GitHub.
 
-2. **Open Pull Requests**
+2. Open pull requests
    - Click on **Pull Requests**.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376956280-e7b74de1-fc9b-4035-a972-ad478300170d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgwLWU3Yjc0ZGUxLWZjOWItNDAzNS1hOTcyLWFkNDc4MzAwMTcwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OTA2NzY4MGRlZTU2NGVkNmIyNDE1NjBjMzE5M2FiMTlmMzg1YjkyN2RmYjQyMzE4Mzg5NjM0MzAwMGNjZjFlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TdjiF5miyHDrd2WefLQcJnliVUziB5uYx2tVRuu7ir4)
 <p align="center">Image 31: Navigation to pull requests</p>
 
-3. **Create a New Pull Request**
+3. Create a new pull request
    - Click on **New** to create a pull request.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376956282-7674ed03-286c-4654-a5c1-2c323fc35d16.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgyLTc2NzRlZDAzLTI4NmMtNDY1NC1hNWMxLTJjMzIzZmMzNWQxNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NGQ4M2IxODA3YTU1NDAzZDAwZjA5MmQ2NTAyYjZkZDBiMTNjZDc1MTFhNDU0MGU5NjE0ZjY0Nzk3MzJkZjdlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Lj0zlQoGfiQR5BKpXo721XUeNgrDzeM5ZS5Dv7gnmHk)
 <p align="center">Image 32: Pull request creation</p>
-
----
-
 
 ## 10.2 Congiguration
 
@@ -891,23 +873,17 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
   - Team members can review the code by adding comments, approving changes, or requesting modifications.
   - You can highlight specific lines of code and add comments or questions about them.
 
----
-
 - **Merging a Pull Request**
 
 - Merging Changes  
   - Once the changes are reviewed and approved, the pull request can be merged into the main branch.
   - Choose a merging method (such as a merge commit, squash merge, or rebase) to integrate the changes.
 
----
-
 - **Resolving Merge Conflicts**
 
 - Conflict Resolution
   - If there are conflicts between your branch and the base branch, GitHub will prompt you to resolve them before merging.
   - Conflicts can be resolved directly in GitHub or locally on your machine.
-
----
 
 ## 10.5 Usage
 
