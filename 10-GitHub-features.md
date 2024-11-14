@@ -241,7 +241,7 @@ GitHub wikis play an important role in hosting and managing project documentatio
 4. Home Page Setup
    - This will be the home page for your wiki.
 
-## 3.2 Congiguration
+## 3.2 Configuration
 
 - Set up the home page, organizing topics with text, links, and images.
 
@@ -408,7 +408,7 @@ Before you can use GitHub Copilot X, ensure that you have
     3. **Enable Copilot X
        - Log in to GitHub within the Codespace to start using Copilot X.
 
-## 5.2 Configuartion
+## 5.2 Configuration
 
 - Customize workflows, triggers, and permissions using `.yml` files in `.github/workflows`.
 
@@ -488,7 +488,7 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
    ![](https://private-user-images.githubusercontent.com/180589089/376441883-a847a1a4-4d70-46df-84b9-20ea8371b2f7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODgzLWE4NDdhMWE0LTRkNzAtNDZkZi04NGI5LTIwZWE4MzcxYjJmNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYTBmNTRhMGQ5YjczMDYwMWRlMDZkZTA4NjA1Nzk4NjljMDUwOGRhYjVjMDM0Mjc0MTc3ZWVlNzI1MThlMjYxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KYtcUbYs70oXN3hpNnzcDhN9Zore-gy8xCXGawqh7v4)
 <p align="center">Image 16: Proposing changes</p>
 
-## 6.2 Configuaration
+## 6.2 Configuration
 
 - **Choose a Workflow Template**: The "Choose a workflow" page displays recommended workflow templates. Use the search bar or filter by category to locate specific templates.
 - **Modify Workflow Settings (Optional)**: Adjust settings, such as the `on` field to change when the workflow runs.
@@ -854,7 +854,7 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
    ![](https://private-user-images.githubusercontent.com/180589089/376956282-7674ed03-286c-4654-a5c1-2c323fc35d16.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjcwNTAsIm5iZiI6MTcyOTA2Njc1MCwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTU2MjgyLTc2NzRlZDAzLTI4NmMtNDY1NC1hNWMxLTJjMzIzZmMzNWQxNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwODE5MTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02NGQ4M2IxODA3YTU1NDAzZDAwZjA5MmQ2NTAyYjZkZDBiMTNjZDc1MTFhNDU0MGU5NjE0ZjY0Nzk3MzJkZjdlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Lj0zlQoGfiQR5BKpXo721XUeNgrDzeM5ZS5Dv7gnmHk)
 <p align="center">Image 32: Pull request creation</p>
 
-## 10.2 Congiguration
+## 10.2 Configuration
 
 - **Set Up Reviewers**: Assign reviewers for pull requests to manage feedback.
 - **Customize Merge Options**: Configure merge settings (merge commit, squash, rebase) to control merging behavior.
