@@ -4,45 +4,65 @@ GitHub has become an essential platform for developers and teams, providing a co
 
 ## Features
 - [1 Codespace](#1-Codespace)
->  * 1.1 Codespace setup
->  * 1.2 Codespace usages
+>  * 1.1 Installation
+>  * 1.2 Configuration
+>  * 1.3 Implementation
+>  * 1.4 usage
+>  * 1.5 Troubleshooting
 - [2 Pages](#2-Pages)
->  * 2.1 Steps to Host website in gitHub
->  * 2.2 Usages for pages in Github
+>  * 2.1 Installation
+>  * 2.2 Configuration
+>  * 2.3 Implementation
+>  * 2.4 usage
+>  * 2.5 Troubleshooting
 - [3 Wiki](#3-Wiki)
->  * 3.1 Wiki setup
->  * 3.2 Wiki usages 
+>  * 3.1 Installation
+>  * 3.2 Configuration
+>  * 3.3 Implementation
+>  * 3.4 usage
+>  * 3.5 Troubleshooting
 - [4 GitHub Copilot](#4-GitHub-Copilot)
->  * 4.1 Setup for github copilot
->  * 4.2 Enabling gitHub copilot in your IDE
->  * 4.3 Using gitHub copilot
+>  * 4.1 Installation
+>  * 4.2 Configuration
+>  * 4.3 Implementation
+>  * 4.4 usage
+>  * 4.5 Troubleshooting
 - [5 Copilot X](#5-Copilot-X)
->  * 5.1 Copilot X setup
->  * 5.2 Copilot X usage
+>  * 5.1 Installation
+>  * 5.2 Configuration
+>  * 5.3 Implementation
+>  * 5.4 usage
+>  * 5.5 Troubleshooting
 - [6 Actions](#6-Actions)
->  * 6.1 Actions setup
->  * 6.2 Running a workflow
->  * 6.3 Actions usages in gitHub
+>  * 6.1 Installation
+>  * 6.2 Configuration
+>  * 6.3 Implementation
+>  * 6.4 usage
+>  * 6.5 Troubleshooting
 - [7 Projects](#7-Projects)
->  * 7.1 Setup for projects
->  * 7.2 Usage for projects
+>  * 7.1 Installation
+>  * 7.2 Configuration
+>  * 7.3 Implementation
+>  * 7.4 usage
+>  * 7.5 Troubleshooting
 - [8 Discussions](#8-Discussions)
->  * 8.1 Creating a discussion
->  * 8.2 General discussions
->  * 8.3 Q&A discussions
->  * 8.4 Announcements
->  * 8.5 Ideas
->  * 8.6 Polls
->  * 8.7 Discussions usages 
+>  * 8.1 Installation
+>  * 8.2 Configuration
+>  * 8.3 Implementation
+>  * 8.4 usage
+>  * 8.5 Troubleshooting
 - [9 Issues](#9-Issues)
->  * 9.1 Creating an issue
->  * 9.2 Issues usages
+>  * 9.1 Installation
+>  * 9.2 Configuration
+>  * 9.3 Implementation
+>  * 9.4 usage
+>  * 9.5 Troubleshooting
 - [10 Pull Requests](#10-Pull-Requests)
->  * 10.1 Creating a pull request
->  * 10.2 Reviewing a pull request
->  * 10.3 Merging a pull request
->  * 10.4 Resolving merge conflicts
->  * 10.5 Pull request usages
+>  * 10.1 Installation
+>  * 10.2 Configuration
+>  * 10.3 Implementation
+>  * 10.4 usage
+>  * 10.5 Troubleshooting
 
 
 # 1 Codespace
