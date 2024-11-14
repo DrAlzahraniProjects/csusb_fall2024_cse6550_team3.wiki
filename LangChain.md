@@ -4,19 +4,40 @@
 
 ### Key Features of Langchain:
 
-1. **Chain of Thought (CoT) Reasoning:** Langchain emphasizes reasoning and complex workflows, enabling the chaining of different prompts and models. This allows the developer to build sophisticated pipelines where outputs from one model or step can feed into another.
+1. **Chain of Thought (CoT) Reasoning:** 
 
-2. **Document Interaction:** Langchain provides built-in tools to handle text-based interaction with documents. It enables developers to create applications that can efficiently search, retrieve, and interact with large datasets or knowledge bases using LLMs.
+   Langchain emphasizes reasoning and complex workflows, enabling the chaining of different prompts and models. This allows the developer to build 
+   sophisticated pipelines where outputs from one model or step can feed into another.
 
-3. **Integration with External APIs:** Langchain can connect to external APIs and knowledge sources. This means the LLMs can work alongside other tools such as search engines, databases, or custom APIs to fetch real-time data and information.
+2. **Document Interaction:** 
 
-4. **Memory and Persistence:** Langchain has a memory system that allows applications to remember past interactions. This is particularly useful for chatbots and assistants where continuous context over a conversation is important.
+   Langchain provides built-in tools to handle text-based interaction with documents. It enables developers to create applications that can efficiently 
+   search, retrieve, and interact with large datasets or knowledge bases using LLMs.
 
-5. **Modularity**: It offers modular components, making it easy to swap models, tools, and data sources. For example, you can switch between different LLMs (like GPT-3, Cohere, etc.) without changing your application’s core logic.
+3. **Integration with External APIs:** 
 
-6. **Agents:** One of the standout features of Langchain is its ability to create “agents,” which are LLM-powered applications that take decisions based on external information sources. These agents can run tasks independently, making the system highly interactive and dynamic.
+   Langchain can connect to external APIs and knowledge sources. This means the LLMs can work alongside other tools such as search engines, databases, or 
+   custom APIs to fetch real-time data and information.
 
-7. **Customizable:** Langchain is designed with flexibility in mind. It can be tailored to specific needs, be it developing a customer support bot, content generation tool, knowledge assistant, or more complex AI-driven workflows.
+4. **Memory and Persistence:** 
+
+   Langchain has a memory system that allows applications to remember past interactions. This is particularly useful for chatbots and assistants where 
+   continuous context over a conversation is important.
+
+5. **Modularity**: 
+
+   It offers modular components, making it easy to swap models, tools, and data sources. For example, you can switch between different LLMs (like GPT-3, 
+   Cohere, etc.) without changing your application’s core logic.
+
+6. **Agents:** 
+
+   One of the standout features of Langchain is its ability to create “agents,” which are LLM-powered applications that take decisions based on external 
+   information sources. These agents can run tasks independently, making the system highly interactive and dynamic.
+
+7. **Customizable:** 
+
+   Langchain is designed with flexibility in mind. It can be tailored to specific needs, be it developing a customer support bot, content generation 
+   tool, knowledge assistant, or more complex AI-driven workflows.
 
 ### Use Cases:
 
@@ -91,7 +112,7 @@ RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 
 * a. RUN mamba install --yes --file requirements.txt:
 
-**mamba install:**
+ **mamba install:**
 
  * This command installs the packages listed in the requirements.txt file.
  * Mamba is a fast version of the Conda package manager. It’s faster because it’s written in C++ and is optimized for solving package dependencies more quickly than Conda.
@@ -101,11 +122,11 @@ RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 
 * b. && mamba clean --all -f -y:
 
-**&&:**
+ **&&:**
 
  * This is a logical operator that runs the next command (mamba clean) only if the previous command (mamba install) succeeds.
 
-**mamba clean --all -f -y:**
+ **mamba clean --all -f -y:**
 
  * This command cleans up unnecessary files to reduce the size of the Docker image after installing the packages.
  * mamba clean --all: Removes all cached data and package tarballs (unused files) to free up disk space.
@@ -147,6 +168,7 @@ from langchain_mistralai import ChatMistralAI
 
 Fig :4 Importing the labraries
 
+**Explanation:**
 
 * ```import os``` : The ```os``` module in Python provides functions for interacting with the operating system. It allows you to work with directories, files, environment variables, and other OS-level operations.
 
@@ -169,6 +191,8 @@ Fig :4 Importing the labraries
 
 Fig :5 Import and load environment variables
 
+**Explanation:**
+
 * ```from dotenv import load_dotenv``` : This line imports the ```load_dotenv``` function from the ```dotenv``` module, which is part of the python-dotenv library. The load_dotenv function reads key-value pairs from a .env file and loads them as environment variables into your application.
 
 * ```dotenv``` : This package allows you to define environment variables in a ```.env``` file, which you can then easily load into your Python code.
@@ -187,6 +211,8 @@ Fig :5 Import and load environment variables
 ![CB 16](https://github.com/user-attachments/assets/62ee8704-06f2-462c-884a-f0d88300c977)
 
 Fig :6 Load documents and the embeddings from the FAISS vector store
+
+**Explanation:**
 
 * ```document_path = "data/textbook"``` :  The ```document_path`` is a directory (folder) that contains the documents (such as PDFs, text files, or other formats) that you want to process. In this case, it points to a folder called ```tex
 tbook``` inside the ```data``` directory.
@@ -210,7 +236,7 @@ tbook``` inside the ```data``` directory.
 
 Fig :7 Get Mistral API Key from the environment variables
 
-
+**Explanation:**
 
 * ```api_key = os.getenv("MISTRAL_API_KEY")``` : This line retrieves the value of the environment variable ```MISTRAL_API_KEY``` using the ```os.getenv()``` function from the os module.The environment variable ```MISTRAL_API_KEY``` is expected to store the API key required to authenticate and interact with the Mistral AI service.
 
@@ -242,6 +268,8 @@ A low value like ```0.4``` makes the model focus on the most likely outputs, ens
 
 Fig :8 System Prompt Template
 
+**Explanation:**
+
 * ```system_prompt = """``` : This line starts the definition of a multi-line string (in Python, triple quotes ```"""``` allow you to define a string that spans multiple lines).
 This string will serve as the system prompt, i.e., the instruction set provided to the model, outlining how it should behave when answering questions.
 
@@ -269,6 +297,8 @@ Instead of generating a potentially incorrect or misleading answer, the model is
 
 Fig :9 Create the Prompt Template
 
+**Explanation:**
+
 * ```prompt = ChatPromptTemplate.from_messages([...])``` : This line creates a chat prompt template by using the ```from_messages()``` method of the ```ChatPromptTemplate``` class.
 The ```from_messages()``` method takes in a list of messages (both system and human) that will guide the interaction between the model and the user. These messages are then used to create the final prompt structure.
 
@@ -292,6 +322,8 @@ The second element, ```"{input}"```, is a placeholder that represents the actual
 
 Fig :10 Function to Extract Answer and Source Information
 
+**Explanation:**
+
 * ```def get_answer_with_source(response)``` : This defines a function that takes one argument, ```response```, which is a dictionary containing the answer and context (likely from the output of a Retrieval-Augmented Generation chain).
 
 * ```""" ... """``` : This is a docstring that provides a detailed explanation of the function, including its purpose, arguments, and return value.
@@ -314,6 +346,8 @@ source = doc.metadata.get('source', 'Unknown source')
 file_name = os.path.basename(source)
 page = doc.metadata.get('page', 'Unknown page')
 ```
+**Explanation:**
+
 1. ```source```: Extracts the source of the document from the metadata field of the doc. If the 'source' key is missing, it defaults to 'Unknown source'.
 
 2. ```file_name```: Extracts the filename from the full path using os.path.basename(). This will be used in the hyperlink.
@@ -331,6 +365,8 @@ else:
 	link = f'<a href="/team3/?view=pdf&file={file_name}&page={page}" target="_blank">[{adjusted_page}]</a>'
 ```
 
+**Explanation:**
+
 1. The page number is adjusted by subtracting 33. This might be necessary because, in some documents, there is an offset where the numbering starts from a certain point (e.g., skipping the first few introductory pages).
 
 2. If the adjusted page is greater than or equal to 1, a link is created with the adjusted page number.
@@ -344,6 +380,8 @@ else:
 ```bash
 sources.append(link)
 ```
+**Explanation:**
+
 1. Each generated source link is appended to the sources list.
 
 *  Formatting Sources Information:
@@ -380,6 +418,8 @@ def chat_completion(question):
 ![CB 21](https://github.com/user-attachments/assets/54b8ea20-e7a5-4d25-add1-f12326130a75)
 
 Fig :11 Generation of Response to a Question
+
+**Explanation:**
 
 * ```def chat_completion(question)``` : Defines a function called ```chat_completion``` that accepts a single argument, ```question```. This argument represents the user's question.
 
