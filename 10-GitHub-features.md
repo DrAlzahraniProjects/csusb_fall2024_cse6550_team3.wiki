@@ -328,11 +328,11 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
     - Basic familiarity with using plugins/extensions in your preferred IDE.
 
 - **Installing GitHub Copilot**
-    1. **Open Visual Studio Code.**
-    2. **Open the Extensions View**  
-       - Use the shortcut **Ctrl+Shift+X**.
-    3. **Search for “GitHub Copilot.”**
-    4. **Install GitHub Copilot**  
+    1. Open Visual Studio Code.
+    2. Open the Extensions View.
+       - Use the shortcut Ctrl+Shift+X.
+    3. Search for “GitHub Copilot."
+    4. Install GitHub Copilot  
        - Click **"Install"** to add GitHub Copilot to your IDE.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441874-11e53a98-1d3b-473a-8225-e47a2ed0643b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc0LTExZTUzYTk4LTFkM2ItNDczYS04MjI1LWU0N2EyZWQwNjQzYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04YTExNDEzNWFhMjhmZjQxZTIzMzhmNDIyMmE0OWVmNGZiYzcwN2E1MGJkMmUyMWVjMTAyODUyMjVlYzIyNWE1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7uRMpkie67k4BSGDrAyGl1ZXYbdO1Ou9Q4AWilNxf3k)
@@ -342,13 +342,13 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 
 - **Enabling GitHub Copilot in Your IDE**
 
-1. **Sign In**  
+1. Sign In  
    - After installation, sign in to your GitHub account through the IDE when prompted.
    
-2. **Authorize Access**  
+2. Authorize Access 
    - Authorize GitHub Copilot to access your GitHub account and repositories.
    
-3. **Enable Copilot**  
+3. Enable Copilot  
    - Follow the setup prompts within the IDE to enable GitHub Copilot.
 
 ---
@@ -406,34 +406,34 @@ GitHub Copilot X enhances the code completion capabilities of the original Copil
 
 - **Prerequisites**
 Before you can use GitHub Copilot X, ensure that you have:
-    - A **GitHub Account**
-    - **Copilot Subscription**: Ensure you have access to GitHub Copilot X.
-    - **VS Code or Codespaces Setup**: Copilot X is available within Visual Studio Code or GitHub Codespaces.
+    - A GitHub Account
+    - Copilot Subscription: Ensure you have access to GitHub Copilot X.
+    - VS Code or Codespaces Setup: Copilot X is available within Visual Studio Code or GitHub Codespaces.
 
 - **Installing GitHub Copilot X in Visual Studio Code**
 
-1. **Install VS Code.**
-2. **Enable GitHub Copilot X Extension**
+1. Install VS Code.
+2. Enable GitHub Copilot X Extension
    - In VS Code, open the **Extensions** panel (**Ctrl + Shift + X**).
    - Search for **GitHub Copilot** and install it. The latest version should include Copilot X features if you have access.
 
-3. **Sign In to GitHub**
+3. Sign In to GitHub
    - After installing the extension, click the **GitHub icon** in the bottom-left corner of VS Code.
    - Log in to your GitHub account to authenticate Copilot X.
 
-4. **Enable Copilot X**
+4. Enable Copilot X
    - Once logged in, you may need to enable Copilot X from the **GitHub Copilot settings** or join the beta program if it’s still in limited release.
 
 - **Using GitHub Copilot X in Codespaces**
 
-1. **Navigate to Your Repository**  
+1. Navigate to Your Repository  
    - Open your repository in GitHub.
 
-2. **Create a Codespace**  
+2. Create a Codespace  
    - Click the **Code** button and choose **Create codespace on main**.  
    - This will open your repository in GitHub Codespaces with VS Code-like functionality.
 
-3. **Enable Copilot X**
+3. **Enable Copilot X
    - Log in to GitHub within the Codespace to start using Copilot X.
 
 ---
