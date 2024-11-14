@@ -119,10 +119,10 @@ For example<br>
 
 ## 1.4 Usage
 - **Running Applications**<br>
-Once your application starts in Codespaces, it is accessible through specific ports that Codespaces automatically sets up for you, making testing and previewing your application simple and straightforward.
+    - Once your application starts in Codespaces, it is accessible through specific ports that Codespaces automatically sets up for you, making testing and previewing your application simple and straightforward.
 
 - **Accessing Codespaces**<br>
-You can access Codespaces directly from the GitHub repository page or by using the **GitHub Codespaces extension** in the **Visual Studio Code (VS Code) desktop app**. This enables you to switch seamlessly between working in your browser or within the VS Code desktop environment.
+    - You can access Codespaces directly from the GitHub repository page or by using the **GitHub Codespaces extension** in the **Visual Studio Code (VS Code) desktop app**. This enables you to switch seamlessly between working in your browser or within the VS Code desktop environment.
 
 - **Key Features and Benefits**<br>
     - **Instant Setup**: Codespaces eliminates the need for setting up a local development environment, allowing developers to start coding quickly.
@@ -188,32 +188,23 @@ GitHub Pages is useful for showcasing projects, documentation, or personal websi
 
 GitHub Pages provides a versatile platform for hosting various project resources. Here are some recommended uses
 
-- **Project Overview**  
-  - Describe the project, its purpose, and main features.
+- **Project Overview**: Describe the project, its purpose, and main features.
 
-- **Setup Instructions**  
-  - Provide clear, step-by-step directions for setting up the project on a local machine.
+- **Setup Instructions**: Provide clear, step-by-step directions for setting up the project on a local machine.
 
-- **Usage Documentation**  
-  - Explain how to use the project, including command-line options, API details, and examples.
+- **Usage Documentation**: Explain how to use the project, including command-line options, API details, and examples.
 
-- **Coding Standards**  
-  - Share practices and coding standards that team members should follow.
+- **Coding Standards**: Share practices and coding standards that team members should follow.
 
-- **Meeting Records**  
-  - Keep a record of discussions and decisions made during team meetings.
+- **Meeting Records**: Keep a record of discussions and decisions made during team meetings.
 
-- **Topic-Specific Guides**  
-  - Create helpful guides on topics related to the project or technologies used.
+- **Topic-Specific Guides**: Create helpful guides on topics related to the project or technologies used.
 
-- **Feature Suggestions**  
-  - Maintain a list of suggested features and improvements where users can add their ideas.
+- **Feature Suggestions**: Maintain a list of suggested features and improvements where users can add their ideas.
 
-- **Contributor Guidelines**  
-  - Provide information for new contributors on how to get involved, report issues, and suggest features.
+- **Contributor Guidelines**: Provide information for new contributors on how to get involved, report issues, and suggest features.
 
-- **Contact Information**  
-  - Include details on how to reach project maintainers or support channels.
+- **Contact Information**: Include details on how to reach project maintainers or support channels.
 
 ![](https://private-user-images.githubusercontent.com/180589089/377346217-a7a6af3d-3b8d-4f53-ac2a-efdfc977df46.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkxNDgzNDAsIm5iZiI6MTcyOTE0ODA0MCwicGF0aCI6Ii8xODA1ODkwODkvMzc3MzQ2MjE3LWE3YTZhZjNkLTNiOGQtNGY1My1hYzJhLWVmZGZjOTc3ZGY0Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxN1QwNjU0MDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMDRiYTQyYjQ0Y2JjMDY1N2FkMDFkMjJmZjdjMWE1NmQwY2UxODZhMTEwZTEzOTQ0OGEyOTA3NzQ1MzkyYzQ1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.570dl4nngjC3NJ03CmLA1VT41alOwaTMGcH6NpUYIH0)
 <p align="center">Image 6: Deployment Pages </p>
@@ -241,7 +232,7 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 ---
 
-## 3.1 Wiki Setup
+## 3.1 Installation
 
 1. **Access Repository Settings**
    - Go to your repository's **Settings** page.
@@ -261,9 +252,17 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 ---
 
-## 3.2 Wiki Usages
+## 3.2 Congiguration
 
-The GitHub Wiki serves as a central hub for various aspects of project documentation:
+- Set up the home page, organizing topics with text, links, and images.
+
+## 3.3 Implementation
+
+- **Central Hub**: Document Software Requirements Specifications (SRS), architecture, and prototypes.
+
+## 3.4 Usages
+
+The GitHub Wiki serves as a central hub for various aspects of project documentation
 
 - **Project Documentation**
   - Provide a brief description of the project, including its purpose and main features.
@@ -306,6 +305,13 @@ GitHub wikis create a helpful resource for both project contributors and users, 
 * Wiki is mainly used for the documentation purpose which tells everything about the work and the project.
 * It also creates and organizes the content for pages.
 
+## 3.5 Troubleshooting
+
+- **Missing Wiki Option?** Check if the Wiki feature is enabled in repository settings.
+- **Formatting Issues**: Use Markdown syntax for correct formatting.
+
+---
+
 # 4 GitHub Copilot
 
 **Role:** Real-time coding assistance
@@ -314,27 +320,27 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 
 ---
 
-## 4.1 Setup for GitHub Copilot
+## 4.1 Installation
 
-### * Prerequisites
-- A GitHub account.
-- One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
-- Basic familiarity with using plugins/extensions in your preferred IDE.
+- **Prerequisites**
+    - A GitHub account.
+    - One of the supported IDEs: Visual Studio Code, Neovim, or JetBrains IDEs.
+    - Basic familiarity with using plugins/extensions in your preferred IDE.
 
-### * Installing GitHub Copilot
-1. **Open Visual Studio Code.**
-2. **Open the Extensions View**  
-   - Use the shortcut **Ctrl+Shift+X**.
-3. **Search for “GitHub Copilot.”**
-4. **Install GitHub Copilot**  
-   - Click **"Install"** to add GitHub Copilot to your IDE.
+- **Installing GitHub Copilot**
+    1. **Open Visual Studio Code.**
+    2. **Open the Extensions View**  
+       - Use the shortcut **Ctrl+Shift+X**.
+    3. **Search for “GitHub Copilot.”**
+    4. **Install GitHub Copilot**  
+       - Click **"Install"** to add GitHub Copilot to your IDE.
 
    ![](https://private-user-images.githubusercontent.com/180589089/376441874-11e53a98-1d3b-473a-8225-e47a2ed0643b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxODc0LTExZTUzYTk4LTFkM2ItNDczYS04MjI1LWU0N2EyZWQwNjQzYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04YTExNDEzNWFhMjhmZjQxZTIzMzhmNDIyMmE0OWVmNGZiYzcwN2E1MGJkMmUyMWVjMTAyODUyMjVlYzIyNWE1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.7uRMpkie67k4BSGDrAyGl1ZXYbdO1Ou9Q4AWilNxf3k)
 <p align="center">Image 10: Copilot in github</p></br>
 
 ---
 
-## 4.2 Enabling GitHub Copilot in Your IDE
+- **Enabling GitHub Copilot in Your IDE**
 
 1. **Sign In**  
    - After installation, sign in to your GitHub account through the IDE when prompted.
@@ -347,7 +353,15 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 
 ---
 
-## 4.3 Using GitHub Copilot
+## 4.2 Configuration
+
+- Adjust GitHub Copilot settings in your IDE as desired.
+
+## 4.3 Implementation
+
+ **Example**: Use Copilot to auto-generate functions based on comments (e.g., typing `// calculate sum`).
+
+## 4.4 Usages
 
 - **Real-Time Code Suggestions**  
   - GitHub Copilot will provide real-time code suggestions as you type. Accept suggestions by pressing the **Tab** key or customize them as needed.
@@ -374,6 +388,11 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 ![](https://private-user-images.githubusercontent.com/180589089/376947218-40aa06a0-8d5d-46f5-9b61-5c1a9afc1bc2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1NjIsIm5iZiI6MTcyOTA2NTI2MiwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ3MjE4LTQwYWEwNmEwLThkNWQtNDZmNS05YjYxLTVjMWE5YWZjMWJjMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzU0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MGI0NGVlMmJlMWVlOWJjZTdjMGIxYzc4ZjJjMTRlZGM3MzI2NmY3OWFmNDY5ZTMxNTNmMTEyODZkNzc0ZjFhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.99NnRUY-oKZGCrWJJB2-9E6xSXrKuBqcCviIqYw0_jw)
 <p align="center">Image 11: Copilot in VS code</p></br>
 
+## 4.5 Troubleshooting
+- **No Suggestions?** Check if Copilot is enabled and signed in.
+- **Lagging?** Disable other extensions to improve performance.
+
+---
 
 # 5 Copilot X
 
@@ -383,15 +402,15 @@ GitHub Copilot X enhances the code completion capabilities of the original Copil
 
 ---
 
-## 5.1 Copilot X Setup
+## 5.1 Installation
 
-### * Prerequisites
+- **Prerequisites
 Before you can use GitHub Copilot X, ensure that you have:
-- A **GitHub Account**
-- **Copilot Subscription**: Ensure you have access to GitHub Copilot X.
-- **VS Code or Codespaces Setup**: Copilot X is available within Visual Studio Code or GitHub Codespaces.
+    - A **GitHub Account**
+    - **Copilot Subscription**: Ensure you have access to GitHub Copilot X.
+    - **VS Code or Codespaces Setup**: Copilot X is available within Visual Studio Code or GitHub Codespaces.
 
-### * Installing GitHub Copilot X in Visual Studio Code
+- **Installing GitHub Copilot X in Visual Studio Code
 
 1. **Install VS Code.**
 2. **Enable GitHub Copilot X Extension**
@@ -405,7 +424,7 @@ Before you can use GitHub Copilot X, ensure that you have:
 4. **Enable Copilot X**
    - Once logged in, you may need to enable Copilot X from the **GitHub Copilot settings** or join the beta program if it’s still in limited release.
 
-### * Using GitHub Copilot X in Codespaces
+- **Using GitHub Copilot X in Codespaces
 
 1. **Navigate to Your Repository**  
    - Open your repository in GitHub.
@@ -419,7 +438,15 @@ Before you can use GitHub Copilot X, ensure that you have:
 
 ---
 
-## 5.2 Copilot X Usage
+## 5.2 Configuartion
+
+- Customize workflows, triggers, and permissions using `.yml` files in `.github/workflows`.
+
+## 5.3 Implementation
+
+- **Example**: Automate code testing upon each pull request using Actions workflows.
+
+## 5.4 Usages
 
 - **Enhanced Code Suggestions**
   - Copilot X offers more accurate code suggestions, assisting with not just single lines but also entire functions based on your coding style and current tasks.
@@ -450,6 +477,13 @@ Before you can use GitHub Copilot X, ensure that you have:
 
 - **Natural Language Descriptions**
   - Developers can receive suggestions by writing natural language comments that describe the desired functionality.
+
+---
+
+## 5.5 Troubleshooting
+
+- **Workflow Not Running?** Check if the `.yml` file is correctly formatted.
+- **Errors in Actions?** View detailed logs under Actions to troubleshoot.
 
 ---
 
