@@ -1,27 +1,27 @@
 ## About LangChain
 
-* Langchain is a powerful open-source framework designed to simplify the development of applications that integrate with large language models (LLMs) like OpenAI's GPT, and other similar AI models. It provides tools and abstractions that allow developers to build complex AI-driven applications, especially those involving tasks such as natural language processing, information retrieval, and task automation.
+* LangChain is a powerful open-source framework designed to simplify the development of applications that integrate with large language models (LLMs) like OpenAI's GPT, and other similar AI models. It provides tools and abstractions that allow developers to build complex AI-driven applications, especially those involving tasks such as natural language processing, information retrieval, and task automation.
 
 ### Key Features of Langchain:
 
 1. **Chain of Thought (CoT) Reasoning:** 
 
-   Langchain emphasizes reasoning and complex workflows, enabling the chaining of different prompts and models. This allows the developer to build 
+   LangChain emphasizes reasoning and complex workflows, enabling the chaining of different prompts and models. This allows the developer to build 
    sophisticated pipelines where outputs from one model or step can feed into another.
 
 2. **Document Interaction:** 
 
-   Langchain provides built-in tools to handle text-based interaction with documents. It enables developers to create applications that can efficiently 
+   LangChain provides built-in tools to handle text-based interaction with documents. It enables developers to create applications that can efficiently 
    search, retrieve, and interact with large datasets or knowledge bases using LLMs.
 
 3. **Integration with External APIs:** 
 
-   Langchain can connect to external APIs and knowledge sources. This means the LLMs can work alongside other tools such as search engines, databases, or 
+   LangChain can connect to external APIs and knowledge sources. This means the LLMs can work alongside other tools such as search engines, databases, or 
    custom APIs to fetch real-time data and information.
 
 4. **Memory and Persistence:** 
 
-   Langchain has a memory system that allows applications to remember past interactions. This is particularly useful for chatbots and assistants where 
+   LangChain has a memory system that allows applications to remember past interactions. This is particularly useful for chatbots and assistants where 
    continuous context over a conversation is important.
 
 5. **Modularity**: 
@@ -36,7 +36,7 @@
 
 7. **Customizable:** 
 
-   Langchain is designed with flexibility in mind. It can be tailored to specific needs, be it developing a customer support bot, content generation 
+   LangChain is designed with flexibility in mind. It can be tailored to specific needs, be it developing a customer support bot, content generation 
    tool, knowledge assistant, or more complex AI-driven workflows.
 
 ### Use Cases:
