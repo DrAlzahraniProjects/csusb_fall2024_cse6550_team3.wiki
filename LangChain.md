@@ -59,9 +59,12 @@
 
 # Installation
 
-**1.Create the requirements.txt File**
+**1. Create the requirements.txt File**
 
-In your project folder, create a file called ```requirements.txt```. This file lists the dependencies for your project, including langchain.
+  * To begin, you must create a ```requirements.txt file```, which will list all the necessary Python libraries required for your LangChain project. This 
+    file should include LangChain and other dependencies like FAISS and Hugging Face, among others.
+
+  * Create a file called ```requirements.txt``` in your project folder with the following content:
 
 * ```requirements.txt```:
 ```bash
@@ -81,66 +84,50 @@ sentence-transformers
 sqlalchemy
 tiktoken
 ```
-This will ensure that LangChain and any other necessary libraries (like hugging face_hub or FAISS) are installed inside the Docker container.
+* These dependencies ensure that LangChain and all the necessary tools (like Hugging Face, FAISS, and others) are installed in your project environment.
 
 ![LC 101](https://github.com/user-attachments/assets/da9d19c7-9a29-4878-a489-d8d25da9a0c6)
 
 Fig :1 dependencies
 
+**2. Copy ```requirements.txt``` into the Docker Container**
 
-**2. Copy requirements.txt into the container**
+* To ensure that the ```requirements.txt``` file is available inside the Docker container, copy it into the container using the following Dockerfile 
+  command:
 
 ```bash
 COPY requirements.txt /app/requirements.txt
 ```
-* COPY requirements.txt /app/requirements.txt:
+* This command copies the local ```requirements.txt``` file from your project directory into the /app/ directory inside the Docker container.
 
-* This line copies the local requirements.txt file from your project directory into the Docker container at /app/requirements.txt.
+**3. Install Python Packages from requirements.txt**
 
-* requirements.txt contains the list of Python packages that you want to install inside the Docker container.
-
-* Source: requirements.txt on your host machine.
-
-* Destination: /app/requirements.txt inside the container.
-
-**3. Install Python packages from requirements.txt:**
+* Once the ```requirements.txt``` file is inside the container, use the following command to install the listed dependencies. We will use Mamba instead 
+  of pip because of its faster dependency resolution
 
 ```bash
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
-* This line uses Mamba (an alternative package manager to conda) to install the Python dependencies listed in the requirements.txt file. Let's break it down:
+**Explanation:**
 
-* a. RUN mamba install --yes --file requirements.txt:
+* ```mamba install```: Installs the packages listed in requirements.txt using Mamba.
 
- **mamba install:**
+* ```--yes```: Automatically accepts all installation prompts.
 
- * This command installs the packages listed in the requirements.txt file.
- * Mamba is a fast version of the Conda package manager. It’s faster because it’s written in C++ and is optimized for solving package dependencies more quickly than Conda.
- * --yes: Automatically answers "yes" to any prompts during the installation process (e.g., accepting the installation of packages).
- * --file requirements.txt: Tells Mamba to read the list of packages from requirements.txt and install them.
- * This installs all the Python packages specified in the file into the container.
+* ```--file requirements.txt```: Tells Mamba to install the packages from the requirements.txt file.
 
-* b. && mamba clean --all -f -y:
-
- **&&:**
-
- * This is a logical operator that runs the next command (mamba clean) only if the previous command (mamba install) succeeds.
-
- **mamba clean --all -f -y:**
-
- * This command cleans up unnecessary files to reduce the size of the Docker image after installing the packages.
- * mamba clean --all: Removes all cached data and package tarballs (unused files) to free up disk space.
- * -f: Forces the cleaning action, overriding any warnings or errors.
- * -y: Automatically confirms the cleaning action without prompting the user.
+* ```mamba clean --all -f -y```: Cleans up unnecessary files, reducing the image size.
 
 **Why Use Mamba Instead of Pip?**
 
-Mamba is a drop-in replacement for Conda, which is a package manager often used in data science and machine learning environments. It handles complex package dependencies more efficiently than pip in certain environments, especially when dealing with scientific computing libraries like NumPy, TensorFlow, etc.
+* Mamba is faster than pip for managing environments and dependencies, particularly when dealing with complex scientific libraries (like FAISS or NumPy). 
+  It is optimized for faster dependency resolution and is generally more efficient in managing Conda environments..
 
 **Benefits of Mamba:**
 
-Faster dependency resolution: Mamba can install packages faster than Conda or Pip because it uses a more efficient dependency solver.
-Better for conda environments: Mamba is used for managing conda environments, which are often needed for scientific Python projects.
+* Faster dependency resolution: Mamba can install packages faster than Conda or Pip because it uses a more efficient dependency solver.
+
+* Better for conda environments: Mamba is used for managing conda environments, which are often needed for scientific Python projects.
 
 ![LC 103](https://github.com/user-attachments/assets/473a46ce-dfd5-4e09-9464-c1e0b744a83a)
 
@@ -153,7 +140,7 @@ Fig :3 installation
 
 # Configuration
 
-* After installation, you need to set up your environment for Langchain.
+* Now that the environment is set up, the first step in configuration is to import the necessary libraries for working with LangChain and other modules.
 
 ## Import the libraries
 ```bash
@@ -185,11 +172,13 @@ Fig :4 Importing the labraries
 
 ## Loading and setting up the environment
 
-* This loads environment variables (like API keys) from a .env file using python-dotenv. The override=True ensures that the loaded variables will replace any existing variables
+* Next, load the environment variables using the python-dotenv library. This is crucial for accessing sensitive information like API keys.
 
 ![CB 15](https://github.com/user-attachments/assets/cdfb9708-ad4b-4359-9172-5a2db7cb317c)
 
 Fig :5 Import and load environment variables
+
+* The ```override=True``` argument ensures that if any environment variables are already set, they will be replaced with those from the ```.env``` file.
 
 **Explanation:**
 
