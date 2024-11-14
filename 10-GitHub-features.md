@@ -174,7 +174,7 @@ Follow these steps carefully to set up GitHub Pages
 GitHub Pages is useful for showcasing projects, documentation, or personal websites.  
 - **Example**: Host a documentation site for your project using GitHub Pages.
 
-## 2.4 Usages
+## 2.4 Usage
 
 GitHub Pages provides a versatile platform for hosting various project resources. Here are some recommended uses
 
@@ -249,7 +249,7 @@ GitHub wikis play an important role in hosting and managing project documentatio
 
 - **Central Hub**: Document Software Requirements Specifications (SRS), architecture, and prototypes.
 
-## 3.4 Usages
+## 3.4 Usage
 
 The GitHub Wiki serves as a central hub for various aspects of project documentation
 
@@ -335,7 +335,7 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 
  **Example**: Use Copilot to auto-generate functions based on comments (e.g., typing `// calculate sum`).
 
-## 4.4 Usages
+## 4.4 Usage
 
 - **Real-Time Code Suggestions**  
   - GitHub Copilot will provide real-time code suggestions as you type. Accept suggestions by pressing the **Tab** key or customize them as needed.
@@ -416,7 +416,7 @@ Before you can use GitHub Copilot X, ensure that you have
 
 - **Example**: Automate code testing upon each pull request using Actions workflows.
 
-## 5.4 Usages
+## 5.4 Usage
 
 - **Enhanced Code Suggestions**: Copilot X offers more accurate code suggestions, assisting with not just single lines but also entire functions based on your coding style and current tasks.
 
@@ -509,7 +509,7 @@ GitHub Actions plays a crucial role in workflow automation, offering powerful ca
    - If the workflow requires input, fill in the necessary fields.
    - Click **Run workflow**.
 
-## 6.4 Usages
+## 6.4 Usage
 
 - **Automated Testing**: Set up tests to run automatically when you push code or create a pull request to catch issues early.
 - **Compiling Code**: Automate the build process to keep the project up to date whenever changes are made.
@@ -707,17 +707,17 @@ GitHub Discussions offers various categories—such as General, Q&A, Announcemen
 - Purpose: The Ideas category encourages community input for project improvement.
 - Usage: Users can suggest new features, enhancements, or changes to the project. It allows for community voting and discussion on proposed ideas before they become formal feature requests.
 
-- **8.6 Polls**
+- **Polls**
 
 ![](https://private-user-images.githubusercontent.com/180589089/376441903-6275e8ca-d4fa-4db5-b888-03cbaced679c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg5NjE1NzMsIm5iZiI6MTcyODk2MTI3MywicGF0aCI6Ii8xODA1ODkwODkvMzc2NDQxOTAzLTYyNzVlOGNhLWQ0ZmEtNGRiNS1iODg4LTAzY2JhY2VkNjc5Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNVQwMzAxMTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05MGNiOGE0ZGM4ZTkwMjdjMmVkMTRiODBmMmMxMTgwMmM1NjgyM2UwNTVhNTYwMTRlZDg0YmM3ZTIyZGU0MzUzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.GzxLkrbxHGYLiyQ7bSfKvrL4O2GM_rsarxSzufF4MH0)
 <p align="center">Image 28: Polls page</p>
 
-- **Discussions Usage**
+## 8.4 Usage
 
 - Structured Community Sentiment: Discussions provide a structured way to gauge community sentiment on particular issues.
 - Reduce Noise in Issues: Redirect general queries and ideas to appropriate discussion channels to keep the Issues section focused.
 - Organized Knowledge Base: Discussions create a more organized and searchable knowledge base for the project.
-- **Enhanced Decision-Making: Facilitate better decision-making by involving the community in ideation and feedback processes.
+- Enhanced Decision-Making: Facilitate better decision-making by involving the community in ideation and feedback processes.
 - Community Support: Users can post questions about the project, whether they’re facing technical issues, want to know about features, or have general inquiries, allowing the community to help each other.
 - Feature Proposals: Contributors can propose new features or improvements, allowing others to discuss ideas and benefits for the project.
 - Feedback on Existing Features: Users can share thoughts on existing features or suggest changes, promoting continuous project improvement.
@@ -725,12 +725,6 @@ GitHub Discussions offers various categories—such as General, Q&A, Announcemen
 - Bug Reporting: Users can discuss bugs and issues they encounter, helping to identify and resolve problems together.
 - Project Goals and Future Plans: Discussions outline project goals and future plans, keeping everyone aligned on what needs to be done.
 - Collaboration Opportunities: Discussions connect users interested in working together on specific features or projects.
-
-## 8.4 Usage
-
-- **Structured Community Sentiment**: Discussions provide a way to gauge feedback on specific issues.
-- **Reduce Noise in Issues**: Use Discussions to redirect general queries from the Issues section.
-- **Feature Proposals and Feedback**: Encourage community ideas and input on project improvements.
 
 ## 8.5 Troubleshooting
 
@@ -885,7 +879,7 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
   - If there are conflicts between your branch and the base branch, GitHub will prompt you to resolve them before merging.
   - Conflicts can be resolved directly in GitHub or locally on your machine.
 
-## 10.5 Usage
+## 10.4 Usage
 
 - **Thorough Code Review**  
   - Pull requests facilitate a thorough code review by allowing reviewers to examine proposed changes line by line.
