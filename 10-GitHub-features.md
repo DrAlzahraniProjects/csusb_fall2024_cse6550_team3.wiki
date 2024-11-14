@@ -116,31 +116,31 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
 - Uniform Setup: Ensures compatibility across team members, enhancing onboarding.
 
 ## 1.4 Usage
-### * Running Applications
+**Running Applications**
 Once your application starts in Codespaces, it is accessible through specific ports that Codespaces automatically sets up for you, making testing and previewing your application simple and straightforward.
 
-### * Accessing Codespaces
+**Accessing Codespaces**
 You can access Codespaces directly from the GitHub repository page or by using the **GitHub Codespaces extension** in the **Visual Studio Code (VS Code) desktop app**. This enables you to switch seamlessly between working in your browser or within the VS Code desktop environment.
 
-### * Key Features and Benefits
+**Key Features and Benefits**
 - **Instant Setup**: Codespaces eliminates the need for setting up a local development environment, allowing developers to start coding quickly.
 - **Consistent Development Environment**: Codespaces provides a uniform setup for all team members, helping to avoid compatibility issues and making onboarding easier.
 - **Ideal for Team Collaboration**: Codespaces enables smooth team collaboration by allowing easy code sharing, reviewing, and testing in a shared workspace.
 - **Automatic Cloning**: The repository is automatically cloned into your Codespace upon creation.
 - **Port Access**: Once the application runs, it can be accessed through the specified port.
 
-### * Integration with VS Code
+**Integration with VS Code**
 - **Direct Access**: Codespaces can be accessed directly from the GitHub repository page or by using the Codespaces extension in the VS Code desktop app.
 - **Code Analysis**: Codespaces can analyze your code and the environment in its containerized setup, helping to maintain a consistent environment and making it quicker to identify and resolve issues.
 - **Seamless VS Code Integration**: Codespaces works smoothly with Visual Studio Code, functioning like an extension. Developers can use familiar shortcuts, tools, and settings, simplifying the transition to Codespaces.
 
-### * Collaboration Features
+**Collaboration Features**
 - **Live Review and Testing**: Codespaces supports real-time code review and testing, making it easier for developers to share feedback and implement suggestions collaboratively.
 
 ![](https://private-user-images.githubusercontent.com/180589089/376930325-938fb4d0-6876-45b4-8bc9-bbbdf270d2ac.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjI3NjUsIm5iZiI6MTcyOTA2MjQ2NSwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTMwMzI1LTkzOGZiNGQwLTY4NzYtNDViNC04YmM5LWJiYmRmMjcwZDJhYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzA3NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kMmI1NDFiZWEzOWJmMDY0ZmZiZmFiMzFiMGI0MGU2NDBiNzNhZWM3ODMyNDg0ZDQyMTcxNjVjNzI2NGNlYzY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.2IRceIniDq1JOD7MVqbNEWvBhds2Ed0abNtiWXJhmbU)
 <p align="center">Image 5: Codespace in VS code</p</br>
 
-## 1.5 troubleshooting
+## 1.5 Troubleshooting
 - Common Issue: Codespace not launching? Check if you've reached the limit of active Codespaces in your plan.
 - VS Code Extension Issues: Reinstall the Codespaces extension if you encounter integration issues
 
