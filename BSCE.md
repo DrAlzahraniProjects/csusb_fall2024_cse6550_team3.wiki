@@ -65,6 +65,12 @@ Burp Suite Community Edition is a powerful, free tool for web application securi
 
    Follow the steps to install Burp Suite Community Edition in your PC.
 
+**Prerequisites:**
+
+1. Ensure Java 8 or later is installed (```java -version``` to verify).
+
+2. At least 4 GB of free RAM for smoother operation.
+
 ### For macOS:
 
 1. Download: Visit the PortSwigger website (https://portswigger.net/burp/communitydownload) and download the macOS installer (.dmg file).
@@ -84,6 +90,13 @@ Burp Suite Community Edition is a powerful, free tool for web application securi
 
 3. Launch: Once installed, start Burp Suite from the Start menu.
 
+**Windows Installation Common Issues:**
+
+1. If the installer doesn’t launch, verify that no antivirus is blocking the ```.exe``` file.
+
+2. Ensure you’re running the installer with admin privileges (```Right-click > Run as Administrator```).
+
+
 ### For Linux:
 
 1. Download: Visit the PortSwigger website and download the Linux installer (.jar file).
@@ -99,7 +112,18 @@ chmod +x burpsuite_community.jar
 java -jar burpsuite_community.jar
 ```
 
+**Linux Installation Tip:**
+
+* Instead of using the ```.jar``` file, you can also install Java via:
+
+```bash
+sudo apt update
+sudo apt install default-jre
+```
+
+
 **NOTE:** Once installed, ensure your browser is configured to work with Burp Suite by setting the proxy to 127.0.0.1:8080, then navigate to http://localhost:5003/team3 for local web application testing.
+
 
 ## Configuration
 
@@ -243,6 +267,16 @@ java -jar burpsuite_community.jar
 
   Fig :6 Changing ports of http and https
 
+   **Browser Proxy Troubleshooting:**
+
+ 1. If Firefox doesn’t respect the manual proxy configuration
+
+      * Restart the browser to apply changes.
+
+      * Clear browser cache to prevent old configurations from interfering.
+
+
+
 
 * We can thus now capture the HTTP traffic, but wait, what about the HTTPS one? Although we’ve configured the proxy for that too, but still our burp 
   would not intercept the HTTPS Requests.
@@ -273,6 +307,18 @@ __
 ![BSC 7](https://github.com/user-attachments/assets/fbc17e64-e9ea-4c69-a3d1-79c10e4bdde6)
 
 Fig :7 Downloading CA certificate form browser
+
+**macOS SSL Certificate Installation:**
+
+ * After downloading the Burp CA certificate:
+
+     * Open Keychain Access (search in Spotlight).
+
+     * Drag and drop the certificate into the System keychain.
+
+     * Double-click the certificate and expand Trust settings.
+
+     * Change When using this certificate to Always Trust.
 
 
 **8. View certificates**
@@ -362,6 +408,24 @@ Fig :7 Downloading CA certificate form browser
   
  Fig :15 Forwarding the intercepted request
 
+**Explanation of WebSocket Requests:**
+
+  * WebSockets enable real-time communication between the client and server. Testing them involves:
+
+       * Modifying headers like Origin to simulate Cross-Site WebSocket Hijacking (CSWSH).
+
+       * Validating server responses for unexpected or insecure behaviors.
+
+**Testing for SQL Injection with Repeater:**
+
+* Send a POST request to http://localhost:5003/team3/login with a payload like:
+
+```bash
+username=admin' OR 1=1; --&password=test
+```
+
+* Check if the server returns unauthorized responses or bypasses authentication.
+
 ## Usage
 
 ### Using Repeater for Testing WebSocket Vulnerabilities
@@ -374,6 +438,22 @@ Fig :7 Downloading CA certificate form browser
 
 * When using Burp Suite's Repeater, focus on modifying HTTP requests targeting http://localhost:5003/team3. This includes testing for SQL injection, 
   Cross-Site Scripting (XSS), and other vulnerabilities common in web applications.
+
+**Session Management Testing:**
+
+* Test http://localhost:5003/team3 to identify session handling flaws:
+
+     * Modify cookies (SessionID) to simulate session hijacking.
+
+     * Check if sessions expire properly after logging out.
+
+**Interpreting Server Responses:**
+
+* Look for HTTP status codes:
+
+     * 500 Internal Server Error: Backend issue; can indicate poor input sanitization.
+
+     * 403 Forbidden: Check if security restrictions (like CORS policies) are working properly.
 
  Step 1: Select a WebSocket request to test for vulnerabilities by sending it to the Repeater tab.
 
@@ -399,7 +479,7 @@ Fig :7 Downloading CA certificate form browser
 
 Step 3: Click "Send" to observe server response and verify if connections from unauthorized origins are blocked.
 
-![BSC 18](https://github.com/user-attachments/assets/34981c6f-246b-452e-b1b9-a73adbd93f87)
+![BS 18](https://github.com/user-attachments/assets/f7f9e148-ab33-4186-b573-a1d665cfa926)
 
  Fig :18 Modified request
 
@@ -434,20 +514,20 @@ Step 5: Original request response
  java -version
 ```
 
-**SSL/TLS Certificate Error**
+**Proxy Not Intercepting Traffic:**
 
- * SSL/TLS Issues: "If you encounter SSL/TLS certificate issues when intercepting traffic for http://localhost:5003/team3, ensure that you’ve correctly 
-   installed Burp Suite’s CA certificate in your browser, as this can prevent SSL errors.
+* Ensure your browser proxy is set to ```127.0.0.1:8080```.
 
-**Localhost Connectivity Issues** 
+* Check if the application uses HTTPS and ensure Burp’s CA certificate is installed.
 
- * If Burp Suite isn't intercepting traffic from http://localhost:5003/team3, verify that your browser is configured to use Burp Suite as a proxy 
-   (127.0.0.1:8080). Ensure that there are no firewall or network configurations blocking the connection."
+**High CPU Usage:**
 
-**High CPU Usage**
+* Go to ```Project Options > Connections > Reduce Threads``` and set threads to 1-2 for smoother performance.
 
- * Reduce threads in Burp Suite settings
-     *Go to Settings > Project Options > Connections > Reduce threads.
+**Error: “Untrusted Certificate” in Browser:**
+
+* Ensure the CA certificate is installed under Trusted Root Authorities (Windows) or System Keychain (macOS).
+
 
 
 
