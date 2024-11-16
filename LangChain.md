@@ -247,7 +247,7 @@ The model will sample from the smallest set of tokens whose cumulative probabili
 A low value like ```0.4``` makes the model focus on the most likely outputs, ensuring more focused and precise responses. Higher values make the model more creative but may result in less coherent outputs.
 
 
-# Implenmentation
+# Implementation
 
 ## Defining the System Prompt
 
