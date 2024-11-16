@@ -138,7 +138,7 @@ sudo apt install default-jre
 
 * Select 'Temporary Project' since this is the only option in the Community Edition
 
-![BSC 1](https://github.com/user-attachments/assets/d2ff757a-88d1-4259-9ed4-79d004abfbe3)
+![BSC 1](https://github.com/user-attachments/assets/db8b1514-834f-43b2-9913-3f95ebbe6786)
 
   Fig :1 When you launch Burp Suite, select the 'Temporary Project' option in the initial setup window
 
@@ -164,7 +164,7 @@ sudo apt install default-jre
 * Once Burp Suite finishes starting up, the main interface will open, and you’ll be taken to the Dashboard tab. From here, you can start using Burp’s 
   tools (like Proxy, Repeater, and Intruder) to capture and manipulate web traffic, search for vulnerabilities, and more.
 
-![BSC 2](https://github.com/user-attachments/assets/b41aa3fe-6e4c-46e7-ae9e-7e8870c6f4d6)
+![BSC 2](https://github.com/user-attachments/assets/be04b2cc-1f64-459f-b3fc-90a144135fc1)
 
   Fig :2 Using the burp defaults
 
@@ -178,8 +178,7 @@ sudo apt install default-jre
 * While the Community Edition of Burp Suite provides a more limited version of the Dashboard compared to the Professional Edition, it is still an 
   essential part of the interface for web application security testing.
 
-
-![BSC 3](https://github.com/user-attachments/assets/c2a03c49-9cbe-4a6b-97c2-0fb3deabb0c4)
+![BSC 3](https://github.com/user-attachments/assets/0cd253de-9a28-4e66-9d78-4f8684ad96c2)
 
   Fig :3 Burp suite dash board
 
@@ -386,8 +385,7 @@ Fig :7 Downloading CA certificate form browser
 * In this we’ll focus on testing vulnerabilities on http://localhost:5003/team3, a local test environment. This will help you familiarize 
    yourself with Burp Suite's Community Edition features while targeting a local application.
 
-
-![BSC 13](https://github.com/user-attachments/assets/dc480102-3cc3-4c09-8ac9-059f99d0242d)
+![BS 1](https://github.com/user-attachments/assets/1168619d-d938-4c93-9d5f-724645252838)
 
   Fig :13 entering of website
 
@@ -396,7 +394,7 @@ Fig :7 Downloading CA certificate form browser
 
 * Burp Suite will intercept all HTTP(s) requests and display them in the Proxy tab. You can see the request method, URL, headers, and body.
 
-![BSC 14](https://github.com/user-attachments/assets/28e8db4a-711b-476e-83c4-9bbe2f9cd913)
+![BS 2](https://github.com/user-attachments/assets/d3f0e3ec-37d5-4afe-b3ee-e9ac9ac8ebea)
 
   Fig :14 intercepted request
 
@@ -404,7 +402,7 @@ Fig :7 Downloading CA certificate form browser
 
 * Click Forward to allow the requests to pass through while monitoring the traffic and select http history option
 
-![BSC 15](https://github.com/user-attachments/assets/954557f0-75f6-4050-93f9-39efb0c4c33d)
+![BS 3](https://github.com/user-attachments/assets/183764b7-e41a-410f-8c30-b9d5d46e1295)
   
  Fig :15 Forwarding the intercepted request
 
@@ -457,7 +455,7 @@ username=admin' OR 1=1; --&password=test
 
  Step 1: Select a WebSocket request to test for vulnerabilities by sending it to the Repeater tab.
 
-![BSC 16](https://github.com/user-attachments/assets/816f9b2b-f279-4f8a-bf81-0a50b2d2fb8e)
+![BS,4](https://github.com/user-attachments/assets/44be6e58-8361-4ba4-983c-1b38f31bc800)
 
  Fig :16 selecting webstock request
 
@@ -472,21 +470,21 @@ username=admin' OR 1=1; --&password=test
 
  * Referer: The http link changes from 5003 to 5002
 
-![BSC 17](https://github.com/user-attachments/assets/f9ee4f3d-7772-4acd-93c3-fa450a8090db)
+![BS 5](https://github.com/user-attachments/assets/0c3cb12e-197a-4f2c-8bae-39ef7facb6e9)
 
  Fig :17 Selected request
 
 
 Step 3: Click "Send" to observe server response and verify if connections from unauthorized origins are blocked.
 
-![BS 18](https://github.com/user-attachments/assets/f7f9e148-ab33-4186-b573-a1d665cfa926)
+![BS 6](https://github.com/user-attachments/assets/ceee0fca-0233-46af-bb5c-8a3dabffe0cd))
 
  Fig :18 Modified request
 
 
 Step 4: Response from the server will be displayed at the right side
 
-![BSC 19](https://github.com/user-attachments/assets/0da025f9-e252-4333-8cec-c86d044716d7)
+![BS 7](https://github.com/user-attachments/assets/6d104e9e-d36b-4b18-a1ed-bf3d9f9e751e)
 
  Fig :19 Response from server
 
@@ -500,7 +498,7 @@ Step 4: Response from the server will be displayed at the right side
 
 Step 5: Original request response
 
-![BSC 20](https://github.com/user-attachments/assets/42723b13-5ad2-4b6f-8661-a56af1c328c7)
+![BS 8](https://github.com/user-attachments/assets/ae8c1db7-8876-4269-b8ef-01cfb7a0c35d)
 
  Fig :20 response for original request
 
