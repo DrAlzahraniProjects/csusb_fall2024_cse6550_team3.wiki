@@ -14,38 +14,35 @@
 
 ![Screenshot (149)](https://github.com/user-attachments/assets/0c7b32e9-f370-451d-9c10-8a09ebe64ccc)
 
-Description: 
+Description:
 
-This diagram illustrates the architecture of a chatbot system designed to leverage SWEBOK (Software Engineering Body of Knowledge) as a knowledge base. The system is divided into Frontend and Backend components:
+This diagram illustrates the architecture of a chatbot system designed to leverage the Software Engineering Body of Knowledge (SWEBOK) as a knowledge base. The system is divided into two main components: the Frontend (Streamlit interface) and the Backend (core logic and AI processing).
 
-**Flow Description:**
-1. User Interaction (Frontend):
-- The user inputs a prompt through a Streamlit-based User Interface.
+User Interaction (Frontend):
+
+- The user inputs a query through the Streamlit-based User Interface.
 - The prompt is sent to the backend for processing.
 
-2. Backend Components:
-- Orchestrator (LangChain):
-    - Enhances the prompt and provides additional context by interacting with the FAISS vector database and the LLM (Mistral 7B).
-    - It retrieves relevant information from the Corpus (SWEBOK) to refine the response.
-- FAISS Vector Database:
-    - Stores and retrieves embeddings of SWEBOK content to ensure precise contextual responses.
-- LLM (Mistral 7B):
-    - Generates a response by understanding the prompt and using the provided context.
-- Safeguard (Nemo Guardrails):
-    - Ensures the response is safe, accurate, and aligns with defined rules before sending it back to the user.
-3. Response Delivery:
-    - The enhanced and safeguarded response is returned to the user through the frontend interface.
+Backend Components:
 
-**Introduction to Key Components:**
-- Frontend (Streamlit): Provides an interactive platform for user input and output display.
-- LangChain Orchestrator: Manages the integration between the user input, the knowledge base, and the LLM.
-- FAISS Vector Database: Optimizes content retrieval for contextual answers.
-- LLM (Mistral 7B): A language model used to process and generate responses.
-- Nemo Guardrails: Adds safety measures to ensure responses are relevant and appropriate.
-- This flow ensures effective, safe, and contextually enriched communication for software engineering knowledge retrieval.
+- Orchestrator (LangChain): Enhances the prompt, retrieving relevant information from the SWEBOK corpus and enhancing the context using the FAISS vector database and the LLM (Mistral 7B). LangChain manages the integration and communication between these components to improve accuracy and context.
 
+- FAISS Vector Database: Stores embeddings of the SWEBOK content and retrieves relevant chunks of knowledge to generate precise, context-aware responses.
 
+- LLM (Mistral 7B): Generates the response based on the user prompt and the enriched context from the SWEBOK database.
 
+- Safeguard (NeMo Guardrails): Ensures that the generated response adheres to safety, relevance, and appropriateness guidelines, adding a layer of filtering before sending the response back to the user.
 
+Error Handling and Logging:
 
+- If the prompt cannot be processed or an error occurs, the system triggers an error handling mechanism, logs the issue, and notifies the user with a relevant error message. This ensures continuous system reliability.
+Security and Privacy Considerations:
 
+- The system ensures that user data is handled securely and that sensitive information is never stored without encryption, following industry-standard data protection protocols (GDPR, CCPA).
+
+Scalability and Fault Tolerance:
+
+- The system is designed to scale horizontally as the user base grows, with the ability to add more instances of backend components or increase database capacity. Built-in fault tolerance ensures that the system remains operational even during partial failures.
+
+Response Delivery:
+- The enhanced and safeguarded response is returned to the user via the frontend interface
