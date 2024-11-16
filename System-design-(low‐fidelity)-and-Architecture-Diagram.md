@@ -33,16 +33,3 @@ This diagram illustrates the architecture of a chatbot system designed to levera
 
 - Safeguard (NeMo Guardrails): Ensures that the generated response adheres to safety, relevance, and appropriateness guidelines, adding a layer of filtering before sending the response back to the user.
 
-Error Handling and Logging:
-
-- If the prompt cannot be processed or an error occurs, the system triggers an error handling mechanism, logs the issue, and notifies the user with a relevant error message. This ensures continuous system reliability.
-Security and Privacy Considerations:
-
-- The system ensures that user data is handled securely and that sensitive information is never stored without encryption, following industry-standard data protection protocols (GDPR, CCPA).
-
-Scalability and Fault Tolerance:
-
-- The system is designed to scale horizontally as the user base grows, with the ability to add more instances of backend components or increase database capacity. Built-in fault tolerance ensures that the system remains operational even during partial failures.
-
-Response Delivery:
-- The enhanced and safeguarded response is returned to the user via the frontend interface
