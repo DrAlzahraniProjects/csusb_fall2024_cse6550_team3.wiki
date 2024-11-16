@@ -14,7 +14,7 @@
 
 ![Screenshot (149)](https://github.com/user-attachments/assets/0c7b32e9-f370-451d-9c10-8a09ebe64ccc)
 
-**Description:**
+**Description of architecture diagram:**
 
 This diagram illustrates the architecture of a chatbot system designed to leverage the Software Engineering Body of Knowledge (SWEBOK) as a knowledge base. The system is divided into two main components: the Frontend (Streamlit interface) and the Backend (core logic and AI processing).
 
