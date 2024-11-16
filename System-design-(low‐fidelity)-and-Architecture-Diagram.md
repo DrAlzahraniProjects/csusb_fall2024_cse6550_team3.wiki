@@ -14,16 +14,16 @@
 
 ![Screenshot (149)](https://github.com/user-attachments/assets/0c7b32e9-f370-451d-9c10-8a09ebe64ccc)
 
-Description:
+**Description:**
 
 This diagram illustrates the architecture of a chatbot system designed to leverage the Software Engineering Body of Knowledge (SWEBOK) as a knowledge base. The system is divided into two main components: the Frontend (Streamlit interface) and the Backend (core logic and AI processing).
 
-User Interaction (Frontend):
+**User Interaction (Frontend):**
 
 - The user inputs a query through the Streamlit-based User Interface.
 - The prompt is sent to the backend for processing.
 
-Backend Components:
+**Backend Components:**
 
 - Orchestrator (LangChain): Enhances the prompt, retrieving relevant information from the SWEBOK corpus and enhancing the context using the FAISS vector database and the LLM (Mistral 7B). LangChain manages the integration and communication between these components to improve accuracy and context.
 
