@@ -206,25 +206,34 @@ It allows you to add widgets (e.g., sliders, text inputs, buttons) to a sidebar
 > For example
 
 ```bash
-st.sidebar.markdown(f'<h1 class="title-stat">Statistics Reports</h1>', unsafe_allow_html=True)
+st.sidebar.markdown("<h2><a href='https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3?tab=readme-ov-file#evaluation-questions'>Evaluation Report</a></h2>", unsafe_allow_html=True)
 
 ```
 
-<img width="1461" alt="Screenshot 2024-10-11 at 4 55 33 PM" src="https://github.com/user-attachments/assets/7437e9b6-4dd8-48a9-aa66-f9d6d8f5d83a">
-
+<img width="1499" alt="Screenshot 2024-11-15 at 8 53 10 PM" src="https://github.com/user-attachments/assets/bb74e14c-8734-4da7-b745-6f8a45875ff8">
 _Figure 7:_ This is how you can use the st.sidebar()
 
 
 ```bash
-st.sidebar.markdown(f"""
-            <div class='btn-stat-container'>
-                <a href="#" class="btn-stat">{stat}</a>
+st.sidebar.markdown(
+        f"""
+        <div class='metric-container'>
+            <div class='metric-main' title="{m_tooltip['Sensitivity']}">
+                <span class='metric-label'>Sensitivity:</span>
+                <span class='metric-value'>{f"{metrics['Sensitivity']:.2f}" if metrics['Sensitivity'] is not None else 'N/A'}</span>
             </div>
-        """, unsafe_allow_html=True)
+            <div class='metric-main' title="{m_tooltip['Specificity']}">
+                <span class='metric-label'>Specificity:</span>
+                <span class='metric-value'>{f"{metrics['Specificity']:.2f}" if metrics['Specificity'] is not None else 'N/A'}</span>
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
 
 ```
+<img width="1495" alt="Screenshot 2024-11-15 at 8 56 19 PM" src="https://github.com/user-attachments/assets/9fdca82e-053f-4b08-8643-09c8d4df8087">
 
-<img width="1466" alt="Screenshot 2024-10-11 at 4 57 03 PM" src="https://github.com/user-attachments/assets/aca88930-1a96-43c9-8e8f-30a491cb2475">
 
 _Figure 8:_ This is how you can add components to your sidebar
 
@@ -236,7 +245,8 @@ To enhance the user interface, you can include custom CSS. Streamlit allows inje
 
 * This is the file structure we followed for the styling in order to stay organized
 
-<img width="253" alt="Screenshot 2024-10-11 at 4 27 11 PM" src="https://github.com/user-attachments/assets/e1e89314-0017-430d-afcd-aecc3c4ca547">
+<img width="256" alt="Screenshot 2024-11-15 at 9 00 46 PM" src="https://github.com/user-attachments/assets/4c445477-467e-4de5-96cf-a1a825888b2a">
+
 
 _Figure 9:_ Example for the file structure
 
