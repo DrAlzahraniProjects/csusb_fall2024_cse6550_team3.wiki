@@ -12,7 +12,7 @@
 
 ## Architecture diagram:
 
-![Screenshot (149)](https://github.com/user-attachments/assets/0c7b32e9-f370-451d-9c10-8a09ebe64ccc)
+![Screenshot (163)](https://github.com/user-attachments/assets/788e4c45-0646-4b23-b362-d45d9e3cd3ac)
 
 **Description of architecture diagram:**
 
