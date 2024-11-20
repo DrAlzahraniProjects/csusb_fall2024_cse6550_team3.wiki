@@ -88,7 +88,7 @@ tiktoken
 
 ![LC 101](https://github.com/user-attachments/assets/da9d19c7-9a29-4878-a489-d8d25da9a0c6)
 
-Fig :1 dependencies
+Fig 1: dependencies
 
 **2. Copy ```requirements.txt``` into the Docker Container**
 
@@ -131,11 +131,11 @@ RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 
 ![LC 103](https://github.com/user-attachments/assets/473a46ce-dfd5-4e09-9464-c1e0b744a83a)
 
-Fig :2 Python packages
+Fig 2: Python packages
 
 ![CB 1](https://github.com/user-attachments/assets/783d6dd2-0f93-4de5-a041-f1c080d2361b)
 
-Fig :3 installation
+Fig 3: installation
 
 
 # Configuration
@@ -153,7 +153,7 @@ from langchain_mistralai import ChatMistralAI
 ```
 ![CB 14](https://github.com/user-attachments/assets/51a37d36-c597-44cb-a04a-e773b0bffa71)
 
-Fig :4 Importing the labraries
+Fig 4: Importing the labraries
 
 **Explanation:**
 
@@ -176,7 +176,7 @@ Fig :4 Importing the labraries
 
 ![CB 15](https://github.com/user-attachments/assets/cdfb9708-ad4b-4359-9172-5a2db7cb317c)
 
-Fig :5 Import and load environment variables
+Fig 5: Import and load environment variables
 
 * The ```override=True``` argument ensures that if any environment variables are already set, they will be replaced with those from the ```.env``` file.
 
@@ -199,7 +199,7 @@ Fig :5 Import and load environment variables
 
 ![CB 16](https://github.com/user-attachments/assets/62ee8704-06f2-462c-884a-f0d88300c977)
 
-Fig :6 Load documents and the embeddings from the FAISS vector store
+Fig 6: Load documents and the embeddings from the FAISS vector store
 
 **Explanation:**
 
@@ -223,7 +223,7 @@ tbook``` inside the ```data``` directory.
 
 ![CB 17](https://github.com/user-attachments/assets/be244c52-7b1e-4b4d-87fb-e9663cbd4009)
 
-Fig :7 Get Mistral API Key from the environment variables
+Fig 7: Get Mistral API Key from the environment variables
 
 **Explanation:**
 
@@ -255,7 +255,7 @@ A low value like ```0.4``` makes the model focus on the most likely outputs, ens
 
 ![CB 18](https://github.com/user-attachments/assets/120fed4c-b421-4e10-bb17-333b42f2ce24)
 
-Fig :8 System Prompt Template
+Fig 8: System Prompt Template
 
 **Explanation:**
 
@@ -284,7 +284,7 @@ Instead of generating a potentially incorrect or misleading answer, the model is
 
 ![CB 19](https://github.com/user-attachments/assets/ec7f1c9c-42fe-425a-87de-89107cb54db8)
 
-Fig :9 Create the Prompt Template
+Fig 9: Create the Prompt Template
 
 **Explanation:**
 
@@ -309,7 +309,7 @@ The second element, ```"{input}"```, is a placeholder that represents the actual
 
 ![CB 20](https://github.com/user-attachments/assets/e58b9814-be26-4f58-9e76-787af9fa621a)
 
-Fig :10 Function to Extract Answer and Source Information
+Fig 10: Function to Extract Answer and Source Information
 
 **Explanation:**
 
@@ -406,7 +406,7 @@ def chat_completion(question):
 
 ![CB 21](https://github.com/user-attachments/assets/54b8ea20-e7a5-4d25-add1-f12326130a75)
 
-Fig :11 Generation of Response to a Question
+Fig 11: Generation of Response to a Question
 
 **Explanation:**
 
