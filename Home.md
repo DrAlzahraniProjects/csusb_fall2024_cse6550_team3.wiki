@@ -16,7 +16,7 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
 - Personalized Learning Paths
 - Interactive Q&A
 
-## Getting Started
+## Getting started
 Cloning : 
 ```bash 
 git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.git 
@@ -82,7 +82,7 @@ docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
 
    No, there is no limit to the number of questions you can ask.
 
-## Community and Support
+## Community and support
 [Click here for technical and non technical discussions](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions)
 
 ## Contact
