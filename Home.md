@@ -7,7 +7,6 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
 ## Table of Contents
 - [Features](#features)
 - [Getting Started](#getting-started)
-- [Contributing](#contributing)
 - [FAQ](#faq)
 - [Community and Support](#community-and-support)
 - [Contact](#contact)
