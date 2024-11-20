@@ -378,7 +378,7 @@ Fig 7: Downloading CA certificate form browser
 
 * Open your web browser and navigate to the target website.
 
-![BSC 12](https://github.com/user-attachments/assets/dc779386-4c4c-4789-a172-1f2a79aa164e)
+![BSC 12 (2)](https://github.com/user-attachments/assets/ccee1b9c-49e7-486a-98d7-7f2d79a01b99)
 
   Fig 12: Open browser
 
