@@ -138,7 +138,7 @@ sudo apt install default-jre
 
 * Select 'Temporary Project' since this is the only option in the Community Edition
 
-![BSC 1](https://github.com/user-attachments/assets/db8b1514-834f-43b2-9913-3f95ebbe6786)
+![BSC 1 (2)](https://github.com/user-attachments/assets/bdf40437-f1cf-42cd-9d54-842bcbc0d732)
 
   Fig 1: When you launch Burp Suite, select the 'Temporary Project' option in the initial setup window
 
@@ -164,7 +164,7 @@ sudo apt install default-jre
 * Once Burp Suite finishes starting up, the main interface will open, and you’ll be taken to the Dashboard tab. From here, you can start using Burp’s 
   tools (like Proxy, Repeater, and Intruder) to capture and manipulate web traffic, search for vulnerabilities, and more.
 
-![BSC 2](https://github.com/user-attachments/assets/be04b2cc-1f64-459f-b3fc-90a144135fc1)
+![BSC 2 (2)](https://github.com/user-attachments/assets/4a694aac-dbb5-4a58-869b-0c57f334aaea)
 
   Fig 2: Using the burp defaults
 
