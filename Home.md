@@ -16,30 +16,62 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
 - Personalized Learning Paths
 - Interactive Q&A
 
-## Getting started
-Cloning : 
-```bash 
-git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.git 
-```
+## Setup
 
-Project directory : 
-```bash 
-cd csusb_fall2024_cse6550_team3 
-``` 
+1. To get started, first clone the repository to your local machine:
+   ```
+   git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3.git
+   ```
 
-Updating local repo : 
-``` bash 
-git pull origin main 
-``` 
+2. After cloning the repository, navigate to the project directory:
+   ```
+   cd csusb_fall2024_cse6550_team3
+   ```
 
-Build docker image : 
-```bash 
-docker build -t team3-app .
- ``` 
+3. Update Local Repository
+   ```
+   git pull origin main
+   ```
 
-Running docker container: 
-```bash 
-docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
+4. Preliminary steps: make sure to execute all three steps given below to delete previous image
+
+   To see all the running containers in your machine: 
+   ```
+    docker ps
+   ```
+  
+   To stop a running container, replace <container_id> with the one found in docker ps
+   ```
+   docker stop <container_id>
+   ```
+
+   To remove/delete a docker container, replace <container_id> with the one found in docker ps
+   ```
+   docker rm <container_id>
+   ```
+
+5. Build the Docker image using the following command:
+
+   Befere running this command include API key in the end 
+
+   Go to [team3](https://csusb.instructure.com/courses/43192/discussion_topics/419698) in canvas for API key
+   
+   ```
+   docker build -t team3-app . --build-arg MISTRAL=
+   ```
+6. Now, run the Docker container:
+ 
+   ```
+   docker run -d -p 5003:5003 -p 6003:6003 team3-app
+   ```
+
+7. Allow upto 5 minutes before accessing the application
+    
+   The application will be avilable at
+  
+    Website: [http://localhost:5003/team3](http://localhost:5003/team3)
+   
+    Jupyter: [http://localhost:6003/team3/jupyter](http://localhost:6003/team3/jupyter)
 ```
 
 ## FAQ
