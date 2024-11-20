@@ -7,61 +7,61 @@ GitHub has become an essential platform for developers and teams, providing a co
 >  * 1.1 Installation
 >  * 1.2 Configuration
 >  * 1.3 Implementation
->  * 1.4 usage
+>  * 1.4 Usage
 >  * 1.5 Troubleshooting
 - [2 Pages](#2-Pages)
 >  * 2.1 Installation
 >  * 2.2 Configuration
 >  * 2.3 Implementation
->  * 2.4 usage
+>  * 2.4 Usage
 >  * 2.5 Troubleshooting
 - [3 Wiki](#3-Wiki)
 >  * 3.1 Installation
 >  * 3.2 Configuration
 >  * 3.3 Implementation
->  * 3.4 usage
+>  * 3.4 Usage
 >  * 3.5 Troubleshooting
 - [4 GitHub Copilot](#4-GitHub-Copilot)
 >  * 4.1 Installation
 >  * 4.2 Configuration
 >  * 4.3 Implementation
->  * 4.4 usage
+>  * 4.4 Usage
 >  * 4.5 Troubleshooting
 - [5 Copilot X](#5-Copilot-X)
 >  * 5.1 Installation
 >  * 5.2 Configuration
 >  * 5.3 Implementation
->  * 5.4 usage
+>  * 5.4 Usage
 >  * 5.5 Troubleshooting
 - [6 Actions](#6-Actions)
 >  * 6.1 Installation
 >  * 6.2 Configuration
 >  * 6.3 Implementation
->  * 6.4 usage
+>  * 6.4 Usage
 >  * 6.5 Troubleshooting
 - [7 Projects](#7-Projects)
 >  * 7.1 Installation
 >  * 7.2 Configuration
 >  * 7.3 Implementation
->  * 7.4 usage
+>  * 7.4 Usage
 >  * 7.5 Troubleshooting
 - [8 Discussions](#8-Discussions)
 >  * 8.1 Installation
 >  * 8.2 Configuration
 >  * 8.3 Implementation
->  * 8.4 usage
+>  * 8.4 Usage
 >  * 8.5 Troubleshooting
 - [9 Issues](#9-Issues)
 >  * 9.1 Installation
 >  * 9.2 Configuration
 >  * 9.3 Implementation
->  * 9.4 usage
+>  * 9.4 Usage
 >  * 9.5 Troubleshooting
 - [10 Pull Requests](#10-Pull-Requests)
 >  * 10.1 Installation
 >  * 10.2 Configuration
 >  * 10.3 Implementation
->  * 10.4 usage
+>  * 10.4 Usage
 >  * 10.5 Troubleshooting
 
 
