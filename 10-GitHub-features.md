@@ -99,7 +99,7 @@ GitHub Codespaces is a **cloud-based development environment** that allows you t
 
 ## 1.2 Configuration
 
-- Access Codespaces from the GitHub repository page or using the Codespaces extension in VS Code.
+- Access Codespaces from the GitHub repository page or using the Codespaces extension in the VS Code.
 - Ports are automatically set up for previewing and testing applications.
 
 ## 1.3 Implementation
