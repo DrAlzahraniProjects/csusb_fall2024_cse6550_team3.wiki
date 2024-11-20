@@ -140,7 +140,7 @@ sudo apt install default-jre
 
 ![BSC 1](https://github.com/user-attachments/assets/db8b1514-834f-43b2-9913-3f95ebbe6786)
 
-  Fig :1 When you launch Burp Suite, select the 'Temporary Project' option in the initial setup window
+  Fig 1: When you launch Burp Suite, select the 'Temporary Project' option in the initial setup window
 
 **2. Start burp suite**
 
@@ -166,7 +166,7 @@ sudo apt install default-jre
 
 ![BSC 2](https://github.com/user-attachments/assets/be04b2cc-1f64-459f-b3fc-90a144135fc1)
 
-  Fig :2 Using the burp defaults
+  Fig 2: Using the burp defaults
 
 **3. Dashboard**
 
@@ -180,7 +180,7 @@ sudo apt install default-jre
 
 ![BSC 3](https://github.com/user-attachments/assets/0cd253de-9a28-4e66-9d78-4f8684ad96c2)
 
-  Fig :3 Burp suite dash board
+  Fig 3: Burp suite dash board
 
 
 **4. Proxy settings**
@@ -196,7 +196,7 @@ sudo apt install default-jre
 
 ![BSC 4](https://github.com/user-attachments/assets/a1fcb041-3762-4046-ad29-5ef49431d9b5)
 
-  Fig :4 proxy settings
+  Fig 4: proxy settings
 
 
 
@@ -247,7 +247,7 @@ sudo apt install default-jre
 
 ![BSC 5](https://github.com/user-attachments/assets/17eb0b83-b331-4312-a005-f9547f22d3e6)
 
-  Fig :5 Updating the port
+  Fig 5: Updating the port
 
 
 
@@ -264,7 +264,7 @@ sudo apt install default-jre
 
 ![BSC 6](https://github.com/user-attachments/assets/d7c8374a-5611-4b2d-85d1-f06ca889ecbe)
 
-  Fig :6 Changing ports of http and https
+  Fig 6: Changing ports of http and https
 
    **Browser Proxy Troubleshooting:**
 
@@ -305,7 +305,7 @@ __
 
 ![BSC 7](https://github.com/user-attachments/assets/fbc17e64-e9ea-4c69-a3d1-79c10e4bdde6)
 
-Fig :7 Downloading CA certificate form browser
+Fig 7: Downloading CA certificate form browser
 
 **macOS SSL Certificate Installation:**
 
@@ -327,7 +327,7 @@ Fig :7 Downloading CA certificate form browser
 
 ![BSC 8](https://github.com/user-attachments/assets/09888747-a9ac-4888-a2f3-a0800f4046ec)
 
-  Fig :8 view certificates
+  Fig 8: view certificates
 
 **9. Importing the certificates**
 
@@ -335,7 +335,7 @@ Fig :7 Downloading CA certificate form browser
 
 ![BSC 9](https://github.com/user-attachments/assets/8cc1bca9-e0c1-4b8b-9563-1b1d052ddfd1)
 
-  Fig :9 Importing CA certificate
+  Fig 9: Importing CA certificate
 
 **10. Trusting the CA certificates**
 
@@ -344,7 +344,7 @@ Fig :7 Downloading CA certificate form browser
 
 ![BSC 10](https://github.com/user-attachments/assets/82f5a653-e422-4442-82ed-4ccfd26953d2)
 
-  Fig :10 Trusting CA to identify websites
+  Fig 10: Trusting CA to identify websites
 
 
 
@@ -371,7 +371,7 @@ Fig :7 Downloading CA certificate form browser
 
 ![BSC 11](https://github.com/user-attachments/assets/1745b175-5941-4b4a-8375-b16866204684)
 
-  Fig :11 Intercept on
+  Fig 11: Intercept on
 
 
 2. Start Browsing:
@@ -380,14 +380,14 @@ Fig :7 Downloading CA certificate form browser
 
 ![BSC 12](https://github.com/user-attachments/assets/dc779386-4c4c-4789-a172-1f2a79aa164e)
 
-  Fig:12 Open browser
+  Fig 12: Open browser
 
 * In this we’ll focus on testing vulnerabilities on http://localhost:5003/team3, a local test environment. This will help you familiarize 
    yourself with Burp Suite's Community Edition features while targeting a local application.
 
 ![BS 1](https://github.com/user-attachments/assets/1168619d-d938-4c93-9d5f-724645252838)
 
-  Fig :13 entering of website
+  Fig 13: entering of website
 
 
 3. View Intercepted Requests:
@@ -396,7 +396,7 @@ Fig :7 Downloading CA certificate form browser
 
 ![BS 2](https://github.com/user-attachments/assets/d3f0e3ec-37d5-4afe-b3ee-e9ac9ac8ebea)
 
-  Fig :14 intercepted request
+  Fig 14: intercepted request
 
 4. Forward Requests:
 
@@ -404,7 +404,7 @@ Fig :7 Downloading CA certificate form browser
 
 ![BS 3](https://github.com/user-attachments/assets/183764b7-e41a-410f-8c30-b9d5d46e1295)
   
- Fig :15 Forwarding the intercepted request
+ Fig 15: Forwarding the intercepted request
 
 **Explanation of WebSocket Requests:**
 
@@ -457,7 +457,7 @@ username=admin' OR 1=1; --&password=test
 
 ![BS,4](https://github.com/user-attachments/assets/44be6e58-8361-4ba4-983c-1b38f31bc800)
 
- Fig :16 selecting webstock request
+ Fig 16: selecting webstock request
 
  * The request is attempting to upgrade the connection to a WebSocket.
  * We focus on testing how the server responds to unexpected modifications in Host, Connection, Sec-WebSocket-Key, Sec-WebSocket-Version and Origin.
@@ -472,21 +472,21 @@ username=admin' OR 1=1; --&password=test
 
 ![BS 5](https://github.com/user-attachments/assets/0c3cb12e-197a-4f2c-8bae-39ef7facb6e9)
 
- Fig :17 Selected request
+ Fig 17: Selected request
 
 
 Step 3: Click "Send" to observe server response and verify if connections from unauthorized origins are blocked.
 
 ![BS 6](https://github.com/user-attachments/assets/ceee0fca-0233-46af-bb5c-8a3dabffe0cd))
 
- Fig :18 Modified request
+ Fig 18: Modified request
 
 
 Step 4: Response from the server will be displayed at the right side
 
 ![BS 7](https://github.com/user-attachments/assets/6d104e9e-d36b-4b18-a1ed-bf3d9f9e751e)
 
- Fig :19 Response from server
+ Fig 19: Response from server
 
 
  * The response we received is http requests is not correct, It prevents WebSocket connections from unauthorized origins
@@ -500,7 +500,7 @@ Step 5: Original request response
 
 ![BS 8](https://github.com/user-attachments/assets/ae8c1db7-8876-4269-b8ef-01cfb7a0c35d)
 
- Fig :20 response for original request
+ Fig 20: response for original request
 
 ## Troubleshooting
 
