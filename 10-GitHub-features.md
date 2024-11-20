@@ -890,7 +890,7 @@ GitHub pull requests play a crucial role in reviewing and merging code changes.
 
 - **Quality Control**  
   - Pull requests go beyond code merges—they foster collaboration and enforce code quality checks.
-  - Reviewers leave the comments on specific lines, suggest changes, or ask questions as part of the review.
+  - Reviewers leave comments on specific lines, suggest changes, or ask questions as part of the review.
 
 - **Approval and Merging**  
   - Once the code is satisfactory, reviewers approve the pull request.
