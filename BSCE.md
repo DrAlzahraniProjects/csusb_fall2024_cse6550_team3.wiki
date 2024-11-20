@@ -477,7 +477,7 @@ username=admin' OR 1=1; --&password=test
 
 Step 3: Click "Send" to observe server response and verify if connections from unauthorized origins are blocked.
 
-![BS 6](https://github.com/user-attachments/assets/ceee0fca-0233-46af-bb5c-8a3dabffe0cd))
+![BS 6](https://github.com/user-attachments/assets/ceee0fca-0233-46af-bb5c-8a3dabffe0cd)
 
  Fig 18: Modified request
 
