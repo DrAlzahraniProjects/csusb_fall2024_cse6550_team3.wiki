@@ -2,7 +2,7 @@
 
 ## About project 
 
-The textbook Chatbot project for CSE 6550 is designed to assist with queries related to the textbook "Software Engineering: A Practitioner's Approach." The chatbot serves as an educational tool, helping users by providing information, answering questions, and possibly retrieving content from the textbook.
+The textbook chatbot project for CSE 6550 is designed to assist with queries related to the textbook "Software Engineering: A Practitioner's Approach." The chatbot serves as an educational tool, helping users by providing information, answering questions, and possibly retrieving content from the textbook.
 
 ## Table of contents
 - [Features](#features)
@@ -28,7 +28,7 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
    cd csusb_fall2024_cse6550_team3
    ```
 
-3. Update Local Repository
+3. Update local repository
    ```
    git pull origin main
    ```
@@ -50,7 +50,7 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
    docker rm <container_id>
    ```
 
-5. Build the Docker image using the following command:
+5. Build the docker image using the following command:
 
    Befere running this command include API key in the end 
 
@@ -59,7 +59,7 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
    ```
    docker build -t team3-app . --build-arg MISTRAL=
    ```
-6. Now, run the Docker container:
+6. Now, run the docker container:
  
    ```
    docker run -d -p 5003:5003 -p 6003:6003 team3-app
@@ -118,7 +118,7 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
 [Click here for technical and non technical discussions](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/discussions)
 
 ## Contact
-Project Manager: Fruzsina Ladanyi, 008455051@coyote.csusb.edu
+Project manager: Fruzsina Ladanyi, 008455051@coyote.csusb.edu
 
 ## Feedback
 [Click here to submit your feedback](https://forms.gle/i29r4a7dunjwBNDQA)
