@@ -120,4 +120,5 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
 ## Contact
 Project Manager: Fruzsina Ladanyi, 008455051@coyote.csusb.edu
 
-**[Feedback](https://forms.gle/i29r4a7dunjwBNDQA)**
+## Feedback
+[Click here to submit your feedback](https://forms.gle/i29r4a7dunjwBNDQA)
