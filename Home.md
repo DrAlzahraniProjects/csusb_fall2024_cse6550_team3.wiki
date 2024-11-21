@@ -12,9 +12,9 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
 - [Contact](#contact)
 
 ## Features
-- Comprehensive Knowledge Assistance: Provides reliable, detailed answers from authoritative software engineering sources.
-- Question Answering: Ask questions; get concise answers on software engineering concepts.
-- Targeted Content Access: Quick access to textbook sections and concepts.
+- Answers questions about SWEBOK textbook with sources.
+- Confusion matrix and performance metrics for evaluation.
+- User feedback mechanism.
 
 ## Setup
 
