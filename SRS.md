@@ -144,7 +144,7 @@ The core feature of the SE Textbook Chatbot is its ability to answer questions b
 The feedback mechanism is designed to enhance the chatbot's performance using evaluations based on a confusion matrix and six performance metrics. These metrics analyze the chatbot's responses by evaluating its sensitivity, accuracy, precision, recall, F1-score, and specificity. These insights allow the chatbot to evolve and improve its ability to retrieve and present relevant content from SWEBOK V4.0.
 
 # Fig. 2: Architecture Diagram
-![image](https://github.com/user-attachments/assets/6b9119cc-84c9-486e-abb2-9143bdabcb14)
+![Screenshot (164)](https://github.com/user-attachments/assets/5274a3b5-3a25-49ca-bb5a-5e94de36dc83)
 
 
 
