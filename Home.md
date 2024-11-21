@@ -1,4 +1,4 @@
-**Welcome to the csusb_fall2024_cse6550_team3 wiki!**
+**Welcome to the csusb_fall2024_cse6550_team3 wiki!**     
 
 ## About project 
 
@@ -119,3 +119,5 @@ The textbook Chatbot project for CSE 6550 is designed to assist with queries rel
 
 ## Contact
 Project Manager: Fruzsina Ladanyi, 008455051@coyote.csusb.edu
+
+**[Feedback](https://forms.gle/i29r4a7dunjwBNDQA)**
