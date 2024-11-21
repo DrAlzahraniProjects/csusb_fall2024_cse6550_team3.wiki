@@ -196,7 +196,7 @@ sudo apt install default-jre
 
 ![BSC 4](https://github.com/user-attachments/assets/a1fcb041-3762-4046-ad29-5ef49431d9b5)
 
-  Fig 4: proxy settings
+  Fig 4: Proxy settings
 
 
 
@@ -327,7 +327,7 @@ Fig 7: Downloading CA certificate form browser
 
 ![BSC 8](https://github.com/user-attachments/assets/09888747-a9ac-4888-a2f3-a0800f4046ec)
 
-  Fig 8: view certificates
+  Fig 8: View certificates
 
 **9. Importing the certificates**
 
@@ -387,7 +387,7 @@ Fig 7: Downloading CA certificate form browser
 
 ![BS 1](https://github.com/user-attachments/assets/1168619d-d938-4c93-9d5f-724645252838)
 
-  Fig 13: entering of website
+  Fig 13: Entering of website
 
 
 3. View Intercepted Requests:
@@ -396,7 +396,7 @@ Fig 7: Downloading CA certificate form browser
 
 ![BS 2](https://github.com/user-attachments/assets/d3f0e3ec-37d5-4afe-b3ee-e9ac9ac8ebea)
 
-  Fig 14: intercepted request
+  Fig 14: Intercepted request
 
 4. Forward Requests:
 
@@ -457,7 +457,7 @@ username=admin' OR 1=1; --&password=test
 
 ![BS,4](https://github.com/user-attachments/assets/44be6e58-8361-4ba4-983c-1b38f31bc800)
 
- Fig 16: selecting webstock request
+ Fig 16: Selecting webstock request
 
  * The request is attempting to upgrade the connection to a WebSocket.
  * We focus on testing how the server responds to unexpected modifications in Host, Connection, Sec-WebSocket-Key, Sec-WebSocket-Version and Origin.
@@ -500,7 +500,7 @@ Step 5: Original request response
 
 ![BS 8](https://github.com/user-attachments/assets/ae8c1db7-8876-4269-b8ef-01cfb7a0c35d)
 
- Fig 20: response for original request
+ Fig 20: Response for original request
 
 ## Troubleshooting
 
