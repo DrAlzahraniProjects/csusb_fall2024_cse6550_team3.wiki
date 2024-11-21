@@ -153,7 +153,7 @@ from langchain_mistralai import ChatMistralAI
 ```
 ![CB 14](https://github.com/user-attachments/assets/51a37d36-c597-44cb-a04a-e773b0bffa71)
 
-Fig 4: Importing the labraries
+Fig 4: Importing the libraries
 
 **Explanation:**
 
@@ -223,7 +223,7 @@ tbook``` inside the ```data``` directory.
 
 ![CB 17](https://github.com/user-attachments/assets/be244c52-7b1e-4b4d-87fb-e9663cbd4009)
 
-Fig 7: Get Mistral API Key from the environment variables
+Fig 7: Get mistral API key from the environment variables
 
 **Explanation:**
 
@@ -255,7 +255,7 @@ A low value like ```0.4``` makes the model focus on the most likely outputs, ens
 
 ![CB 18](https://github.com/user-attachments/assets/120fed4c-b421-4e10-bb17-333b42f2ce24)
 
-Fig 8: System Prompt Template
+Fig 8: System prompt template
 
 **Explanation:**
 
@@ -284,7 +284,7 @@ Instead of generating a potentially incorrect or misleading answer, the model is
 
 ![CB 19](https://github.com/user-attachments/assets/ec7f1c9c-42fe-425a-87de-89107cb54db8)
 
-Fig 9: Create the Prompt Template
+Fig 9: Create the prompt template
 
 **Explanation:**
 
@@ -309,7 +309,7 @@ The second element, ```"{input}"```, is a placeholder that represents the actual
 
 ![CB 20](https://github.com/user-attachments/assets/e58b9814-be26-4f58-9e76-787af9fa621a)
 
-Fig 10: Function to Extract Answer and Source Information
+Fig 10: Function to extract answer and source information
 
 **Explanation:**
 
@@ -406,7 +406,7 @@ def chat_completion(question):
 
 ![CB 21](https://github.com/user-attachments/assets/54b8ea20-e7a5-4d25-add1-f12326130a75)
 
-Fig 11: Generation of Response to a Question
+Fig 11: Generation of response to a question
 
 **Explanation:**
 
