@@ -11,65 +11,43 @@ The chatbot you're building is designed to assist users in interacting with a te
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/StreamLit#5-troubleshooting)
 
 # 1. Installation
-Containerizing a Streamlit application begins with ensuring that your development environment is properly set up. You must have the right tools installed, such as Python, Docker, and Streamlit itself. These tools form the backbone of your development and deployment environment, enabling you to create a robust and portable chatbot system.
+Containerizing a Streamlit application begins with ensuring your development environment is prepared for efficient, containerized workflows. In this guide, we'll focus on using Docker and Mamba to manage dependencies, providing a clean, portable, and consistent environment for development and deployment.
 
-The goal of this section is to guide you through installing the necessary dependencies for both Streamlit and Docker. We’ll cover checking your Python version, installing Streamlit, and verifying Docker installation to ensure a smooth Dockerization process.
+This section will guide you through the installation process, including setting up Docker, configuring Mamba, and creating an isolated environment for your Streamlit application.
 
-## Step 1. Ensure that Python is installed on your machine
-Streamlit requires Python version 3.7 or later. Python is the core language you'll be using to build your application, and having the correct version is crucial for compatibility with Streamlit and other dependencies.
+## Step 1. Ensure Docker is Installed
+Docker is the backbone of our containerized workflow. It enables you to package your application and its dependencies into a portable container, ensuring consistency across development, testing, and production environments.
 
-
-### Instructions:
-1. Open your terminal and run the following command to verify if Python is installed:
-```bash
-python --version
-
-```
-
-The output should display the installed version of Python, as shown in the screenshot below:
-
-<img width="570" alt="Screenshot 2024-10-13 at 5 13 39 PM" src="https://github.com/user-attachments/assets/64a25448-474e-49bd-a19b-0b81537fc9bd">
-
-_Figure 1:_ If Python is already installed, ensure that it’s version 3.7 or higher. If not, proceed to install the latest version.
-
-2. If Python is not installed, you can download it from the [official Python website](https://www.python.org/downloads/). After downloading, follow the installation instructions specific to your operating system (Windows, macOS, or Linux). Once installed, you should be able to verify the version again using the previous command.
-
-Having the correct Python version is crucial for Streamlit, as certain features and libraries require a minimum version of Python 3.7.
-
-## Step 2. Install Streamlit
-Streamlit is the core framework that will power your interactive web applications. With it, you can build engaging data-driven web applications in Python.
 
 ### Instructions:
-1. Install Streamlit using pip, the Python package manager:
-```bash
-pip install streamlit
-
-```
-This command installs Streamlit globally on your system. Alternatively, if you're using a virtual environment (which is recommended for isolated development), you can install Streamlit in your virtual environment.
-
-2. After installation, verify that Streamlit was installed correctly by checking the version:
-
-```bash
-streamlit --version
-
-```
-This command should return the installed version of Streamlit, confirming a successful installation.
-
-## Step 3. Ensure Docker is Installed
-
-Docker is critical for containerizing your application. It allows you to package your application and its dependencies into a single image that can be easily deployed across different environments.
-
-### Instructions:
-
-1. To verify if Docker is installed on your machine, run the following command in your terminal:
+1. Open your terminal and run the following command to verify if Docker is installed:
 ```bash
 docker --version
 
 ```
 
-This command should return the installed Docker version. If Docker isn’t installed, download and install it from the official Docker website.
+This command should return the installed Docker version, as shown in the screenshot below:
 
-Docker Desktop is the easiest way to get started with Docker, providing a GUI to manage containers, images, and networks.
+<img width="577" alt="Screenshot 2024-11-21 at 2 57 32 PM" src="https://github.com/user-attachments/assets/3ccf80e9-5f9a-4716-a741-2c72fc0609bc">
+
+_Figure 1:_ If Docker is already installed, it will show you the version like this. 
+
+If Docker isn’t installed, proceed to the next step.
+
+2. Download and install Docker Desktop from the official [Docker website](https://www.docker.com/). After downloading, follow the installation instructions specific to your operating system (Windows, macOS, or Linux). Once installed, you should be able to verify the version again using the previous command.
+
+3. After installation, verify Docker is working by running:
+
+```bash
+docker run hello-world
+
+```
+
+This command pulls and runs a test image to confirm your Docker setup is functional.
+<img width="723" alt="Screenshot 2024-11-21 at 3 04 56 PM" src="https://github.com/user-attachments/assets/34f560fb-6b59-4f09-aa63-3faae29ab023">
+
+_Figure 2:_ If Docker is installed properly, it will give you the message like this. 
+
 
 # 2. Configuration
 In this section, you will configure the necessary files and settings to prepare your Streamlit application for Dockerization. Proper configuration is crucial to ensure that your Docker container runs your application smoothly. We’ll cover the creation of a requirements.txt file, configuring a Dockerfile, and building a Docker image for your application.
@@ -81,7 +59,7 @@ Example requirements.txt:
 
 <img width="287" alt="Screenshot 2024-10-11 at 3 03 41 PM" src="https://github.com/user-attachments/assets/3c746df6-e87d-487c-a974-6a13d11109cf">
 
-_Figure 2:_ Sample of requirements.txt file
+_Figure 3:_ Sample of requirements.txt file
 
 This file lists all the necessary packages for the application. You can generate this file manually, or if you already have the dependencies installed, you can export them using:
 ```bash
@@ -144,7 +122,7 @@ This command creates a Docker image named team3-app. The terminal will display t
 
 <img width="821" alt="Screenshot 2024-10-11 at 3 35 28 PM" src="https://github.com/user-attachments/assets/6895250e-57c6-4df8-ba5b-1630754340d8">
 
-_Figure 3:_ To view the build details you can access that URL
+_Figure 4:_ To view the build details you can access that URL
 
 ## Step 4. Running the Docker Container
 After the Docker image is built, you can run the container using the following command:
@@ -175,7 +153,7 @@ import streamlit as st
 ```
 <img width="979" alt="Screenshot 2024-10-11 at 4 11 34 PM" src="https://github.com/user-attachments/assets/e843d6a4-95f8-4a39-a732-0561b0e361ad">
 
-_Figure 4:_ This a basic structure of importing required dependencies.
+_Figure 5:_ This a basic structure of importing required dependencies.
 
 
 ## Step 2. Add widgets
@@ -187,7 +165,7 @@ st.container() is a layout element that allows you to create a section (or conta
 
 <img width="846" alt="Screenshot 2024-10-11 at 4 15 58 PM" src="https://github.com/user-attachments/assets/f85f17ca-bb75-4da5-aee7-422e3b6a8181">
 
-_Figure 5:_ Example for the use of st.container()
+_Figure 6:_ Example for the use of st.container()
 
 
 * Markdown Widget
@@ -197,7 +175,7 @@ st.markdown() is a function used to display formatted text using Markdown syntax
 
 <img width="810" alt="Screenshot 2024-10-11 at 4 19 36 PM" src="https://github.com/user-attachments/assets/42fed75b-e988-4ff0-a281-e5b6c039e88e">
 
-_Figure 6:_ Example for the use of st.markdown()
+_Figure 7:_ Example for the use of st.markdown()
 
 * Sidebar Widget
 
@@ -211,7 +189,7 @@ st.sidebar.markdown("<h2><a href='https://github.com/DrAlzahraniProjects/csusb_f
 ```
 
 <img width="1499" alt="Screenshot 2024-11-15 at 8 53 10 PM" src="https://github.com/user-attachments/assets/bb74e14c-8734-4da7-b745-6f8a45875ff8">
-_Figure 7:_ This is how you can use the st.sidebar()
+_Figure 8:_ This is how you can use the st.sidebar()
 
 
 ```bash
@@ -235,7 +213,7 @@ st.sidebar.markdown(
 <img width="1495" alt="Screenshot 2024-11-15 at 8 56 19 PM" src="https://github.com/user-attachments/assets/9fdca82e-053f-4b08-8643-09c8d4df8087">
 
 
-_Figure 8:_ This is how you can add components to your sidebar
+_Figure 9:_ This is how you can add components to your sidebar
 
 
 
@@ -248,7 +226,7 @@ To enhance the user interface, you can include custom CSS. Streamlit allows inje
 <img width="256" alt="Screenshot 2024-11-15 at 9 00 46 PM" src="https://github.com/user-attachments/assets/4c445477-467e-4de5-96cf-a1a825888b2a">
 
 
-_Figure 9:_ Example for the file structure
+_Figure 10:_ Example for the file structure
 
 * Here’s how to load a custom CSS file:
 
@@ -269,7 +247,7 @@ To maintain state across sessions, use st.session_state to store user inputs or 
 
 <img width="1206" alt="Screenshot 2024-10-11 at 5 09 24 PM" src="https://github.com/user-attachments/assets/5f727e03-e458-41c8-9c56-28bd4b584b49">
 
-_Figure 10:_ This ensures that the application retains certain values between different user interactions.
+_Figure 11:_ This ensures that the application retains certain values between different user interactions.
 
 ## Step 1: Starting the Application
 Start the application using the command specified in the Dockerfile.
@@ -282,7 +260,7 @@ Access the app through your web browser using the provided URLs. If you see this
 
 <img width="1080" alt="Screenshot 2024-10-13 at 5 26 14 PM" src="https://github.com/user-attachments/assets/008f7adb-7196-4221-9e88-979db7bc0900">
 
-_Figure 11:_ This is how your terminal should look like
+_Figure 12:_ This is how your terminal should look like
 
 ## Step 2: Interacting with the Chatbot:
 
@@ -332,12 +310,12 @@ If you cannot access the application in your browser, verify the following:
 
 <img width="691" alt="Screenshot 2024-10-11 at 5 16 44 PM" src="https://github.com/user-attachments/assets/a908aa5d-e232-4aa1-98bd-5034a82df321">
 
-_Figure 12:_ PORT exposed
+_Figure 13:_ PORT exposed
 
 
 <img width="312" alt="Screenshot 2024-10-11 at 5 17 37 PM" src="https://github.com/user-attachments/assets/d87ec634-9f73-4c83-887a-2f9b2909e80d">
 
-_Figure 13:_ PORT in URL
+_Figure 14:_ PORT in URL
 
 Both has to be same
 
@@ -347,7 +325,7 @@ Check both the terminal and browser for error messages. Typically, Streamlit wil
 
 ![3ae2f46a2945b420ad4327c51293288c80be40bb](https://github.com/user-attachments/assets/4904318a-f79a-47fd-b591-8bfb752b48b0)
 
-_Figure 14:_ An example of an Streamlit error
+_Figure 15:_ An example of an Streamlit error
 
 Common Log Entry Example: If you see an error like ModuleNotFoundError: No module named 'streamlit', it indicates that the streamlit library was not installed correctly. You can resolve this by checking your requirements.txt file and ensuring all packages are installed.
 
