@@ -88,7 +88,7 @@ tiktoken
 
 ![LC 101](https://github.com/user-attachments/assets/da9d19c7-9a29-4878-a489-d8d25da9a0c6)
 
-Fig 1: dependencies
+Fig 1: Dependencies
 
 **2. Copy ```requirements.txt``` into the Docker Container**
 
@@ -135,7 +135,7 @@ Fig 2: Python packages
 
 ![CB 1](https://github.com/user-attachments/assets/783d6dd2-0f93-4de5-a041-f1c080d2361b)
 
-Fig 3: installation
+Fig 3: Installation
 
 
 # Configuration
