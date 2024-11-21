@@ -140,7 +140,7 @@ sudo apt install default-jre
 
 ![BSC 1 (2)](https://github.com/user-attachments/assets/bdf40437-f1cf-42cd-9d54-842bcbc0d732)
 
-  Fig 1: When you launch Burp Suite, select the 'Temporary Project' option in the initial setup window
+  Fig 1: When you launch burp suite, select the 'temporary project' option in the initial setup window
 
 **2. Start burp suite**
 
@@ -305,7 +305,7 @@ __
 
 ![BSC 7](https://github.com/user-attachments/assets/fbc17e64-e9ea-4c69-a3d1-79c10e4bdde6)
 
-Fig 7: Downloading CA certificate form browser
+Fig 7: Downloading CA certificate from browser
 
 **macOS SSL Certificate Installation:**
 
