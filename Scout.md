@@ -182,17 +182,17 @@ Integrating Docker Scout into a CI/CD pipeline allows for automated security che
 This integration provides an automated vulnerability assessment, enhancing the security of images before deployment.
 ---
 
-Img 1. Starting with images section
+Image 1. Starting with images section
 
 ![image](https://github.com/user-attachments/assets/bf543427-88fc-406d-836c-e39f8a9bafad)
 After selecting the respective project file from home page make sure you are on the same way and start analyzing the image. Using images section in docker scout helps us to find view and manage docker images, check for vulnerabilities, optimize them, and ensure applications run smoothly and securely in our project. After running the tool, we gained valuable insights into the structure of our images, including detailed information about each layer and its contents. 
 
-Img 2. Suggesting recommended fixes
+Image 2. Suggesting recommended fixes
 
 ![image](https://github.com/user-attachments/assets/6ff4bb55-4911-457f-87f7-bc885ecb5fac)
 After analyzing our docker images with docker scout, we received several recommended fixes that significantly enhanced our project. It shows us what are the unused dependencies that we could remove, helps us to reduce our image size and improve performance. It also suggest updating outdated packages, which not only improved functionality but also mitigated security vulnerabilities. 
 
-Img 3. Changing the base image and trimming
+Image 3. Changing the base image and trimming
 
 ![image](https://github.com/user-attachments/assets/e84c436e-f66c-4e3b-8172-a632fcd26bc5)
 After clicking on the recommended fixes, Initially, we were using a larger, general-purpose image that included unnecessary components for our application. Docker scout suggested switching to a smaller, more focused base image that better suited our specific needs. This change not only reduced the overall size of our docker images but also improved the build times and enhanced security by minimizing the attack surface.
@@ -208,13 +208,13 @@ Recommended Base Image Options:
 stable-slim: This is marked as the "preferred tag," likely due to its recent updates and improved security profile. It is only 14 days old and has zero critical, high, or medium vulnerabilities, though it has 26 low-severity (L) vulnerabilities. This image is an improved option over 11-slim, as shown by reduced counts in critical and high categories.
 11: This is also 14 days old with a similar security profile to stable-slim, showing zero critical, high, or medium vulnerabilities but 26 low-severity ones.
 
-Img 4. Finding the error info
+Image 4. Finding the error info
 
 ![image](https://github.com/user-attachments/assets/dc6d7655-50d9-47a1-8831-7e5f87d42817) 
 
 Apart from running the docker images what we have created, logs plays a crucial role in finding what's the exact error occurs in our project while building our projects image. 
 
-Img 5. Checking logs
+Image 5. Checking logs
 
 ![image](https://github.com/user-attachments/assets/9a66ecee-9161-4daa-90b7-a5c6dc67a6f4)
 This is a place where you can get valuable insights into the build process, allowing us to identify and resolve issues quickly. By examining the logs generated during analysis, we could track vulnerabilities and optimization recommendations. Logs helped us maintain a clear record of changes made to our images over time. In this way we can find out what is the exact error causing factor.
@@ -236,7 +236,7 @@ COPY requirements.txt: Copies the requirements.txt file, typically containing Py
 RUN apt-get update && apt-get install -y wget: Updates package lists and installs wget.
 CACHED: This indicates that the step was cached, so it didn't need to be re-run, which speeds up the build.
 
-Img 6. Recommendations for base image
+Image 6. Recommendations for base image
 
 ![image](https://github.com/user-attachments/assets/0ae5e3ae-1d90-4b8a-ab54-d7af302e981e)
 
@@ -253,7 +253,7 @@ Image 7. Low and high critical vulnerabilities
 The tool suggests using a base image with fewer vulnerabilities, such as `debian:12-slim`, or updating to a newer version of python:3.11-slim to improve the security of your project.
 
 
-Img 8. Finding number of images
+Image 8. Finding number of images
 
 ![image](https://github.com/user-attachments/assets/70245a68-5d35-4377-8fe2-0d8b9ef78006)
 
@@ -270,7 +270,7 @@ debian/expat 2.5.0-1 has 3 critical and 2 medium vulnerabilities.
 numexpr 2.8.7 has 1 critical vulnerability.
 Other packages, like setuptools and jupyter-lsp, also show various vulnerabilities.
 
-Img 9. Finding number of vulnerabilities
+Image 9. Finding number of vulnerabilities
 
 ![image](https://github.com/user-attachments/assets/d88b3a34-99a0-4d73-828c-731d53e8dbe4)
 
@@ -284,7 +284,7 @@ numexpr 2.8.7: Has 1 critical vulnerability.
 setuptools 65.5.1 and jupyter-lsp 2.2.0: Each has 1 high-severity vulnerability.
 Fixable Packages Option: The "Fixable packages" checkbox allows you to filter for packages with available updates or patches.
 
-Img 10. Finding number of packages
+Image 10. Finding number of packages
 
 ![image](https://github.com/user-attachments/assets/3a201507-bfb5-4670-be53-243fb244328d)
 
