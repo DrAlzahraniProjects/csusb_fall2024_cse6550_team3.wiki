@@ -354,146 +354,15 @@ docker run -d -p 5003:5003 -p 6003:6003 pavankunchala/team3-app
 
 # Usage
 
-**Usage of Jupyter in the docker file:**
-
-![image](https://github.com/user-attachments/assets/1f6236e2-4db1-4652-aa69-8ae63cdadd25)
-
- **Image 10: Jupyter Notebook, Streamlit, and NGINX service launch**
-- This line uses to start the Jupyter Notebook server when the container runs, providing an interactive coding environment
-
-```bash 
-CMD service nginx start && \
-    streamlit run app.py --server.port=5003 & \
-    jupyter notebook --ip=0.0.0.0 --port=6003 --no-browser --allow-root
-```
-- This command starts the Nginx web server, then runs a Streamlit app on port ```5003``` in the background, and finally starts a Jupyter Notebook server on port ```6003```. The ```&``` allows the Streamlit app to run concurrently with the Jupyter server
-
-```bash
-CMD service nginx start && streamlit run app.py --server.port=5003 && jupyter notebook --ip=0.0.0.0 --port=6003 --no-browser --allow-root
-```
-- This command also starts Nginx and runs the Streamlit app, but it waits for the Streamlit app to finish before starting the Jupyter Notebook server. Both services run sequentially
-
-- The first command runs the Streamlit app and Jupyter Notebook simultaneously, while the second runs them one after the other
-
-**Building a Docker image**
-
-```bash
-docker build -t team3-app.
-```
-- The command ```docker build -t team3-app.``` is used to build a docker image
-
-**To launch the Docker container with Jupyter, use**
-
-```bash
-docker run -p 83:83 -p 5003:5003 -p 6003:6003 team3-app
-```
-- The command is used to create and start a container from the ```team3-app``` docker image
+**Usage of Jupyter for the documentation of Swebok chatbot:**
+- Jupyter documentation is a comprehensive guide for the SWEBOK textbook chatbot, providing clear, structured documentation.
 
 
-![image](https://github.com/user-attachments/assets/0caa6e40-98de-43ee-aab8-839b0bdbffa9)
 
-**Image 11: Accessing jupyter notebook:** Open your web browser and navigate to http://localhost:6003.
 
-- To use Jupyter effectively, familiarize yourself with the interface:
 
-- Notebook Interface: Contains menus for file operations, editing, and running code cells.
-- Cell Types: You can create Markdown cells for documentation and Code cells for executing Python code.
 
-Common Commands:
-- Run a cell: ```Shift + Enter```
-- Insert a new cell: `B` (below) or `A` (above)
 
-- Using Volumes for Data Persistence
-To retain data between Docker sessions, use Docker volumes. For example:
-
-```bash
-docker run -v /path/to/local/folder:/home/jovyan/work my-jupyter-image
-``` 
-
-- This command mounts a local directory, making it accessible within the Jupyter container.
-
-```bash
-
----
-
-### Configuration Section Addition: Environment Variables
-Add this to the **Configuration** section:
-
-```markdown
-### Common Environment Variables
-- `JUPYTER_TOKEN`: Token required to access Jupyter.
-- `NB_UID` and `NB_GID`: Configure user permissions within the container.
-
-```
-### Jupyter usage example
-
-1. Running the `Streamlit` and Jupyter Notebook Application
-- Set the Corpus Source: Modify the `corpus_source` variable in your Python script to select the appropriate data source.
-
-```bash
-corpus_source = "swebok"  # Use the Software Engineering Body of Knowledge
-# corpus_source = "default"  # Uncomment to use "Software Engineering: A PRACTITIONER’S APPROACH"
-```
-2. Run the Application: Execute the Python script from your command line to start both the Streamlit frontend and the Jupyter Notebook server.
-
-```bash
-python your_script_name.py
-```
-Note: Replace `your_script_name.py` with the actual name of your Python script.
-
-3. Accessing the Applications:
-
-Streamlit Application: Open your web browser and navigate to:
-
-```bash
-http://localhost:5003/team3
-```
-
-4. Jupyter Notebook: Open another tab in your browser and navigate to:
-
-```bash
-http://localhost:6003/team3/jupyter
-```
-
-5. Expected Output:
-
-Upon successful execution, the console will display the following message, indicating the data source path being used:
-
-``` bash
-Corpus source: /path/to/data/swebok
-```
-- In the Streamlit interface, you will see the user interface where you can interact with features based on the Software Engineering Body of Knowledge.
-
-- The Jupyter Notebook will load, allowing you to create or edit notebooks under the specified base URL.
-
-- After successfully installing and configuring the Jupyter Notebook environment and Streamlit, you can utilize the chatbot functionalities as follows:
-
-- Initialize the Chatbot: Start by importing the necessary libraries and initializing the chatbot. Below is a sample code snippet to get you started:
-
-```bash 
-from chatbot import Chatbot  # Assuming chatbot is defined in a file named chatbot.py
-
-# Initialize the chatbot with a specific model
-my_chatbot = Chatbot(model="gpt-4", training_data="path/to/training_data.csv")
-
-```
-- Handle User Inputs: Create a function that captures user inputs and interacts with the chatbot. Here’s an example:
-```bash
-def get_response(user_input):
-    response = my_chatbot.generate_response(user_input)
-    return response
-
-# Example of capturing user input
-user_input = input("Ask a question about software engineering: ")
-print(get_response(user_input))
-```
-- Generate Outputs: Use the chatbot to provide responses based on user inquiries. The following code snippet demonstrates how to display the output:
-
-```bash
-# Display the chatbot's response
-output = get_response(user_input)
-print(f"Chatbot: {output}")
-```
 
 ##
 ###
