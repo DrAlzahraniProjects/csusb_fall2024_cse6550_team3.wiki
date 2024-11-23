@@ -12,7 +12,7 @@ The textbook chatbot project for CSE 6550 is designed to assist with queries rel
 - [Contact](#contact)
 
 ## Features
-- Answers questions about SWEBOK textbook with sources.
+- Answers questions about SWEBOK Textbook with sources.
 - Confusion matrix and performance metrics for evaluation.
 - User feedback mechanism.
 
@@ -67,7 +67,7 @@ The textbook chatbot project for CSE 6550 is designed to assist with queries rel
 
 7. Allow upto 5 minutes before accessing the application
     
-   The application will be avilable at
+   The application will be available at
   
     Website: [http://localhost:5003/team3](http://localhost:5003/team3)
    
