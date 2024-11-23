@@ -359,9 +359,6 @@ GitHub Copilot provides real-time coding assistance to developers directly withi
 - **Automatic Documentation**  
   - Copilot can generate code documentation comments automatically based on the code context.
 
-![](https://private-user-images.githubusercontent.com/180589089/376947218-40aa06a0-8d5d-46f5-9b61-5c1a9afc1bc2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1NjIsIm5iZiI6MTcyOTA2NTI2MiwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ3MjE4LTQwYWEwNmEwLThkNWQtNDZmNS05YjYxLTVjMWE5YWZjMWJjMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzU0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MGI0NGVlMmJlMWVlOWJjZTdjMGIxYzc4ZjJjMTRlZGM3MzI2NmY3OWFmNDY5ZTMxNTNmMTEyODZkNzc0ZjFhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.99NnRUY-oKZGCrWJJB2-9E6xSXrKuBqcCviIqYw0_jw)
-<p align="center">Image 11: Copilot in VS code</p></br>
-
 ## 4.5 Troubleshooting
 - **No Suggestions?** Check if Copilot is enabled and signed in.
 - **Lagging?** Disable other extensions to improve performance.
@@ -437,6 +434,9 @@ Before you can use GitHub Copilot X, ensure that you have
 - **Real-Time Code Suggestions**: Copilot X offers real-time, context-aware code suggestions across multiple programming languages, with particularly strong support for Python, JavaScript, TypeScript, Ruby, Go, C#, and C++.
 
 - **Natural Language Descriptions**: Developers can receive suggestions by writing natural language comments that describe the desired functionality.
+
+![](https://private-user-images.githubusercontent.com/180589089/376947218-40aa06a0-8d5d-46f5-9b61-5c1a9afc1bc2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkwNjU1NjIsIm5iZiI6MTcyOTA2NTI2MiwicGF0aCI6Ii8xODA1ODkwODkvMzc2OTQ3MjE4LTQwYWEwNmEwLThkNWQtNDZmNS05YjYxLTVjMWE5YWZjMWJjMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxNlQwNzU0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MGI0NGVlMmJlMWVlOWJjZTdjMGIxYzc4ZjJjMTRlZGM3MzI2NmY3OWFmNDY5ZTMxNTNmMTEyODZkNzc0ZjFhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.99NnRUY-oKZGCrWJJB2-9E6xSXrKuBqcCviIqYw0_jw)
+<p align="center">Image 11: Copilot in VS code</p></br>
 
 ## 5.5 Troubleshooting
 
