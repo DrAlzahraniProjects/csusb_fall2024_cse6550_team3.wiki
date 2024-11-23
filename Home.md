@@ -52,7 +52,7 @@ The textbook chatbot project for CSE 6550 is designed to assist with queries rel
 
 5. Build the docker image using the following command:
 
-   Befere running this command include API key in the end 
+   Before running this command include API key in the end 
 
    Go to [team3](https://csusb.instructure.com/courses/43192/discussion_topics/419698) in canvas for API key
    
