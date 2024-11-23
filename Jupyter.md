@@ -360,12 +360,17 @@ docker run -d -p 5003:5003 -p 6003:6003 pavankunchala/team3-app
 - The documentation is organized into the following sections:
 
 1. Introduction
-- Purpose: Provides a high-level overview of the chatbot, designed as an educational tool for querying SWEBOK content.
-- Details: Links to the textbook and highlights the use of Mistral 7B and LangChain libraries for a Retrieval-Augmented Generation (RAG) chatbot.
+
+Purpose:
+- Provides an overview of the chatbot project.
+- Explains its educational goal of querying SWEBOK content.
+- Describes the use of Mistral 7B and the Retrieval-Augmented Generation (RAG) approach
+![image](https://github.com/user-attachments/assets/0c5e4a17-4c4e-48e1-b032-fb4391e83d6d)
 
 2. Setup
-- Environment Requirements: Specifies Python version and dependencies.
-- Library Setup: Details the tools and libraries used, including LangChain modules and embedding models.
+- Details the installation of dependencies like LangChain and FAISS.
+- Specifies environment requirements, including Python version and essential libraries.
+- Prepares the development environment by loading necessary configurations.
 
 3. Building the Chatbot
 - Document Loading: Explains how to load SWEBOK documents as the chatbot's corpus using Python scripts.
