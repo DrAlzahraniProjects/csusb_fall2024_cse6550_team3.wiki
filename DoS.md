@@ -101,6 +101,15 @@ def check_rate_limit():
     st.session_state.request_timestamps.append(now)
 ```
 
+### Explanation:
+
+**1. check_rate_limit Function:**
+* Maintains a list of timestamps for user requests in st.session_state.
+* Removes timestamps older than one minute to keep the list up-to-date.
+* Checks if the number of timestamps exceeds the maximum allowed requests per minute.
+* Implements a blocking mechanism that prevents further requests for three minutes after hitting the rate limit.
+
+
 ### **Step 2: Integrate with User Input Handling**
 
 Call check_rate_limit in the handle_user_input function.
@@ -108,6 +117,11 @@ Call check_rate_limit in the handle_user_input function.
 <img width="971" alt="Screenshot 2024-11-23 at 7 07 03 PM" src="https://github.com/user-attachments/assets/d8f336db-1938-4fdf-a6d7-04ac9e2d7a5a">
 
 _Figure 4:_ Calling the "check_rate_limit" function for each user input prompt
+
+### Explanation:
+* When a user sends a request, the check_rate_limit function is invoked to ensure they haven’t exceeded the allowed number of requests per minute.
+* If they exceed the limit, an error message is shown, and further requests are blocked for three minutes.
+* If the user is within the limit, their request is processed as usual
 
 ## **4. Usage**
 
@@ -143,7 +157,11 @@ http://0.0.0.0:5003/team3
 
 ## Step 3. Simulate Requests
 
-Use a browser or tool to send multiple requests in a short span.
+Use a browser to send multiple requests in a short span.
+
+<img width="1512" alt="Screenshot 2024-11-23 at 9 40 00 PM" src="https://github.com/user-attachments/assets/1adc6abd-fea1-4a39-8140-ad0ed3070b32">
+
+_Figure 6:_ Send multiple requests in 1 minute
 
 ## Expected Behavior: 
 
@@ -151,7 +169,7 @@ The system will allow up to 10 requests per minute. Exceeding the limit will sho
 
 <img width="1055" alt="Screenshot 2024-11-23 at 7 23 07 PM" src="https://github.com/user-attachments/assets/d42d40bc-d63d-495c-8a7d-44a125e97c6a">
 
-_Figure 6:_ It will give an error message and block the user for specified period of time
+_Figure 7:_ It will give an error message and block the user for specified period of time
 
 ## **5. Troubleshooting**
 
@@ -164,7 +182,7 @@ _Figure 6:_ It will give an error message and block the user for specified perio
 
 <img width="623" alt="Screenshot 2024-11-23 at 7 28 35 PM" src="https://github.com/user-attachments/assets/8303f4a0-00db-4111-94e1-64b995fba202">
 
-_Figure 7:_ Check if the session has been initialized or not
+_Figure 8:_ Check if the session has been initialized or not
 
 **2. Unexpected Blocking:**
 > Cause: Clock skew or incorrect timestamps
