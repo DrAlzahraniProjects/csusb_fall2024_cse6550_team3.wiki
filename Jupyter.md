@@ -335,7 +335,7 @@ CMD ["jupyter", "notebook", "--port=6003", "--no-browser", "--ip=0.0.0.0"]
 6. Port mapping: To make Jupyter accessible on a different port outside the container, use Docker’s `-p` flag
 
 ```bash
-docker run -d -p 5003:5003 -p 6003:6003 pavankunchala/team3-app
+docker build -t team3-app . --build-arg MISTRAL=<your_api_key>
 ```
 
 7. Using Jupyter in Docker: 
@@ -343,8 +343,11 @@ docker run -d -p 5003:5003 -p 6003:6003 pavankunchala/team3-app
 Launching the Jupyter Container: Run the Docker container with Jupyter using:
 
 ```bash
-docker run -d -p 5003:5003 -p 6003:6003 pavankunchala/team3-app
+docker run -d -p 5003:5003 -p 6003:6003 team3-app
 ```
+
+![image](https://github.com/user-attachments/assets/8a7f61f3-257b-41b9-b786-a24202367aba)
+Image 10: 
 
 - Accessing Jupyter: After running the container, access Jupyter by navigating to http://localhost:6003 on your host machine. 
 
@@ -365,21 +368,32 @@ Purpose:
 - Provides an overview of the chatbot project.
 - Explains its educational goal of querying SWEBOK content.
 - Describes the use of Mistral 7B and the Retrieval-Augmented Generation (RAG) approach
-![image](https://github.com/user-attachments/assets/0c5e4a17-4c4e-48e1-b032-fb4391e83d6d)
+
+![image](https://github.com/user-attachments/assets/b0ee71d5-a221-4c12-8525-b34158c46561)
+
 
 2. Setup
 - Details the installation of dependencies like LangChain and FAISS.
 - Specifies environment requirements, including Python version and essential libraries.
 - Prepares the development environment by loading necessary configurations.
 
+![image](https://github.com/user-attachments/assets/5398f909-1344-450f-9872-a32680ce87d8)
+
+
 3. Building the Chatbot
 - Document Loading: Explains how to load SWEBOK documents as the chatbot's corpus using Python scripts.
 - Embeddings: Outlines the process of generating vector embeddings using Alibaba’s HuggingFace embedding model.
 - FAISS Vector Store: Details the storage and retrieval system for embedding vectors to enhance query efficiency.
 
+![image](https://github.com/user-attachments/assets/92eb0f4f-5b87-4a77-b2d6-9cc05f00da8e)
+
+
 4. Improvement of chatbot with Inference
 - Helper Functions: Introduces similarity search and response generation methods for efficiently retrieving context-relevant information.
 - Prompt Engineering: Defines a structured system prompt for the chatbot to guide its behavior and response generation.
+![image](https://github.com/user-attachments/assets/04e2f6c3-16fb-42cd-b8e5-0100dcead0b7)
+
+
 
 5. Testing the Chatbot
 - Demonstrates the integration of interactive widgets to test user queries directly within the Jupyter Notebook.
@@ -388,6 +402,7 @@ Purpose:
 
 6. Conclusion
 - Summarizes the steps taken to develop, test, and enhance the chatbot.
+![image](https://github.com/user-attachments/assets/d5edb6f3-192b-4421-8bd1-496161d20d23)
 
 
 
