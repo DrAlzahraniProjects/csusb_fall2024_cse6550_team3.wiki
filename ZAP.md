@@ -222,6 +222,26 @@ Authentication is necessary for many online applications. It is possible to set 
 
 **Fig 20:** The fig represents the alert Missing click-jacking header.
 
+![image](https://github.com/user-attachments/assets/3b65799b-9318-4e25-bd11-c9e56ab0a9e5)
+
+**Fig 21:** The fig represents Vulnerabilities report of CSE server .
+
+**Observation**
+- Here you can see the reports for local server and CSE server are different as HTTP only site Vulnerability is not there for CSE server. 
+- As for Content Security Policy (CSP) Header not set Vulnerability Streamlit does not support CSP Header.
+![CSP Headder](https://github.com/user-attachments/assets/e501e46e-c7c7-443a-a971-c6bfbeccf1cc)
+**Fig 22:** The fig has information on CSP header not supported with in Streamlit application .
+
+- Missing Anti-clickjacking Header we tried to intergrade it with in the app.py 
+![Untitled](https://github.com/user-attachments/assets/9dcab3a4-61ea-4f07-96e6-d4a837f76e33)
+**Fig 23:** The fig has information on Anti-clickjacking Header with in Streamlit application .
+
+![image](https://github.com/user-attachments/assets/28fb8e3f-9109-4c6d-a4bb-a7432c5a96e7)
+**Fig 24:** The fig has shows Low risks reported in Zap report .
+
+- In this above image there are 3 low risks and 2 of them are headers so streamlit doesn't support them.
+![image](https://github.com/user-attachments/assets/bd87ffdb-e474-4b5e-952d-b294b4a89e46)
+- Here you can see the 2nd error is related to the 3rnd so it is not solvable coz its a header related problem.
 # Troubleshooting
 #### Check macOS Permissions: 
 - If ZAP can’t bind to a port or access certain system resources, check if macOS security settings are blocking it.
