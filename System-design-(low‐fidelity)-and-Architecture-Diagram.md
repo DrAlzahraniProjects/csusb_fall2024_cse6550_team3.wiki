@@ -5,9 +5,10 @@
 
 ## Low fidelity diagram:
 
-[Figma Link](https://www.figma.com/proto/EzvxhO2H5KKYtGlI5BpWru/Untitled?node-id=0-1&t=ul0OTIxpiSM2WQgx-1)
+[Figma Link](https://www.figma.com/proto/EzvxhO2H5KKYtGlI5BpWru/Untitled?node-id=0-1&t=numfF4pm12FeQrmA-1)
 
-![image](https://github.com/user-attachments/assets/a5701d70-c685-433c-9e3e-2b7dc0e7ebaa)
+![image](https://github.com/user-attachments/assets/48e189c3-8a16-4afb-a323-5aee89dcd8a0)
+
 
 
 ## Architecture diagram:
