@@ -117,7 +117,7 @@ Comprehensive user documentation is provided to ensure both end-users and contri
 The SE Textbook Chatbot’s user interface is designed to be intuitive and user-friendly, making it accessible to users with varying levels of technical expertise. The interface, built using StreamLit, allows users to submit text-based queries, receive immediate answers, and interact with various chatbot features, such as providing feedback on response accuracy.
 
 ## Fig. 1: Low-Fidelity Diagram for SE Textbook Chatbot Interface
-![image](https://github.com/user-attachments/assets/4ae183d3-cc5a-4961-bea2-ecf22eeb2701)
+![image](https://github.com/user-attachments/assets/3e1f43ff-c480-414d-b960-7e535db6ce3d)
 
 
 In addition to query handling, the user interface also displays feedback statistics. These statistics include the number of questions asked, the accuracy rate of the chatbot’s responses, and common keywords or topics frequently queried by users. A performance dashboard provides an overview of the chatbot’s overall efficiency, showing metrics like response times and user satisfaction levels. The dashboard is updated daily, ensuring that administrators have access to up-to-date information about the system’s performance.
