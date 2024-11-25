@@ -7,7 +7,7 @@
 
 [Figma Link](https://www.figma.com/proto/EzvxhO2H5KKYtGlI5BpWru/Untitled?node-id=0-1&t=numfF4pm12FeQrmA-1)
 
-![image](https://github.com/user-attachments/assets/48e189c3-8a16-4afb-a323-5aee89dcd8a0)
+![image](https://github.com/user-attachments/assets/8fa8964a-a9be-45cc-bb60-c150168ad10a)
 
 
 
