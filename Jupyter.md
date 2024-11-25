@@ -398,7 +398,8 @@ Purpose:
 ### 5. Testing the Chatbot
 - Demonstrates the integration of interactive widgets to test user queries directly within the Jupyter Notebook.
 - Highlights the ability to refine and debug chatbot interactions interactively.
-![image](https://github.com/user-attachments/assets/0e2ee321-2ed8-4929-974c-ccb82b9b5118)
+![image](https://github.com/user-attachments/assets/cb7aa16e-0ca6-4639-bf18-c1f9cc765492)
+
 **Image:15 User Input Testing**
 
 ### 6. Conclusion
