@@ -241,6 +241,7 @@ Authentication is necessary for many online applications. It is possible to set 
 
 - In this above image there are 3 low risks and 2 of them are headers so streamlit doesn't support them.
 ![image](https://github.com/user-attachments/assets/bd87ffdb-e474-4b5e-952d-b294b4a89e46)
+**Fig 25:** Reasoning the issues .
 - Here you can see the 2nd error is related to the 3rnd so it is not solvable coz its a header related problem.
 # Troubleshooting
 #### Check macOS Permissions: 
@@ -248,7 +249,7 @@ Authentication is necessary for many online applications. It is possible to set 
 > > - Open System Preferences > Security & Privacy > Privacy and ensure ZAP has access to any relevant services, such as Full Disk Access if needed for certain scans.
 <img width="707" alt="Screenshot 2024-10-04 at 3 34 18 PM" src="https://github.com/user-attachments/assets/2169798b-3a9b-4b75-8824-62beaf2dfc3a">
 
-**Fig 20:** Security settings of MacOS
+**Fig 26:** Security settings of MacOS
 
 **General troubleshooting tips for Zed Attack Proxy (ZAP)**
 #### 1. ZAP Not Starting or Crashing
