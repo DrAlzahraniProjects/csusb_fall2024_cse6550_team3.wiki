@@ -166,6 +166,10 @@ Input is structured as XML-like tags:
 ### Response Generation
 Guardrails wraps the LLM invocation, ensuring outputs conform to defined rules.
 If the response does not match validation rules, Guardrails modifies or rejects it, potentially asking the LLM to regenerate.
+<img width="1035" alt="Screenshot 2024-11-25 at 9 34 22 PM" src="https://github.com/user-attachments/assets/93e74572-88ca-4685-bcb2-816a2fd5f5af">
+
+<img width="1067" alt="Screenshot 2024-11-25 at 9 34 44 PM" src="https://github.com/user-attachments/assets/0c5be320-9733-46dd-9d91-370b27ea78d2">
+
 #### Error Handling
 If the LLM response fails or violates constraints, exceptions are raised, and fallback mechanisms (e.g., a no-context message) are triggered.
 ### Ports
