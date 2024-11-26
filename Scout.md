@@ -246,7 +246,7 @@ Other packages, like setuptools and jupyter-lsp, also show various vulnerabiliti
 
 Image 9. Low and high critical vulnerabilities
 ![image](https://github.com/user-attachments/assets/ccbaeb09-102b-4f3f-81a5-15316cb94075)
-This image is a continuation of the Docker Desktop interface, specifically focusing on the "Vulnerabilities" tab for the team3-app:latest image. It highlights five detected vulnerabilities across different packages within the image.
+It highlights five detected vulnerabilities across different packages within the image.
 
 Image 10. Finding number of packages
 ![image](https://github.com/user-attachments/assets/3a201507-bfb5-4670-be53-243fb244328d)
