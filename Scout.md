@@ -228,7 +228,7 @@ Image 6. Recommendations for base image
 
 Image 7. Finding number of vulnerabilities
 ![image](https://github.com/user-attachments/assets/ccbaeb09-102b-4f3f-81a5-15316cb94075)
-This image is a continuation of the Docker Desktop interface, specifically focusing on the "Vulnerabilities" tab for the team3-app:latest image. It highlights five detected vulnerabilities across different packages within the image.
+This image is a continuation of the Docker Desktop interface, specifically focusing on the "Vulnerabilities" tab for the team3-app:latest image. It highlights 5 detected vulnerabilities across different packages within the image.
 
 Image 8. Finding number of images
 ![image](https://github.com/user-attachments/assets/70245a68-5d35-4377-8fe2-0d8b9ef78006)
