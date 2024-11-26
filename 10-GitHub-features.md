@@ -1,6 +1,6 @@
 # Introduction to GitHub features
 ### 
-GitHub has become an essential platform for developers and teams, providing a collaborative environment, from code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality cod
+GitHub has become an essential platform for developers and teams, providing a collaborative environment, from code review and project management to automation and security, these features empower teams to collaborate effectively and maintain high-quality code.
 
 ## Features
 - [1 Codespace](#1-Codespace)
