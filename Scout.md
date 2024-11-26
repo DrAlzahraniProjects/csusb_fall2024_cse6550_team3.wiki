@@ -308,20 +308,16 @@ Critical (Severe) Vulnerabilities: 1
 Low Vulnerabilities: 1
 Medium Vulnerabilities: 3
 
-Image 11
-This image shows a Docker Desktop interface with the "Images" section selected under "Containers" in the left menu. The focus is on the image team3-app:latest, which is currently in use. 
+Image 11. This image shows a Docker Desktop interface with the "Images" section selected under "Containers" in the left menu. The focus is on the image team3-app:latest, which is currently in use. 
 ![image](https://github.com/user-attachments/assets/7d2fce5a-2a20-4f7f-bcb7-81c646123baa)
 
-Image 12 
-This image is a continuation of the Docker Desktop interface, specifically focusing on the "Vulnerabilities" tab for the team3-app:latest image. It highlights five detected vulnerabilities across different packages within the image.
+Image 12. This image is a continuation of the Docker Desktop interface, specifically focusing on the "Vulnerabilities" tab for the team3-app:latest image. It highlights five detected vulnerabilities across different packages within the image.
 ![image](https://github.com/user-attachments/assets/ccbaeb09-102b-4f3f-81a5-15316cb94075)
 
-Image 13
-This image displays the vulnerability details for the team3-app:latest Docker image within the Docker Desktop interface. The interface highlights vulnerabilities under the "Vulnerabilities" tab. Specifically, the package setup tools version 65.5.1 has a critical vulnerability, identified as CVE-2024-6345. Details about the CVE, including its severity score (CVSS 8.8), a description of the issue, and the recommended fix (upgrading to version 70.0), are shown in the expanded section.
+Image 13. This image displays the vulnerability details for the team3-app:latest Docker image within the Docker Desktop interface. The interface highlights vulnerabilities under the "Vulnerabilities" tab. Specifically, the package setup tools version 65.5.1 has a critical vulnerability, identified as CVE-2024-6345. Details about the CVE, including its severity score (CVSS 8.8), a description of the issue, and the recommended fix (upgrading to version 70.0), are shown in the expanded section.
 ![image](https://github.com/user-attachments/assets/a996df44-9470-4059-82d5-3667d6fc8047)
 
-Image 14
-This image focuses on the "Change base image" feature in Docker Desktop, allowing users to select an alternative base image for the team3-app:latest Docker image. The interface lists various base image options, such as 3.11-slim, 3.11-slim-bookworm, and 3.11.10-slim.
+Image 14. This image focuses on the "Change base image" feature in Docker Desktop, allowing users to select an alternative base image for the team3-app:latest Docker image. The interface lists various base image options, such as 3.11-slim, 3.11-slim-bookworm, and 3.11.10-slim.
 ![image](https://github.com/user-attachments/assets/96a7580a-0ffe-42e3-94ea-5bff70bd780b)
 
 ## Troubleshooting
