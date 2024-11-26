@@ -51,6 +51,25 @@ The textbook chatbot project for CSE 6550 is designed to assist with queries rel
 
 ---
 
+## Jupyter Notebook Setup 
+1. How to run the jupyter notebook in virtual environment.
+   
+   * Navigate to the folder:
+     ```bash
+     cd csusb_fall2024_cse6550_team3/jupyter
+     ```
+   * Run jupyter notebook:
+     ```bash
+     jupyter notebook --port=6003
+     ```
+   * Wait for the browser to open automatically.
+     
+      If it doesn't open, use the following link: http://localhost:6003/tree
+
+
+For advanced testing and debugging, refer to the provided [Jupyter notebook](https://sec.cse.csusb.edu/team3/jupyter).
+
+---
 
 ## FAQ
 
