@@ -226,7 +226,7 @@ Image 6. Recommendations for base image
 
 "Recommended fixes" for your current image. This indicates Docker Scout has detected potential vulnerabilities or optimizations and suggests alternative base images.
 
-Image 7. Low and high critical vulnerabilities
+Image 7. Finding number of vulnerabilities
 ![image](https://github.com/user-attachments/assets/ccbaeb09-102b-4f3f-81a5-15316cb94075)
 This image is a continuation of the Docker Desktop interface, specifically focusing on the "Vulnerabilities" tab for the team3-app:latest image. It highlights five detected vulnerabilities across different packages within the image.
 
@@ -244,12 +244,11 @@ debian/expat 2.5.0-1 has 3 critical and 2 medium vulnerabilities.
 numexpr 2.8.7 has 1 critical vulnerability.
 Other packages, like setuptools and jupyter-lsp, also show various vulnerabilities.
 
-Image 9. Finding number of vulnerabilities
+Image 9. Low and high critical vulnerabilities
 ![image](https://github.com/user-attachments/assets/ccbaeb09-102b-4f3f-81a5-15316cb94075)
 This image is a continuation of the Docker Desktop interface, specifically focusing on the "Vulnerabilities" tab for the team3-app:latest image. It highlights five detected vulnerabilities across different packages within the image.
 
 Image 10. Finding number of packages
-
 ![image](https://github.com/user-attachments/assets/3a201507-bfb5-4670-be53-243fb244328d)
 
 debian/acl 2.3.1-3: This package provides Access Control Lists (ACLs) for managing file permissions. ACLs allow more fine-grained permission control than the standard UNIX permissions.
