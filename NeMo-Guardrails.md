@@ -151,20 +151,23 @@ COPY config.yaml /app/config.yaml
 - **model.type:** Specifies the type of model being used. In this case, it is an Automatic Speech Recognition (ASR) model.
 - **model.params:** Contains parameters specific to the model. For example, ```sample_rate``` sets the audio sample rate, and ```num_classes``` defines the number of output classes for the model's predictions.
 ## Usage
-### Running NeMo Guardrails
+### Configuration
+Guardrails behavior is defined in guardrails.yml. This file may contain rules like:
+Expected input/output formats.
+Safety constraints (e.g., preventing sensitive data leakage).
+Validation conditions for outputs.
 
-Using NeMo Guardrails Depending on the model and job, use a command similar to the one below to launch NeMo Guardrails.
-```bash
-python -m nemo.collections.asr.models.automatic_speech_recognition --config-path /app/config.yaml
+### Input Handling
+Input is structured as XML-like tags:
 ```
-<img width="862" alt="Screenshot 2024-10-13 at 1 32 21 PM" src="https://github.com/user-attachments/assets/56db7bd9-0378-41a1-a8cf-9c2b286736de">
-
-**Figure 9: Running Nemo guardrails using python.**
-
-**Understanding the Execution Command**
-- **-m:** This flag instructs Python to run a module as a script. The specified module is the ASR model within the NeMo toolkit.
-- **--config-path:** This argument allows you to specify the path to your configuration file, ensuring that NeMo has all the necessary parameters to execute your task effectively.
-
+<question>User's question</question>
+<context>Relevant documents or contextual data</context>
+```
+### Response Generation
+Guardrails wraps the LLM invocation, ensuring outputs conform to defined rules.
+If the response does not match validation rules, Guardrails modifies or rejects it, potentially asking the LLM to regenerate.
+#### Error Handling
+If the LLM response fails or violates constraints, exceptions are raised, and fallback mechanisms (e.g., a no-context message) are triggered.
 ### Ports
 To allow communication between your application and external systems, it's essential to expose the necessary ports. If you are running a server or API, include the following command:
 ```bash
